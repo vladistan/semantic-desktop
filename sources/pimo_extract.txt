@@ -1,0 +1,620 @@
+pimo:Room
+type=
+  rdfs:subClassOf: pimo:Location
+  rdfs:label: "Room"
+  rdfs:comment: "A properPart of a Building which is separated from the exterior of the Building and/or other Rooms of the Building by walls. Some Rooms may have a specific purpose, e.g. sleeping, bathing, cooking, entertainment, etc. (Definition from SUMO)."
+
+pimo:RuleViewSpecificationInferOccurrences
+type=
+  rdfs:label: "RuleViewSpecificationInferOccurrences"
+
+pimo:InferOccurrences
+type=
+  rdfs:label: "InferOccurrences"
+
+pimo:Country
+type=
+  rdfs:subClassOf: pimo:Location
+  rdfs:label: "Country"
+  rdfs:comment: "The territory occupied by a nation; \"he returned to the land of his birth\"; \"he visited several European countries\". (Definition from SUMO)"
+
+pimo:hasTag
+type=
+  rdfs:subPropertyOf: nao:hasTag , pimo:objectProperty
+  rdfs:domain: pimo:Thing
+  rdfs:range: pimo:Tag
+  rdfs:label: "has tag"
+  rdfs:comment: "The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object. Similar semantics as skos:subject."
+  nrl:inverseProperty: pimo:isTagFor
+
+pimo:tagLabel
+type=
+  rdfs:subPropertyOf: nao:prefLabel , nao:personalIdentifier
+  rdfs:domain: pimo:Tag
+  rdfs:range: rdfs:Literal
+  nrl:maxCardinality: "1"
+  nrl:minCardinality: "1"
+  rdfs:label: "tag label"
+  rdfs:comment: "The unique label of the tag. The label must be unique within the scope of one PersonalInformationModel. It is required and a subproperty of nao:prefLabel. It clarifies the use of nao:personalIdentifier by restricting the scope to tags. Semantically equivalent to skos:prefLabel, where uniqueness of labels is also recommended."
+
+pimo:hasOtherRepresentation
+type=
+  rdfs:subPropertyOf: pimo:occurrence
+  rdfs:domain: pimo:Thing
+  rdfs:range: rdfs:Resource
+  rdfs:label: "has other representation"
+  rdfs:comment: """hasOtherRepresentation points from a Thing in your PIMO to a thing in an ontology that represents the same real world thing. This means that the real world object O represented by an instance I1 has additional representations (as instances I2-In of different conceptualizations). This means: IF (I_i represents O_j in Ontology_k) AND (I_m represents O_n in Ontology_o) THEN (O_n and O_j are the sa
+
+pimo:Collection
+type=
+  rdfs:subClassOf: pimo:Thing
+  rdfs:label: "Collection"
+  rdfs:comment: "A collection of Things, independent of their class. The items in the collection share a common property. Which property may be modelled explicitly or mentioned in the description of the Collection. The requirement of explicit modelling the semantic meaning of the collection is not mandatory, as collections can be created ad-hoc. Implizit modelling can be applied by the system by learning the prop
+
+pimo:hasOtherConceptualization
+type=
+  rdfs:subClassOf: , pimo:occurrence
+  rdfs:subPropertyOf: rdfs:subClassOf , pimo:occurrence
+  rdfs:domain: rdfs:Class
+  rdfs:range: rdfs:Class
+  rdfs:label: "has other conceptualization"
+  rdfs:comment: """Short: hasOtherRepresentation points from a Class in your PIMO to a class in a domain ontology that represents the same class. Longer: hasOtherConceptualization means that a class of real world objects O represented by a concept C1 in the ontology has additional conceptualizations (as classes C2-Cn in different domain ontologies). This means: IF (O_i is conceptialized by C_j in Ontology_k) AND 
+
+pimo:hasGlobalNamespace
+type=
+  rdfs:domain: pimo:PersonalInformationModel
+  rdfs:range: rdfs:Literal
+  rdfs:label: "global namespace"
+  rdfs:comment: "The global namespace of this user using the semdesk uri scheme, based on the Global Identifier of the user. Example semdesk://bob@example.com/things/. See http://dev.nepomuk.semanticdesktop.org/repos/trunk/doc/2008_09_semdeskurischeme/index.html"
+
+pimo:Attendee
+type=
+  rdfs:subClassOf: pimo:PersonRole
+  rdfs:label: "Attendee"
+  rdfs:comment: "The role of someone attending a social event."
+
+pimo:superTopic
+type=
+  rdfs:subPropertyOf: pimo:partOf , pimo:objectProperty
+  rdfs:domain: pimo:Topic
+  rdfs:range: pimo:Topic
+  rdfs:label: "broader topic"
+  rdfs:comment: "The object topic is more general in meaning than the subject topic. Transitive. Similar to skos:broader."
+  nrl:inverseProperty: pimo:subTopic
+
+pimo:wikiText
+type=
+  rdfs:domain: pimo:ClassOrThing
+  rdfs:range: rdfs:Literal
+  nrl:maxCardinality: "1"
+  rdfs:label: "wiki text"
+  rdfs:comment: "A wiki-like free-text description of a Thing or a Class. The text can be formatted using a limited set of HTML elements and can contain links to other Things. The format is described in detail in the WIF specification (http://semanticweb.org/wiki/Wiki_Interchange_Format)."
+
+pimo:Note
+type=
+  rdfs:subClassOf: pimo:Document
+  rdfs:label: "Note"
+  rdfs:comment: "A note. The textual contents of the note should be expressed in the nao:description value of the note."
+
+pimo:associationMember
+type=
+  rdfs:domain: pimo:Association
+  rdfs:range: pimo:Thing
+  rdfs:label: "association member"
+  rdfs:comment: "An super-property of all roles that an entity can have in an association. Member is the generic role of a thing in an association. Association subclasses should define sub-properties of this property. Associations can have Things as"
+
+pimo:roleHolder
+type=
+  rdfs:subPropertyOf: pimo:associationMember
+  rdfs:domain: pimo:PersonRole
+  rdfs:range: pimo:Person
+  rdfs:label: "role holder"
+  rdfs:comment: "the person taking the role"
+
+pimo:Person
+type=
+  rdfs:subClassOf: pimo:Agent , pimo:Locatable, nao:Party
+  rdfs:label: "Person"
+  rdfs:comment: "Represents a person. Either living, dead, real or imaginary. (Definition from foaf:Person)"
+
+pimo:objectProperty
+type=
+  rdfs:domain: pimo:Thing
+  rdfs:range: pimo:Thing
+  rdfs:label: "object property"
+  rdfs:comment: "The object of statements is another Thing. Users should be able to edit statements defined with this property. Abstract super-property."
+
+pimo:RuleViewSpecificationGroundingClosure
+type=
+  rdfs:label: "RuleViewSpecificationGroundingClosure"
+
+pimo:duration
+type=
+  rdfs:subPropertyOf: pimo:datatypeProperty
+  rdfs:domain: pimo:ProcessConcept
+  rdfs:range: xsd:duration
+  nrl:maxCardinality: "1"
+  rdfs:label: "duration"
+  rdfs:comment: "The duration of the process (meeting, event, etc). Difference between start and end time."
+
+pimo:hasLocalNamespace
+type=
+  rdfs:domain: pimo:PersonalInformationModel
+  rdfs:range: rdfs:Literal
+  rdfs:label: "local namespace"
+  rdfs:comment: "The local namespace of this user using the semdesk uri scheme, based on the Local Identifier of the user. Example semdesk://bob@/things/. See http://dev.nepomuk.semanticdesktop.org/repos/trunk/doc/2008_09_semdeskurischeme/index.html"
+
+pimo:dtstart
+type=
+  rdfs:subPropertyOf: pimo:datatypeProperty
+  rdfs:domain: pimo:ProcessConcept
+  rdfs:range: xsd:dateTime
+  nrl:maxCardinality: "1"
+  rdfs:label: "start date"
+  rdfs:comment: "This property specifies when the process begins. Inspired by NCAL:dtstart."
+
+pimo:hasOrganizationMember
+type=
+  rdfs:subPropertyOf: pimo:hasPart
+  rdfs:domain: pimo:Organization
+  rdfs:range: pimo:Agent
+  rdfs:label: "organization has member"
+  rdfs:comment: "The subject organization has the object person or organization (Agent) as a member."
+  nrl:inverseProperty: pimo:isOrganizationMemberOf
+
+pimo:attendee
+type=
+  rdfs:subPropertyOf: pimo:isRelated
+  rdfs:domain: pimo:SocialEvent
+  rdfs:range: pimo:Person
+  rdfs:label: "attendee"
+  rdfs:comment: "A social event is attended by a person."
+  nrl:inverseProperty: pimo:attends
+
+pimo:PersonRole
+type=
+  rdfs:subClassOf: pimo:Association
+  rdfs:label: "Role of Person"
+  rdfs:comment: "A person takes a certain role in a given context. The role can be that of \"a mentor or another person\" or \"giving a talk at a meeting\", etc."
+
+pimo:OccurrenceClosure
+type=
+  rdfs:label: "OccurrenceClosure"
+
+pimo:Organization
+type=
+  rdfs:subClassOf: pimo:Agent , pimo:Locatable
+  rdfs:label: "Organization"
+  rdfs:comment: "An administrative and functional structure (as a business or a political party). (Definition from Merriam-Webster)"
+
+pimo:Topic
+type=
+  rdfs:subClassOf: pimo:Tag , pimo:Thing
+  rdfs:label: "Topic"
+  rdfs:comment: "A topic is the subject of a discussion or document. Topics are distinguished from Things in their taxonomic nature, examples are scientific areas such as \"Information Science\", \"Biology\", or categories used in content syndication such as \"Sports\", \"Politics\". They are specific to the user's domain."
+
+pimo:jabberId
+type=
+  rdfs:domain: pimo:Person
+  rdfs:range: rdfs:Literal
+  nrl:maxCardinality: "1"
+  rdfs:label: "jabber ID of the user"
+  rdfs:comment: "Jabber-ID of the user. Used to communicate amongst peers in the social scenario of the semantic desktop. Use the xmpp node identifier as specified by RFC3920, see http://www.xmpp.org/specs/rfc3920.html#addressing-node. The format is the same as e-mail addresses: username@hostname."
+
+pimo:isLocationOf
+type=
+  rdfs:subPropertyOf: pimo:isRelated
+  rdfs:domain: pimo:Location
+  rdfs:range: pimo:Thing
+  rdfs:label: "is location of"
+  rdfs:comment: "The subject location is the current location of the object."
+  nrl:inverseProperty: pimo:hasLocation
+
+pimo:Document
+type=
+  rdfs:subClassOf: pimo:LogicalMediaType
+  rdfs:label: "Document"
+  rdfs:comment: "A generic document. This is a placeholder class for document-management domain ontologies to subclass. Create more and specified subclasses of pimo:Document for the document types in your domain. Documents are typically instances of both NFO:Document (modeling the information element used to store the document) and a LogicalMediaType subclass. Two examples are given for what to model here: a cont
+
+pimo:hasDeprecatedRepresentation
+type=
+  rdfs:domain: pimo:Thing
+  rdfs:range: rdfs:Resource
+  rdfs:label: "has deprecated representation"
+  rdfs:comment: "The subject Thing was represented previously using the object resource. This indicates that the object resource was a duplicate representation of the subject and merged with the subject. Implementations can use this property to resolve dangling links in distributed system. When encountering resources that are deprecated representations of a Thing, they should be replaced with the Thing. The range
+
+pimo:hasOtherSlot
+type=
+  rdfs:subPropertyOf: rdfs:subPropertyOf
+  rdfs:domain: rdf:Property
+  rdfs:range: rdf:Property , rdfs:Resource
+  rdfs:label: "represented by other slot"
+  rdfs:comment: "hasOtherSlot points from a clot in your PIMO to a slot in a domain ontology that represents the same connection idea."
+
+pimo:Tag
+type=
+  rdfs:subClassOf: pimo:Thing , nao:Tag
+  rdfs:label: "Tag"
+  rdfs:comment: "Tags in the context of PIMO. A marker class for Things that are used to categorize documents (or other things). Tags must be a kind of Thing and must have a unique label. Documents should not be Tags by default."
+
+pimo:ClassRole
+type=
+  rdfs:subClassOf: rdfs:Resource
+  rdfs:label: "ClassRole"
+  rdfs:comment: "Roles of classes in PIMO: concrete instances are Abstract and Concrete."
+
+pimo:groundingForDeletedThing
+type=statement. Relevant for data alignment and enrichment algorithms."
+  rdfs:range: rdfs:Resource
+  rdfs:label: "grounding for deleted thing"
+  rdfs:comment: "This NIE Information Element was used as a grounding occurrence for the object Thing. The Thing was then deleted by the user manually, indicating that this Information Element should not cause an automatic creation of another Thing in the future. The object resource has no range to indicate that it was completely removed from the user's PIMO, including the rdf:type statement. Relevant for data al
+
+pimo:organization
+type=
+  rdfs:subPropertyOf: pimo:associationMember
+  rdfs:domain: pimo:OrganizationMember
+  rdfs:range: pimo:Organization
+  rdfs:label: "organization"
+  rdfs:comment: "relation to the organization in an OrganizationMember association."
+
+pimo:Locatable
+type=
+  rdfs:subClassOf: pimo:Thing
+  rdfs:label: "Locatable"
+  rdfs:comment: "Things that can be at a location. Abstract class, use it as a superclass of things that can be placed in physical space."
+
+pimo:roleContext
+type=
+  rdfs:subPropertyOf: pimo:associationMember
+  rdfs:domain: pimo:PersonRole
+  rdfs:range: pimo:Thing
+  rdfs:label: "role context"
+  rdfs:comment: "The context where the role-holder impersonates this role. For example, the company where a person is employed."
+
+pimo:isRelated
+type=
+  rdfs:subPropertyOf: nao:isRelated , pimo:objectProperty
+  rdfs:domain: pimo:Thing
+  rdfs:range: pimo:Thing
+  rdfs:label: "is related"
+  rdfs:comment: "The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive."
+  nrl:inverseProperty: pimo:isRelated
+
+pimo:ConcreteClass
+type=
+  rdfs:label: "ConcreteClass"
+
+pimo:attendingMeeting
+type=
+  rdfs:subPropertyOf: pimo:roleContext
+  rdfs:domain: pimo:Attendee
+  rdfs:range: pimo:SocialEvent
+  rdfs:label: "attending meeting"
+  rdfs:comment: "the attended meeting"
+
+pimo:groundingOccurrence
+type=
+  rdfs:subPropertyOf: pimo:occurrence
+  rdfs:domain: pimo:Thing
+  rdfs:range: nie:InformationElement
+  rdfs:label: "grounding occurrence"
+  rdfs:comment: "The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing, one InformationElement can be the groundingOccurrence of only one Thing."
+
+pimo:City
+type=
+  rdfs:subClassOf: pimo:Location
+  rdfs:label: "City"
+  rdfs:comment: "A large and densely populated urban area; may include several independent administrative districts; \"Ancient Troy was a great city\". (Definition from SUMO)"
+
+pimo:hasFolder
+type=
+  rdfs:domain: pimo:ClassOrThing
+  rdfs:range: nfo:Folder
+  rdfs:label: "has folder"
+  rdfs:comment: "Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or suggest the folder for new documents related to the Thing or Class."
+
+pimo:locatedWithin
+type=
+  rdfs:subPropertyOf: pimo:partOf
+  rdfs:domain: pimo:Location
+  rdfs:range: pimo:Location
+  rdfs:label: "located within"
+  rdfs:comment: "The subject location is contained within the object location. For example, a room is located within a building or a city is located within a country."
+  nrl:inverseProperty: pimo:containsLocation
+
+pimo:partOf
+type=
+  rdfs:subPropertyOf: pimo:objectProperty
+  rdfs:domain: pimo:Thing
+  rdfs:range: pimo:Thing
+  rdfs:label: "part of"
+  rdfs:comment: "This is part of the object. Like a page is part of a book or an engine is part of a car. You can make sub-properties of this to reflect more detailed relations."
+  nrl:inverseProperty: pimo:hasPart
+
+pimo:LogicalMediaType
+type=
+  rdfs:subClassOf: pimo:Thing
+  rdfs:label: "Logical Media Type"
+  rdfs:comment: """Logical media types represent the content aspect of information elements e.g. a flyer, a contract, a promotional video, a todo list. The user can create new logical media types dependend on their domain: a salesman will need MarketingFlyer, Offer, Invoice while a student might create Report, Thesis and Homework. This is independent from the information element and data object (NIE/NFO) in which
+
+pimo:isTagFor
+type=
+  rdfs:subPropertyOf: nao:isTagFor , pimo:objectProperty
+  rdfs:domain: pimo:Tag
+  rdfs:range: pimo:Thing
+  rdfs:label: "is tag for"
+  rdfs:comment: "This thing is described further in the object thing. Similar semantics as skos:isSubjectOf."
+  nrl:inverseProperty: pimo:hasTag
+
+pimo:Meeting
+type=
+  rdfs:subClassOf: pimo:SocialEvent
+  rdfs:label: "Meeting"
+  rdfs:comment: "The social act of assembling for some common purpose; \"his meeting with the salesman was the high point of his day\". (Definition from SUMO)"
+
+pimo:isOrganizationMemberOf
+type=
+  rdfs:subPropertyOf: pimo:partOf
+  rdfs:domain: pimo:Agent
+  rdfs:range: pimo:Organization
+  rdfs:label: "is member of organization"
+  rdfs:comment: "The subject person or organozation (Agent) is member of the object organization."
+  nrl:inverseProperty: pimo:hasOrganizationMember
+
+pimo:Contract
+type=
+  rdfs:subClassOf: pimo:Document
+  rdfs:label: "Contract"
+  rdfs:comment: "A binding agreement between two or more persons that is enforceable by law. (Definition from SUMO). This is an example class for a document type, there are more detailled ontologies to model Contracts."
+
+pimo:PersonGroup
+type=
+  rdfs:subClassOf: pimo:Agent , pimo:Collection
+  rdfs:label: "Group of Persons"
+  rdfs:comment: "A group of Persons. They are connected to each other by sharing a common attribute, for example they all belong to the same organization or have a common interest. Refer to pimo:Collection for more information about defining collections."
+
+pimo:datatypeProperty
+type=
+  rdfs:domain: pimo:Thing
+  rdfs:label: "datatype property"
+  rdfs:comment: "The object of statements is a literal, resource, or datatype value describing the subject thing. Users should be able to edit statements defined with this property. Abstract super-property."
+
+pimo:Event
+type=
+  rdfs:subClassOf: pimo:ProcessConcept
+  rdfs:label: "Event"
+  rdfs:comment: """Something that happens An Event is conceived as compact in time. (Definition from Merriam-Webster)"""
+
+pimo:SocialEvent
+type=
+  rdfs:subClassOf: pimo:Event , pimo:Locatable
+  rdfs:label: "Social Event"
+  rdfs:comment: "A social occasion or activity. (Definition from Merriam-Webster)"
+
+pimo:ClassOrThingOrPropertyOrAssociation
+type=
+  rdfs:subClassOf: rdfs:Resource
+  rdfs:label: "ClassOrThingOrPropertyOrAssociation"
+  rdfs:comment: "Superclass of resources that can be generated by the user."
+
+pimo:isWriteable
+type=
+  rdfs:range: rdfs:Literal
+  rdfs:label: "is writeable"
+  rdfs:comment: "Defines if this information model can be modified by the user of the system. This is usually false for imported ontologies and true for the user's own PersonalInformationModel."
+
+pimo:BlogPost
+type=
+  rdfs:subClassOf: pimo:Document
+  rdfs:label: "Blog Post"
+  rdfs:comment: "A blog note. You just want to write something down right now and need a place to do that. Add a blog-note! This is an example class for a document type, there are more detailled ontologies to model Blog-Posts (like SIOC)."
+
+pimo:Agent
+type=
+  rdfs:subClassOf: pimo:Thing
+  rdfs:label: "Agent"
+  rdfs:comment: """An agent (eg. person, group, software or physical artifact). The Agent class is the class of agents; things that do stuff. A well known sub-class is Person, representing people. Other kinds of agents include Organization and Group. (inspired by FOAF). Agent is not a subclass of NAO:Party."""
+
+pimo:associationEffectual
+type=
+  rdfs:domain: pimo:Association
+  rdfs:range: rdfs:Resource
+  rdfs:label: "association effectual during"
+  rdfs:comment: """During which time is this association effective? If omitted, the association is always effective. Start time and end-time may be left open, an open start time indicates that the fact is unknown, an open end-time indicates that the end-date is either unknown or the association has not ended. There can be multiple effectual periods."""
+
+pimo:occurrence
+type=
+  rdfs:domain: pimo:Thing
+  rdfs:range: rdfs:Resource
+  rdfs:label: "occurrence"
+  rdfs:comment: "The subject Thing is represented also in the object resource. All facts added to the object resource are valid for the subject thing. The subject is the canonical represtation of the object. In particual, this implies when (?object ?p ?v) -> (?subject ?p ?v) and (?s ?p ?object) -> (?s ?p ?subject). The class of the object is not defined, but should be compatible with the class of the subject. Occ
+
+pimo:classRole
+type=
+  rdfs:range: pimo:ClassRole
+  nrl:maxCardinality: "1"
+  rdfs:label: "class role"
+  rdfs:comment: "Annotating abstract and concrete classes. Implementations may offer the feature to hide abstract classes. By default, classes are concrete. Classes can be declared abstract by setting their classRole to abstract. Instances should not have an abstract class as type (if not inferred)."
+
+pimo:ClassOrThing
+type=
+  rdfs:subClassOf: pimo:ClassOrThingOrPropertyOrAssociation
+  rdfs:label: "ClassOrThing"
+  rdfs:comment: "Superclass of class and thing. To add properties to both class and thing."
+
+pimo:OrganizationMember
+type=
+  rdfs:subClassOf: pimo:PersonRole
+  rdfs:label: "Member"
+  rdfs:comment: "The role of one or multiple persons being a member in one or multiple organizations. Use pimo:organization and pimo:roleHolder to link to the organizations and persons."
+
+pimo:dtend
+type=
+  rdfs:subPropertyOf: pimo:datatypeProperty
+  rdfs:domain: pimo:ProcessConcept
+  rdfs:range: xsd:dateTime
+  nrl:maxCardinality: "1"
+  rdfs:label: "end date"
+  rdfs:comment: "This property specifies the date and time when a process ends. Inspired by NCAL:dtend."
+
+pimo:referencingOccurrence
+type=
+  rdfs:domain: pimo:Thing
+  rdfs:range: nie:InformationElement
+  rdfs:label: "referencing occurrence"
+  rdfs:comment: "The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity. The more formal hasOtherRepresentation property can be use
+
+pimo:createdPimo
+type=
+  rdfs:domain: pimo:Agent
+  rdfs:range: pimo:PersonalInformationModel
+  rdfs:label: "created Pimo"
+  rdfs:comment: "The creator of the Personal Information Model. The human being whose mental models are represented in the PIMO."
+  nrl:inverseProperty: pimo:creator
+
+pimo:PersonalInformationModel
+type=
+  rdfs:subClassOf: rdfs:Resource , nrl:KnowledgeBase
+  rdfs:label: "Personal Information Model"
+  rdfs:comment: "A Personal Information Model (PIMO) of a user. Represents the sum of all information from the personal knowledge workspace (in literature also referred to as Personal Space of Information (PSI)) which a user needs for Personal Information Management (PIM)."
+
+pimo:containsLocation
+type=
+  rdfs:subPropertyOf: pimo:hasPart
+  rdfs:domain: pimo:Location
+  rdfs:range: pimo:Location
+  rdfs:label: "contains location"
+  rdfs:comment: "The subject location contains the object location. For example, a building contains a room or a country contains a city."
+  nrl:inverseProperty: pimo:locatedWithin
+
+pimo:isDefinedBy
+type=
+  rdfs:domain: pimo:ClassOrThingOrPropertyOrAssociation
+  rdfs:range: pimo:PersonalInformationModel
+  nrl:maxCardinality: "1"
+  nrl:minCardinality: "1"
+  rdfs:label: "is defined by"
+  rdfs:comment: "Each element in a PIMO must be connected to the PIMO, to be able to track multiple PIMOs in a distributed scenario. Also, this is the way to find the user that this Thing belongs to."
+
+pimo:hasRootTopic
+type=
+  rdfs:domain: pimo:PersonalInformationModel
+  rdfs:range: pimo:Topic
+  rdfs:label: "root topic"
+  rdfs:comment: "The root topics of this PersonalInformationModel's topic hierarchy. Every topic that has no pimo:superTopic is a root topic. Semantically equivalent to skos:hasTopConcept."
+
+pimo:Association
+type=
+  rdfs:subClassOf: rdfs:Resource , pimo:ClassOrThingOrPropertyOrAssociation
+  rdfs:label: "Association"
+  rdfs:comment: "An association between two or more pimo-things. This is used to model n-ary relations and metadata about relations. For example, the asociation of a person being organizational member is only effectual within a period of time (after the person joined the organization and before the person left the organization). There can be multiple periods of time when associations are valid."
+
+pimo:hasPart
+type=
+  rdfs:subPropertyOf: pimo:objectProperty
+  rdfs:domain: pimo:Thing
+  rdfs:range: pimo:Thing
+  rdfs:label: "has part"
+  rdfs:comment: "The object is part of the subject. Like a page is part of a book or an engine is part of a car. You can make sub-properties of this to reflect more detailed relations. The semantics of this relations is the same as skos:narrowerPartitive"
+  nrl:inverseProperty: pimo:partOf
+
+pimo:taskDueTime
+type=
+  rdfs:subPropertyOf: pimo:datatypeProperty
+  rdfs:domain: pimo:Task
+  rdfs:range: xsd:dateTime
+  nrl:maxCardinality: "1"
+  rdfs:label: "task due time"
+  rdfs:comment: "when is this task due? Represented in ISO 8601, example: 2003-11-22T17:00:00"
+
+pimo:GroundingClosure
+type=
+  rdfs:label: "GroundingClosure"
+
+pimo:RuleViewSpecificationOccurrenceClosure
+type=
+  rdfs:label: "RuleViewSpecificationOccurrenceClosure"
+
+pimo:AbstractClass
+type=
+  rdfs:label: "AbstractClass"
+
+pimo:creator
+type=
+  rdfs:subPropertyOf: nao:creator
+  rdfs:domain: pimo:PersonalInformationModel
+  rdfs:range: pimo:Agent
+  nrl:maxCardinality: "1"
+  nrl:minCardinality: "1"
+  rdfs:label: "creator"
+  rdfs:comment: "The creator of the Personal Information Model. A subproperty of NAO:creator. The human being whose mental models are represented in the PIMO. Range is an Agent."
+  nrl:inverseProperty: pimo:createdPimo
+
+pimo:Thing
+type=
+  rdfs:subClassOf: pimo:ClassOrThing , rdfs:Resource
+  rdfs:label: "Thing"
+  rdfs:comment: "Entities that are in the direct attention of the user when doing knowledge work."
+
+pimo:subTopic
+type=
+  rdfs:subPropertyOf: pimo:objectProperty , pimo:hasPart
+  rdfs:domain: pimo:Topic
+  rdfs:range: pimo:Topic
+  rdfs:label: "sub topic"
+  rdfs:comment: "The object topic is more specific in meaning than the subject topic. Transitive. Similar in meaning to skos:narrower"
+  nrl:inverseProperty: pimo:superTopic
+
+pimo:ProcessConcept
+type=
+  rdfs:subClassOf: pimo:Thing
+  rdfs:label: "Process Concept"
+  rdfs:comment: "Concepts that relate to a series of actions or operations conducing to an end. Abstract class. Defines optional start and endtime properties, names taken from NCAL."
+
+pimo:FullPimoView
+type=
+  rdfs:label: "FullPimoView"
+
+pimo:Project
+type=
+  rdfs:subClassOf: pimo:ProcessConcept
+  rdfs:label: "Project"
+  rdfs:comment: "Any piece of work that is undertaken or attempted (Wordnet). An enterprise carefully planned to achieve a particular aim (Oxford Dictionary)."
+
+pimo:hasLocation
+type=
+  rdfs:subPropertyOf: pimo:isRelated
+  rdfs:domain: pimo:Locatable
+  rdfs:range: pimo:Location
+  nrl:maxCardinality: "1"
+  rdfs:label: "has location"
+  rdfs:comment: "The subject thing is currently located at the object location."
+  nrl:inverseProperty: pimo:isLocationOf
+
+pimo:Location
+type=
+  rdfs:subClassOf: pimo:Thing , geo:SpatialThing
+  rdfs:label: "Location"
+  rdfs:comment: "A physical location. Subclasses are modeled for the most common locations humans work in: Building, City, Country, Room, State. This selection is intended to be applicable cross-cultural and cross-domain. City is a prototype that can be further refined for villages, etc. Subclass of a WGS84:SpatialThing, can have geo-coordinates."
+
+pimo:Task
+type=
+  rdfs:subClassOf: pimo:ProcessConcept
+  rdfs:label: "Task"
+  rdfs:comment: "A (usually assigned) piece of work (often to be finished within a certain time). (Definition from Merriam-Webster)"
+
+pimo:attends
+type=
+  rdfs:subPropertyOf: pimo:isRelated
+  rdfs:domain: pimo:Person
+  rdfs:range: pimo:SocialEvent
+  rdfs:label: "attends event"
+  rdfs:comment: "A person attends a social event."
+  nrl:inverseProperty: pimo:attendee
+
+pimo:Building
+type=
+  rdfs:subClassOf: pimo:Location
+  rdfs:label: "Building"
+  rdfs:comment: "A structure that has a roof and walls and stands more or less permanently in one place; \"there was a three-story building on the corner\"; \"it was an imposing edifice\". (Definition from SUMO)."
+

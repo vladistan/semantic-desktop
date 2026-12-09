@@ -1,0 +1,496 @@
+# Vocabulary module: every class and property of the vocabulary, as published.
+# Restored from the Debian shared-desktop-ontologies 0.11.0-1 source, pimo.trig.in.
+# Copyright and licence terms are in the source file; the BSD terms are there.
+# A name that clashes with another module or with the task model carries a
+# Pimo or pimo_ prefix; class_uri and slot_uri keep the published URI.
+# Superclasses and sub-property links outside the vendored modules are not modelled.
+# A range outside the vendored modules is uriorcurie, with the source range in a comment.
+id: http://www.semanticdesktop.org/ontologies/2007/11/01/pimo
+name: pimo
+title: Personal Information Model Ontology
+description: The Personal Information Model Ontology as published in shared-desktop-ontologies 0.11.0-1.
+license: CC-BY or BSD
+see_also:
+  - https://oscaf.sourceforge.net/pimo.html
+prefixes:
+  linkml: https://w3id.org/linkml/
+  pimo: http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#
+default_prefix: pimo
+default_range: string
+imports:
+  - linkml:types
+
+slots:
+  association_effectual:
+    description: During which time is this association effective?
+    slot_uri: pimo:associationEffectual
+    range: uriorcurie
+    multivalued: true
+    comments:
+      - The source range is rdfs:Resource, which this subset does not define.
+  association_member:
+    description: The generic role of a thing in an association.
+    slot_uri: pimo:associationMember
+    range: PimoThing
+    multivalued: true
+  attendee:
+    description: A social event is attended by a person.
+    slot_uri: pimo:attendee
+    range: PimoPerson
+    multivalued: true
+  attending_meeting:
+    description: the attended meeting
+    slot_uri: pimo:attendingMeeting
+    range: SocialEvent
+    multivalued: true
+  attends:
+    description: A person attends a social event.
+    slot_uri: pimo:attends
+    range: SocialEvent
+    multivalued: true
+  class_role:
+    description: Annotating abstract and concrete classes.
+    slot_uri: pimo:classRole
+    range: ClassRole
+    comments:
+      - The source domain is absent, outside this subset; no class here carries the slot.
+  contains_location:
+    description: The subject location contains the object location.
+    slot_uri: pimo:containsLocation
+    range: Location
+    multivalued: true
+  created_pimo:
+    description: The creator of the Personal Information Model.
+    slot_uri: pimo:createdPimo
+    range: PersonalInformationModel
+    multivalued: true
+  datatype_property:
+    description: The object of statements is a literal, resource, or datatype value describing the subject
+      thing.
+    slot_uri: pimo:datatypeProperty
+    multivalued: true
+  dtend:
+    description: When the process ends.
+    slot_uri: pimo:dtend
+    range: datetime
+  dtstart:
+    description: When the process begins.
+    slot_uri: pimo:dtstart
+    range: datetime
+  duration:
+    description: The duration of the process (meeting, event, etc).
+    slot_uri: pimo:duration
+    range: uriorcurie
+    comments:
+      - The source range is http://www.w3.org/2001/XMLSchema#duration, which this subset does not define.
+  grounding_for_deleted_thing:
+    description: This NIE Information Element was used as a grounding occurrence for the object Thing.
+    slot_uri: pimo:groundingForDeletedThing
+    range: uriorcurie
+    multivalued: true
+    comments:
+      - The source range is rdfs:Resource, which this subset does not define.
+      - The source domain is absent, outside this subset; no class here carries the slot.
+  grounding_occurrence:
+    description: The subject Thing represents the entity that is described in the object InformationElement.
+    slot_uri: pimo:groundingOccurrence
+    range: uriorcurie
+    multivalued: true
+    comments:
+      - The source range is nie:InformationElement, which this subset does not define.
+  has_deprecated_representation:
+    description: The subject Thing was represented previously using the object resource.
+    slot_uri: pimo:hasDeprecatedRepresentation
+    range: uriorcurie
+    multivalued: true
+    comments:
+      - The source range is rdfs:Resource, which this subset does not define.
+  has_folder:
+    description: Folders can be used to store information elements related to a Thing or Class.
+    slot_uri: pimo:hasFolder
+    range: uriorcurie
+    multivalued: true
+    comments:
+      - The source range is nfo:Folder, which this subset does not define.
+  has_global_namespace:
+    description: The global namespace of this user using the semdesk uri scheme, based on the Global Identifier
+      of the user.
+    slot_uri: pimo:hasGlobalNamespace
+    multivalued: true
+  has_local_namespace:
+    description: The local namespace of this user using the semdesk uri scheme, based on the Local Identifier
+      of the user.
+    slot_uri: pimo:hasLocalNamespace
+    multivalued: true
+  has_organization_member:
+    description: The subject organization has the object person or organization (Agent) as a member.
+    slot_uri: pimo:hasOrganizationMember
+    range: Agent
+    multivalued: true
+  has_other_conceptualization:
+    description: 'Short: hasOtherRepresentation points from a Class in your PIMO to a class in a domain
+      ontology that represents the same class.'
+    slot_uri: pimo:hasOtherConceptualization
+    range: uriorcurie
+    multivalued: true
+    comments:
+      - The source range is rdfs:Class, which this subset does not define.
+      - The source domain is rdfs:Class, outside this subset; no class here carries the slot.
+  has_other_representation:
+    description: hasOtherRepresentation points from a Thing in your PIMO to a thing in an ontology that
+      represents the same real world thing.
+    slot_uri: pimo:hasOtherRepresentation
+    range: uriorcurie
+    multivalued: true
+    comments:
+      - The source range is rdfs:Resource, which this subset does not define.
+  has_other_slot:
+    description: hasOtherSlot points from a clot in your PIMO to a slot in a domain ontology that represents
+      the same connection idea.
+    slot_uri: pimo:hasOtherSlot
+    range: uriorcurie
+    multivalued: true
+    comments:
+      - The source range is rdfs:Resource, which this subset does not define.
+      - The source domain is rdf:Property, outside this subset; no class here carries the slot.
+  has_part:
+    description: The things that are part of this thing.
+    slot_uri: pimo:hasPart
+    range: PimoThing
+    multivalued: true
+  has_root_topic:
+    description: The root topics of this PersonalInformationModel's topic hierarchy.
+    slot_uri: pimo:hasRootTopic
+    range: Topic
+    multivalued: true
+  has_tag:
+    description: The subject's contents describes the object.
+    slot_uri: pimo:hasTag
+    range: Tag
+    multivalued: true
+  is_defined_by:
+    description: Each element in a PIMO must be connected to the PIMO, to be able to track multiple PIMOs
+      in a distributed scenario.
+    slot_uri: pimo:isDefinedBy
+    range: PersonalInformationModel
+    required: true
+  is_location_of:
+    description: The subject location is the current location of the object.
+    slot_uri: pimo:isLocationOf
+    range: PimoThing
+    multivalued: true
+  is_organization_member_of:
+    description: The subject person or organozation (Agent) is member of the object organization.
+    slot_uri: pimo:isOrganizationMemberOf
+    range: PimoOrganization
+    multivalued: true
+  is_related:
+    description: The thing is related to the other thing.
+    slot_uri: pimo:isRelated
+    range: PimoThing
+    multivalued: true
+  is_tag_for:
+    description: This thing is described further in the object thing.
+    slot_uri: pimo:isTagFor
+    range: PimoThing
+    multivalued: true
+  is_writeable:
+    description: Defines if this information model can be modified by the user of the system.
+    slot_uri: pimo:isWriteable
+    multivalued: true
+    comments:
+      - The source domain is absent, outside this subset; no class here carries the slot.
+  jabber_id:
+    description: Jabber-ID of the user.
+    slot_uri: pimo:jabberId
+  located_within:
+    description: The subject location is contained within the object location.
+    slot_uri: pimo:locatedWithin
+    range: Location
+    multivalued: true
+  object_property:
+    description: The object of statements is another Thing.
+    slot_uri: pimo:objectProperty
+    range: PimoThing
+    multivalued: true
+  occurrence:
+    description: The subject Thing is represented also in the object resource.
+    slot_uri: pimo:occurrence
+    range: uriorcurie
+    multivalued: true
+    comments:
+      - The source range is rdfs:Resource, which this subset does not define.
+  organization:
+    description: relation to the organization in an OrganizationMember association.
+    slot_uri: pimo:organization
+    range: PimoOrganization
+    multivalued: true
+  part_of:
+    description: The things this thing is part of.
+    slot_uri: pimo:partOf
+    range: PimoThing
+    multivalued: true
+  pimo_creator:
+    description: The creator of the Personal Information Model.
+    slot_uri: pimo:creator
+    range: Agent
+    required: true
+  pimo_has_location:
+    description: The subject thing is currently located at the object location.
+    slot_uri: pimo:hasLocation
+    range: Location
+  referencing_occurrence:
+    description: The subject thing is described in the object document.
+    slot_uri: pimo:referencingOccurrence
+    range: uriorcurie
+    multivalued: true
+    comments:
+      - The source range is nie:InformationElement, which this subset does not define.
+  role_context:
+    description: The context where the role-holder impersonates this role.
+    slot_uri: pimo:roleContext
+    range: PimoThing
+    multivalued: true
+  role_holder:
+    description: the person taking the role
+    slot_uri: pimo:roleHolder
+    range: PimoPerson
+    multivalued: true
+  sub_topic:
+    description: The object topic is more specific in meaning than the subject topic.
+    slot_uri: pimo:subTopic
+    range: Topic
+    multivalued: true
+  super_topic:
+    description: The object topic is more general in meaning than the subject topic.
+    slot_uri: pimo:superTopic
+    range: Topic
+    multivalued: true
+  tag_label:
+    description: The unique label of the tag.
+    slot_uri: pimo:tagLabel
+    required: true
+  task_due_time:
+    description: When the task is due.
+    slot_uri: pimo:taskDueTime
+    range: datetime
+  wiki_text:
+    description: A wiki-like free-text description of a Thing or a Class.
+    slot_uri: pimo:wikiText
+
+# No abstract on a vocabulary class: OWL then makes it the union of its children.
+classes:
+  ClassOrThingOrPropertyOrAssociation:
+    description: Superclass of resources that can be generated by the user.
+    class_uri: pimo:ClassOrThingOrPropertyOrAssociation
+    slots:
+      - is_defined_by
+  ClassOrThing:
+    description: Superclass of class and thing.
+    is_a: ClassOrThingOrPropertyOrAssociation
+    class_uri: pimo:ClassOrThing
+    slots:
+      - has_folder
+      - wiki_text
+  PimoThing:
+    description: An entity in the direct attention of the user during knowledge work.
+    is_a: ClassOrThing
+    class_uri: pimo:Thing
+    slots:
+      - datatype_property
+      - grounding_occurrence
+      - has_deprecated_representation
+      - has_other_representation
+      - has_part
+      - has_tag
+      - is_related
+      - object_property
+      - occurrence
+      - part_of
+      - referencing_occurrence
+  Agent:
+    description: Something that does things, such as a person, a group or software.
+    is_a: PimoThing
+    class_uri: pimo:Agent
+    slots:
+      - created_pimo
+      - is_organization_member_of
+  Association:
+    description: An association between two or more things, used for n-ary relations and metadata about
+      relations.
+    is_a: ClassOrThingOrPropertyOrAssociation
+    class_uri: pimo:Association
+    slots:
+      - association_effectual
+      - association_member
+  PersonRole:
+    description: A person takes a certain role in a given context.
+    is_a: Association
+    class_uri: pimo:PersonRole
+    slots:
+      - role_context
+      - role_holder
+  Attendee:
+    description: The role of someone attending a social event.
+    is_a: PersonRole
+    class_uri: pimo:Attendee
+    slots:
+      - attending_meeting
+  LogicalMediaType:
+    description: The content aspect of an information element, such as a flyer, a contract or a to-do
+      list.
+    is_a: PimoThing
+    class_uri: pimo:LogicalMediaType
+  Document:
+    description: A generic document; a placeholder for domain ontologies to subclass.
+    is_a: LogicalMediaType
+    class_uri: pimo:Document
+  BlogPost:
+    description: A blog note.
+    is_a: Document
+    class_uri: pimo:BlogPost
+  Location:
+    description: A physical location.
+    is_a: PimoThing
+    class_uri: pimo:Location
+    slots:
+      - contains_location
+      - is_location_of
+      - located_within
+  Building:
+    description: A structure that has a roof and walls and stands more or less permanently in one place;
+      "there was a three-story building on the corner"; "it was an imposing edifice".
+    is_a: Location
+    class_uri: pimo:Building
+  City:
+    description: A large and densely populated urban area; may include several independent administrative
+      districts; "Ancient Troy was a great city".
+    is_a: Location
+    class_uri: pimo:City
+  ClassRole:
+    description: 'Roles of classes in PIMO: concrete instances are Abstract and Concrete.'
+    class_uri: pimo:ClassRole
+    comments:
+      - 'Individuals in the source: AbstractClass, ConcreteClass.'
+  Collection:
+    description: A collection of things, independent of their class, that share a common property.
+    is_a: PimoThing
+    class_uri: pimo:Collection
+  Contract:
+    description: A binding agreement between two or more persons that is enforceable by law.
+    is_a: Document
+    class_uri: pimo:Contract
+  Country:
+    description: The territory occupied by a nation; "he returned to the land of his birth"; "he visited
+      several European countries".
+    is_a: Location
+    class_uri: pimo:Country
+  ProcessConcept:
+    description: A concept that relates to a series of actions leading to an end; it has an optional start
+      and end time.
+    is_a: PimoThing
+    class_uri: pimo:ProcessConcept
+    slots:
+      - dtend
+      - dtstart
+      - duration
+  Event:
+    description: Something that happens, conceived as compact in time.
+    is_a: ProcessConcept
+    class_uri: pimo:Event
+  Locatable:
+    description: Things that can be at a location.
+    is_a: PimoThing
+    class_uri: pimo:Locatable
+    slots:
+      - pimo_has_location
+  SocialEvent:
+    description: A social occasion or activity.
+    is_a: Locatable
+    comments:
+      - The source also lists pimo:Event as superclass.
+    class_uri: pimo:SocialEvent
+    slots:
+      - attendee
+  Meeting:
+    description: The social act of assembling for some common purpose; "his meeting with the salesman
+      was the high point of his day".
+    is_a: SocialEvent
+    class_uri: pimo:Meeting
+  OrganizationMember:
+    description: The role of one or multiple persons being a member in one or multiple organizations.
+    is_a: PersonRole
+    class_uri: pimo:OrganizationMember
+    slots:
+      - organization
+  PersonGroup:
+    description: A group of Persons.
+    is_a: Agent
+    comments:
+      - The source also lists pimo:Collection as superclass.
+    class_uri: pimo:PersonGroup
+  PersonalInformationModel:
+    description: A Personal Information Model (PIMO) of a user.
+    class_uri: pimo:PersonalInformationModel
+    slots:
+      - has_global_namespace
+      - has_local_namespace
+      - has_root_topic
+      - pimo_creator
+  PimoNote:
+    description: A note whose text is the nao:description value.
+    is_a: Document
+    class_uri: pimo:Note
+  PimoOrganization:
+    description: An administrative and functional structure, such as a business or a political party.
+    is_a: Agent
+    comments:
+      - The source also lists pimo:Locatable as superclass.
+    class_uri: pimo:Organization
+    slots:
+      - has_organization_member
+  PimoPerson:
+    description: A person, living, dead, real or imaginary.
+    is_a: Locatable
+    comments:
+      - The source also lists pimo:Agent as superclass.
+    class_uri: pimo:Person
+    slots:
+      - attends
+      - jabber_id
+  PimoProject:
+    description: Any piece of work that is undertaken or attempted.
+    is_a: ProcessConcept
+    class_uri: pimo:Project
+  PimoTask:
+    description: A piece of work, usually assigned and often to be finished within a certain time.
+    is_a: ProcessConcept
+    class_uri: pimo:Task
+    slots:
+      - task_due_time
+  Room:
+    description: A properPart of a Building which is separated from the exterior of the Building and/or
+      other Rooms of the Building by walls.
+    is_a: Location
+    class_uri: pimo:Room
+  State:
+    description: Administrative subdivisions of a Nation that are broader than any other political subdivisions
+      that may exist.
+    is_a: Location
+    class_uri: pimo:State
+  Tag:
+    description: Tags in the context of PIMO.
+    is_a: PimoThing
+    class_uri: pimo:Tag
+    slots:
+      - is_tag_for
+      - tag_label
+  Topic:
+    description: A topic is the subject of a discussion or document.
+    is_a: Tag
+    comments:
+      - The source also lists pimo:Thing as superclass.
+    class_uri: pimo:Topic
+    slots:
+      - sub_topic
+      - super_topic
