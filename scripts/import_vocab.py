@@ -2,7 +2,7 @@
 
 Usage: import_vocab.py <source.trig.in> <module>
 Exit codes: 0 written, 2 target exists, 3 unmapped construct or unusable
-source, 4 reserved module name.
+source, 4 reserved module name, 5 module name differs from the namespace.
 """
 
 import copy
@@ -22,6 +22,8 @@ SITE = "https://semanticdesktop.link/"
 SOURCEFORGE = "https://oscaf.sourceforge.net/"
 NRL = Namespace("http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#")
 NAO = Namespace("http://www.semanticdesktop.org/ontologies/2007/08/15/nao#")
+PIMO = Namespace("http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#")
+PROTEGE = Namespace("http://protege.stanford.edu/system#")
 RESERVED = {"base", "latest", "original", "licence", "changelog", "vocabularies", "404"}
 LICENSE = (
     "BSD-style terms of the upstream LICENSE (upstream offers BSD-style or "
@@ -44,8 +46,18 @@ TYPES = {
     XSD.dateTime: "datetime",
     XSD.time: "time",
     XSD.anyURI: "uri",
+    XSD.duration: "xsdDuration",
 }
-TERM = {RDF.type, RDFS.label, RDFS.comment, NAO.deprecated}
+# Predicates kept as an annotation named after them.
+NOTES = (PROTEGE.role, PIMO.classRole, NAO.userVisible)
+TERM = {RDF.type, RDFS.label, RDFS.comment, NAO.deprecated, *NOTES}
+FLAGS = {NRL.TransitiveProperty: "transitive", NRL.SymmetricProperty: "symmetric"}
+NOTED_TYPES = {
+    NRL.DefiningProperty,
+    NRL.NonDefiningProperty,
+    NRL.FunctionalProperty,
+    NRL.InverseFunctionalProperty,
+}
 CLASS = TERM | {RDFS.subClassOf}
 PROPERTY = TERM | {
     RDFS.subPropertyOf,
@@ -66,6 +78,15 @@ def local_name(uri):
     return re.split(r"[#/]", str(uri))[-1]
 
 
+class Misnamed(Exception):
+    """A module name that is not the last segment of the namespace."""
+
+
+def joined(values):
+    """Return several values as one string; an annotation takes no list."""
+    return " ".join(values)
+
+
 class Draft:
     """One module built from the ontology graph of one source."""
 
@@ -76,7 +97,9 @@ class Draft:
         self.modelled = modelled
         self.problems = []
         self.classes, self.slots, self.enums = {}, {}, {}
-        subjects = sorted(set(graph.subjects()), key=str)
+        found = sorted(set(graph.subjects()), key=str)
+        self.skipped = [str(s) for s in found if self.foreign(s)]
+        subjects = [s for s in found if not self.foreign(s)]
         self.kinds = {subject: self.kind(subject) for subject in subjects}
 
     def problem(self, subject, text):
@@ -84,6 +107,9 @@ class Draft:
 
     def own(self, uri):
         return str(uri).startswith(self.namespace)
+
+    def foreign(self, subject):
+        return isinstance(subject, URIRef) and not self.own(subject)
 
     def address(self, uri):
         """Return the w3id address of a modelled term, or the source URI."""
@@ -103,9 +129,12 @@ class Draft:
         return "individual" if types else None
 
     def check_types(self, subject, kind):
-        expected = {"class": RDFS.Class, "property": RDF.Property}.get(kind)
-        if expected is not None:
-            for extra in set(self.graph.objects(subject, RDF.type)) - {expected}:
+        allowed = {
+            "class": {RDFS.Class},
+            "property": {RDF.Property, *FLAGS, *NOTED_TYPES},
+        }.get(kind)
+        if allowed is not None:
+            for extra in set(self.graph.objects(subject, RDF.type)) - allowed:
                 self.problem(subject, f"no rule for the extra type {extra}")
 
     def one(self, subject, predicate):
@@ -114,9 +143,27 @@ class Draft:
             self.problem(subject, f"several values of {local_name(predicate)}")
         return values[0] if values else None
 
+    def label(self, subject):
+        """Return the English or untagged label, else the label of another language."""
+        labels = list(self.graph.objects(subject, RDFS.label))
+        english = [x for x in labels if (x.language or "en").startswith("en")]
+        values = sorted(english or labels, key=str)
+        if len(values) > 1:
+            self.problem(subject, "several values of label")
+        return values[0] if values else None
+
+    def notes(self, subject):
+        """Return the annotations that keep source-only predicates."""
+        found = {}
+        for predicate in NOTES:
+            values = sorted(map(str, self.graph.objects(subject, predicate)))
+            if values:
+                found[local_name(predicate)] = joined(values)
+        return found
+
     def element(self, subject):
         """Return the fields that every element takes from its source."""
-        label = self.one(subject, RDFS.label)
+        label = self.label(subject)
         comments = sorted(str(c) for c in self.graph.objects(subject, RDFS.comment))
         fields = {"title": str(label)} if label is not None else {}
         fields["description"] = "\n".join(comments) or NO_DESCRIPTION
@@ -165,6 +212,8 @@ class Draft:
             fields["mixins"] = own[1:]
         if other:
             fields["broad_mappings"] = other
+        if notes := self.notes(subject):
+            fields["annotations"] = notes
         self.add(self.classes, subject, fields)
 
     def add_domain(self, subject, fields, annotations):
@@ -183,8 +232,15 @@ class Draft:
             self.problem(subject, f"domain is not a class: {domain}")
 
     def add_range(self, subject, fields, annotations):
-        target = self.one(subject, RDFS.range)
+        targets = sorted(self.graph.objects(subject, RDFS.range), key=str)
         fields["range"] = "Resource"
+        if len(targets) > 1:
+            if not all(isinstance(t, URIRef) for t in targets):
+                self.problem(subject, "range is not a term")
+            annotations["range_term"] = joined(self.address(t) for t in targets)
+            print(f"warning: {subject}: several ranges, review", file=sys.stderr)
+            return
+        target = targets[0] if targets else None
         if target is None:
             annotations["range_declared"] = "false"
         elif not isinstance(target, URIRef):
@@ -210,7 +266,13 @@ class Draft:
 
     def add_slot(self, subject):
         fields = self.element(subject) | self.uris(subject, "slot_uri")
-        annotations = {}
+        annotations = self.notes(subject)
+        types = set(self.graph.objects(subject, RDF.type))
+        for kind, flag in FLAGS.items():
+            if kind in types:
+                fields[flag] = True
+        if noted := sorted(map(str, types & NOTED_TYPES)):
+            annotations["source_property_type"] = joined(noted)
         self.add_domain(subject, fields, annotations)
         self.add_range(subject, fields, annotations)
         exact = self.bound(subject, NRL.cardinality)
@@ -219,10 +281,10 @@ class Draft:
         fields["multivalued"] = 1 not in (exact, maximum)
         fields["required"] = max(exact or 0, minimum or 0) >= 1
         own, other = self.parents(subject, RDFS.subPropertyOf, "property")
-        if own[1:]:
-            self.problem(subject, "several super-properties in one vocabulary")
         if own:
             fields["is_a"] = own[0]
+        if own[1:]:
+            fields["mixins"] = own[1:]
         if other:
             fields["broad_mappings"] = other
         inverse = self.one(subject, NRL.inverseProperty)
@@ -240,6 +302,8 @@ class Draft:
         value = self.element(subject)
         value["meaning"] = f"{self.module}:{name}"
         value["exact_mappings"] = [f"legacy_{self.module}:{name}"]
+        if notes := self.notes(subject):
+            value["annotations"] = notes
         for cls in sorted(self.graph.objects(subject, RDF.type), key=str):
             enum_name = f"{local_name(cls)}Enum"
             uri = self.address(cls)
@@ -354,11 +418,15 @@ def draft(source, module):
     if record["legacy_namespace"] != namespace:
         raise ValueError(f"the index namespace differs from the graph {namespace}")
     if local_name(namespace.rstrip("#/")) != module:
-        raise ValueError(f"module {module} does not name the namespace {namespace}")
+        raise Misnamed(f"module {module} does not name the namespace {namespace}")
     modelled = modelled_namespaces(records, module)
     built = Draft(graph, module, modelled)
     built.build()
     schema = header(module, record)
+    if built.skipped:
+        schema["annotations"]["skipped_subjects"] = joined(built.skipped)
+        for subject in built.skipped:
+            print(f"warning: {subject}: other namespace, no element", file=sys.stderr)
     for key in ("classes", "slots", "enums"):
         elements = getattr(built, key)
         if elements:
@@ -377,6 +445,9 @@ def main(argv):
         return 2
     try:
         schema = draft(source, module)
+    except Misnamed as error:
+        print(error, file=sys.stderr)
+        return 5
     except Unmapped as error:
         print(error, file=sys.stderr)
         return 3
