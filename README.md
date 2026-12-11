@@ -9,8 +9,7 @@ taken under the BSD-style terms, with no endorsement by the original authors.
 ## Vocabularies
 
 Modules live in `src/semanticdesktop/schema/`. `base.yaml` holds the root class;
-each vocabulary module is added with its schema file. Until then, the earlier
-NCO, PIMO and TMO drafts are in `schema/`.
+each vocabulary module is added with its schema file.
 
 | Vocabulary | LinkML module (planned path) | Source |
 |---|---|---|
@@ -50,7 +49,7 @@ other holders listed in [LICENSE](LICENSE).
 
 | Files | Terms |
 |---|---|
-| `src/semanticdesktop/schema/`, `schema/`, `sources/*.trig`, `sources/*.trig.in` | Upstream: BSD-style or CC BY-SA 3.0. Taken here under the BSD-style terms in `LICENSE`. |
+| `src/semanticdesktop/schema/`, `sources/*.trig`, `sources/*.trig.in` | Upstream: BSD-style or CC BY-SA 3.0. Taken here under the BSD-style terms in `LICENSE`. |
 | `sources/https___oscaf.sourceforge.net_*.html` | Saved from https://oscaf.sourceforge.net/. The pages state no licence; the Debian package states BSD-style or CC BY-SA 3.0. A copy is removed on request. |
 | `sources/http___web.archive.org_*` | Saved from https://web.archive.org/ (OSCAF TMO page). The page states no licence; the Debian package states BSD-style or CC BY-SA 3.0. The copy is removed on request. |
 | `sources/https___sources.debian.org_src_*` | Directory listings saved from https://sources.debian.org/src/ as provenance. The Debian package states BSD-style or CC BY-SA 3.0. A copy is removed on request. |

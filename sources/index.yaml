@@ -25,7 +25,7 @@
   source_kind: saved page
   notice: 'Origin: https://oscaf.sourceforge.net/nco.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
   site_path: original/oscaf/nco.html
-  module: ''
+  module: nco
 - path: https___oscaf.sourceforge.net_pimo.html
   upstream_url: https://oscaf.sourceforge.net/pimo.html
   package: oscaf
@@ -52,7 +52,7 @@
   source_kind: ontology
   notice: ''
   site_path: original/shared-desktop-ontologies/0.5-1/nco/nco.trig
-  module: ''
+  module: nco
 - path: https___sources.debian.org_data_main_s_shared-desktop-ontologies_0.5-1_pimo_pimo.trig
   upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.5-1/pimo/pimo.trig
   package: shared-desktop-ontologies
@@ -97,7 +97,7 @@
   source_kind: ontology
   notice: ''
   site_path: original/shared-desktop-ontologies/0.11.0-1/nco/nco.trig.in
-  module: ''
+  module: nco
 - path: v011_pimo.trig.in
   upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/pimo/pimo.trig.in
   package: shared-desktop-ontologies
