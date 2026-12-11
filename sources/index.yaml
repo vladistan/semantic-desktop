@@ -1,0 +1,118 @@
+# One record per archived upstream file.
+- path: http___web.archive.org_web_2020_http___oscaf.sourceforge.net_tmo.html
+  upstream_url: https://web.archive.org/web/2020/http://oscaf.sourceforge.net/tmo.html
+  package: oscaf
+  version: ''
+  legacy_namespace: http://www.semanticdesktop.org/ontologies/2008/05/20/tmo#
+  source_kind: saved page
+  notice: 'Origin: https://web.archive.org/web/2020/http://oscaf.sourceforge.net/tmo.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
+  site_path: original/wayback/tmo.html
+  module: ''
+- path: https___oscaf.sourceforge.net_ncal.html
+  upstream_url: https://oscaf.sourceforge.net/ncal.html
+  package: oscaf
+  version: ''
+  legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/04/02/ncal#
+  source_kind: saved page
+  notice: 'Origin: https://oscaf.sourceforge.net/ncal.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
+  site_path: original/oscaf/ncal.html
+  module: ''
+- path: https___oscaf.sourceforge.net_nco.html
+  upstream_url: https://oscaf.sourceforge.net/nco.html
+  package: oscaf
+  version: ''
+  legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/03/22/nco#
+  source_kind: saved page
+  notice: 'Origin: https://oscaf.sourceforge.net/nco.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
+  site_path: original/oscaf/nco.html
+  module: ''
+- path: https___oscaf.sourceforge.net_pimo.html
+  upstream_url: https://oscaf.sourceforge.net/pimo.html
+  package: oscaf
+  version: ''
+  legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#
+  source_kind: saved page
+  notice: 'Origin: https://oscaf.sourceforge.net/pimo.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
+  site_path: original/oscaf/pimo.html
+  module: ''
+- path: https___oscaf.sourceforge.net_tmo.html
+  upstream_url: https://oscaf.sourceforge.net/tmo.html
+  package: oscaf
+  version: ''
+  legacy_namespace: http://www.semanticdesktop.org/ontologies/2008/05/20/tmo#
+  source_kind: saved page
+  notice: 'Origin: https://oscaf.sourceforge.net/tmo.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
+  site_path: original/oscaf/tmo.html
+  module: ''
+- path: https___sources.debian.org_data_main_s_shared-desktop-ontologies_0.5-1_nco_nco.trig
+  upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.5-1/nco/nco.trig
+  package: shared-desktop-ontologies
+  version: 0.5-1
+  legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/03/22/nco#
+  source_kind: ontology
+  notice: ''
+  site_path: original/shared-desktop-ontologies/0.5-1/nco/nco.trig
+  module: ''
+- path: https___sources.debian.org_data_main_s_shared-desktop-ontologies_0.5-1_pimo_pimo.trig
+  upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.5-1/pimo/pimo.trig
+  package: shared-desktop-ontologies
+  version: 0.5-1
+  legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#
+  source_kind: ontology
+  notice: ''
+  site_path: original/shared-desktop-ontologies/0.5-1/pimo/pimo.trig
+  module: ''
+- path: https___sources.debian.org_src_shared-desktop-ontologies_0.11.0-1_
+  upstream_url: https://sources.debian.org/src/shared-desktop-ontologies/0.11.0-1/
+  package: shared-desktop-ontologies
+  version: 0.11.0-1
+  legacy_namespace: ''
+  source_kind: listing
+  notice: 'Origin: https://sources.debian.org/src/shared-desktop-ontologies/0.11.0-1/. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
+  site_path: original/debsources/shared-desktop-ontologies_0.11.0-1.html
+  module: ''
+- path: https___sources.debian.org_src_shared-desktop-ontologies_0.5-1_
+  upstream_url: https://sources.debian.org/src/shared-desktop-ontologies/0.5-1/
+  package: shared-desktop-ontologies
+  version: 0.5-1
+  legacy_namespace: ''
+  source_kind: listing
+  notice: 'Origin: https://sources.debian.org/src/shared-desktop-ontologies/0.5-1/. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
+  site_path: original/debsources/shared-desktop-ontologies_0.5-1.html
+  module: ''
+- path: v011_ncal.trig.in
+  upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/ncal/ncal.trig.in
+  package: shared-desktop-ontologies
+  version: 0.11.0-1
+  legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/04/02/ncal#
+  source_kind: ontology
+  notice: ''
+  site_path: original/shared-desktop-ontologies/0.11.0-1/ncal/ncal.trig.in
+  module: ''
+- path: v011_nco.trig.in
+  upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nco/nco.trig.in
+  package: shared-desktop-ontologies
+  version: 0.11.0-1
+  legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/03/22/nco#
+  source_kind: ontology
+  notice: ''
+  site_path: original/shared-desktop-ontologies/0.11.0-1/nco/nco.trig.in
+  module: ''
+- path: v011_pimo.trig.in
+  upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/pimo/pimo.trig.in
+  package: shared-desktop-ontologies
+  version: 0.11.0-1
+  legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#
+  source_kind: ontology
+  notice: ''
+  site_path: original/shared-desktop-ontologies/0.11.0-1/pimo/pimo.trig.in
+  module: ''
+- path: v011_tmo.trig.in
+  upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/tmo/tmo.trig.in
+  package: shared-desktop-ontologies
+  version: 0.11.0-1
+  legacy_namespace: http://www.semanticdesktop.org/ontologies/2008/05/20/tmo#
+  source_kind: ontology
+  notice: ''
+  site_path: original/shared-desktop-ontologies/0.11.0-1/tmo/tmo.trig.in
+  module: ''
