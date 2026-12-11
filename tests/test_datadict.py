@@ -8,7 +8,9 @@ import sys
 from pathlib import Path
 
 import anchor_deprecated
+import erd_schema
 import pytest
+from linkml_runtime import SchemaView
 
 ROOT = Path(__file__).parent.parent
 SCHEMAS = ROOT / "src/semanticdesktop/schema"
@@ -60,14 +62,13 @@ def render(schema, module, target):
 def test_committed_pages_match_the_module(tmp_path, module):
     committed = pages(ROOT / f"docs/{module}/datadict")
     assert "images/erd_diagram.svg" in committed
-    assert render(SCHEMAS / f"{module}.yaml", module, tmp_path) == committed
+    schema = erd_schema.copy_without_root(module, SCHEMAS, tmp_path / "schema")
+    assert render(schema, module, tmp_path) == committed
 
 
 @pytest.mark.slow
 def test_a_module_edit_without_new_pages_is_detected(tmp_path):
-    for name in ("base", "nco"):
-        shutil.copy(SCHEMAS / f"{name}.yaml", tmp_path)
-    schema = tmp_path / "nco.yaml"
+    schema = erd_schema.copy_without_root("nco", SCHEMAS, tmp_path / "schema")
     text = schema.read_text(encoding="utf-8")
     assert "Aggregates three properties" in text
     schema.write_text(
@@ -79,3 +80,12 @@ def test_a_module_edit_without_new_pages_is_detected(tmp_path):
     old, new = b"Aggregates three properties", b"Groups three properties"
     assert old in committed["index.md"]
     assert rendered == committed | {"index.md": committed["index.md"].replace(old, new)}
+
+
+@pytest.mark.parametrize("module", MODULES)
+def test_module_erd_draws_every_class(module):
+    view = SchemaView(str(SCHEMAS / f"{module}.yaml"))
+    wanted = {name for name, cls in view.all_classes().items() if not cls.abstract}
+    svg = ROOT / f"docs/{module}/datadict/images/erd_diagram.svg"
+    drawn = set(re.findall(r"<p>([^<]+)</p>", svg.read_text(encoding="utf-8")))
+    assert wanted - drawn == set()

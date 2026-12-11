@@ -113,10 +113,11 @@ gen-datadict: _require-kroki _clean-datadict
       dir={{docdir}}/$m/datadict
       log=tmp/gen-datadict-$m.log
       mkdir -p $dir/images
+      uv run --group dev python scripts/erd_schema.py $m {{source_schema_dir}} tmp/erd-schema
       uv run --group dev gen-markdown-datadict --anchor-style mkdocs {{datadict_flags}} \
         --kroki-server "{{kroki_server}}" \
         --diagram-dir $dir/images \
-        {{source_schema_dir}}/$m.yaml > $dir/index.md 2> $log || { cat $log >&2; exit 1; }
+        tmp/erd-schema/$m.yaml > $dir/index.md 2> $log || { cat $log >&2; exit 1; }
       cat $log >&2
       uv run --group dev python scripts/anchor_deprecated.py $dir/index.md
       if grep -q "Failed to render" $log; then
