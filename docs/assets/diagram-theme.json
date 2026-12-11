@@ -1,0 +1,11 @@
+{
+  "primaryColor": "#e6f1f8",
+  "primaryBorderColor": "#1f5f8b",
+  "primaryTextColor": "#111111",
+  "lineColor": "#5f7c8c",
+  "secondaryColor": "#ffffff",
+  "tertiaryColor": "#ffffff",
+  "background": "#ffffff",
+  "attributeBackgroundColorOdd": "#ffffff",
+  "attributeBackgroundColorEven": "#e6f1f8"
+}

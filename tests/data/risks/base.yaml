@@ -1,0 +1,22 @@
+id: https://example.org/risks/base
+name: base
+prefixes:
+  linkml: https://w3id.org/linkml/
+  rdfs: http://www.w3.org/2000/01/rdf-schema#
+  base: https://example.org/risks/base#
+default_prefix: base
+default_range: string
+imports:
+  - linkml:types
+classes:
+  Resource:
+    description: Root.
+    class_uri: rdfs:Resource
+    tree_root: true
+    slots:
+      - id
+slots:
+  id:
+    description: Identifier.
+    identifier: true
+    range: uriorcurie

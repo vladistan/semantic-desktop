@@ -1,0 +1,95 @@
+/* Brand colours, one block per colour scheme. Take the values from the
+   brand owner's spec. Body text needs a contrast of 4.5:1 or more. */
+:root,
+[data-md-color-scheme="default"] {
+    --brand-primary: #1f5f8b;
+    --brand-on-primary: #ffffff;
+    --brand-link: #1f5f8b;
+
+    --md-primary-fg-color: var(--brand-primary);
+    --md-primary-bg-color: var(--brand-on-primary);
+    --md-accent-fg-color: var(--brand-link);
+    --md-typeset-a-color: var(--brand-link);
+}
+
+[data-md-color-scheme="slate"] {
+    --brand-primary: #1b2a36;
+    --brand-on-primary: #e6f1f8;
+    --brand-link: #8ec5e8;
+
+    --md-primary-fg-color: var(--brand-primary);
+    --md-primary-bg-color: var(--brand-on-primary);
+    --md-accent-fg-color: var(--brand-link);
+    --md-typeset-a-color: var(--brand-link);
+}
+
+/* Diagrams take their colours from docs/assets/diagram-theme.json. */
+[data-md-color-scheme="slate"] .md-content img[src$=".svg"] {
+    background-color: #ffffff;
+}
+
+/* The tabs at the top replace the left navigation sidebar. */
+.md-sidebar--primary {
+    display: none;
+}
+
+/* Do not reserve space for the hidden sidebar. */
+@media screen and (min-width: 76.25em) {
+    .md-sidebar--primary {
+        display: none;
+    }
+    .md-grid {
+        grid-template-columns: 0 1fr;
+    }
+}
+
+/* Use more of the screen for tables and diagrams. */
+.md-grid {
+    max-width: 90%;
+}
+
+.md-main__inner {
+    max-width: none;
+}
+
+@media screen and (min-width: 2000px) {
+    .md-grid {
+        max-width: 1800px;
+    }
+}
+
+.md-content {
+    max-width: none;
+}
+
+.md-content img {
+    max-width: 100%;
+    height: auto;
+}
+
+.md-typeset table:not([class]) {
+    display: table;
+    width: 100%;
+}
+
+.md-typeset pre {
+    max-width: 100%;
+}
+
+/* Keep the connector pictures of the diagram legend compact. */
+.md-typeset table:not([class]) img {
+    max-height: 4.5rem;
+    width: auto;
+}
+
+/* Mixin subheader rows: only they have an empty cardinality cell. Needs :has() support. */
+.md-typeset table:not([class]) tr:has(> td:nth-child(2):empty) > td {
+    background-color: var(--md-code-bg-color);
+}
+
+/* Header logo about 45 px high. */
+.md-header__button.md-logo img,
+.md-header__button.md-logo svg {
+    height: 2.25rem;
+    width: auto;
+}

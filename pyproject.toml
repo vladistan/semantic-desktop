@@ -1,0 +1,62 @@
+[build-system]
+requires = ["hatchling>=1.20.0"]
+build-backend = "hatchling.build"
+
+# Dev: generators, documentation and tests.
+[dependency-groups]
+dev = [
+  "linkml==1.12.1",
+  "mkdocs>=1.6.0",
+  "mkdocs-material>=9.0",
+  "pytest>=8.0.0",
+  "pytest-cov>=5.0"
+]
+
+[project]
+name = "semanticdesktop"
+dynamic = ["version"]
+description = "LinkML adaptation of the Semantic Desktop (NEPOMUK / OSCAF) vocabularies."
+readme = "README.md"
+license = {text = "BSD-style; see LICENSE"}
+requires-python = ">=3.11"
+authors = [
+  {name = "Vlad Korolev"}
+]
+dependencies = [
+  "linkml-runtime==1.12.1"
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/semanticdesktop"]
+
+[tool.hatch.version]
+path = "src/semanticdesktop/__about__.py"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["scripts"]
+markers = [
+  "slow: runs a generator; takes seconds"
+]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 88
+force-exclude = true
+extend-exclude = [
+  "src/semanticdesktop/*/dataclass.py",
+  "src/semanticdesktop/*/model.py",
+  "project",
+  "proj"
+]
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B", "C4", "C901", "UP", "ARG", "SIM", "TC"]
+ignore = ["E501", "B008", "ARG001", "ARG002"]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 10
+
+[tool.ruff.lint.per-file-ignores]
+"__init__.py" = ["F401"]
+"tests/**/*.py" = ["ARG", "S101"]

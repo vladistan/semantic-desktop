@@ -1,0 +1,23 @@
+# gen-project configuration; the justfile passes it with --config-file.
+directory: ./proj
+generator_args:
+  owl:
+    use_native_uris: false
+    skip_vacuous_min_zero_cardinality_axioms: true
+    skip_vacuous_local_range_axioms: true
+    consolidate_cardinality_axioms: true
+    mergeimports: true
+
+# Only OWL runs here; the justfile calls gen-python and gen-pydantic itself.
+excludes:
+  - graphql
+  - jsonld
+  - jsonldcontext
+  - jsonschema
+  - prefixmap
+  - proto
+  - excel
+  - shex
+  - python
+  - shacl
+  - sqltable

@@ -1,0 +1,9 @@
+# linkml-lint rules. Element names are the upstream local names: classes
+# CamelCase, slots camelCase, individuals as published.
+extends: recommended
+rules:
+  standard_naming:
+    level: disabled
+  # Each module's own prefix replaces the registry namespace of the same name.
+  canonical_prefixes:
+    level: disabled

@@ -1,0 +1,12 @@
+id: https://example.org/duplicate_a
+name: duplicate_a
+imports:
+  - linkml:types
+  - duplicate_b
+slots:
+  creator:
+    range: string
+classes:
+  Task:
+    slots:
+      - creator

@@ -1,0 +1,38 @@
+id: https://example.org/risks/nco
+name: nco
+prefixes:
+  linkml: https://w3id.org/linkml/
+  nco: https://example.org/risks/nco#
+  legacy_nco: https://example.org/legacy/nco#
+default_prefix: nco
+default_range: string
+imports:
+  - linkml:types
+  - base
+classes:
+  Contact:
+    description: A contact.
+    is_a: Resource
+    slots:
+      - fullname
+  Agent:
+    description: An actor.
+    is_a: Resource
+    mixin: false
+  Person:
+    description: A contact that is also an agent.
+    is_a: Contact
+    mixins:
+      - Agent
+slots:
+  fullname:
+    description: Full name.
+enums:
+  GenderEnum:
+    description: Individuals of the gender class.
+    permissible_values:
+      female:
+        description: Female.
+        meaning: nco:female
+        exact_mappings:
+          - legacy_nco:female

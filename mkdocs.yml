@@ -1,0 +1,76 @@
+site_name: "Semantic Desktop"
+site_description: "LinkML adaptation of the Semantic Desktop (NEPOMUK / OSCAF) vocabularies."
+site_url: https://semanticdesktop.link/
+repo_url: https://github.com/vladistan/semantic-desktop
+repo_name: vladistan/semantic-desktop
+
+theme:
+  name: material
+  font: false
+  # Brand assets come from mockups/brand; copy them into docs/assets, then uncomment.
+  # logo: assets/logo.png
+  # favicon: assets/favicon.png
+  # The favicon is the icon variant: a full mark is unreadable below 32 px.
+  # custom: the brand colours come from docs/stylesheets/extra.css.
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.top
+    - navigation.tracking
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+    - content.code.copy
+
+plugins:
+  - search
+
+# A link to a missing anchor becomes a warning, so build --strict fails on it.
+validation:
+  anchors: warn
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - admonition
+  - pymdownx.details
+  - tables
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+      toc_depth: 3
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/open-diagrams.js
+
+nav:
+  - Home: index.md
+
+copyright: >-
+  Upstream vocabularies copyright the NEPOMUK Consortium and others.

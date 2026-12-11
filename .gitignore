@@ -1,0 +1,9 @@
+proj/
+tmp/
+site/
+.netlify/
+.venv/
+__pycache__/
+.coverage
+.envrc
+reference/
