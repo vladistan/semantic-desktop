@@ -21,3 +21,4 @@ excludes:
   - python
   - shacl
   - sqltable
+  - java

@@ -1,4 +1,5 @@
-Applies to schema/ and to the shared-desktop-ontologies files in sources/.
+Applies to src/semanticdesktop/, project/ and the shared-desktop-ontologies
+files in sources/.
 Upstream offers these under BSD-style terms or CC BY-SA 3.0; this repository
 takes the BSD-style terms below. Saved web pages in sources/ are not covered
 (see README.md).

@@ -1,0 +1,1275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Copyright 2007, NEPOMUK Consortium
+Copyright 2007-2009, DFKI
+Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+Copyright 2010, Andrew Lake <jamboarder@yahoo.com>
+Licence: https://semanticdesktop.link/licence/
+-->
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:linkml="https://w3id.org/linkml/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:pav="http://purl.org/pav/"
+   xmlns:pimo="https://w3id.org/semanticdesktop/pimo#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#Contract">
+    <dcterms:title>Contract</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Contract</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Document"/>
+    <skos:definition>A binding agreement between two or more persons that is enforceable by law. (Definition from SUMO). This is an example class for a document type, there are more detailled ontologies to model Contracts.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#Contract"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#Contract"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#InferOccurrences">
+    <dcterms:title>InferOccurrences</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/semanticdesktop/pimo#GraphViewEnum"/>
+    <rdfs:label>InferOccurrences</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#GraphViewEnum"/>
+    <skos:definition>The source gives no description.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#InferOccurrences"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#classRole">
+    <dcterms:title>class role</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>classRole</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#ClassRole"/>
+    <skos:definition>Annotating abstract and concrete classes. Implementations may offer the feature to hide abstract classes. By default, classes are concrete. Classes can be declared abstract by setting their classRole to abstract. Instances should not have an abstract class as type (if not inferred).</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#classRole"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+    <pimo:domain_declared>false</pimo:domain_declared>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#partOf">
+    <dcterms:title>part of</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <rdfs:label>partOf</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#objectProperty"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/pimo#hasPart"/>
+    <skos:definition>This is part of the object. Like a page is part of a book or an engine is part of a car. You can make sub-properties of this to reflect more detailed relations.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#partOf"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo">
+    <dcterms:license rdf:resource="https://semanticdesktop.link/licence/"/>
+    <dcterms:rights>Copyright 2007, NEPOMUK Consortium
+Copyright 2007-2009, DFKI
+Copyright 2009-2010, Evgeny Egorochkin &lt;phreedom.stdin@gmail.com&gt;
+Copyright 2009, Leo Sauermann &lt;leo.sauermann@dfki.de&gt;
+Copyright 2009-2012, Sebastian Trueg &lt;trueg@kde.org&gt;
+Copyright 2010, Andrew Lake &lt;jamboarder@yahoo.com&gt;</dcterms:rights>
+    <dcterms:source rdf:resource="https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/pimo/pimo.trig.in"/>
+    <dcterms:title>PIMO vocabulary</dcterms:title>
+    <pav:version>0.1.0</pav:version>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label>pimo</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://oscaf.sourceforge.net/pimo.html"/>
+    <rdfs:seeAlso rdf:resource="https://semanticdesktop.link/original/oscaf/pimo.html"/>
+    <skos:definition>The PIMO vocabulary, adapted from its upstream source.</skos:definition>
+    <pimo:skipped_subjects>http://www.w3.org/2003/01/geo/wgs84_pos#alt http://www.w3.org/2003/01/geo/wgs84_pos#lat http://www.w3.org/2003/01/geo/wgs84_pos#long</pimo:skipped_subjects>
+    <pimo:source_file>sources/v011_pimo.trig.in</pimo:source_file>
+    <pimo:upstream_package>shared-desktop-ontologies</pimo:upstream_package>
+    <pimo:upstream_version>0.11.0-1</pimo:upstream_version>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#BlogPost">
+    <dcterms:title>Blog Post</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>BlogPost</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Document"/>
+    <skos:definition>A blog note. You just want to write something down right now and need a place to do that. Add a blog-note! This is an example class for a document type, there are more detailled ontologies to model Blog-Posts (like SIOC).</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#BlogPost"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#BlogPost"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#ProcessConcept">
+    <dcterms:title>Process Concept</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>ProcessConcept</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <rdfs:subClassOf rdf:nodeID="cb1cdec78f48d261f6a191bc8f4773070d978b01c992328f2c0401242e81ed0de2b"/>
+    <rdfs:subClassOf rdf:nodeID="cb220602d07e429cfa24c727bbb7c33b0a663e8525cf8c010b995bd5a0f2360763c"/>
+    <rdfs:subClassOf rdf:nodeID="cb2ae3ed94fa6215593e4b30194de569459126f795d8b74bd301e9136c42ca206ca"/>
+    <skos:definition>Concepts that relate to a series of actions or operations conducing to an end. Abstract class. Defines optional start and endtime properties, names taken from NCAL.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#ProcessConcept"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#ProcessConcept"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+    <pimo:classRole>http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#AbstractClass</pimo:classRole>
+    <pimo:role>abstract</pimo:role>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#hasOtherRepresentation">
+    <dcterms:title>has other representation</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <rdfs:label>hasOtherRepresentation</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#occurrence"/>
+    <skos:definition>hasOtherRepresentation points from a Thing in your PIMO to a thing in an ontology that represents the same real world thing. 
+This means that the real world object O represented by an instance I1 has additional representations (as instances I2-In of different conceptualizations).
+This means: IF (I_i represents O_j in Ontology_k) AND (I_m represents O_n in Ontology_o) THEN (O_n and O_j are the same object).
+hasOtherRepresentation is a transitive relation, but not equivalent (not symmetric nor reflexive).
+
+For example, the URI of a  foaf:Person representation published on the web is a hasOtherRepresentation for the person. This property is inverse functional, two Things from two information models having the same hasOtherRepresentation are considered to be representations of the same entity from the real world.
+
+TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#hasOtherRepresentation"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb15770dc7bccb9a55b812b49d0a66d70e6315e78e26b05e91434cb9289f79f4527">
+    <rdf:first rdf:resource="https://w3id.org/semanticdesktop/pimo#RuleViewSpecificationOccurrenceClosure"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#ClassOrThingOrPropertyOrAssociation">
+    <dcterms:title>ClassOrThingOrPropertyOrAssociation</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>ClassOrThingOrPropertyOrAssociation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subClassOf rdf:nodeID="cb21806ac1e9c8d0f83647db9dd5967b641668585091b8ae53e552ecd4684c9d09b"/>
+    <skos:definition>Superclass of resources that can be generated by the user.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#ClassOrThingOrPropertyOrAssociation"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#ClassOrThingOrPropertyOrAssociation"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+    <pimo:classRole>http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#AbstractClass</pimo:classRole>
+    <pimo:role>abstract</pimo:role>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#roleContext">
+    <dcterms:title>role context</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#PersonRole"/>
+    <rdfs:label>roleContext</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#associationMember"/>
+    <skos:definition>The context where the role-holder impersonates this role. For example, the company where a person is employed.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#roleContext"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#subTopic">
+    <dcterms:title>sub topic</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Topic"/>
+    <rdfs:label>subTopic</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#Topic"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#hasPart"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#objectProperty"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/pimo#superTopic"/>
+    <skos:definition>The object topic is more specific in meaning than the subject topic. Transitive. Similar in meaning to skos:narrower</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#subTopic"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#Document">
+    <dcterms:title>Document</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#LogicalMediaType"/>
+    <skos:definition>A generic document. This is a placeholder class for document-management domain ontologies to subclass. Create more and specified subclasses of pimo:Document for the document types in your domain. Documents are typically instances of both NFO:Document (modeling the information element used to store the document) and a LogicalMediaType subclass. Two examples are given for what to model here: a contract for a business domain, a BlogPost for an informal domain.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#Document"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#Document"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#hasGlobalNamespace">
+    <dcterms:title>global namespace</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#PersonalInformationModel"/>
+    <rdfs:label>hasGlobalNamespace</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>The global namespace of this user using the semdesk uri scheme, based on the Global Identifier of the user. Example semdesk://bob@example.com/things/. See http://dev.nepomuk.semanticdesktop.org/repos/trunk/doc/2008_09_semdeskurischeme/index.html</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#hasGlobalNamespace"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#hasPart">
+    <dcterms:title>has part</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <rdfs:label>hasPart</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#objectProperty"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/pimo#partOf"/>
+    <skos:definition>The object is part of the subject. Like a page is part of a book or an engine is part of a car. You can make sub-properties of this to reflect more detailed relations. The semantics of this relations is the same as skos:narrowerPartitive</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#hasPart"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#hasOtherSlot">
+    <dcterms:title>represented by other slot</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>hasOtherSlot</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="http://www.w3.org/2000/01/rdf-schema#subPropertyOf"/>
+    <skos:definition>hasOtherSlot points from a clot  in your PIMO to a slot in a domain ontology that represents the same connection idea.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#hasOtherSlot"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+    <pimo:domain_term>http://www.w3.org/1999/02/22-rdf-syntax-ns#Property</pimo:domain_term>
+    <pimo:range_term>http://www.w3.org/1999/02/22-rdf-syntax-ns#Property http://www.w3.org/2000/01/rdf-schema#Resource</pimo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#Collection">
+    <dcterms:title>Collection</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Collection</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <skos:definition>A collection of Things, independent of their class. The items in the collection share a common property. Which property may be modelled explicitly or mentioned in the description of the Collection. The requirement of explicit modelling the semantic meaning of the collection is not mandatory, as collections can be created ad-hoc. Implizit modelling can be applied by the system by learning the properties. For example, a Collection of "Coworkers" could be defined as that all elements must be of class "Person" and have an attribute "work for the same Organization as the user". Further standards can be used to model these attributes.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#Collection"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#Collection"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#isOrganizationMemberOf">
+    <dcterms:title>is member of organization</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Agent"/>
+    <rdfs:label>isOrganizationMemberOf</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#Organization"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#partOf"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/pimo#hasOrganizationMember"/>
+    <skos:definition>The subject person or organozation (Agent) is member of the object organization.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#isOrganizationMemberOf"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1b2cef0bdbdb3e962037b7689cb6c5cc3dd5385871889c84b46d0fac7fbf3ead6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/pimo#hasLocation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#RuleViewSpecificationEnum">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/EnumDefinition"/>
+    <rdfs:label>RuleViewSpecificationEnum</rdfs:label>
+    <owl:unionOf rdf:nodeID="cba1493678a7b9032998e74e3c5b8f63bdfede9f6cfe5c61a82a8107b8063fa9c5"/>
+    <skos:definition>Individuals of the class RuleViewSpecification.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+    <linkml:permissible_values rdf:resource="https://w3id.org/semanticdesktop/pimo#RuleViewSpecificationGroundingClosure"/>
+    <linkml:permissible_values rdf:resource="https://w3id.org/semanticdesktop/pimo#RuleViewSpecificationInferOccurrences"/>
+    <linkml:permissible_values rdf:resource="https://w3id.org/semanticdesktop/pimo#RuleViewSpecificationOccurrenceClosure"/>
+    <pimo:instances_of>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#RuleViewSpecification</pimo:instances_of>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#Tag">
+    <dcterms:title>Tag</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Tag</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <rdfs:subClassOf rdf:nodeID="cb1f2b88bf3b5d6b4005b4f0cf41840b37d7ea9f24289f4f587ffe3959f82994a30"/>
+    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Tag"/>
+    <skos:definition>Tags in the context of PIMO. A marker class for Things that are used to categorize documents (or other things). Tags must be a kind of Thing and must have a unique label. Documents should not be Tags by default.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#Tag"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#Tag"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+    <pimo:classRole>http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#AbstractClass</pimo:classRole>
+    <pimo:role>abstract</pimo:role>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#containsLocation">
+    <dcterms:title>contains location</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Location"/>
+    <rdfs:label>containsLocation</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#Location"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#hasPart"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/pimo#locatedWithin"/>
+    <skos:definition>The subject location contains the object location. For example, a building contains a room or a country contains a city.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#containsLocation"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#ClassRole">
+    <dcterms:title>ClassRole</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>ClassRole</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>Roles of classes in PIMO: concrete instances are Abstract and Concrete.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#ClassRole"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#ClassRole"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#roleHolder">
+    <dcterms:title>role holder</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#PersonRole"/>
+    <rdfs:label>roleHolder</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#Person"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#associationMember"/>
+    <skos:definition>the person taking the role</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#roleHolder"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#Association">
+    <dcterms:title>Association</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Association</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#ClassOrThingOrPropertyOrAssociation"/>
+    <skos:definition>An association between two or more pimo-things. This is used to model n-ary relations and metadata about relations. For example, the asociation of a person being organizational member is only effectual within a period of time (after the person joined the organization and before the person left the organization). There can be multiple periods of time when associations are valid.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#Association"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#Association"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#superTopic">
+    <dcterms:title>broader topic</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Topic"/>
+    <rdfs:label>superTopic</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#Topic"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#objectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#partOf"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/pimo#subTopic"/>
+    <skos:definition>The object topic is more general in meaning than the subject topic. Transitive. Similar to skos:broader.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#superTopic"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#duration">
+    <dcterms:title>duration</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#ProcessConcept"/>
+    <rdfs:label>duration</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/base#XsdDuration"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#datatypeProperty"/>
+    <skos:definition>The duration of the process (meeting, event, etc). Difference between start and end time.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#duration"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#Country">
+    <dcterms:title>Country</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Country</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Location"/>
+    <skos:definition>The territory occupied by a nation; "he returned to the land of his birth"; "he visited several European countries". (Definition from SUMO)</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#Country"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#Country"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#referencingOccurrence">
+    <dcterms:title>referencing occurrence</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <rdfs:label>referencingOccurrence</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#referencingOccurrence"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+    <pimo:range_term>http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement</pimo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#attendingMeeting">
+    <dcterms:title>attending meeting</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Attendee"/>
+    <rdfs:label>attendingMeeting</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#SocialEvent"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#roleContext"/>
+    <skos:definition>the attended meeting</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#attendingMeeting"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#isRelated">
+    <dcterms:title>is related</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <rdfs:label>isRelated</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#objectProperty"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/pimo#isRelated"/>
+    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated"/>
+    <skos:definition>The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#isRelated"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#PersonGroup">
+    <dcterms:title>Group of Persons</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>PersonGroup</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Agent"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Collection"/>
+    <skos:definition>A group of Persons. They are connected to each other by sharing a common attribute, for example they all belong to the same organization or have a common interest. Refer to pimo:Collection for more information about defining collections.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#PersonGroup"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#PersonGroup"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1f2b88bf3b5d6b4005b4f0cf41840b37d7ea9f24289f4f587ffe3959f82994a30">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:cardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/pimo#tagLabel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#isLocationOf">
+    <dcterms:title>is location of</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Location"/>
+    <rdfs:label>isLocationOf</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#isRelated"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/pimo#hasLocation"/>
+    <skos:definition>The subject location is the current location of the object.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#isLocationOf"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#Room">
+    <dcterms:title>Room</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Room</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Location"/>
+    <skos:definition>A properPart of a Building which is separated from the exterior of the Building and/or other Rooms of the Building by walls. Some Rooms may have a specific purpose, e.g. sleeping, bathing, cooking, entertainment, etc. (Definition from SUMO).</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#Room"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#Room"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#dtend">
+    <dcterms:title>end date</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#ProcessConcept"/>
+    <rdfs:label>dtend</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Datetime"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#datatypeProperty"/>
+    <skos:definition>This property specifies the date and time when a process ends. Inspired by NCAL:dtend.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#dtend"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#hasFolder">
+    <dcterms:title>has folder</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#ClassOrThing"/>
+    <rdfs:label>hasFolder</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#hasFolder"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+    <pimo:range_term>http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder</pimo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#attendee">
+    <dcterms:title>attendee</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#SocialEvent"/>
+    <rdfs:label>attendee</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#Person"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#isRelated"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/pimo#attends"/>
+    <skos:definition>A social event is attended by a person.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#attendee"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#Event">
+    <dcterms:title>Event</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Event</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#ProcessConcept"/>
+    <skos:definition>Something that happens
+An Event is conceived as compact in time. (Definition from Merriam-Webster)</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#Event"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#Event"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#hasOrganizationMember">
+    <dcterms:title>organization has member</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Organization"/>
+    <rdfs:label>hasOrganizationMember</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#Agent"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#hasPart"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/pimo#isOrganizationMemberOf"/>
+    <skos:definition>The subject organization has the object person or organization (Agent) as a member.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#hasOrganizationMember"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#groundingOccurrence">
+    <dcterms:title>grounding occurrence</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <rdfs:label>groundingOccurrence</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#occurrence"/>
+    <skos:definition>The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#groundingOccurrence"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+    <pimo:range_term>http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement</pimo:range_term>
+    <pimo:source_property_type>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty</pimo:source_property_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#dtstart">
+    <dcterms:title>start date</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#ProcessConcept"/>
+    <rdfs:label>dtstart</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Datetime"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#datatypeProperty"/>
+    <skos:definition>This property specifies when the process begins. Inspired by NCAL:dtstart.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#dtstart"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#hasRootTopic">
+    <dcterms:title>root topic</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#PersonalInformationModel"/>
+    <rdfs:label>hasRootTopic</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#Topic"/>
+    <skos:definition>The root topics of this PersonalInformationModel's topic hierarchy. Every topic that has no pimo:superTopic is a root topic. Semantically equivalent to skos:hasTopConcept.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#hasRootTopic"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#ClassRoleEnum">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/EnumDefinition"/>
+    <rdfs:label>ClassRoleEnum</rdfs:label>
+    <owl:unionOf rdf:nodeID="cbb3efbeadeaa5f8c1c8f7b3cef308722fad1b0f86670e5970490efb6bc0e3b1dc"/>
+    <skos:definition>Individuals of the class ClassRole.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+    <linkml:permissible_values rdf:resource="https://w3id.org/semanticdesktop/pimo#AbstractClass"/>
+    <linkml:permissible_values rdf:resource="https://w3id.org/semanticdesktop/pimo#ConcreteClass"/>
+    <pimo:instances_of>https://w3id.org/semanticdesktop/pimo#ClassRole</pimo:instances_of>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#RuleViewSpecificationGroundingClosure">
+    <dcterms:title>RuleViewSpecificationGroundingClosure</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/semanticdesktop/pimo#RuleViewSpecificationEnum"/>
+    <rdfs:label>RuleViewSpecificationGroundingClosure</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#RuleViewSpecificationEnum"/>
+    <skos:definition>The source gives no description.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#RuleViewSpecificationGroundingClosure"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#LogicalMediaType">
+    <dcterms:title>Logical Media Type</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>LogicalMediaType</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <skos:definition>Logical media types represent the content aspect of information elements e.g. a flyer, a contract, a promotional video, a todo list.  The user can create new logical media types dependend on their domain: a salesman will need MarketingFlyer, Offer, Invoice while a student might create Report, Thesis and Homework. This is independent from the information element and data object (NIE/NFO) in which the media type will be stored. The same contract can be stored in a PDF file, a text file, or an HTML website.
+The groundingOccurrence of a LogicalMediaType is the Document that stores the content.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#LogicalMediaType"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#LogicalMediaType"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+    <pimo:classRole>http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#AbstractClass</pimo:classRole>
+    <pimo:role>abstract</pimo:role>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#AbstractClass">
+    <dcterms:title>AbstractClass</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/semanticdesktop/pimo#ClassRoleEnum"/>
+    <rdfs:label>AbstractClass</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#ClassRoleEnum"/>
+    <skos:definition>The source gives no description.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#AbstractClass"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#taskDueTime">
+    <dcterms:title>task due time</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Task"/>
+    <rdfs:label>taskDueTime</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Datetime"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#datatypeProperty"/>
+    <skos:definition>when is this task due? Represented in ISO 8601, example: 2003-11-22T17:00:00</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#taskDueTime"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#Topic">
+    <dcterms:title>Topic</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Topic</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Tag"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <skos:definition>A topic is the subject of a discussion or document. Topics are distinguished from Things in their taxonomic nature, examples are scientific areas such as "Information Science", "Biology", or categories used in content syndication such as "Sports", "Politics". They are specific to the user's domain.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#Topic"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#Topic"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#Organization">
+    <dcterms:title>Organization</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Organization</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Agent"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Locatable"/>
+    <skos:definition>An administrative and functional structure (as a business or a political party). (Definition from Merriam-Webster)</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#Organization"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#Organization"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#Task">
+    <dcterms:title>Task</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Task</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#ProcessConcept"/>
+    <rdfs:subClassOf rdf:nodeID="cb1a88670fa8b45655502756d5a252c03e4fa2ef230959dd750085f642e50a78ef3"/>
+    <skos:definition>A (usually assigned) piece of work (often to be finished within a certain time). (Definition from Merriam-Webster)</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#Task"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#Task"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#locatedWithin">
+    <dcterms:title>located within</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Location"/>
+    <rdfs:label>locatedWithin</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#Location"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#partOf"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/pimo#containsLocation"/>
+    <skos:definition>The subject location is contained within the object location. For example, a room is located within a building or a city is located within a country.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#locatedWithin"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#RuleViewSpecificationInferOccurrences">
+    <dcterms:title>RuleViewSpecificationInferOccurrences</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/semanticdesktop/pimo#RuleViewSpecificationEnum"/>
+    <rdfs:label>RuleViewSpecificationInferOccurrences</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#RuleViewSpecificationEnum"/>
+    <skos:definition>The source gives no description.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#RuleViewSpecificationInferOccurrences"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#RuleViewSpecificationOccurrenceClosure">
+    <dcterms:title>RuleViewSpecificationOccurrenceClosure</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/semanticdesktop/pimo#RuleViewSpecificationEnum"/>
+    <rdfs:label>RuleViewSpecificationOccurrenceClosure</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#RuleViewSpecificationEnum"/>
+    <skos:definition>The source gives no description.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#RuleViewSpecificationOccurrenceClosure"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#isDefinedBy">
+    <dcterms:title>is defined by</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#ClassOrThingOrPropertyOrAssociation"/>
+    <rdfs:label>isDefinedBy</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#PersonalInformationModel"/>
+    <skos:definition>Each element in a PIMO must be connected to the PIMO, to be able to track multiple PIMOs in a distributed scenario. Also, this is the way to find the user that this Thing belongs to.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#isDefinedBy"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#Agent">
+    <dcterms:title>Agent</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Agent</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <skos:definition>An agent (eg. person, group, software or physical artifact). The Agent class is the class of agents; things that do stuff. A well known sub-class is Person, representing people. Other kinds of agents include Organization and Group.
+(inspired by FOAF).
+Agent is not a subclass of NAO:Party.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#Agent"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#Agent"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+    <pimo:classRole>http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#AbstractClass</pimo:classRole>
+    <pimo:role>abstract</pimo:role>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#Locatable">
+    <dcterms:title>Locatable</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Locatable</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <rdfs:subClassOf rdf:nodeID="cb1b2cef0bdbdb3e962037b7689cb6c5cc3dd5385871889c84b46d0fac7fbf3ead6"/>
+    <skos:definition>Things that can be at a location. Abstract class, use it as a superclass of things that can be placed in physical space.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#Locatable"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#Locatable"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+    <pimo:classRole>http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#AbstractClass</pimo:classRole>
+    <pimo:role>abstract</pimo:role>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#Location">
+    <dcterms:title>Location</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Location</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <skos:broadMatch rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing"/>
+    <skos:definition>A physical location. Subclasses are modeled for the most common locations humans work in: Building, City, Country, Room, State. This selection is intended to be applicable cross-cultural and cross-domain. City is a prototype that can be further refined for villages, etc. Subclass of a WGS84:SpatialThing, can have geo-coordinates.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#Location"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#Location"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#associationMember">
+    <dcterms:title>association member</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Association"/>
+    <rdfs:label>associationMember</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <skos:definition>An super-property of all roles that an entity can have in an association. Member is the generic role of a thing in an association. Association subclasses should define sub-properties of this property. Associations can have Things as</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#associationMember"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#hasLocation">
+    <dcterms:title>has location</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Locatable"/>
+    <rdfs:label>hasLocation</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#Location"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#isRelated"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/pimo#isLocationOf"/>
+    <skos:definition>The subject thing is currently located at the object location.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#hasLocation"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#hasOtherConceptualization">
+    <dcterms:title>has other conceptualization</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>hasOtherConceptualization</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#occurrence"/>
+    <skos:broadMatch rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
+    <skos:definition>Short: hasOtherRepresentation points from a Class in your PIMO to a class in a domain ontology that represents the same class. Longer: hasOtherConceptualization means that a class of real world objects O represented by a concept C1 in the ontology has additional conceptualizations (as classes C2-Cn in different domain ontologies).
+This means: IF (O_i is conceptialized by C_j in Ontology_k) AND (O_l is conceptialized by C_m in Ontology_n) THEN (O_i and O_l is the same set of objects).
+hasOtherConceptualization is an transitive relation, but not equivalent (not symmetric nor reflexive).</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#hasOtherConceptualization"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+    <pimo:domain_term>http://www.w3.org/2000/01/rdf-schema#Class</pimo:domain_term>
+    <pimo:range_term>http://www.w3.org/2000/01/rdf-schema#Class</pimo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#isWriteable">
+    <dcterms:title>is writeable</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>isWriteable</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>Defines if this information model can be modified by the user of the system. This is usually false for imported ontologies and true for the user's own PersonalInformationModel.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#isWriteable"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+    <pimo:domain_declared>false</pimo:domain_declared>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#createdPimo">
+    <dcterms:title>created Pimo</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Agent"/>
+    <rdfs:label>createdPimo</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#PersonalInformationModel"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/pimo#creator"/>
+    <skos:definition>The creator of the Personal Information Model. The human being whose mental models are represented in the PIMO.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#createdPimo"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#Meeting">
+    <dcterms:title>Meeting</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Meeting</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#SocialEvent"/>
+    <skos:definition>The social act of assembling for some common purpose; "his meeting with the salesman was the high point of his day". (Definition from SUMO)</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#Meeting"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#Meeting"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#Note">
+    <dcterms:title>Note</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Note</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Document"/>
+    <skos:definition>A note. The textual contents of the note should be expressed in the nao:description value of the note.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#Note"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#Note"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#City">
+    <dcterms:title>City</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>City</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Location"/>
+    <skos:definition>A large and densely populated urban area; may include several independent administrative districts; "Ancient Troy was a great city". (Definition from SUMO)</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#City"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#City"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#hasDeprecatedRepresentation">
+    <dcterms:title>has deprecated representation</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <rdfs:label>hasDeprecatedRepresentation</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>The subject Thing was represented previously using the object resource. This indicates that the object resource was a duplicate representation of the subject and merged with the subject. Implementations can use this property to resolve dangling links in distributed system. When encountering resources that are deprecated representations of a Thing, they should be replaced with the Thing. The range is not declared as we assume all knowledge about the object is gone, including its rdf:type.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#hasDeprecatedRepresentation"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1cdec78f48d261f6a191bc8f4773070d978b01c992328f2c0401242e81ed0de2b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/pimo#duration"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#Person">
+    <dcterms:title>Person</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Person</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Agent"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Locatable"/>
+    <rdfs:subClassOf rdf:nodeID="cb16cdb117f803fbd048995d3264f256e13379c39865f83856e37b0873080c9c28a"/>
+    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Party"/>
+    <skos:definition>Represents a person. Either living, dead, real or imaginary. (Definition from foaf:Person)</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#Person"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#Person"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#ClassOrThing">
+    <dcterms:title>ClassOrThing</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>ClassOrThing</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#ClassOrThingOrPropertyOrAssociation"/>
+    <rdfs:subClassOf rdf:nodeID="cb1d4cee1c0929fd7aebf2be63b1475fd95278c05d7b403ae507b4d6a1da686d7de"/>
+    <skos:definition>Superclass of class and thing. To add properties to both class and thing.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#ClassOrThing"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#ClassOrThing"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+    <pimo:classRole>http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#AbstractClass</pimo:classRole>
+    <pimo:role>abstract</pimo:role>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#OccurrenceClosure">
+    <dcterms:title>OccurrenceClosure</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/semanticdesktop/pimo#GraphViewEnum"/>
+    <rdfs:label>OccurrenceClosure</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#GraphViewEnum"/>
+    <skos:definition>The source gives no description.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#OccurrenceClosure"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#Building">
+    <dcterms:title>Building</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Building</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Location"/>
+    <skos:definition>A structure that has a roof and walls and stands more or less permanently in one place; "there was a three-story building on the corner"; "it was an imposing edifice". (Definition from SUMO).</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#Building"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#Building"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#isTagFor">
+    <dcterms:title>is tag for</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Tag"/>
+    <rdfs:label>isTagFor</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#objectProperty"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/pimo#hasTag"/>
+    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isTagFor"/>
+    <skos:definition>This thing is described further in the object thing. Similar  semantics as skos:isSubjectOf.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#isTagFor"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb220602d07e429cfa24c727bbb7c33b0a663e8525cf8c010b995bd5a0f2360763c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/pimo#dtend"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#attends">
+    <dcterms:title>attends event</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Person"/>
+    <rdfs:label>attends</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#SocialEvent"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#isRelated"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/pimo#attendee"/>
+    <skos:definition>A person attends a social event.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#attends"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#PersonalInformationModel">
+    <dcterms:title>Personal Information Model</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>PersonalInformationModel</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subClassOf rdf:nodeID="cb1a04bba284767bb456a5916f52767d8f110cb7dfc44a9b138bbf9d8fef0966658"/>
+    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#KnowledgeBase"/>
+    <skos:definition>A Personal Information Model (PIMO) of a user. Represents the sum of all information from the personal knowledge workspace (in literature also referred to as Personal Space of Information (PSI)) which a user needs for Personal Information Management (PIM).</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#PersonalInformationModel"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#PersonalInformationModel"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb8d6a6b8027798e40f25094b846dfaae51f964751a42f0bb4a7b65059790dec7b">
+    <rdf:first rdf:resource="https://w3id.org/semanticdesktop/pimo#RuleViewSpecificationInferOccurrences"/>
+    <rdf:rest rdf:nodeID="cb15770dc7bccb9a55b812b49d0a66d70e6315e78e26b05e91434cb9289f79f4527"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1a04bba284767bb456a5916f52767d8f110cb7dfc44a9b138bbf9d8fef0966658">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:cardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/pimo#creator"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1ad358cc4e506d41296cd78ef34925cad56f38309d9c9cb18428355a8cafd9651">
+    <rdf:first rdf:resource="https://w3id.org/semanticdesktop/pimo#OccurrenceClosure"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#hasTag">
+    <dcterms:title>has tag</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <rdfs:label>hasTag</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#Tag"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#objectProperty"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/pimo#isTagFor"/>
+    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag"/>
+    <skos:definition>The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#hasTag"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#Project">
+    <dcterms:title>Project</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Project</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#ProcessConcept"/>
+    <skos:definition>Any piece of work that is undertaken or attempted (Wordnet). An enterprise carefully planned to achieve a particular aim (Oxford Dictionary).</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#Project"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#Project"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#SocialEvent">
+    <dcterms:title>Social Event</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>SocialEvent</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Event"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Locatable"/>
+    <skos:definition>A social occasion or activity. (Definition from Merriam-Webster)</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#SocialEvent"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#SocialEvent"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#OrganizationMember">
+    <dcterms:title>Member</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>OrganizationMember</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#PersonRole"/>
+    <skos:definition>The role of one or multiple persons being a member in one or multiple organizations. Use pimo:organization and pimo:roleHolder to link to the organizations and persons.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#OrganizationMember"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#OrganizationMember"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#Attendee">
+    <dcterms:title>Attendee</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Attendee</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#PersonRole"/>
+    <skos:definition>The role of someone attending a social event.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#Attendee"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#Attendee"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#GraphViewEnum">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/EnumDefinition"/>
+    <rdfs:label>GraphViewEnum</rdfs:label>
+    <owl:unionOf rdf:nodeID="cb1014c60e1639f0d1c2187bc13192addc15897a4f143c469bd267152f801abe3aa"/>
+    <skos:definition>Individuals of the class GraphView.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+    <linkml:permissible_values rdf:resource="https://w3id.org/semanticdesktop/pimo#FullPimoView"/>
+    <linkml:permissible_values rdf:resource="https://w3id.org/semanticdesktop/pimo#GroundingClosure"/>
+    <linkml:permissible_values rdf:resource="https://w3id.org/semanticdesktop/pimo#InferOccurrences"/>
+    <linkml:permissible_values rdf:resource="https://w3id.org/semanticdesktop/pimo#OccurrenceClosure"/>
+    <pimo:instances_of>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#GraphView</pimo:instances_of>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#hasLocalNamespace">
+    <dcterms:title>local namespace</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#PersonalInformationModel"/>
+    <rdfs:label>hasLocalNamespace</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>The local namespace of this user using the semdesk uri scheme, based on the Local Identifier of the user. Example semdesk://bob@/things/. See http://dev.nepomuk.semanticdesktop.org/repos/trunk/doc/2008_09_semdeskurischeme/index.html</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#hasLocalNamespace"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/base#id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>id</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Uriorcurie"/>
+    <skos:definition>Identifier of a resource.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/base"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#jabberId">
+    <dcterms:title>jabber ID of the user</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Person"/>
+    <rdfs:label>jabberId</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>Jabber-ID of the user. Used to communicate amongst peers in the social scenario of the semantic desktop. Use the xmpp node identifier as specified by RFC3920, see http://www.xmpp.org/specs/rfc3920.html#addressing-node. The format is the same as e-mail addresses: username@hostname.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#jabberId"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#GroundingClosure">
+    <dcterms:title>GroundingClosure</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/semanticdesktop/pimo#GraphViewEnum"/>
+    <rdfs:label>GroundingClosure</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#GraphViewEnum"/>
+    <skos:definition>The source gives no description.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#GroundingClosure"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#tagLabel">
+    <dcterms:title>tag label</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Tag"/>
+    <rdfs:label>tagLabel</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#personalIdentifier"/>
+    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#prefLabel"/>
+    <skos:definition>The unique label of the tag. The label must be unique within the scope of one PersonalInformationModel. It is required and a subproperty of nao:prefLabel. It clarifies the use of nao:personalIdentifier by restricting the scope to tags. Semantically equivalent to skos:prefLabel, where uniqueness of labels is also recommended.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#tagLabel"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#creator">
+    <dcterms:title>creator</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#PersonalInformationModel"/>
+    <rdfs:label>creator</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#Agent"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/pimo#createdPimo"/>
+    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#creator"/>
+    <skos:definition>The creator of the Personal Information Model. A subproperty of NAO:creator. The human being whose mental models are represented in the PIMO. Range is an Agent.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#creator"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#Thing">
+    <dcterms:title>Thing</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Thing</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#ClassOrThing"/>
+    <skos:definition>Entities that are in the direct attention of the user when doing knowledge work.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#Thing"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#organization">
+    <dcterms:title>organization</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#OrganizationMember"/>
+    <rdfs:label>organization</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#Organization"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#associationMember"/>
+    <skos:definition>relation to the organization in an OrganizationMember association.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#organization"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#wikiText">
+    <dcterms:title>wiki text</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#ClassOrThing"/>
+    <rdfs:label>wikiText</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>A wiki-like free-text description of a Thing or a Class. The text can be formatted using a limited set of HTML elements and can contain links to other Things. The format is described in detail in the WIF specification (http://semanticweb.org/wiki/Wiki_Interchange_Format).</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#wikiText"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1e6fe2efa2ff1980bc601a9211e596c9ee1c7fcfed129d1cc2ba87dacf9e6a7ab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:cardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/base#id"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#associationEffectual">
+    <dcterms:title>association effectual during</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Association"/>
+    <rdfs:label>associationEffectual</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>During which time is this association effective? If omitted, the association is always effective. Start time and end-time may be left open, an open start time indicates that the fact is unknown, an open end-time indicates that the end-date is either unknown or the association has not ended.
+There can be multiple effectual periods.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#associationEffectual"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#occurrence">
+    <dcterms:title>occurrence</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <rdfs:label>occurrence</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>The subject Thing is represented also in the object resource. All facts added to the object resource are valid for the subject thing. The subject is the canonical represtation of the object. In particual, this implies when (?object ?p ?v) -&gt; (?subject ?p ?v) and (?s ?p ?object) -&gt; (?s ?p ?subject). The class of the object is not defined, but should be compatible with the class of the subject. Occurrence relations can be inferred through same identifiers or referencingOccurrence relations.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#occurrence"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#PersonRole">
+    <dcterms:title>Role of Person</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>PersonRole</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Association"/>
+    <skos:definition>A person takes a certain role in a given context. The role can be that of "a mentor or another person" or "giving a talk at a meeting", etc.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#PersonRole"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#PersonRole"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#State">
+    <dcterms:title>State</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>State</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Location"/>
+    <skos:definition>Administrative subdivisions of a Nation that are broader than any other political subdivisions that may exist. This Class includes the states of the United States, as well as the provinces of Canada and European countries. (Definition from SUMO).</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#State"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#State"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#datatypeProperty">
+    <dcterms:title>datatype property</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <rdfs:label>datatypeProperty</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>The object of statements is a literal, resource, or datatype value describing the subject thing. Users should be able to edit statements defined with this property. Abstract super-property.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#datatypeProperty"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+    <pimo:range_declared>false</pimo:range_declared>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#objectProperty">
+    <dcterms:title>object property</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <rdfs:label>objectProperty</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
+    <skos:definition>The object of statements is another Thing. Users should be able to edit statements defined with this property. Abstract super-property.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#objectProperty"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/base#XsdDuration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/TypeDefinition"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/linkml/String"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbd4f75d8d98bc37cab205cad99bf27003ad4c13730664fe0b97fe7a3fb131c32d">
+    <rdf:first rdf:resource="https://w3id.org/semanticdesktop/pimo#GroundingClosure"/>
+    <rdf:rest rdf:nodeID="cbdddf246f6c864ad5b0f6554ead9dd0a75ea7f9415c8e798d96c23f0b529a3696"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1d4cee1c0929fd7aebf2be63b1475fd95278c05d7b403ae507b4d6a1da686d7de">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/pimo#wikiText"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbdddf246f6c864ad5b0f6554ead9dd0a75ea7f9415c8e798d96c23f0b529a3696">
+    <rdf:first rdf:resource="https://w3id.org/semanticdesktop/pimo#InferOccurrences"/>
+    <rdf:rest rdf:nodeID="cb1ad358cc4e506d41296cd78ef34925cad56f38309d9c9cb18428355a8cafd9651"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#Resource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Resource</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="cb1e6fe2efa2ff1980bc601a9211e596c9ee1c7fcfed129d1cc2ba87dacf9e6a7ab"/>
+    <skos:definition>Anything that has an identifier; the root of every module.</skos:definition>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/base#Resource"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/base"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1014c60e1639f0d1c2187bc13192addc15897a4f143c469bd267152f801abe3aa">
+    <rdf:first rdf:resource="https://w3id.org/semanticdesktop/pimo#FullPimoView"/>
+    <rdf:rest rdf:nodeID="cbd4f75d8d98bc37cab205cad99bf27003ad4c13730664fe0b97fe7a3fb131c32d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#FullPimoView">
+    <dcterms:title>FullPimoView</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/semanticdesktop/pimo#GraphViewEnum"/>
+    <rdfs:label>FullPimoView</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#GraphViewEnum"/>
+    <skos:definition>The source gives no description.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#FullPimoView"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1b5afc604b1aa6da5fcd50c13e92c5a4733f47bf2be347283a4b229f915bc55d9">
+    <rdf:first rdf:resource="https://w3id.org/semanticdesktop/pimo#ConcreteClass"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#groundingForDeletedThing">
+    <dcterms:title>grounding for deleted thing</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>groundingForDeletedThing</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>This NIE Information Element was used as a grounding occurrence for the object Thing. The Thing was then deleted by the user manually, indicating that this Information Element should not cause an automatic creation of another Thing in the future. The object resource has no range to indicate that it was completely removed from the user's PIMO, including the rdf:type statement. Relevant for data alignment and enrichment algorithms.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#groundingForDeletedThing"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
+    <pimo:domain_declared>false</pimo:domain_declared>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1a88670fa8b45655502756d5a252c03e4fa2ef230959dd750085f642e50a78ef3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/pimo#taskDueTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb16cdb117f803fbd048995d3264f256e13379c39865f83856e37b0873080c9c28a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/pimo#jabberId"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbb3efbeadeaa5f8c1c8f7b3cef308722fad1b0f86670e5970490efb6bc0e3b1dc">
+    <rdf:first rdf:resource="https://w3id.org/semanticdesktop/pimo#AbstractClass"/>
+    <rdf:rest rdf:nodeID="cb1b5afc604b1aa6da5fcd50c13e92c5a4733f47bf2be347283a4b229f915bc55d9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#ConcreteClass">
+    <dcterms:title>ConcreteClass</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/semanticdesktop/pimo#ClassRoleEnum"/>
+    <rdfs:label>ConcreteClass</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#ClassRoleEnum"/>
+    <skos:definition>The source gives no description.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#ConcreteClass"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb21806ac1e9c8d0f83647db9dd5967b641668585091b8ae53e552ecd4684c9d09b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:cardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/pimo#isDefinedBy"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb2ae3ed94fa6215593e4b30194de569459126f795d8b74bd301e9136c42ca206ca">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/pimo#dtstart"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cba1493678a7b9032998e74e3c5b8f63bdfede9f6cfe5c61a82a8107b8063fa9c5">
+    <rdf:first rdf:resource="https://w3id.org/semanticdesktop/pimo#RuleViewSpecificationGroundingClosure"/>
+    <rdf:rest rdf:nodeID="cb8d6a6b8027798e40f25094b846dfaae51f964751a42f0bb4a7b65059790dec7b"/>
+  </rdf:Description>
+</rdf:RDF>

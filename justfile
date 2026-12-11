@@ -73,6 +73,7 @@ gen-python:
       uv run --group dev gen-pydantic {{source_schema_dir}}/$m.yaml --meta full --extra-fields forbid > $out/model.py
       {{ruff}} check --fix --quiet $out/dataclass.py $out/model.py || true
       {{ruff}} format --quiet $out/dataclass.py $out/model.py
+      uv run --group dev python scripts/stamp_licence.py $out/dataclass.py $out/model.py
     done
 
 # Generate every artifact; config.yaml decides which generators run
@@ -84,6 +85,7 @@ gen-project: gen-python
       mkdir -p {{proj}} {{gendir}}/$m
       uv run --group dev gen-project {{config_yaml}} -d {{proj}} {{source_schema_dir}}/$m.yaml
       mv {{proj}}/owl/$m.owl.ttl {{gendir}}/$m/$m.ttl
+      uv run --group dev python scripts/stamp_licence.py {{gendir}}/$m/$m.ttl
     done
     left=$([ -d {{proj}} ] && find {{proj}} -type f || true)
     if [ -n "$left" ]; then echo "error: unpromoted files: $left" >&2; exit 1; fi

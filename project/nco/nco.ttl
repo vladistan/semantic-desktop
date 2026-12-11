@@ -1,0 +1,1277 @@
+# Copyright 2007, NEPOMUK Consortium
+# Copyright 2007-2009, DFKI
+# Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+# Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+# Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+# Copyright 2010, Andrew Lake <jamboarder@yahoo.com>
+# Licence: https://semanticdesktop.link/licence/
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix legacy_nco: <http://www.semanticdesktop.org/ontologies/2007/03/22/nco#> .
+@prefix linkml: <https://w3id.org/linkml/> .
+@prefix nco: <https://w3id.org/semanticdesktop/nco#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/semanticdesktop/base#XsdDuration> a owl:Class,
+        linkml:TypeDefinition ;
+    rdfs:subClassOf linkml:String .
+
+nco:belongsToGroup a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "belongsToGroup" ;
+    dcterms:title "belongsToGroup" ;
+    rdfs:domain nco:Contact ;
+    rdfs:range nco:ContactGroup ;
+    skos:definition "Links a Contact with a ContactGroup it belongs to." ;
+    skos:exactMatch legacy_nco:belongsToGroup ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:blogUrl a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "blogUrl" ;
+    dcterms:title "blogUrl" ;
+    rdfs:domain nco:Role ;
+    rdfs:range rdfs:Resource ;
+    rdfs:subPropertyOf nco:url ;
+    skos:definition "A Blog url." ;
+    skos:exactMatch legacy_nco:blogUrl ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
+    nco:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nco:contactMediumComment a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "contactMediumComment" ;
+    dcterms:title "contactMediumComment" ;
+    rdfs:domain nco:ContactMedium ;
+    rdfs:range linkml:String ;
+    skos:definition "A comment about the contact medium. (Deprecated in favor of nie:comment or nao:description - based on the context)" ;
+    skos:exactMatch legacy_nco:contactMediumComment ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:containsContact a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "containsContact" ;
+    dcterms:title "containsContact" ;
+    rdfs:domain nco:ContactList ;
+    rdfs:range nco:ContactListDataObject ;
+    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart> ;
+    skos:definition """A property used to group contacts into contact groups. This 
+    property was NOT defined in the VCARD standard. See documentation for the 
+    'ContactList' class for details""" ;
+    skos:exactMatch legacy_nco:containsContact ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
+    nco:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nco:creator a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "creator" ;
+    dcterms:title "creator" ;
+    rdfs:range nco:Contact ;
+    rdfs:subPropertyOf nco:contributor ;
+    skos:broadMatch dc:creator,
+        <http://www.semanticdesktop.org/ontologies/2007/08/15/nao#creator> ;
+    skos:definition "Creator of an information element, an entity primarily responsible for the creation of the content of the data object." ;
+    skos:exactMatch legacy_nco:creator ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
+    nco:domain_term "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement" ;
+    nco:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nco:department a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "department" ;
+    dcterms:title "department" ;
+    rdfs:domain nco:Affiliation ;
+    rdfs:range linkml:String ;
+    skos:definition "Department. The organizational unit within the organization." ;
+    skos:exactMatch legacy_nco:department ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:foafUrl a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "foafUrl" ;
+    dcterms:title "foafUrl" ;
+    rdfs:domain nco:Role ;
+    rdfs:range rdfs:Resource ;
+    rdfs:subPropertyOf nco:url ;
+    skos:definition "The URL of the FOAF file." ;
+    skos:exactMatch legacy_nco:foafUrl ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:hasAffiliation a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "hasAffiliation" ;
+    dcterms:title "hasAffiliation" ;
+    rdfs:domain nco:PersonContact ;
+    rdfs:range nco:Affiliation ;
+    skos:definition "Links a PersonContact with an Affiliation." ;
+    skos:exactMatch legacy_nco:hasAffiliation ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
+    nco:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nco:hasEmailAddress a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "hasEmailAddress" ;
+    dcterms:title "hasEmailAddress" ;
+    rdfs:domain nco:Role ;
+    rdfs:range nco:EmailAddress ;
+    rdfs:subPropertyOf nco:hasContactMedium ;
+    skos:definition "An address for electronic mail communication with the object specified by this contact. An equivalent of the 'EMAIL' property as defined in RFC 2426 Sec. 3.3.1." ;
+    skos:exactMatch legacy_nco:hasEmailAddress ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:hasIMAccount a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "hasIMAccount" ;
+    dcterms:title "hasIMAccount" ;
+    rdfs:domain nco:Role ;
+    rdfs:range nco:IMAccount ;
+    rdfs:subPropertyOf nco:hasContactMedium ;
+    skos:definition "Indicates that an Instant Messaging account owned by an entity represented by this contact." ;
+    skos:exactMatch legacy_nco:hasIMAccount ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:hasIMCapability a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "hasIMCapability" ;
+    dcterms:title "hasIMCapability" ;
+    rdfs:domain nco:IMAccount ;
+    rdfs:range nco:IMCapability ;
+    skos:definition "Indicates that an IMAccount has a certain capability." ;
+    skos:exactMatch legacy_nco:hasIMCapability ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
+    nco:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nco:hasPhoneNumber a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "hasPhoneNumber" ;
+    dcterms:title "hasPhoneNumber" ;
+    rdfs:domain nco:Role ;
+    rdfs:range nco:PhoneNumber ;
+    rdfs:subPropertyOf nco:hasContactMedium ;
+    skos:definition "A number for telephony communication with the object represented by this Contact. An equivalent of the 'TEL' property defined in RFC 2426 Sec. 3.3.1" ;
+    skos:exactMatch legacy_nco:hasPhoneNumber ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:hasPostalAddress a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "hasPostalAddress" ;
+    dcterms:title "hasPostalAddress" ;
+    rdfs:domain nco:Role ;
+    rdfs:range nco:PostalAddress ;
+    rdfs:subPropertyOf nco:hasContactMedium ;
+    skos:definition "The default Address for a Contact. An equivalent of the 'ADR' property as defined in RFC 2426 Sec. 3.2.1." ;
+    skos:exactMatch legacy_nco:hasPostalAddress ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:hobby a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "hobby" ;
+    dcterms:title "hobby" ;
+    rdfs:domain nco:PersonContact ;
+    rdfs:range linkml:String ;
+    skos:definition "A hobby associated with a PersonContact. This property can be used to express hobbies and interests." ;
+    skos:exactMatch legacy_nco:hobby ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:imID a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "imID" ;
+    dcterms:title "imID" ;
+    rdfs:domain nco:IMAccount ;
+    rdfs:range linkml:String ;
+    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/08/15/nao#identifier> ;
+    skos:definition "Identifier of the IM account. Examples of such identifier might include ICQ UINs, Jabber IDs, Skype names etc." ;
+    skos:exactMatch legacy_nco:imID ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:imNickname a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "imNickname" ;
+    dcterms:title "imNickname" ;
+    rdfs:domain nco:IMAccount ;
+    rdfs:range linkml:String ;
+    skos:definition "A nickname attached to a particular IM Account." ;
+    skos:exactMatch legacy_nco:imNickname ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:isAccessedBy a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "isAccessedBy" ;
+    dcterms:title "isKnownBy" ;
+    rdfs:domain nco:IMAccount ;
+    rdfs:range nco:IMAccount ;
+    skos:definition "Indicates the local IMAccount by which this IMAccount is accessed. This does not imply membership of a contact list." ;
+    skos:exactMatch legacy_nco:isAccessedBy ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:key a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "key" ;
+    dcterms:title "key" ;
+    rdfs:domain nco:Contact ;
+    rdfs:range rdfs:Resource ;
+    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart> ;
+    skos:definition "An encryption key attached to a contact. Inspired by the KEY property defined in RFC 2426 sec. 3.7.2" ;
+    skos:exactMatch legacy_nco:key ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
+    nco:range_term "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject" .
+
+nco:logo a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "logo" ;
+    dcterms:title "logo" ;
+    rdfs:domain nco:OrganizationContact ;
+    rdfs:range rdfs:Resource ;
+    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart> ;
+    skos:definition "Logo of a company. Inspired by the LOGO property defined in RFC 2426 sec. 3.5.3" ;
+    skos:exactMatch legacy_nco:logo ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
+    nco:range_term "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject" .
+
+nco:nameAdditional a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "nameAdditional" ;
+    dcterms:title "nameAdditional" ;
+    rdfs:domain nco:PersonContact ;
+    rdfs:range linkml:String ;
+    skos:definition "Additional given name of an object represented by this contact. See documentation for 'nameFamily' property for details." ;
+    skos:exactMatch legacy_nco:nameAdditional ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:nameHonorificPrefix a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "nameHonorificPrefix" ;
+    dcterms:title "nameHonorificPrefix" ;
+    rdfs:domain nco:PersonContact ;
+    rdfs:range linkml:String ;
+    skos:definition "A prefix for the name of the object represented by this Contact. See documentation for the 'nameFamily' property for details." ;
+    skos:exactMatch legacy_nco:nameHonorificPrefix ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:nameHonorificSuffix a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "nameHonorificSuffix" ;
+    dcterms:title "nameHonorificSuffix" ;
+    rdfs:domain nco:PersonContact ;
+    rdfs:range linkml:String ;
+    skos:definition "A suffix for the name of the Object represented by the given object. See documentation for the 'nameFamily' for details." ;
+    skos:exactMatch legacy_nco:nameHonorificSuffix ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:nickname a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "nickname" ;
+    dcterms:title "nickname" ;
+    rdfs:domain nco:Contact ;
+    rdfs:range linkml:String ;
+    skos:definition "A nickname of the Object represented by this Contact. This is an equivalent of the 'NICKNAME' property as defined in RFC 2426 Sec. 3.1.3." ;
+    skos:exactMatch legacy_nco:nickname ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:note a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "note" ;
+    dcterms:title "note" ;
+    rdfs:domain nco:Contact ;
+    rdfs:range linkml:String ;
+    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#description> ;
+    skos:definition "A note about the object represented by this Contact. An equivalent for the 'NOTE' property defined in RFC 2426 Sec. 3.6.2" ;
+    skos:exactMatch legacy_nco:note ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:photo a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "photo" ;
+    dcterms:title "photo" ;
+    rdfs:domain nco:Contact ;
+    rdfs:range rdfs:Resource ;
+    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart> ;
+    skos:definition "Photograph attached to a Contact. The DataObject referred to by this property is usually interpreted as an nfo:Image. Inspired by the PHOTO property defined in RFC 2426 sec. 3.1.4" ;
+    skos:exactMatch legacy_nco:photo ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
+    nco:range_term "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject" .
+
+nco:publisher a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "publisher" ;
+    dcterms:title "publisher" ;
+    rdfs:range nco:Contact ;
+    skos:broadMatch dc:publisher ;
+    skos:definition "An entity responsible for making the InformationElement available." ;
+    skos:exactMatch legacy_nco:publisher ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
+    nco:domain_term "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement" ;
+    nco:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nco:publishesPresenceTo a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "publishesPresenceTo" ;
+    dcterms:title "publishesPresenceTo" ;
+    rdfs:domain nco:IMAccount ;
+    rdfs:range nco:IMAccount ;
+    skos:definition "Indicates that this IMAccount publishes its presence information to the other IMAccount." ;
+    skos:exactMatch legacy_nco:publishesPresenceTo ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:representative a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "representative" ;
+    dcterms:title "representative" ;
+    rdfs:domain nco:Contact ;
+    rdfs:range nco:Contact ;
+    skos:definition "An object that represent an object represented by this Contact. Usually this property is used to link a Contact to an organization, to a contact to the representative of this organization the user directly interacts with. An equivalent for the 'AGENT' property defined in RFC 2426 Sec. 3.5.4" ;
+    skos:exactMatch legacy_nco:representative ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
+    nco:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nco:requestedPresenceSubscriptionTo a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "requestedPresenceSubscriptionTo" ;
+    dcterms:title "requestedPresenceSubscriptionTo" ;
+    rdfs:domain nco:IMAccount ;
+    rdfs:range nco:IMAccount ;
+    skos:definition "Indicates that this IMAccount has requested a subscription to the presence information of the other IMAccount." ;
+    skos:exactMatch legacy_nco:requestedPresenceSubscriptionTo ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:role a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "role" ;
+    dcterms:title "role" ;
+    rdfs:domain nco:Affiliation ;
+    rdfs:range linkml:String ;
+    skos:definition "Role an object represented by this contact represents in the organization. This might include 'Programmer', 'Manager', 'Sales Representative'. Be careful to avoid confusion with the title property. An equivalent of the 'ROLE' property as defined in RFC 2426. Sec. 3.5.2. Note the difference between nco:Role class and nco:role property." ;
+    skos:exactMatch legacy_nco:role ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:sound a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "sound" ;
+    dcterms:title "sound" ;
+    rdfs:domain nco:Contact ;
+    rdfs:range rdfs:Resource ;
+    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart> ;
+    skos:definition "Sound clip attached to a Contact. The DataObject referred to by this property is usually interpreted as an nfo:Audio. Inspired by the SOUND property defined in RFC 2425 sec. 3.6.6." ;
+    skos:exactMatch legacy_nco:sound ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
+    nco:range_term "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject" .
+
+nco:websiteUrl a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "websiteUrl" ;
+    dcterms:title "websiteUrl" ;
+    rdfs:domain nco:Role ;
+    rdfs:range rdfs:Resource ;
+    rdfs:subPropertyOf nco:url ;
+    skos:definition "A url of a website." ;
+    skos:exactMatch legacy_nco:websiteUrl ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+<https://w3id.org/semanticdesktop/base#id> a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "id" ;
+    rdfs:range linkml:Uriorcurie ;
+    skos:definition "Identifier of a resource." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/base> .
+
+nco:BbsNumber a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "BbsNumber" ;
+    dcterms:title "BbsNumber" ;
+    rdfs:subClassOf nco:ModemNumber ;
+    skos:definition "A Bulletin Board System (BBS) phone number. Inspired by the (TYPE=bbsl) parameter of the TEL property as defined in RFC 2426 sec  3.3.1." ;
+    skos:exactMatch legacy_nco:BbsNumber,
+        nco:BbsNumber ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:CarPhoneNumber a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "CarPhoneNumber" ;
+    dcterms:title "CarPhoneNumber" ;
+    rdfs:subClassOf nco:VoicePhoneNumber ;
+    skos:definition "A car phone number. Inspired by the (TYPE=car) parameter of the TEL property as defined in RFC 2426 sec  3.3.1." ;
+    skos:exactMatch legacy_nco:CarPhoneNumber,
+        nco:CarPhoneNumber ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:CellPhoneNumber a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "CellPhoneNumber" ;
+    dcterms:title "CellPhoneNumber" ;
+    rdfs:subClassOf nco:MessagingNumber,
+        nco:VoicePhoneNumber ;
+    skos:definition "A cellular phone number. Inspired by the (TYPE=cell) parameter of the TEL property as defined in RFC 2426 sec  3.3.1. Usually a cellular phone can accept voice calls as well as textual messages (SMS), therefore this class has two superclasses." ;
+    skos:exactMatch legacy_nco:CellPhoneNumber,
+        nco:CellPhoneNumber ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:DomesticDeliveryAddress a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "DomesticDeliveryAddress" ;
+    dcterms:title "DomesticDeliveryAddress" ;
+    rdfs:subClassOf nco:PostalAddress ;
+    skos:definition "Domestic Delivery Addresse. Class inspired by TYPE=dom parameter of the ADR property defined in RFC 2426 sec. 3.2.1" ;
+    skos:exactMatch legacy_nco:DomesticDeliveryAddress,
+        nco:DomesticDeliveryAddress ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:FaxNumber a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "FaxNumber" ;
+    dcterms:title "FaxNumber" ;
+    rdfs:subClassOf nco:PhoneNumber ;
+    skos:definition "A fax number. Inspired by the (TYPE=fax) parameter of the TEL property as defined in RFC 2426 sec  3.3.1." ;
+    skos:exactMatch legacy_nco:FaxNumber,
+        nco:FaxNumber ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:InternationalDeliveryAddress a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "InternationalDeliveryAddress" ;
+    dcterms:title "InternationalDeliveryAddress" ;
+    rdfs:subClassOf nco:PostalAddress ;
+    skos:definition "International Delivery Addresse. Class inspired by TYPE=intl parameter of the ADR property defined in RFC 2426 sec. 3.2.1" ;
+    skos:exactMatch legacy_nco:InternationalDeliveryAddress,
+        nco:InternationalDeliveryAddress ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:IsdnNumber a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "IsdnNumber" ;
+    dcterms:title "IsdnNumber" ;
+    rdfs:subClassOf nco:VoicePhoneNumber ;
+    skos:definition "An ISDN phone number. Inspired by the (TYPE=isdn) parameter of the TEL property as defined in RFC 2426 sec  3.3.1." ;
+    skos:exactMatch legacy_nco:IsdnNumber,
+        nco:IsdnNumber ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:PagerNumber a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "PagerNumber" ;
+    dcterms:title "PagerNumber" ;
+    rdfs:subClassOf nco:MessagingNumber ;
+    skos:definition "A pager phone number. Inspired by the (TYPE=pager) parameter of the TEL property as defined in RFC 2426 sec  3.3.1." ;
+    skos:exactMatch legacy_nco:PagerNumber,
+        nco:PagerNumber ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:ParcelDeliveryAddress a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "ParcelDeliveryAddress" ;
+    dcterms:title "ParcelDeliveryAddress" ;
+    rdfs:subClassOf nco:PostalAddress ;
+    skos:definition "Parcel Delivery Addresse. Class inspired by TYPE=parcel parameter of the ADR property defined in RFC 2426 sec. 3.2.1" ;
+    skos:exactMatch legacy_nco:ParcelDeliveryAddress,
+        nco:ParcelDeliveryAddress ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:PcsNumber a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "PcsNumber" ;
+    dcterms:title "PcsNumber" ;
+    rdfs:subClassOf nco:VoicePhoneNumber ;
+    skos:definition "Personal Communication Services Number. A class inspired by the TYPE=pcs parameter of the TEL property defined in RFC 2426 sec. 3.3.1" ;
+    skos:exactMatch legacy_nco:PcsNumber,
+        nco:PcsNumber ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:VideoIMAccount a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "VideoIMAccount" ;
+    dcterms:title "VideoIMAccount" ;
+    rdfs:subClassOf nco:AudioIMAccount ;
+    skos:definition "Deprecated in favour of nco:imCapabilityVideo." ;
+    skos:exactMatch legacy_nco:VideoIMAccount,
+        nco:VideoIMAccount ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:VideoTelephoneNumber a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "VideoTelephoneNumber" ;
+    dcterms:title "VideoTelephoneNumber" ;
+    rdfs:subClassOf nco:VoicePhoneNumber ;
+    skos:definition "A Video telephone number. A class inspired by the TYPE=video parameter of the TEL property defined in RFC 2426 sec. 3.3.1" ;
+    skos:exactMatch legacy_nco:VideoTelephoneNumber,
+        nco:VideoTelephoneNumber ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:addressLocation a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "addressLocation" ;
+    dcterms:title "addressLocation" ;
+    rdfs:domain nco:PostalAddress ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "The geographical location of a postal address." ;
+    skos:exactMatch legacy_nco:addressLocation ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
+    nco:range_term "http://www.w3.org/2003/01/geo/wgs84_pos#Point" ;
+    nco:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nco:birthDate a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "birthDate" ;
+    dcterms:title "birthDate" ;
+    rdfs:domain nco:Contact ;
+    rdfs:range linkml:Date ;
+    skos:broadMatch dc:date ;
+    skos:definition "Birth date of the object represented by this Contact. An equivalent of the 'BDAY' property as defined in RFC 2426 Sec. 3.1.5." ;
+    skos:exactMatch legacy_nco:birthDate ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:contactGroupName a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "contactGroupName" ;
+    dcterms:title "contactGroupName" ;
+    rdfs:domain nco:ContactGroup ;
+    rdfs:range linkml:String ;
+    skos:broadMatch dc:title ;
+    skos:definition """The name of the contact group. This property was NOT defined 
+    in the VCARD standard. See documentation of the 'ContactGroup' class for 
+    details""" ;
+    skos:exactMatch legacy_nco:contactGroupName ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:contactUID a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "contactUID" ;
+    dcterms:title "contactUID" ;
+    rdfs:domain nco:Contact ;
+    rdfs:range linkml:String ;
+    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#identifier> ;
+    skos:definition "A value that represents a globally unique  identifier corresponding to the individual or resource associated with the Contact. An equivalent of the 'UID' property defined in RFC 2426 Sec. 3.6.7" ;
+    skos:exactMatch legacy_nco:contactUID ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:contributor a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "contributor" ;
+    dcterms:title "contributor" ;
+    rdfs:range nco:Contact ;
+    skos:broadMatch dc:contributor,
+        <http://www.semanticdesktop.org/ontologies/2007/08/15/nao#contributor> ;
+    skos:definition "An entity responsible for making contributions to the content of the InformationElement." ;
+    skos:exactMatch legacy_nco:contributor ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
+    nco:domain_term "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement" ;
+    nco:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nco:country a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "country" ;
+    dcterms:title "country" ;
+    rdfs:domain nco:PostalAddress ;
+    rdfs:range linkml:String ;
+    skos:definition "A part of an address specyfing the country. Inspired by the seventh part of the value of the 'ADR' property as defined in RFC 2426, sec. 3.2.1" ;
+    skos:exactMatch legacy_nco:country ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:emailAddress a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "emailAddress" ;
+    dcterms:title "emailAddress" ;
+    rdfs:domain nco:EmailAddress ;
+    rdfs:range linkml:String ;
+    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/08/15/nao#identifier> ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_nco:emailAddress ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:end a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "end" ;
+    dcterms:title "end" ;
+    rdfs:domain nco:Role ;
+    rdfs:range linkml:Datetime ;
+    skos:definition "End datetime for the role, such as: the datetime of leaving a project or organization, datetime of ending employment, datetime of divorce. If absent or set to a date in the future, the role is currently active." ;
+    skos:exactMatch legacy_nco:end ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:extendedAddress a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "extendedAddress" ;
+    dcterms:title "extendedAddress" ;
+    rdfs:domain nco:PostalAddress ;
+    rdfs:range linkml:String ;
+    skos:definition "An extended part of an address. This field might be used to express parts of an address that aren't include in the name of the Contact but also aren't part of the actual location. Usually the streed address and following fields are enough for a postal letter to arrive. Examples may include ('University of California Campus building 45', 'Sears Tower 34th floor' etc.) Inspired by the second part of the value of the 'ADR' property as defined in RFC 2426, sec. 3.2.1" ;
+    skos:exactMatch legacy_nco:extendedAddress ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:fullname a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "fullname" ;
+    dcterms:title "fullname" ;
+    rdfs:domain nco:Contact ;
+    rdfs:range linkml:String ;
+    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#title> ;
+    skos:definition "To specify the formatted text corresponding to the name of the object the Contact represents. An equivalent of the FN property as defined in RFC 2426 Sec. 3.1.1." ;
+    skos:exactMatch legacy_nco:fullname ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:gender a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "gender" ;
+    dcterms:title "gender" ;
+    rdfs:domain nco:PersonContact ;
+    rdfs:range nco:Gender ;
+    skos:definition "Gender of the given contact." ;
+    skos:exactMatch legacy_nco:gender ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:hasLocation a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "hasLocation" ;
+    dcterms:title "hasLocation" ;
+    rdfs:domain nco:Contact ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "Geographical location of the contact. Inspired by the 'GEO' property specified in RFC 2426 Sec. 3.4.2" ;
+    skos:exactMatch legacy_nco:hasLocation ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
+    nco:range_term "http://www.w3.org/2003/01/geo/wgs84_pos#Point" .
+
+nco:imAccountType a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "imAccountType" ;
+    dcterms:title "imAccountType" ;
+    rdfs:domain nco:IMAccount ;
+    rdfs:range linkml:String ;
+    skos:definition "Type of the IM account. This may be the name of the service that provides the IM functionality. Examples might include Jabber, ICQ, MSN etc" ;
+    skos:exactMatch legacy_nco:imAccountType ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:imStatus a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "imStatus" ;
+    dcterms:title "imStatus" ;
+    rdfs:domain nco:IMAccount ;
+    rdfs:range linkml:String ;
+    skos:definition "Current status of the given IM account. When this property is set, the nco:imStatusType should also always be set. Applications should attempt to parse this property to determine the presence, only falling back to the nco:imStatusType property in the case that this property's value is unrecognised. Values for this property may include 'available', 'offline', 'busy' etc. The exact choice of them is unspecified, although it is recommended to follow the guidance of the Telepathy project when choosing a string identifier http://telepathy.freedesktop.org/spec/Connection_Interface_Simple_Presence.html#description" ;
+    skos:exactMatch legacy_nco:imStatus ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
+    nco:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#NonDefiningProperty" .
+
+nco:imStatusMessage a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "imStatusMessage" ;
+    dcterms:title "imStatusMessage" ;
+    rdfs:domain nco:IMAccount ;
+    rdfs:range linkml:String ;
+    skos:definition "A feature common in most IM systems. A message left by the user for all his/her contacts to see." ;
+    skos:exactMatch legacy_nco:imStatusMessage ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
+    nco:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#NonDefiningProperty" .
+
+nco:imStatusType a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "imStatusType" ;
+    dcterms:title "instant messaging status type" ;
+    rdfs:domain nco:IMAccount ;
+    rdfs:range nco:IMStatusType ;
+    skos:definition "Current status type of the given IM account. When this property is set, the nco:imStatus property should also always be set. Applications should attempt to parse the nco:imStatus property to determine the presence, only falling back to this property in the case that the nco:imStatus property's value is unrecognised." ;
+    skos:exactMatch legacy_nco:imStatusType ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:isBlocked a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "isBlocked" ;
+    dcterms:title "isBlocked" ;
+    rdfs:domain nco:IMAccount ;
+    rdfs:range linkml:Boolean ;
+    skos:definition "Indicates that this IMAccount has been blocked." ;
+    skos:exactMatch legacy_nco:isBlocked ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:locality a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "locality" ;
+    dcterms:title "locality" ;
+    rdfs:domain nco:PostalAddress ;
+    rdfs:range linkml:String ;
+    skos:definition "Locality or City. Inspired by the fourth part of the value of the 'ADR' property as defined in RFC 2426, sec. 3.2.1" ;
+    skos:exactMatch legacy_nco:locality ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:nameFamily a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "nameFamily" ;
+    dcterms:title "nameFamily" ;
+    rdfs:domain nco:PersonContact ;
+    rdfs:range linkml:String ;
+    skos:definition "The family name of an Object represented by this Contact. These applies to people that have more than one given name. The 'first' one is considered 'the' given name (see nameGiven) property. All additional ones are considered 'additional' names. The name inherited from parents is the 'family name'. e.g. For Dr. John Phil Paul Stevenson Jr. M.D. A.C.P. we have contact with: honorificPrefix: 'Dr.', nameGiven: 'John', nameAdditional: 'Phil', nameAdditional: 'Paul', nameFamily: 'Stevenson', honorificSuffix: 'Jr.', honorificSuffix: 'M.D.', honorificSuffix: 'A.C.P.'. These properties form an equivalent of the compound 'N' property as defined in RFC 2426 Sec. 3.1.2" ;
+    skos:exactMatch legacy_nco:nameFamily ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:nameGiven a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "nameGiven" ;
+    dcterms:title "nameGiven" ;
+    rdfs:domain nco:PersonContact ;
+    rdfs:range linkml:String ;
+    skos:definition "The given name for the object represented by this Contact. See documentation for 'nameFamily' property for details." ;
+    skos:exactMatch legacy_nco:nameGiven ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:org a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "org" ;
+    dcterms:title "org" ;
+    rdfs:domain nco:Affiliation ;
+    rdfs:range nco:OrganizationContact ;
+    skos:definition "Name of an organization or a unit within an organization the object represented by a Contact is associated with. An equivalent of the 'ORG' property defined in RFC 2426 Sec. 3.5.5" ;
+    skos:exactMatch legacy_nco:org ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
+    nco:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nco:phoneNumber a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "phoneNumber" ;
+    dcterms:title "phoneNumber" ;
+    rdfs:domain nco:PhoneNumber ;
+    rdfs:range linkml:String ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_nco:phoneNumber ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:pobox a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "pobox" ;
+    dcterms:title "pobox" ;
+    rdfs:domain nco:PostalAddress ;
+    rdfs:range linkml:String ;
+    skos:definition "Post office box. This is the first part of the value of the 'ADR' property as defined in RFC 2426, sec. 3.2.1" ;
+    skos:exactMatch legacy_nco:pobox ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:postalcode a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "postalcode" ;
+    dcterms:title "postalcode" ;
+    rdfs:domain nco:PostalAddress ;
+    rdfs:range linkml:String ;
+    skos:definition "Postal Code. Inspired by the sixth part of the value of the 'ADR' property as defined in RFC 2426, sec. 3.2.1" ;
+    skos:exactMatch legacy_nco:postalcode ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:region a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "region" ;
+    dcterms:title "region" ;
+    rdfs:domain nco:PostalAddress ;
+    rdfs:range linkml:String ;
+    skos:definition "Region. Inspired by the fifth part of the value of the 'ADR' property as defined in RFC 2426, sec. 3.2.1" ;
+    skos:exactMatch legacy_nco:region ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:start a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "start" ;
+    dcterms:title "start" ;
+    rdfs:domain nco:Role ;
+    rdfs:range linkml:Datetime ;
+    skos:definition "Start datetime for the role, such as: the datetime of joining a project or organization, datetime of starting employment, datetime of marriage" ;
+    skos:exactMatch legacy_nco:start ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:streetAddress a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "streetAddress" ;
+    dcterms:title "streetAddress" ;
+    rdfs:domain nco:PostalAddress ;
+    rdfs:range linkml:String ;
+    skos:definition "The streed address. Inspired by the third part of the value of the 'ADR' property as defined in RFC 2426, sec. 3.2.1" ;
+    skos:exactMatch legacy_nco:streetAddress ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:title a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "title" ;
+    dcterms:title "title" ;
+    rdfs:domain nco:Affiliation ;
+    rdfs:range linkml:String ;
+    skos:definition "The official title  the object represented by this contact in an organization. E.g. 'CEO', 'Director, Research and Development', 'Junior Software Developer/Analyst' etc. An equivalent of the 'TITLE' property defined in RFC 2426 Sec. 3.5.1" ;
+    skos:exactMatch legacy_nco:title ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:voiceMail a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "voiceMail" ;
+    dcterms:title "voiceMail" ;
+    rdfs:domain nco:VoicePhoneNumber ;
+    rdfs:range linkml:Boolean ;
+    skos:definition "Indicates if the given number accepts voice mail. (e.g. there is an answering machine). Inspired by TYPE=msg parameter of the TEL property defined in RFC 2426 sec. 3.3.1" ;
+    skos:exactMatch legacy_nco:voiceMail ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:AudioIMAccount a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "AudioIMAccount" ;
+    dcterms:title "AudioIMAccount" ;
+    rdfs:subClassOf nco:IMAccount ;
+    skos:definition "Deprecated in favour of nco:imCapabilityAudio." ;
+    skos:exactMatch legacy_nco:AudioIMAccount,
+        nco:AudioIMAccount ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:ContactList a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "ContactList" ;
+    dcterms:title "ContactList" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement> ;
+    skos:definition "A contact list, this class represents an addressbook or a contact list of an IM application. Contacts inside a contact list can belong to contact groups." ;
+    skos:exactMatch legacy_nco:ContactList,
+        nco:ContactList ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:ContactListDataObject a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "ContactListDataObject" ;
+    dcterms:title "ContactListDataObject" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject> ;
+    skos:definition "An entity occuring on a contact list (usually interpreted as an nco:Contact)" ;
+    skos:exactMatch legacy_nco:ContactListDataObject,
+        nco:ContactListDataObject ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:Gender a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Gender" ;
+    dcterms:title "Gender" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "Gender. Instances of this class may include male and female." ;
+    skos:exactMatch legacy_nco:Gender,
+        nco:Gender ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:IMCapability a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "IMCapability" ;
+    dcterms:title "imCapability" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "Capabilities of a cetain IMAccount." ;
+    skos:exactMatch legacy_nco:IMCapability,
+        nco:IMCapability ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:IMStatusType a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "IMStatusType" ;
+    dcterms:title "instant messaging status type" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "The status type of an IMAccount. Based on the Connection_Presence_Type enumeration of the Telepathy project: http://telepathy.freedesktop.org/spec/Connection_Interface_Simple_Presence.html#Enum:Connection_Presence_Type" ;
+    skos:exactMatch legacy_nco:IMStatusType,
+        nco:IMStatusType ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:IMStatusTypeAvailable a owl:Class,
+        nco:IMStatusTypeEnum ;
+    rdfs:label "IMStatusTypeAvailable" ;
+    dcterms:title "available" ;
+    rdfs:subClassOf nco:IMStatusTypeEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_nco:IMStatusTypeAvailable .
+
+nco:IMStatusTypeAway a owl:Class,
+        nco:IMStatusTypeEnum ;
+    rdfs:label "IMStatusTypeAway" ;
+    dcterms:title "away" ;
+    rdfs:subClassOf nco:IMStatusTypeEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_nco:IMStatusTypeAway .
+
+nco:IMStatusTypeBusy a owl:Class,
+        nco:IMStatusTypeEnum ;
+    rdfs:label "IMStatusTypeBusy" ;
+    dcterms:title "busy" ;
+    rdfs:subClassOf nco:IMStatusTypeEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_nco:IMStatusTypeBusy .
+
+nco:IMStatusTypeExtendedAway a owl:Class,
+        nco:IMStatusTypeEnum ;
+    rdfs:label "IMStatusTypeExtendedAway" ;
+    dcterms:title "extended away" ;
+    rdfs:subClassOf nco:IMStatusTypeEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_nco:IMStatusTypeExtendedAway .
+
+nco:IMStatusTypeHidden a owl:Class,
+        nco:IMStatusTypeEnum ;
+    rdfs:label "IMStatusTypeHidden" ;
+    dcterms:title "hidden" ;
+    rdfs:subClassOf nco:IMStatusTypeEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_nco:IMStatusTypeHidden .
+
+nco:IMStatusTypeOffline a owl:Class,
+        nco:IMStatusTypeEnum ;
+    rdfs:label "IMStatusTypeOffline" ;
+    dcterms:title "offline" ;
+    rdfs:subClassOf nco:IMStatusTypeEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_nco:IMStatusTypeOffline .
+
+nco:IMStatusTypeUnknown a owl:Class,
+        nco:IMStatusTypeEnum ;
+    rdfs:label "IMStatusTypeUnknown" ;
+    dcterms:title "unknown" ;
+    rdfs:subClassOf nco:IMStatusTypeEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_nco:IMStatusTypeUnknown .
+
+nco:ModemNumber a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "ModemNumber" ;
+    dcterms:title "ModemNumber" ;
+    rdfs:subClassOf nco:PhoneNumber ;
+    skos:definition "A modem phone number. Inspired by the (TYPE=modem) parameter of the TEL property as defined in RFC 2426 sec  3.3.1." ;
+    skos:exactMatch legacy_nco:ModemNumber,
+        nco:ModemNumber ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:female a owl:Class,
+        nco:GenderEnum ;
+    rdfs:label "female" ;
+    dcterms:title "female" ;
+    rdfs:subClassOf nco:GenderEnum ;
+    skos:definition "A Female" ;
+    skos:exactMatch legacy_nco:female .
+
+nco:imCapabilityAudio a owl:Class,
+        nco:IMCapabilityEnum ;
+    rdfs:label "imCapabilityAudio" ;
+    rdfs:subClassOf nco:IMCapabilityEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_nco:imCapabilityAudio .
+
+nco:imCapabilityText a owl:Class,
+        nco:IMCapabilityEnum ;
+    rdfs:label "imCapabilityText" ;
+    rdfs:subClassOf nco:IMCapabilityEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_nco:imCapabilityText .
+
+nco:imCapabilityVideo a owl:Class,
+        nco:IMCapabilityEnum ;
+    rdfs:label "imCapabilityVideo" ;
+    rdfs:subClassOf nco:IMCapabilityEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_nco:imCapabilityVideo .
+
+nco:male a owl:Class,
+        nco:GenderEnum ;
+    rdfs:label "male" ;
+    dcterms:title "male" ;
+    rdfs:subClassOf nco:GenderEnum ;
+    skos:definition "A Male" ;
+    skos:exactMatch legacy_nco:male .
+
+nco:ContactGroup a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "ContactGroup" ;
+    dcterms:title "ContactGroup" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:contactGroupName ],
+        rdfs:Resource ;
+    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement> ;
+    skos:definition "A group of Contacts. Could be used to express a group in an addressbook or on a contact list of an IM application. One contact can belong to many groups." ;
+    skos:exactMatch legacy_nco:ContactGroup,
+        nco:ContactGroup ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:EmailAddress a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "EmailAddress" ;
+    dcterms:title "EmailAddress" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:emailAddress ],
+        nco:ContactMedium ;
+    skos:definition "An email address. The recommended best practice is to use mailto: uris for instances of this class." ;
+    skos:exactMatch legacy_nco:EmailAddress,
+        nco:EmailAddress ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:MessagingNumber a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "MessagingNumber" ;
+    dcterms:title "MessagingNumber" ;
+    rdfs:subClassOf nco:PhoneNumber ;
+    skos:definition "A number that can accept textual messages." ;
+    skos:exactMatch legacy_nco:MessagingNumber,
+        nco:MessagingNumber ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:OrganizationContact a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "OrganizationContact" ;
+    dcterms:title "OrganizationContact" ;
+    rdfs:subClassOf nco:Contact ;
+    skos:definition "A Contact that denotes on Organization." ;
+    skos:exactMatch legacy_nco:OrganizationContact,
+        nco:OrganizationContact ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:url a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "url" ;
+    dcterms:title "url" ;
+    rdfs:domain nco:Role ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "A uniform resource locator associated with the given role of a Contact. Inspired by the 'URL' property defined in RFC 2426 Sec. 3.6.8." ;
+    skos:exactMatch legacy_nco:url ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
+    nco:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nco:GenderEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "GenderEnum" ;
+    owl:unionOf ( nco:female nco:male ) ;
+    skos:definition "Individuals of the class Gender." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
+    linkml:permissible_values nco:female,
+        nco:male ;
+    nco:instances_of "https://w3id.org/semanticdesktop/nco#Gender" .
+
+nco:hasContactMedium a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "hasContactMedium" ;
+    dcterms:title "hasContactMedium" ;
+    rdfs:domain nco:Role ;
+    rdfs:range nco:ContactMedium ;
+    skos:definition "A superProperty for all properties linking a Contact to an instance of a contact medium." ;
+    skos:exactMatch legacy_nco:hasContactMedium ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
+    nco:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nco:Affiliation a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Affiliation" ;
+    dcterms:title "Affiliation" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:title ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:org ],
+        nco:Role ;
+    skos:definition "Aggregates three properties defined in RFC2426. Originally all three were attached directly to a person. One person could have only one title and one role within one organization. This class is intended to lift this limitation." ;
+    skos:exactMatch legacy_nco:Affiliation,
+        nco:Affiliation ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:IMCapabilityEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "IMCapabilityEnum" ;
+    owl:unionOf ( nco:imCapabilityAudio nco:imCapabilityText nco:imCapabilityVideo ) ;
+    skos:definition "Individuals of the class IMCapability." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
+    linkml:permissible_values nco:imCapabilityAudio,
+        nco:imCapabilityText,
+        nco:imCapabilityVideo ;
+    nco:instances_of "https://w3id.org/semanticdesktop/nco#IMCapability" .
+
+nco:ContactMedium a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "ContactMedium" ;
+    dcterms:title "ContactMedium" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "A superclass for all contact media - ways to contact an entity represented by a Contact instance. Some of the subclasses of this class (the various kinds of telephone numbers and postal addresses) have been inspired by the values of the TYPE parameter of ADR and TEL properties defined in RFC 2426 sec. 3.2.1. and 3.3.1 respectively. Each value is represented by an appropriate subclass with two major exceptions TYPE=home and TYPE=work. They are to be expressed by the roles these contact media are attached to i.e. contact media with TYPE=home parameter are to be attached to the default role (nco:Contact or nco:PersonContact), whereas media with TYPE=work parameter should be attached to nco:Affiliation or nco:OrganizationContact." ;
+    skos:exactMatch legacy_nco:ContactMedium,
+        nco:ContactMedium ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:PhoneNumber a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "PhoneNumber" ;
+    dcterms:title "PhoneNumber" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:phoneNumber ],
+        nco:ContactMedium ;
+    skos:definition "A telephone number." ;
+    skos:exactMatch legacy_nco:PhoneNumber,
+        nco:PhoneNumber ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:VoicePhoneNumber a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "VoicePhoneNumber" ;
+    dcterms:title "VoicePhoneNumber" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:voiceMail ],
+        nco:PhoneNumber ;
+    skos:definition "A telephone number with voice communication capabilities. Class inspired by the TYPE=voice parameter of the TEL property defined in RFC 2426 sec. 3.3.1" ;
+    skos:exactMatch legacy_nco:VoicePhoneNumber,
+        nco:VoicePhoneNumber ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:PersonContact a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "PersonContact" ;
+    dcterms:title "PersonContact" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:nameGiven ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:gender ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:nameFamily ],
+        nco:Contact ;
+    skos:definition "A Contact that denotes a Person. A person can have multiple Affiliations." ;
+    skos:exactMatch legacy_nco:PersonContact,
+        nco:PersonContact ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:PostalAddress a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "PostalAddress" ;
+    dcterms:title "PostalAddress" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:streetAddress ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:addressLocation ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:extendedAddress ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:postalcode ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:country ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:locality ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:pobox ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:region ],
+        nco:ContactMedium ;
+    skos:definition "A postal address. A class aggregating the various parts of a value for the 'ADR' property as defined in RFC 2426 Sec. 3.2.1." ;
+    skos:exactMatch legacy_nco:PostalAddress,
+        nco:PostalAddress ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:IMStatusTypeEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "IMStatusTypeEnum" ;
+    owl:unionOf ( nco:IMStatusTypeAvailable nco:IMStatusTypeAway nco:IMStatusTypeBusy nco:IMStatusTypeExtendedAway nco:IMStatusTypeHidden nco:IMStatusTypeOffline nco:IMStatusTypeUnknown ) ;
+    skos:definition "Individuals of the class IMStatusType." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
+    linkml:permissible_values nco:IMStatusTypeAvailable,
+        nco:IMStatusTypeAway,
+        nco:IMStatusTypeBusy,
+        nco:IMStatusTypeExtendedAway,
+        nco:IMStatusTypeHidden,
+        nco:IMStatusTypeOffline,
+        nco:IMStatusTypeUnknown ;
+    nco:instances_of "https://w3id.org/semanticdesktop/nco#IMStatusType" .
+
+nco:Role a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Role" ;
+    dcterms:title "Role" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:start ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:end ],
+        rdfs:Resource ;
+    skos:definition "A role played by a contact. Contacts that denote people, can have many roles (e.g. see the hasAffiliation property and Affiliation class). Contacts that denote Organizations or other Agents usually have one role.  Each role can introduce additional contact media." ;
+    skos:exactMatch legacy_nco:Role,
+        nco:Role ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:IMAccount a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "IMAccount" ;
+    dcterms:title "IMAccount" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:imStatus ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:imStatusMessage ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:imStatusType ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:imAccountType ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:isBlocked ],
+        nco:ContactMedium ;
+    skos:definition "An account in an Instant Messaging system." ;
+    skos:exactMatch legacy_nco:IMAccount,
+        nco:IMAccount ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+rdfs:Resource a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Resource" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty <https://w3id.org/semanticdesktop/base#id> ] ;
+    skos:definition "Anything that has an identifier; the root of every module." ;
+    skos:exactMatch <https://w3id.org/semanticdesktop/base#Resource> ;
+    skos:inScheme <https://w3id.org/semanticdesktop/base> .
+
+nco:Contact a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Contact" ;
+    dcterms:title "Contact" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:fullname ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:hasLocation ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:contactUID ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nco:birthDate ],
+        nco:Role ;
+    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement>,
+        <http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Party> ;
+    skos:definition "A Contact. A piece of data that can provide means to identify or communicate with an entity." ;
+    skos:exactMatch legacy_nco:Contact,
+        nco:Contact ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+<https://w3id.org/semanticdesktop/nco> a owl:Ontology ;
+    rdfs:label "nco" ;
+    dcterms:license <https://semanticdesktop.link/licence/> ;
+    dcterms:rights """Copyright 2007, NEPOMUK Consortium
+Copyright 2007-2009, DFKI
+Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+Copyright 2010, Andrew Lake <jamboarder@yahoo.com>""" ;
+    dcterms:source <https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nco/nco.trig.in> ;
+    dcterms:title "NCO vocabulary" ;
+    pav:version "0.1.0" ;
+    rdfs:seeAlso <https://oscaf.sourceforge.net/nco.html>,
+        <https://semanticdesktop.link/original/oscaf/nco.html> ;
+    skos:definition "The NCO vocabulary, adapted from its upstream source." ;
+    nco:source_file "sources/v011_nco.trig.in" ;
+    nco:upstream_package "shared-desktop-ontologies" ;
+    nco:upstream_version "0.11.0-1" .
+

@@ -1,0 +1,1898 @@
+# Copyright 2007, NEPOMUK Consortium
+# Copyright 2007-2009, DFKI
+# Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+# Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+# Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+# Copyright 2010, Andrew Lake <jamboarder@yahoo.com>
+# Licence: https://semanticdesktop.link/licence/
+
+# id: https://w3id.org/semanticdesktop/pimo
+# description: The PIMO vocabulary, adapted from its upstream source.
+# license: BSD-style terms of the upstream LICENSE (upstream offers BSD-style or CC BY-SA 3.0): https://semanticdesktop.link/licence/
+
+import dataclasses
+import re
+from dataclasses import dataclass
+from datetime import (
+    date,
+    datetime,
+    time
+)
+from typing import (
+    Any,
+    ClassVar,
+    Dict,
+    List,
+    Optional,
+    Union
+)
+
+from jsonasobj2 import (
+    JsonObj,
+    as_dict
+)
+from linkml_runtime.linkml_model.meta import (
+    EnumDefinition,
+    PermissibleValue,
+    PvFormulaOptions
+)
+from linkml_runtime.utils.curienamespace import CurieNamespace
+from linkml_runtime.utils.enumerations import EnumDefinitionImpl
+from linkml_runtime.utils.formatutils import (
+    camelcase,
+    sfx,
+    underscore
+)
+from linkml_runtime.utils.metamodelcore import (
+    bnode,
+    empty_dict,
+    empty_list
+)
+from linkml_runtime.utils.slot import Slot
+from linkml_runtime.utils.yamlutils import (
+    YAMLRoot,
+    extended_float,
+    extended_int,
+    extended_str
+)
+from rdflib import (
+    Namespace,
+    URIRef
+)
+
+from linkml_runtime.linkml_model.types import Datetime, String, Uriorcurie
+from linkml_runtime.utils.metamodelcore import URIorCURIE, XSDDateTime
+
+metamodel_version = "1.12.0"
+version = "0.1.0"
+
+# Namespaces
+BASE = CurieNamespace('base', 'https://w3id.org/semanticdesktop/base#')
+LEGACY_PIMO = CurieNamespace('legacy_pimo', 'http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#')
+LINKML = CurieNamespace('linkml', 'https://w3id.org/linkml/')
+PIMO = CurieNamespace('pimo', 'https://w3id.org/semanticdesktop/pimo#')
+RDFS = CurieNamespace('rdfs', 'http://www.w3.org/2000/01/rdf-schema#')
+XSD = CurieNamespace('xsd', 'http://www.w3.org/2001/XMLSchema#')
+DEFAULT_ = PIMO
+
+
+# Types
+class XsdDuration(String):
+    """ A length of time in the XML Schema duration form. """
+    type_class_uri = XSD["duration"]
+    type_class_curie = "xsd:duration"
+    type_name = "xsdDuration"
+    type_model_uri = PIMO.XsdDuration
+
+
+# Class references
+class ResourceId(URIorCURIE):
+    pass
+
+
+class ClassOrThingOrPropertyOrAssociationId(ResourceId):
+    pass
+
+
+class AssociationId(ClassOrThingOrPropertyOrAssociationId):
+    pass
+
+
+class ClassOrThingId(ClassOrThingOrPropertyOrAssociationId):
+    pass
+
+
+class ClassRoleId(ResourceId):
+    pass
+
+
+class PersonRoleId(AssociationId):
+    pass
+
+
+class AttendeeId(PersonRoleId):
+    pass
+
+
+class OrganizationMemberId(PersonRoleId):
+    pass
+
+
+class PersonalInformationModelId(ResourceId):
+    pass
+
+
+class ThingId(ClassOrThingId):
+    pass
+
+
+class AgentId(ThingId):
+    pass
+
+
+class CollectionId(ThingId):
+    pass
+
+
+class LocatableId(ThingId):
+    pass
+
+
+class LocationId(ThingId):
+    pass
+
+
+class BuildingId(LocationId):
+    pass
+
+
+class CityId(LocationId):
+    pass
+
+
+class CountryId(LocationId):
+    pass
+
+
+class LogicalMediaTypeId(ThingId):
+    pass
+
+
+class DocumentId(LogicalMediaTypeId):
+    pass
+
+
+class BlogPostId(DocumentId):
+    pass
+
+
+class ContractId(DocumentId):
+    pass
+
+
+class NoteId(DocumentId):
+    pass
+
+
+class OrganizationId(AgentId):
+    pass
+
+
+class PersonId(AgentId):
+    pass
+
+
+class PersonGroupId(AgentId):
+    pass
+
+
+class ProcessConceptId(ThingId):
+    pass
+
+
+class EventId(ProcessConceptId):
+    pass
+
+
+class ProjectId(ProcessConceptId):
+    pass
+
+
+class RoomId(LocationId):
+    pass
+
+
+class SocialEventId(EventId):
+    pass
+
+
+class MeetingId(SocialEventId):
+    pass
+
+
+class StateId(LocationId):
+    pass
+
+
+class TagId(ThingId):
+    pass
+
+
+class TaskId(ProcessConceptId):
+    pass
+
+
+class TopicId(TagId):
+    pass
+
+
+@dataclass(repr=False)
+class Resource(YAMLRoot):
+    """
+    Anything that has an identifier; the root of every module.
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = RDFS["Resource"]
+    class_class_curie: ClassVar[str] = "rdfs:Resource"
+    class_name: ClassVar[str] = "Resource"
+    class_model_uri: ClassVar[URIRef] = PIMO.Resource
+
+    id: Union[str, ResourceId] = None
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, ResourceId):
+            self.id = ResourceId(self.id)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class ClassOrThingOrPropertyOrAssociation(Resource):
+    """
+    Superclass of resources that can be generated by the user.
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["ClassOrThingOrPropertyOrAssociation"]
+    class_class_curie: ClassVar[str] = "pimo:ClassOrThingOrPropertyOrAssociation"
+    class_name: ClassVar[str] = "ClassOrThingOrPropertyOrAssociation"
+    class_model_uri: ClassVar[URIRef] = PIMO.ClassOrThingOrPropertyOrAssociation
+
+    id: Union[str, ClassOrThingOrPropertyOrAssociationId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, ClassOrThingOrPropertyOrAssociationId):
+            self.id = ClassOrThingOrPropertyOrAssociationId(self.id)
+
+        if self._is_empty(self.isDefinedBy):
+            self.MissingRequiredField("isDefinedBy")
+        if not isinstance(self.isDefinedBy, PersonalInformationModelId):
+            self.isDefinedBy = PersonalInformationModelId(self.isDefinedBy)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class Association(ClassOrThingOrPropertyOrAssociation):
+    """
+    An association between two or more pimo-things. This is used to model n-ary relations and metadata about
+    relations. For example, the asociation of a person being organizational member is only effectual within a period
+    of time (after the person joined the organization and before the person left the organization). There can be
+    multiple periods of time when associations are valid.
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["Association"]
+    class_class_curie: ClassVar[str] = "pimo:Association"
+    class_name: ClassVar[str] = "Association"
+    class_model_uri: ClassVar[URIRef] = PIMO.Association
+
+    id: Union[str, AssociationId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+    associationEffectual: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    associationMember: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, AssociationId):
+            self.id = AssociationId(self.id)
+
+        if not isinstance(self.associationEffectual, list):
+            self.associationEffectual = [self.associationEffectual] if self.associationEffectual is not None else []
+        self.associationEffectual = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.associationEffectual]
+
+        if not isinstance(self.associationMember, list):
+            self.associationMember = [self.associationMember] if self.associationMember is not None else []
+        self.associationMember = [v if isinstance(v, ThingId) else ThingId(v) for v in self.associationMember]
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class ClassOrThing(ClassOrThingOrPropertyOrAssociation):
+    """
+    Superclass of class and thing. To add properties to both class and thing.
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["ClassOrThing"]
+    class_class_curie: ClassVar[str] = "pimo:ClassOrThing"
+    class_name: ClassVar[str] = "ClassOrThing"
+    class_model_uri: ClassVar[URIRef] = PIMO.ClassOrThing
+
+    id: Union[str, ClassOrThingId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+    hasFolder: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    wikiText: Optional[str] = None
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, ClassOrThingId):
+            self.id = ClassOrThingId(self.id)
+
+        if not isinstance(self.hasFolder, list):
+            self.hasFolder = [self.hasFolder] if self.hasFolder is not None else []
+        self.hasFolder = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.hasFolder]
+
+        if self.wikiText is not None and not isinstance(self.wikiText, str):
+            self.wikiText = str(self.wikiText)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class ClassRole(Resource):
+    """
+    Roles of classes in PIMO: concrete instances are Abstract and Concrete.
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["ClassRole"]
+    class_class_curie: ClassVar[str] = "pimo:ClassRole"
+    class_name: ClassVar[str] = "ClassRole"
+    class_model_uri: ClassVar[URIRef] = PIMO.ClassRole
+
+    id: Union[str, ClassRoleId] = None
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, ClassRoleId):
+            self.id = ClassRoleId(self.id)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class PersonRole(Association):
+    """
+    A person takes a certain role in a given context. The role can be that of "a mentor or another person" or "giving
+    a talk at a meeting", etc.
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["PersonRole"]
+    class_class_curie: ClassVar[str] = "pimo:PersonRole"
+    class_name: ClassVar[str] = "PersonRole"
+    class_model_uri: ClassVar[URIRef] = PIMO.PersonRole
+
+    id: Union[str, PersonRoleId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+    roleContext: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+    roleHolder: Optional[Union[Union[str, PersonId], list[Union[str, PersonId]]]] = empty_list()
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, PersonRoleId):
+            self.id = PersonRoleId(self.id)
+
+        if not isinstance(self.roleContext, list):
+            self.roleContext = [self.roleContext] if self.roleContext is not None else []
+        self.roleContext = [v if isinstance(v, ThingId) else ThingId(v) for v in self.roleContext]
+
+        if not isinstance(self.roleHolder, list):
+            self.roleHolder = [self.roleHolder] if self.roleHolder is not None else []
+        self.roleHolder = [v if isinstance(v, PersonId) else PersonId(v) for v in self.roleHolder]
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class Attendee(PersonRole):
+    """
+    The role of someone attending a social event.
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["Attendee"]
+    class_class_curie: ClassVar[str] = "pimo:Attendee"
+    class_name: ClassVar[str] = "Attendee"
+    class_model_uri: ClassVar[URIRef] = PIMO.Attendee
+
+    id: Union[str, AttendeeId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+    attendingMeeting: Optional[Union[Union[str, SocialEventId], list[Union[str, SocialEventId]]]] = empty_list()
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, AttendeeId):
+            self.id = AttendeeId(self.id)
+
+        if not isinstance(self.attendingMeeting, list):
+            self.attendingMeeting = [self.attendingMeeting] if self.attendingMeeting is not None else []
+        self.attendingMeeting = [v if isinstance(v, SocialEventId) else SocialEventId(v) for v in self.attendingMeeting]
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class OrganizationMember(PersonRole):
+    """
+    The role of one or multiple persons being a member in one or multiple organizations. Use pimo:organization and
+    pimo:roleHolder to link to the organizations and persons.
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["OrganizationMember"]
+    class_class_curie: ClassVar[str] = "pimo:OrganizationMember"
+    class_name: ClassVar[str] = "OrganizationMember"
+    class_model_uri: ClassVar[URIRef] = PIMO.OrganizationMember
+
+    id: Union[str, OrganizationMemberId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+    organization: Optional[Union[Union[str, OrganizationId], list[Union[str, OrganizationId]]]] = empty_list()
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, OrganizationMemberId):
+            self.id = OrganizationMemberId(self.id)
+
+        if not isinstance(self.organization, list):
+            self.organization = [self.organization] if self.organization is not None else []
+        self.organization = [v if isinstance(v, OrganizationId) else OrganizationId(v) for v in self.organization]
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class PersonalInformationModel(Resource):
+    """
+    A Personal Information Model (PIMO) of a user. Represents the sum of all information from the personal knowledge
+    workspace (in literature also referred to as Personal Space of Information (PSI)) which a user needs for Personal
+    Information Management (PIM).
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["PersonalInformationModel"]
+    class_class_curie: ClassVar[str] = "pimo:PersonalInformationModel"
+    class_name: ClassVar[str] = "PersonalInformationModel"
+    class_model_uri: ClassVar[URIRef] = PIMO.PersonalInformationModel
+
+    id: Union[str, PersonalInformationModelId] = None
+    creator: Union[str, AgentId] = None
+    hasGlobalNamespace: Optional[Union[str, list[str]]] = empty_list()
+    hasLocalNamespace: Optional[Union[str, list[str]]] = empty_list()
+    hasRootTopic: Optional[Union[Union[str, TopicId], list[Union[str, TopicId]]]] = empty_list()
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, PersonalInformationModelId):
+            self.id = PersonalInformationModelId(self.id)
+
+        if self._is_empty(self.creator):
+            self.MissingRequiredField("creator")
+        if not isinstance(self.creator, AgentId):
+            self.creator = AgentId(self.creator)
+
+        if not isinstance(self.hasGlobalNamespace, list):
+            self.hasGlobalNamespace = [self.hasGlobalNamespace] if self.hasGlobalNamespace is not None else []
+        self.hasGlobalNamespace = [v if isinstance(v, str) else str(v) for v in self.hasGlobalNamespace]
+
+        if not isinstance(self.hasLocalNamespace, list):
+            self.hasLocalNamespace = [self.hasLocalNamespace] if self.hasLocalNamespace is not None else []
+        self.hasLocalNamespace = [v if isinstance(v, str) else str(v) for v in self.hasLocalNamespace]
+
+        if not isinstance(self.hasRootTopic, list):
+            self.hasRootTopic = [self.hasRootTopic] if self.hasRootTopic is not None else []
+        self.hasRootTopic = [v if isinstance(v, TopicId) else TopicId(v) for v in self.hasRootTopic]
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class Thing(ClassOrThing):
+    """
+    Entities that are in the direct attention of the user when doing knowledge work.
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["Thing"]
+    class_class_curie: ClassVar[str] = "pimo:Thing"
+    class_name: ClassVar[str] = "Thing"
+    class_model_uri: ClassVar[URIRef] = PIMO.Thing
+
+    id: Union[str, ThingId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+    datatypeProperty: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    groundingOccurrence: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    hasDeprecatedRepresentation: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    hasOtherRepresentation: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    hasPart: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+    hasTag: Optional[Union[Union[str, TagId], list[Union[str, TagId]]]] = empty_list()
+    isRelated: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+    objectProperty: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+    occurrence: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    partOf: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+    referencingOccurrence: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, ThingId):
+            self.id = ThingId(self.id)
+
+        if not isinstance(self.datatypeProperty, list):
+            self.datatypeProperty = [self.datatypeProperty] if self.datatypeProperty is not None else []
+        self.datatypeProperty = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.datatypeProperty]
+
+        if not isinstance(self.groundingOccurrence, list):
+            self.groundingOccurrence = [self.groundingOccurrence] if self.groundingOccurrence is not None else []
+        self.groundingOccurrence = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.groundingOccurrence]
+
+        if not isinstance(self.hasDeprecatedRepresentation, list):
+            self.hasDeprecatedRepresentation = [self.hasDeprecatedRepresentation] if self.hasDeprecatedRepresentation is not None else []
+        self.hasDeprecatedRepresentation = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.hasDeprecatedRepresentation]
+
+        if not isinstance(self.hasOtherRepresentation, list):
+            self.hasOtherRepresentation = [self.hasOtherRepresentation] if self.hasOtherRepresentation is not None else []
+        self.hasOtherRepresentation = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.hasOtherRepresentation]
+
+        if not isinstance(self.hasPart, list):
+            self.hasPart = [self.hasPart] if self.hasPart is not None else []
+        self.hasPart = [v if isinstance(v, ThingId) else ThingId(v) for v in self.hasPart]
+
+        if not isinstance(self.hasTag, list):
+            self.hasTag = [self.hasTag] if self.hasTag is not None else []
+        self.hasTag = [v if isinstance(v, TagId) else TagId(v) for v in self.hasTag]
+
+        if not isinstance(self.isRelated, list):
+            self.isRelated = [self.isRelated] if self.isRelated is not None else []
+        self.isRelated = [v if isinstance(v, ThingId) else ThingId(v) for v in self.isRelated]
+
+        if not isinstance(self.objectProperty, list):
+            self.objectProperty = [self.objectProperty] if self.objectProperty is not None else []
+        self.objectProperty = [v if isinstance(v, ThingId) else ThingId(v) for v in self.objectProperty]
+
+        if not isinstance(self.occurrence, list):
+            self.occurrence = [self.occurrence] if self.occurrence is not None else []
+        self.occurrence = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.occurrence]
+
+        if not isinstance(self.partOf, list):
+            self.partOf = [self.partOf] if self.partOf is not None else []
+        self.partOf = [v if isinstance(v, ThingId) else ThingId(v) for v in self.partOf]
+
+        if not isinstance(self.referencingOccurrence, list):
+            self.referencingOccurrence = [self.referencingOccurrence] if self.referencingOccurrence is not None else []
+        self.referencingOccurrence = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.referencingOccurrence]
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class Agent(Thing):
+    """
+    An agent (eg. person, group, software or physical artifact). The Agent class is the class of agents; things that
+    do stuff. A well known sub-class is Person, representing people. Other kinds of agents include Organization and
+    Group.
+    (inspired by FOAF).
+    Agent is not a subclass of NAO:Party.
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["Agent"]
+    class_class_curie: ClassVar[str] = "pimo:Agent"
+    class_name: ClassVar[str] = "Agent"
+    class_model_uri: ClassVar[URIRef] = PIMO.Agent
+
+    id: Union[str, AgentId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+    createdPimo: Optional[Union[Union[str, PersonalInformationModelId], list[Union[str, PersonalInformationModelId]]]] = empty_list()
+    isOrganizationMemberOf: Optional[Union[Union[str, OrganizationId], list[Union[str, OrganizationId]]]] = empty_list()
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, AgentId):
+            self.id = AgentId(self.id)
+
+        if not isinstance(self.createdPimo, list):
+            self.createdPimo = [self.createdPimo] if self.createdPimo is not None else []
+        self.createdPimo = [v if isinstance(v, PersonalInformationModelId) else PersonalInformationModelId(v) for v in self.createdPimo]
+
+        if not isinstance(self.isOrganizationMemberOf, list):
+            self.isOrganizationMemberOf = [self.isOrganizationMemberOf] if self.isOrganizationMemberOf is not None else []
+        self.isOrganizationMemberOf = [v if isinstance(v, OrganizationId) else OrganizationId(v) for v in self.isOrganizationMemberOf]
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class Collection(Thing):
+    """
+    A collection of Things, independent of their class. The items in the collection share a common property. Which
+    property may be modelled explicitly or mentioned in the description of the Collection. The requirement of explicit
+    modelling the semantic meaning of the collection is not mandatory, as collections can be created ad-hoc. Implizit
+    modelling can be applied by the system by learning the properties. For example, a Collection of "Coworkers" could
+    be defined as that all elements must be of class "Person" and have an attribute "work for the same Organization as
+    the user". Further standards can be used to model these attributes.
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["Collection"]
+    class_class_curie: ClassVar[str] = "pimo:Collection"
+    class_name: ClassVar[str] = "Collection"
+    class_model_uri: ClassVar[URIRef] = PIMO.Collection
+
+    id: Union[str, CollectionId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, CollectionId):
+            self.id = CollectionId(self.id)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class Locatable(Thing):
+    """
+    Things that can be at a location. Abstract class, use it as a superclass of things that can be placed in physical
+    space.
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["Locatable"]
+    class_class_curie: ClassVar[str] = "pimo:Locatable"
+    class_name: ClassVar[str] = "Locatable"
+    class_model_uri: ClassVar[URIRef] = PIMO.Locatable
+
+    id: Union[str, LocatableId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+    hasLocation: Optional[Union[str, LocationId]] = None
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, LocatableId):
+            self.id = LocatableId(self.id)
+
+        if self.hasLocation is not None and not isinstance(self.hasLocation, LocationId):
+            self.hasLocation = LocationId(self.hasLocation)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class Location(Thing):
+    """
+    A physical location. Subclasses are modeled for the most common locations humans work in: Building, City, Country,
+    Room, State. This selection is intended to be applicable cross-cultural and cross-domain. City is a prototype that
+    can be further refined for villages, etc. Subclass of a WGS84:SpatialThing, can have geo-coordinates.
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["Location"]
+    class_class_curie: ClassVar[str] = "pimo:Location"
+    class_name: ClassVar[str] = "Location"
+    class_model_uri: ClassVar[URIRef] = PIMO.Location
+
+    id: Union[str, LocationId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+    containsLocation: Optional[Union[Union[str, LocationId], list[Union[str, LocationId]]]] = empty_list()
+    isLocationOf: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+    locatedWithin: Optional[Union[Union[str, LocationId], list[Union[str, LocationId]]]] = empty_list()
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, LocationId):
+            self.id = LocationId(self.id)
+
+        if not isinstance(self.containsLocation, list):
+            self.containsLocation = [self.containsLocation] if self.containsLocation is not None else []
+        self.containsLocation = [v if isinstance(v, LocationId) else LocationId(v) for v in self.containsLocation]
+
+        if not isinstance(self.isLocationOf, list):
+            self.isLocationOf = [self.isLocationOf] if self.isLocationOf is not None else []
+        self.isLocationOf = [v if isinstance(v, ThingId) else ThingId(v) for v in self.isLocationOf]
+
+        if not isinstance(self.locatedWithin, list):
+            self.locatedWithin = [self.locatedWithin] if self.locatedWithin is not None else []
+        self.locatedWithin = [v if isinstance(v, LocationId) else LocationId(v) for v in self.locatedWithin]
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class Building(Location):
+    """
+    A structure that has a roof and walls and stands more or less permanently in one place; "there was a three-story
+    building on the corner"; "it was an imposing edifice". (Definition from SUMO).
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["Building"]
+    class_class_curie: ClassVar[str] = "pimo:Building"
+    class_name: ClassVar[str] = "Building"
+    class_model_uri: ClassVar[URIRef] = PIMO.Building
+
+    id: Union[str, BuildingId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, BuildingId):
+            self.id = BuildingId(self.id)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class City(Location):
+    """
+    A large and densely populated urban area; may include several independent administrative districts; "Ancient Troy
+    was a great city". (Definition from SUMO)
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["City"]
+    class_class_curie: ClassVar[str] = "pimo:City"
+    class_name: ClassVar[str] = "City"
+    class_model_uri: ClassVar[URIRef] = PIMO.City
+
+    id: Union[str, CityId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, CityId):
+            self.id = CityId(self.id)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class Country(Location):
+    """
+    The territory occupied by a nation; "he returned to the land of his birth"; "he visited several European
+    countries". (Definition from SUMO)
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["Country"]
+    class_class_curie: ClassVar[str] = "pimo:Country"
+    class_name: ClassVar[str] = "Country"
+    class_model_uri: ClassVar[URIRef] = PIMO.Country
+
+    id: Union[str, CountryId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, CountryId):
+            self.id = CountryId(self.id)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class LogicalMediaType(Thing):
+    """
+    Logical media types represent the content aspect of information elements e.g. a flyer, a contract, a promotional
+    video, a todo list. The user can create new logical media types dependend on their domain: a salesman will need
+    MarketingFlyer, Offer, Invoice while a student might create Report, Thesis and Homework. This is independent from
+    the information element and data object (NIE/NFO) in which the media type will be stored. The same contract can be
+    stored in a PDF file, a text file, or an HTML website.
+    The groundingOccurrence of a LogicalMediaType is the Document that stores the content.
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["LogicalMediaType"]
+    class_class_curie: ClassVar[str] = "pimo:LogicalMediaType"
+    class_name: ClassVar[str] = "LogicalMediaType"
+    class_model_uri: ClassVar[URIRef] = PIMO.LogicalMediaType
+
+    id: Union[str, LogicalMediaTypeId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, LogicalMediaTypeId):
+            self.id = LogicalMediaTypeId(self.id)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class Document(LogicalMediaType):
+    """
+    A generic document. This is a placeholder class for document-management domain ontologies to subclass. Create more
+    and specified subclasses of pimo:Document for the document types in your domain. Documents are typically instances
+    of both NFO:Document (modeling the information element used to store the document) and a LogicalMediaType
+    subclass. Two examples are given for what to model here: a contract for a business domain, a BlogPost for an
+    informal domain.
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["Document"]
+    class_class_curie: ClassVar[str] = "pimo:Document"
+    class_name: ClassVar[str] = "Document"
+    class_model_uri: ClassVar[URIRef] = PIMO.Document
+
+    id: Union[str, DocumentId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, DocumentId):
+            self.id = DocumentId(self.id)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class BlogPost(Document):
+    """
+    A blog note. You just want to write something down right now and need a place to do that. Add a blog-note! This is
+    an example class for a document type, there are more detailled ontologies to model Blog-Posts (like SIOC).
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["BlogPost"]
+    class_class_curie: ClassVar[str] = "pimo:BlogPost"
+    class_name: ClassVar[str] = "BlogPost"
+    class_model_uri: ClassVar[URIRef] = PIMO.BlogPost
+
+    id: Union[str, BlogPostId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, BlogPostId):
+            self.id = BlogPostId(self.id)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class Contract(Document):
+    """
+    A binding agreement between two or more persons that is enforceable by law. (Definition from SUMO). This is an
+    example class for a document type, there are more detailled ontologies to model Contracts.
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["Contract"]
+    class_class_curie: ClassVar[str] = "pimo:Contract"
+    class_name: ClassVar[str] = "Contract"
+    class_model_uri: ClassVar[URIRef] = PIMO.Contract
+
+    id: Union[str, ContractId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, ContractId):
+            self.id = ContractId(self.id)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class Note(Document):
+    """
+    A note. The textual contents of the note should be expressed in the nao:description value of the note.
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["Note"]
+    class_class_curie: ClassVar[str] = "pimo:Note"
+    class_name: ClassVar[str] = "Note"
+    class_model_uri: ClassVar[URIRef] = PIMO.Note
+
+    id: Union[str, NoteId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, NoteId):
+            self.id = NoteId(self.id)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class Organization(Agent):
+    """
+    An administrative and functional structure (as a business or a political party). (Definition from Merriam-Webster)
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["Organization"]
+    class_class_curie: ClassVar[str] = "pimo:Organization"
+    class_name: ClassVar[str] = "Organization"
+    class_model_uri: ClassVar[URIRef] = PIMO.Organization
+
+    id: Union[str, OrganizationId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+    hasFolder: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    wikiText: Optional[str] = None
+    datatypeProperty: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    groundingOccurrence: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    hasDeprecatedRepresentation: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    hasOtherRepresentation: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    hasPart: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+    hasTag: Optional[Union[Union[str, TagId], list[Union[str, TagId]]]] = empty_list()
+    isRelated: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+    objectProperty: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+    occurrence: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    partOf: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+    referencingOccurrence: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    hasOrganizationMember: Optional[Union[Union[str, AgentId], list[Union[str, AgentId]]]] = empty_list()
+    hasLocation: Optional[Union[str, LocationId]] = None
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, OrganizationId):
+            self.id = OrganizationId(self.id)
+
+        if self._is_empty(self.isDefinedBy):
+            self.MissingRequiredField("isDefinedBy")
+        if not isinstance(self.isDefinedBy, PersonalInformationModelId):
+            self.isDefinedBy = PersonalInformationModelId(self.isDefinedBy)
+
+        if not isinstance(self.hasFolder, list):
+            self.hasFolder = [self.hasFolder] if self.hasFolder is not None else []
+        self.hasFolder = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.hasFolder]
+
+        if self.wikiText is not None and not isinstance(self.wikiText, str):
+            self.wikiText = str(self.wikiText)
+
+        if not isinstance(self.datatypeProperty, list):
+            self.datatypeProperty = [self.datatypeProperty] if self.datatypeProperty is not None else []
+        self.datatypeProperty = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.datatypeProperty]
+
+        if not isinstance(self.groundingOccurrence, list):
+            self.groundingOccurrence = [self.groundingOccurrence] if self.groundingOccurrence is not None else []
+        self.groundingOccurrence = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.groundingOccurrence]
+
+        if not isinstance(self.hasDeprecatedRepresentation, list):
+            self.hasDeprecatedRepresentation = [self.hasDeprecatedRepresentation] if self.hasDeprecatedRepresentation is not None else []
+        self.hasDeprecatedRepresentation = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.hasDeprecatedRepresentation]
+
+        if not isinstance(self.hasOtherRepresentation, list):
+            self.hasOtherRepresentation = [self.hasOtherRepresentation] if self.hasOtherRepresentation is not None else []
+        self.hasOtherRepresentation = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.hasOtherRepresentation]
+
+        if not isinstance(self.hasPart, list):
+            self.hasPart = [self.hasPart] if self.hasPart is not None else []
+        self.hasPart = [v if isinstance(v, ThingId) else ThingId(v) for v in self.hasPart]
+
+        if not isinstance(self.hasTag, list):
+            self.hasTag = [self.hasTag] if self.hasTag is not None else []
+        self.hasTag = [v if isinstance(v, TagId) else TagId(v) for v in self.hasTag]
+
+        if not isinstance(self.isRelated, list):
+            self.isRelated = [self.isRelated] if self.isRelated is not None else []
+        self.isRelated = [v if isinstance(v, ThingId) else ThingId(v) for v in self.isRelated]
+
+        if not isinstance(self.objectProperty, list):
+            self.objectProperty = [self.objectProperty] if self.objectProperty is not None else []
+        self.objectProperty = [v if isinstance(v, ThingId) else ThingId(v) for v in self.objectProperty]
+
+        if not isinstance(self.occurrence, list):
+            self.occurrence = [self.occurrence] if self.occurrence is not None else []
+        self.occurrence = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.occurrence]
+
+        if not isinstance(self.partOf, list):
+            self.partOf = [self.partOf] if self.partOf is not None else []
+        self.partOf = [v if isinstance(v, ThingId) else ThingId(v) for v in self.partOf]
+
+        if not isinstance(self.referencingOccurrence, list):
+            self.referencingOccurrence = [self.referencingOccurrence] if self.referencingOccurrence is not None else []
+        self.referencingOccurrence = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.referencingOccurrence]
+
+        if not isinstance(self.hasOrganizationMember, list):
+            self.hasOrganizationMember = [self.hasOrganizationMember] if self.hasOrganizationMember is not None else []
+        self.hasOrganizationMember = [v if isinstance(v, AgentId) else AgentId(v) for v in self.hasOrganizationMember]
+
+        if self.hasLocation is not None and not isinstance(self.hasLocation, LocationId):
+            self.hasLocation = LocationId(self.hasLocation)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class Person(Agent):
+    """
+    Represents a person. Either living, dead, real or imaginary. (Definition from foaf:Person)
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["Person"]
+    class_class_curie: ClassVar[str] = "pimo:Person"
+    class_name: ClassVar[str] = "Person"
+    class_model_uri: ClassVar[URIRef] = PIMO.Person
+
+    id: Union[str, PersonId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+    hasFolder: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    wikiText: Optional[str] = None
+    datatypeProperty: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    groundingOccurrence: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    hasDeprecatedRepresentation: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    hasOtherRepresentation: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    hasPart: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+    hasTag: Optional[Union[Union[str, TagId], list[Union[str, TagId]]]] = empty_list()
+    isRelated: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+    objectProperty: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+    occurrence: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    partOf: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+    referencingOccurrence: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    attends: Optional[Union[Union[str, SocialEventId], list[Union[str, SocialEventId]]]] = empty_list()
+    jabberId: Optional[str] = None
+    hasLocation: Optional[Union[str, LocationId]] = None
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, PersonId):
+            self.id = PersonId(self.id)
+
+        if self._is_empty(self.isDefinedBy):
+            self.MissingRequiredField("isDefinedBy")
+        if not isinstance(self.isDefinedBy, PersonalInformationModelId):
+            self.isDefinedBy = PersonalInformationModelId(self.isDefinedBy)
+
+        if not isinstance(self.hasFolder, list):
+            self.hasFolder = [self.hasFolder] if self.hasFolder is not None else []
+        self.hasFolder = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.hasFolder]
+
+        if self.wikiText is not None and not isinstance(self.wikiText, str):
+            self.wikiText = str(self.wikiText)
+
+        if not isinstance(self.datatypeProperty, list):
+            self.datatypeProperty = [self.datatypeProperty] if self.datatypeProperty is not None else []
+        self.datatypeProperty = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.datatypeProperty]
+
+        if not isinstance(self.groundingOccurrence, list):
+            self.groundingOccurrence = [self.groundingOccurrence] if self.groundingOccurrence is not None else []
+        self.groundingOccurrence = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.groundingOccurrence]
+
+        if not isinstance(self.hasDeprecatedRepresentation, list):
+            self.hasDeprecatedRepresentation = [self.hasDeprecatedRepresentation] if self.hasDeprecatedRepresentation is not None else []
+        self.hasDeprecatedRepresentation = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.hasDeprecatedRepresentation]
+
+        if not isinstance(self.hasOtherRepresentation, list):
+            self.hasOtherRepresentation = [self.hasOtherRepresentation] if self.hasOtherRepresentation is not None else []
+        self.hasOtherRepresentation = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.hasOtherRepresentation]
+
+        if not isinstance(self.hasPart, list):
+            self.hasPart = [self.hasPart] if self.hasPart is not None else []
+        self.hasPart = [v if isinstance(v, ThingId) else ThingId(v) for v in self.hasPart]
+
+        if not isinstance(self.hasTag, list):
+            self.hasTag = [self.hasTag] if self.hasTag is not None else []
+        self.hasTag = [v if isinstance(v, TagId) else TagId(v) for v in self.hasTag]
+
+        if not isinstance(self.isRelated, list):
+            self.isRelated = [self.isRelated] if self.isRelated is not None else []
+        self.isRelated = [v if isinstance(v, ThingId) else ThingId(v) for v in self.isRelated]
+
+        if not isinstance(self.objectProperty, list):
+            self.objectProperty = [self.objectProperty] if self.objectProperty is not None else []
+        self.objectProperty = [v if isinstance(v, ThingId) else ThingId(v) for v in self.objectProperty]
+
+        if not isinstance(self.occurrence, list):
+            self.occurrence = [self.occurrence] if self.occurrence is not None else []
+        self.occurrence = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.occurrence]
+
+        if not isinstance(self.partOf, list):
+            self.partOf = [self.partOf] if self.partOf is not None else []
+        self.partOf = [v if isinstance(v, ThingId) else ThingId(v) for v in self.partOf]
+
+        if not isinstance(self.referencingOccurrence, list):
+            self.referencingOccurrence = [self.referencingOccurrence] if self.referencingOccurrence is not None else []
+        self.referencingOccurrence = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.referencingOccurrence]
+
+        if not isinstance(self.attends, list):
+            self.attends = [self.attends] if self.attends is not None else []
+        self.attends = [v if isinstance(v, SocialEventId) else SocialEventId(v) for v in self.attends]
+
+        if self.jabberId is not None and not isinstance(self.jabberId, str):
+            self.jabberId = str(self.jabberId)
+
+        if self.hasLocation is not None and not isinstance(self.hasLocation, LocationId):
+            self.hasLocation = LocationId(self.hasLocation)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class PersonGroup(Agent):
+    """
+    A group of Persons. They are connected to each other by sharing a common attribute, for example they all belong to
+    the same organization or have a common interest. Refer to pimo:Collection for more information about defining
+    collections.
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["PersonGroup"]
+    class_class_curie: ClassVar[str] = "pimo:PersonGroup"
+    class_name: ClassVar[str] = "PersonGroup"
+    class_model_uri: ClassVar[URIRef] = PIMO.PersonGroup
+
+    id: Union[str, PersonGroupId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+    hasFolder: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    wikiText: Optional[str] = None
+    datatypeProperty: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    groundingOccurrence: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    hasDeprecatedRepresentation: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    hasOtherRepresentation: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    hasPart: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+    hasTag: Optional[Union[Union[str, TagId], list[Union[str, TagId]]]] = empty_list()
+    isRelated: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+    objectProperty: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+    occurrence: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    partOf: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+    referencingOccurrence: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, PersonGroupId):
+            self.id = PersonGroupId(self.id)
+
+        if self._is_empty(self.isDefinedBy):
+            self.MissingRequiredField("isDefinedBy")
+        if not isinstance(self.isDefinedBy, PersonalInformationModelId):
+            self.isDefinedBy = PersonalInformationModelId(self.isDefinedBy)
+
+        if not isinstance(self.hasFolder, list):
+            self.hasFolder = [self.hasFolder] if self.hasFolder is not None else []
+        self.hasFolder = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.hasFolder]
+
+        if self.wikiText is not None and not isinstance(self.wikiText, str):
+            self.wikiText = str(self.wikiText)
+
+        if not isinstance(self.datatypeProperty, list):
+            self.datatypeProperty = [self.datatypeProperty] if self.datatypeProperty is not None else []
+        self.datatypeProperty = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.datatypeProperty]
+
+        if not isinstance(self.groundingOccurrence, list):
+            self.groundingOccurrence = [self.groundingOccurrence] if self.groundingOccurrence is not None else []
+        self.groundingOccurrence = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.groundingOccurrence]
+
+        if not isinstance(self.hasDeprecatedRepresentation, list):
+            self.hasDeprecatedRepresentation = [self.hasDeprecatedRepresentation] if self.hasDeprecatedRepresentation is not None else []
+        self.hasDeprecatedRepresentation = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.hasDeprecatedRepresentation]
+
+        if not isinstance(self.hasOtherRepresentation, list):
+            self.hasOtherRepresentation = [self.hasOtherRepresentation] if self.hasOtherRepresentation is not None else []
+        self.hasOtherRepresentation = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.hasOtherRepresentation]
+
+        if not isinstance(self.hasPart, list):
+            self.hasPart = [self.hasPart] if self.hasPart is not None else []
+        self.hasPart = [v if isinstance(v, ThingId) else ThingId(v) for v in self.hasPart]
+
+        if not isinstance(self.hasTag, list):
+            self.hasTag = [self.hasTag] if self.hasTag is not None else []
+        self.hasTag = [v if isinstance(v, TagId) else TagId(v) for v in self.hasTag]
+
+        if not isinstance(self.isRelated, list):
+            self.isRelated = [self.isRelated] if self.isRelated is not None else []
+        self.isRelated = [v if isinstance(v, ThingId) else ThingId(v) for v in self.isRelated]
+
+        if not isinstance(self.objectProperty, list):
+            self.objectProperty = [self.objectProperty] if self.objectProperty is not None else []
+        self.objectProperty = [v if isinstance(v, ThingId) else ThingId(v) for v in self.objectProperty]
+
+        if not isinstance(self.occurrence, list):
+            self.occurrence = [self.occurrence] if self.occurrence is not None else []
+        self.occurrence = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.occurrence]
+
+        if not isinstance(self.partOf, list):
+            self.partOf = [self.partOf] if self.partOf is not None else []
+        self.partOf = [v if isinstance(v, ThingId) else ThingId(v) for v in self.partOf]
+
+        if not isinstance(self.referencingOccurrence, list):
+            self.referencingOccurrence = [self.referencingOccurrence] if self.referencingOccurrence is not None else []
+        self.referencingOccurrence = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.referencingOccurrence]
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class ProcessConcept(Thing):
+    """
+    Concepts that relate to a series of actions or operations conducing to an end. Abstract class. Defines optional
+    start and endtime properties, names taken from NCAL.
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["ProcessConcept"]
+    class_class_curie: ClassVar[str] = "pimo:ProcessConcept"
+    class_name: ClassVar[str] = "ProcessConcept"
+    class_model_uri: ClassVar[URIRef] = PIMO.ProcessConcept
+
+    id: Union[str, ProcessConceptId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+    dtend: Optional[Union[str, XSDDateTime]] = None
+    dtstart: Optional[Union[str, XSDDateTime]] = None
+    duration: Optional[Union[str, XsdDuration]] = None
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, ProcessConceptId):
+            self.id = ProcessConceptId(self.id)
+
+        if self.dtend is not None and not isinstance(self.dtend, XSDDateTime):
+            self.dtend = XSDDateTime(self.dtend)
+
+        if self.dtstart is not None and not isinstance(self.dtstart, XSDDateTime):
+            self.dtstart = XSDDateTime(self.dtstart)
+
+        if self.duration is not None and not isinstance(self.duration, XsdDuration):
+            self.duration = XsdDuration(self.duration)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class Event(ProcessConcept):
+    """
+    Something that happens
+    An Event is conceived as compact in time. (Definition from Merriam-Webster)
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["Event"]
+    class_class_curie: ClassVar[str] = "pimo:Event"
+    class_name: ClassVar[str] = "Event"
+    class_model_uri: ClassVar[URIRef] = PIMO.Event
+
+    id: Union[str, EventId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, EventId):
+            self.id = EventId(self.id)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class Project(ProcessConcept):
+    """
+    Any piece of work that is undertaken or attempted (Wordnet). An enterprise carefully planned to achieve a
+    particular aim (Oxford Dictionary).
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["Project"]
+    class_class_curie: ClassVar[str] = "pimo:Project"
+    class_name: ClassVar[str] = "Project"
+    class_model_uri: ClassVar[URIRef] = PIMO.Project
+
+    id: Union[str, ProjectId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, ProjectId):
+            self.id = ProjectId(self.id)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class Room(Location):
+    """
+    A properPart of a Building which is separated from the exterior of the Building and/or other Rooms of the Building
+    by walls. Some Rooms may have a specific purpose, e.g. sleeping, bathing, cooking, entertainment, etc. (Definition
+    from SUMO).
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["Room"]
+    class_class_curie: ClassVar[str] = "pimo:Room"
+    class_name: ClassVar[str] = "Room"
+    class_model_uri: ClassVar[URIRef] = PIMO.Room
+
+    id: Union[str, RoomId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, RoomId):
+            self.id = RoomId(self.id)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class SocialEvent(Event):
+    """
+    A social occasion or activity. (Definition from Merriam-Webster)
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["SocialEvent"]
+    class_class_curie: ClassVar[str] = "pimo:SocialEvent"
+    class_name: ClassVar[str] = "SocialEvent"
+    class_model_uri: ClassVar[URIRef] = PIMO.SocialEvent
+
+    id: Union[str, SocialEventId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+    hasFolder: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    wikiText: Optional[str] = None
+    datatypeProperty: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    groundingOccurrence: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    hasDeprecatedRepresentation: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    hasOtherRepresentation: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    hasPart: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+    hasTag: Optional[Union[Union[str, TagId], list[Union[str, TagId]]]] = empty_list()
+    isRelated: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+    objectProperty: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+    occurrence: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    partOf: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+    referencingOccurrence: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    attendee: Optional[Union[Union[str, PersonId], list[Union[str, PersonId]]]] = empty_list()
+    hasLocation: Optional[Union[str, LocationId]] = None
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, SocialEventId):
+            self.id = SocialEventId(self.id)
+
+        if self._is_empty(self.isDefinedBy):
+            self.MissingRequiredField("isDefinedBy")
+        if not isinstance(self.isDefinedBy, PersonalInformationModelId):
+            self.isDefinedBy = PersonalInformationModelId(self.isDefinedBy)
+
+        if not isinstance(self.hasFolder, list):
+            self.hasFolder = [self.hasFolder] if self.hasFolder is not None else []
+        self.hasFolder = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.hasFolder]
+
+        if self.wikiText is not None and not isinstance(self.wikiText, str):
+            self.wikiText = str(self.wikiText)
+
+        if not isinstance(self.datatypeProperty, list):
+            self.datatypeProperty = [self.datatypeProperty] if self.datatypeProperty is not None else []
+        self.datatypeProperty = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.datatypeProperty]
+
+        if not isinstance(self.groundingOccurrence, list):
+            self.groundingOccurrence = [self.groundingOccurrence] if self.groundingOccurrence is not None else []
+        self.groundingOccurrence = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.groundingOccurrence]
+
+        if not isinstance(self.hasDeprecatedRepresentation, list):
+            self.hasDeprecatedRepresentation = [self.hasDeprecatedRepresentation] if self.hasDeprecatedRepresentation is not None else []
+        self.hasDeprecatedRepresentation = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.hasDeprecatedRepresentation]
+
+        if not isinstance(self.hasOtherRepresentation, list):
+            self.hasOtherRepresentation = [self.hasOtherRepresentation] if self.hasOtherRepresentation is not None else []
+        self.hasOtherRepresentation = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.hasOtherRepresentation]
+
+        if not isinstance(self.hasPart, list):
+            self.hasPart = [self.hasPart] if self.hasPart is not None else []
+        self.hasPart = [v if isinstance(v, ThingId) else ThingId(v) for v in self.hasPart]
+
+        if not isinstance(self.hasTag, list):
+            self.hasTag = [self.hasTag] if self.hasTag is not None else []
+        self.hasTag = [v if isinstance(v, TagId) else TagId(v) for v in self.hasTag]
+
+        if not isinstance(self.isRelated, list):
+            self.isRelated = [self.isRelated] if self.isRelated is not None else []
+        self.isRelated = [v if isinstance(v, ThingId) else ThingId(v) for v in self.isRelated]
+
+        if not isinstance(self.objectProperty, list):
+            self.objectProperty = [self.objectProperty] if self.objectProperty is not None else []
+        self.objectProperty = [v if isinstance(v, ThingId) else ThingId(v) for v in self.objectProperty]
+
+        if not isinstance(self.occurrence, list):
+            self.occurrence = [self.occurrence] if self.occurrence is not None else []
+        self.occurrence = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.occurrence]
+
+        if not isinstance(self.partOf, list):
+            self.partOf = [self.partOf] if self.partOf is not None else []
+        self.partOf = [v if isinstance(v, ThingId) else ThingId(v) for v in self.partOf]
+
+        if not isinstance(self.referencingOccurrence, list):
+            self.referencingOccurrence = [self.referencingOccurrence] if self.referencingOccurrence is not None else []
+        self.referencingOccurrence = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.referencingOccurrence]
+
+        if not isinstance(self.attendee, list):
+            self.attendee = [self.attendee] if self.attendee is not None else []
+        self.attendee = [v if isinstance(v, PersonId) else PersonId(v) for v in self.attendee]
+
+        if self.hasLocation is not None and not isinstance(self.hasLocation, LocationId):
+            self.hasLocation = LocationId(self.hasLocation)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class Meeting(SocialEvent):
+    """
+    The social act of assembling for some common purpose; "his meeting with the salesman was the high point of his
+    day". (Definition from SUMO)
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["Meeting"]
+    class_class_curie: ClassVar[str] = "pimo:Meeting"
+    class_name: ClassVar[str] = "Meeting"
+    class_model_uri: ClassVar[URIRef] = PIMO.Meeting
+
+    id: Union[str, MeetingId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, MeetingId):
+            self.id = MeetingId(self.id)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class State(Location):
+    """
+    Administrative subdivisions of a Nation that are broader than any other political subdivisions that may exist.
+    This Class includes the states of the United States, as well as the provinces of Canada and European countries.
+    (Definition from SUMO).
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["State"]
+    class_class_curie: ClassVar[str] = "pimo:State"
+    class_name: ClassVar[str] = "State"
+    class_model_uri: ClassVar[URIRef] = PIMO.State
+
+    id: Union[str, StateId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, StateId):
+            self.id = StateId(self.id)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class Tag(Thing):
+    """
+    Tags in the context of PIMO. A marker class for Things that are used to categorize documents (or other things).
+    Tags must be a kind of Thing and must have a unique label. Documents should not be Tags by default.
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["Tag"]
+    class_class_curie: ClassVar[str] = "pimo:Tag"
+    class_name: ClassVar[str] = "Tag"
+    class_model_uri: ClassVar[URIRef] = PIMO.Tag
+
+    id: Union[str, TagId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+    tagLabel: str = None
+    isTagFor: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, TagId):
+            self.id = TagId(self.id)
+
+        if self._is_empty(self.tagLabel):
+            self.MissingRequiredField("tagLabel")
+        if not isinstance(self.tagLabel, str):
+            self.tagLabel = str(self.tagLabel)
+
+        if not isinstance(self.isTagFor, list):
+            self.isTagFor = [self.isTagFor] if self.isTagFor is not None else []
+        self.isTagFor = [v if isinstance(v, ThingId) else ThingId(v) for v in self.isTagFor]
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class Task(ProcessConcept):
+    """
+    A (usually assigned) piece of work (often to be finished within a certain time). (Definition from Merriam-Webster)
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["Task"]
+    class_class_curie: ClassVar[str] = "pimo:Task"
+    class_name: ClassVar[str] = "Task"
+    class_model_uri: ClassVar[URIRef] = PIMO.Task
+
+    id: Union[str, TaskId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+    taskDueTime: Optional[Union[str, XSDDateTime]] = None
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, TaskId):
+            self.id = TaskId(self.id)
+
+        if self.taskDueTime is not None and not isinstance(self.taskDueTime, XSDDateTime):
+            self.taskDueTime = XSDDateTime(self.taskDueTime)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class Topic(Tag):
+    """
+    A topic is the subject of a discussion or document. Topics are distinguished from Things in their taxonomic
+    nature, examples are scientific areas such as "Information Science", "Biology", or categories used in content
+    syndication such as "Sports", "Politics". They are specific to the user's domain.
+    """
+    _inherited_slots: ClassVar[list[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = PIMO["Topic"]
+    class_class_curie: ClassVar[str] = "pimo:Topic"
+    class_name: ClassVar[str] = "Topic"
+    class_model_uri: ClassVar[URIRef] = PIMO.Topic
+
+    id: Union[str, TopicId] = None
+    isDefinedBy: Union[str, PersonalInformationModelId] = None
+    tagLabel: str = None
+    hasFolder: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    wikiText: Optional[str] = None
+    datatypeProperty: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    groundingOccurrence: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    hasDeprecatedRepresentation: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    hasOtherRepresentation: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    hasPart: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+    hasTag: Optional[Union[Union[str, TagId], list[Union[str, TagId]]]] = empty_list()
+    isRelated: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+    objectProperty: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+    occurrence: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    partOf: Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]] = empty_list()
+    referencingOccurrence: Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]] = empty_list()
+    subTopic: Optional[Union[Union[str, TopicId], list[Union[str, TopicId]]]] = empty_list()
+    superTopic: Optional[Union[Union[str, TopicId], list[Union[str, TopicId]]]] = empty_list()
+
+    def __post_init__(self, *_: str, **kwargs: Any):
+        if self._is_empty(self.id):
+            self.MissingRequiredField("id")
+        if not isinstance(self.id, TopicId):
+            self.id = TopicId(self.id)
+
+        if self._is_empty(self.isDefinedBy):
+            self.MissingRequiredField("isDefinedBy")
+        if not isinstance(self.isDefinedBy, PersonalInformationModelId):
+            self.isDefinedBy = PersonalInformationModelId(self.isDefinedBy)
+
+        if not isinstance(self.hasFolder, list):
+            self.hasFolder = [self.hasFolder] if self.hasFolder is not None else []
+        self.hasFolder = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.hasFolder]
+
+        if self.wikiText is not None and not isinstance(self.wikiText, str):
+            self.wikiText = str(self.wikiText)
+
+        if not isinstance(self.datatypeProperty, list):
+            self.datatypeProperty = [self.datatypeProperty] if self.datatypeProperty is not None else []
+        self.datatypeProperty = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.datatypeProperty]
+
+        if not isinstance(self.groundingOccurrence, list):
+            self.groundingOccurrence = [self.groundingOccurrence] if self.groundingOccurrence is not None else []
+        self.groundingOccurrence = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.groundingOccurrence]
+
+        if not isinstance(self.hasDeprecatedRepresentation, list):
+            self.hasDeprecatedRepresentation = [self.hasDeprecatedRepresentation] if self.hasDeprecatedRepresentation is not None else []
+        self.hasDeprecatedRepresentation = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.hasDeprecatedRepresentation]
+
+        if not isinstance(self.hasOtherRepresentation, list):
+            self.hasOtherRepresentation = [self.hasOtherRepresentation] if self.hasOtherRepresentation is not None else []
+        self.hasOtherRepresentation = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.hasOtherRepresentation]
+
+        if not isinstance(self.hasPart, list):
+            self.hasPart = [self.hasPart] if self.hasPart is not None else []
+        self.hasPart = [v if isinstance(v, ThingId) else ThingId(v) for v in self.hasPart]
+
+        if not isinstance(self.hasTag, list):
+            self.hasTag = [self.hasTag] if self.hasTag is not None else []
+        self.hasTag = [v if isinstance(v, TagId) else TagId(v) for v in self.hasTag]
+
+        if not isinstance(self.isRelated, list):
+            self.isRelated = [self.isRelated] if self.isRelated is not None else []
+        self.isRelated = [v if isinstance(v, ThingId) else ThingId(v) for v in self.isRelated]
+
+        if not isinstance(self.objectProperty, list):
+            self.objectProperty = [self.objectProperty] if self.objectProperty is not None else []
+        self.objectProperty = [v if isinstance(v, ThingId) else ThingId(v) for v in self.objectProperty]
+
+        if not isinstance(self.occurrence, list):
+            self.occurrence = [self.occurrence] if self.occurrence is not None else []
+        self.occurrence = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.occurrence]
+
+        if not isinstance(self.partOf, list):
+            self.partOf = [self.partOf] if self.partOf is not None else []
+        self.partOf = [v if isinstance(v, ThingId) else ThingId(v) for v in self.partOf]
+
+        if not isinstance(self.referencingOccurrence, list):
+            self.referencingOccurrence = [self.referencingOccurrence] if self.referencingOccurrence is not None else []
+        self.referencingOccurrence = [v if isinstance(v, ResourceId) else ResourceId(v) for v in self.referencingOccurrence]
+
+        if not isinstance(self.subTopic, list):
+            self.subTopic = [self.subTopic] if self.subTopic is not None else []
+        self.subTopic = [v if isinstance(v, TopicId) else TopicId(v) for v in self.subTopic]
+
+        if not isinstance(self.superTopic, list):
+            self.superTopic = [self.superTopic] if self.superTopic is not None else []
+        self.superTopic = [v if isinstance(v, TopicId) else TopicId(v) for v in self.superTopic]
+
+        super().__post_init__(**kwargs)
+
+
+# Enumerations
+class ClassRoleEnum(EnumDefinitionImpl):
+    """
+    Individuals of the class ClassRole.
+    """
+    AbstractClass = PermissibleValue(
+        text="AbstractClass",
+        title="AbstractClass",
+        description="The source gives no description.",
+        meaning=PIMO["AbstractClass"])
+    ConcreteClass = PermissibleValue(
+        text="ConcreteClass",
+        title="ConcreteClass",
+        description="The source gives no description.",
+        meaning=PIMO["ConcreteClass"])
+
+    _defn = EnumDefinition(
+        name="ClassRoleEnum",
+        description="Individuals of the class ClassRole.",
+    )
+
+class GraphViewEnum(EnumDefinitionImpl):
+    """
+    Individuals of the class GraphView.
+    """
+    FullPimoView = PermissibleValue(
+        text="FullPimoView",
+        title="FullPimoView",
+        description="The source gives no description.",
+        meaning=PIMO["FullPimoView"])
+    GroundingClosure = PermissibleValue(
+        text="GroundingClosure",
+        title="GroundingClosure",
+        description="The source gives no description.",
+        meaning=PIMO["GroundingClosure"])
+    InferOccurrences = PermissibleValue(
+        text="InferOccurrences",
+        title="InferOccurrences",
+        description="The source gives no description.",
+        meaning=PIMO["InferOccurrences"])
+    OccurrenceClosure = PermissibleValue(
+        text="OccurrenceClosure",
+        title="OccurrenceClosure",
+        description="The source gives no description.",
+        meaning=PIMO["OccurrenceClosure"])
+
+    _defn = EnumDefinition(
+        name="GraphViewEnum",
+        description="Individuals of the class GraphView.",
+    )
+
+class RuleViewSpecificationEnum(EnumDefinitionImpl):
+    """
+    Individuals of the class RuleViewSpecification.
+    """
+    RuleViewSpecificationGroundingClosure = PermissibleValue(
+        text="RuleViewSpecificationGroundingClosure",
+        title="RuleViewSpecificationGroundingClosure",
+        description="The source gives no description.",
+        meaning=PIMO["RuleViewSpecificationGroundingClosure"])
+    RuleViewSpecificationInferOccurrences = PermissibleValue(
+        text="RuleViewSpecificationInferOccurrences",
+        title="RuleViewSpecificationInferOccurrences",
+        description="The source gives no description.",
+        meaning=PIMO["RuleViewSpecificationInferOccurrences"])
+    RuleViewSpecificationOccurrenceClosure = PermissibleValue(
+        text="RuleViewSpecificationOccurrenceClosure",
+        title="RuleViewSpecificationOccurrenceClosure",
+        description="The source gives no description.",
+        meaning=PIMO["RuleViewSpecificationOccurrenceClosure"])
+
+    _defn = EnumDefinition(
+        name="RuleViewSpecificationEnum",
+        description="Individuals of the class RuleViewSpecification.",
+    )
+
+# Slots
+class slots:
+    pass
+
+slots.associationEffectual = Slot(uri=PIMO.associationEffectual, name="associationEffectual", curie=PIMO.curie('associationEffectual'),
+                   model_uri=PIMO.associationEffectual, domain=Association, range=Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]])
+
+slots.associationMember = Slot(uri=PIMO.associationMember, name="associationMember", curie=PIMO.curie('associationMember'),
+                   model_uri=PIMO.associationMember, domain=Association, range=Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]])
+
+slots.attendee = Slot(uri=PIMO.attendee, name="attendee", curie=PIMO.curie('attendee'),
+                   model_uri=PIMO.attendee, domain=SocialEvent, range=Optional[Union[Union[str, PersonId], list[Union[str, PersonId]]]])
+
+slots.attendingMeeting = Slot(uri=PIMO.attendingMeeting, name="attendingMeeting", curie=PIMO.curie('attendingMeeting'),
+                   model_uri=PIMO.attendingMeeting, domain=Attendee, range=Optional[Union[Union[str, SocialEventId], list[Union[str, SocialEventId]]]])
+
+slots.attends = Slot(uri=PIMO.attends, name="attends", curie=PIMO.curie('attends'),
+                   model_uri=PIMO.attends, domain=Person, range=Optional[Union[Union[str, SocialEventId], list[Union[str, SocialEventId]]]])
+
+slots.classRole = Slot(uri=PIMO.classRole, name="classRole", curie=PIMO.curie('classRole'),
+                   model_uri=PIMO.classRole, domain=None, range=Optional[Union[str, ClassRoleId]])
+
+slots.containsLocation = Slot(uri=PIMO.containsLocation, name="containsLocation", curie=PIMO.curie('containsLocation'),
+                   model_uri=PIMO.containsLocation, domain=Location, range=Optional[Union[Union[str, LocationId], list[Union[str, LocationId]]]])
+
+slots.createdPimo = Slot(uri=PIMO.createdPimo, name="createdPimo", curie=PIMO.curie('createdPimo'),
+                   model_uri=PIMO.createdPimo, domain=Agent, range=Optional[Union[Union[str, PersonalInformationModelId], list[Union[str, PersonalInformationModelId]]]])
+
+slots.creator = Slot(uri=PIMO.creator, name="creator", curie=PIMO.curie('creator'),
+                   model_uri=PIMO.creator, domain=PersonalInformationModel, range=Union[str, AgentId])
+
+slots.datatypeProperty = Slot(uri=PIMO.datatypeProperty, name="datatypeProperty", curie=PIMO.curie('datatypeProperty'),
+                   model_uri=PIMO.datatypeProperty, domain=Thing, range=Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]])
+
+slots.dtend = Slot(uri=PIMO.dtend, name="dtend", curie=PIMO.curie('dtend'),
+                   model_uri=PIMO.dtend, domain=ProcessConcept, range=Optional[Union[str, XSDDateTime]])
+
+slots.dtstart = Slot(uri=PIMO.dtstart, name="dtstart", curie=PIMO.curie('dtstart'),
+                   model_uri=PIMO.dtstart, domain=ProcessConcept, range=Optional[Union[str, XSDDateTime]])
+
+slots.duration = Slot(uri=PIMO.duration, name="duration", curie=PIMO.curie('duration'),
+                   model_uri=PIMO.duration, domain=ProcessConcept, range=Optional[Union[str, XsdDuration]])
+
+slots.groundingForDeletedThing = Slot(uri=PIMO.groundingForDeletedThing, name="groundingForDeletedThing", curie=PIMO.curie('groundingForDeletedThing'),
+                   model_uri=PIMO.groundingForDeletedThing, domain=None, range=Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]])
+
+slots.groundingOccurrence = Slot(uri=PIMO.groundingOccurrence, name="groundingOccurrence", curie=PIMO.curie('groundingOccurrence'),
+                   model_uri=PIMO.groundingOccurrence, domain=Thing, range=Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]])
+
+slots.hasDeprecatedRepresentation = Slot(uri=PIMO.hasDeprecatedRepresentation, name="hasDeprecatedRepresentation", curie=PIMO.curie('hasDeprecatedRepresentation'),
+                   model_uri=PIMO.hasDeprecatedRepresentation, domain=Thing, range=Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]])
+
+slots.hasFolder = Slot(uri=PIMO.hasFolder, name="hasFolder", curie=PIMO.curie('hasFolder'),
+                   model_uri=PIMO.hasFolder, domain=ClassOrThing, range=Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]])
+
+slots.hasGlobalNamespace = Slot(uri=PIMO.hasGlobalNamespace, name="hasGlobalNamespace", curie=PIMO.curie('hasGlobalNamespace'),
+                   model_uri=PIMO.hasGlobalNamespace, domain=PersonalInformationModel, range=Optional[Union[str, list[str]]])
+
+slots.hasLocalNamespace = Slot(uri=PIMO.hasLocalNamespace, name="hasLocalNamespace", curie=PIMO.curie('hasLocalNamespace'),
+                   model_uri=PIMO.hasLocalNamespace, domain=PersonalInformationModel, range=Optional[Union[str, list[str]]])
+
+slots.hasLocation = Slot(uri=PIMO.hasLocation, name="hasLocation", curie=PIMO.curie('hasLocation'),
+                   model_uri=PIMO.hasLocation, domain=Locatable, range=Optional[Union[str, LocationId]])
+
+slots.hasOrganizationMember = Slot(uri=PIMO.hasOrganizationMember, name="hasOrganizationMember", curie=PIMO.curie('hasOrganizationMember'),
+                   model_uri=PIMO.hasOrganizationMember, domain=Organization, range=Optional[Union[Union[str, AgentId], list[Union[str, AgentId]]]])
+
+slots.hasOtherConceptualization = Slot(uri=PIMO.hasOtherConceptualization, name="hasOtherConceptualization", curie=PIMO.curie('hasOtherConceptualization'),
+                   model_uri=PIMO.hasOtherConceptualization, domain=Thing, range=Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]])
+
+slots.hasOtherRepresentation = Slot(uri=PIMO.hasOtherRepresentation, name="hasOtherRepresentation", curie=PIMO.curie('hasOtherRepresentation'),
+                   model_uri=PIMO.hasOtherRepresentation, domain=Thing, range=Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]])
+
+slots.hasOtherSlot = Slot(uri=PIMO.hasOtherSlot, name="hasOtherSlot", curie=PIMO.curie('hasOtherSlot'),
+                   model_uri=PIMO.hasOtherSlot, domain=None, range=Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]])
+
+slots.hasPart = Slot(uri=PIMO.hasPart, name="hasPart", curie=PIMO.curie('hasPart'),
+                   model_uri=PIMO.hasPart, domain=Thing, range=Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]])
+
+slots.hasRootTopic = Slot(uri=PIMO.hasRootTopic, name="hasRootTopic", curie=PIMO.curie('hasRootTopic'),
+                   model_uri=PIMO.hasRootTopic, domain=PersonalInformationModel, range=Optional[Union[Union[str, TopicId], list[Union[str, TopicId]]]])
+
+slots.hasTag = Slot(uri=PIMO.hasTag, name="hasTag", curie=PIMO.curie('hasTag'),
+                   model_uri=PIMO.hasTag, domain=Thing, range=Optional[Union[Union[str, TagId], list[Union[str, TagId]]]])
+
+slots.isDefinedBy = Slot(uri=PIMO.isDefinedBy, name="isDefinedBy", curie=PIMO.curie('isDefinedBy'),
+                   model_uri=PIMO.isDefinedBy, domain=ClassOrThingOrPropertyOrAssociation, range=Union[str, PersonalInformationModelId])
+
+slots.isLocationOf = Slot(uri=PIMO.isLocationOf, name="isLocationOf", curie=PIMO.curie('isLocationOf'),
+                   model_uri=PIMO.isLocationOf, domain=Location, range=Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]])
+
+slots.isOrganizationMemberOf = Slot(uri=PIMO.isOrganizationMemberOf, name="isOrganizationMemberOf", curie=PIMO.curie('isOrganizationMemberOf'),
+                   model_uri=PIMO.isOrganizationMemberOf, domain=Agent, range=Optional[Union[Union[str, OrganizationId], list[Union[str, OrganizationId]]]])
+
+slots.isRelated = Slot(uri=PIMO.isRelated, name="isRelated", curie=PIMO.curie('isRelated'),
+                   model_uri=PIMO.isRelated, domain=Thing, range=Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]])
+
+slots.isTagFor = Slot(uri=PIMO.isTagFor, name="isTagFor", curie=PIMO.curie('isTagFor'),
+                   model_uri=PIMO.isTagFor, domain=Tag, range=Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]])
+
+slots.isWriteable = Slot(uri=PIMO.isWriteable, name="isWriteable", curie=PIMO.curie('isWriteable'),
+                   model_uri=PIMO.isWriteable, domain=None, range=Optional[Union[str, list[str]]])
+
+slots.jabberId = Slot(uri=PIMO.jabberId, name="jabberId", curie=PIMO.curie('jabberId'),
+                   model_uri=PIMO.jabberId, domain=Person, range=Optional[str])
+
+slots.locatedWithin = Slot(uri=PIMO.locatedWithin, name="locatedWithin", curie=PIMO.curie('locatedWithin'),
+                   model_uri=PIMO.locatedWithin, domain=Location, range=Optional[Union[Union[str, LocationId], list[Union[str, LocationId]]]])
+
+slots.objectProperty = Slot(uri=PIMO.objectProperty, name="objectProperty", curie=PIMO.curie('objectProperty'),
+                   model_uri=PIMO.objectProperty, domain=Thing, range=Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]])
+
+slots.occurrence = Slot(uri=PIMO.occurrence, name="occurrence", curie=PIMO.curie('occurrence'),
+                   model_uri=PIMO.occurrence, domain=Thing, range=Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]])
+
+slots.organization = Slot(uri=PIMO.organization, name="organization", curie=PIMO.curie('organization'),
+                   model_uri=PIMO.organization, domain=OrganizationMember, range=Optional[Union[Union[str, OrganizationId], list[Union[str, OrganizationId]]]])
+
+slots.partOf = Slot(uri=PIMO.partOf, name="partOf", curie=PIMO.curie('partOf'),
+                   model_uri=PIMO.partOf, domain=Thing, range=Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]])
+
+slots.referencingOccurrence = Slot(uri=PIMO.referencingOccurrence, name="referencingOccurrence", curie=PIMO.curie('referencingOccurrence'),
+                   model_uri=PIMO.referencingOccurrence, domain=Thing, range=Optional[Union[Union[str, ResourceId], list[Union[str, ResourceId]]]])
+
+slots.roleContext = Slot(uri=PIMO.roleContext, name="roleContext", curie=PIMO.curie('roleContext'),
+                   model_uri=PIMO.roleContext, domain=PersonRole, range=Optional[Union[Union[str, ThingId], list[Union[str, ThingId]]]])
+
+slots.roleHolder = Slot(uri=PIMO.roleHolder, name="roleHolder", curie=PIMO.curie('roleHolder'),
+                   model_uri=PIMO.roleHolder, domain=PersonRole, range=Optional[Union[Union[str, PersonId], list[Union[str, PersonId]]]])
+
+slots.subTopic = Slot(uri=PIMO.subTopic, name="subTopic", curie=PIMO.curie('subTopic'),
+                   model_uri=PIMO.subTopic, domain=Topic, range=Optional[Union[Union[str, TopicId], list[Union[str, TopicId]]]])
+
+slots.superTopic = Slot(uri=PIMO.superTopic, name="superTopic", curie=PIMO.curie('superTopic'),
+                   model_uri=PIMO.superTopic, domain=Topic, range=Optional[Union[Union[str, TopicId], list[Union[str, TopicId]]]])
+
+slots.tagLabel = Slot(uri=PIMO.tagLabel, name="tagLabel", curie=PIMO.curie('tagLabel'),
+                   model_uri=PIMO.tagLabel, domain=Tag, range=str)
+
+slots.taskDueTime = Slot(uri=PIMO.taskDueTime, name="taskDueTime", curie=PIMO.curie('taskDueTime'),
+                   model_uri=PIMO.taskDueTime, domain=Task, range=Optional[Union[str, XSDDateTime]])
+
+slots.wikiText = Slot(uri=PIMO.wikiText, name="wikiText", curie=PIMO.curie('wikiText'),
+                   model_uri=PIMO.wikiText, domain=ClassOrThing, range=Optional[str])
+
+slots.id = Slot(uri=BASE.id, name="id", curie=BASE.curie('id'),
+                   model_uri=PIMO.id, domain=None, range=URIRef)
+
