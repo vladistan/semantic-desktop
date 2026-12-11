@@ -2,6 +2,7 @@
 
 Usage: smoke.py [--w3id] [--site-url URL] [--w3id-url URL]
 Reads the expected bytes from the checkout, so run it at the released commit.
+Saved original pages are checked as pages: the host rewrites their links.
 `NETLIFY_APEX_IP` overrides the load balancer address.
 """
 
@@ -58,6 +59,15 @@ def bytes_row(url, local):
         raise AssertionError(f"differs from {local.name}")
 
 
+def page_row(url):
+    """A saved page is a page; the host rewrites its links, so its bytes differ."""
+    status, headers, body = fetch(url)
+    expect("status", status, 200)
+    expect("media type", headers.get_content_type(), "text/html")
+    if not body:
+        raise AssertionError("is empty")
+
+
 def type_row(url, media):
     status, headers, _ = fetch(url)
     expect("status", status, 200)
@@ -101,7 +111,9 @@ def host_rows(root, site, resolve, address):
         suffix = next((s for s in MEDIA_TYPES if path.endswith(s)), None)
         if suffix and suffix not in typed:
             typed[suffix] = path
-        if path.startswith("original/") or path.count("/") == 1:
+        if path.startswith("original/") and path.endswith(".html"):
+            rows.append((f"page {path}", functools.partial(page_row, site + path)))
+        elif path.startswith("original/") or path.count("/") == 1:
             check = functools.partial(bytes_row, site + path, local)
             rows.append((f"bytes {path}", check))
     for suffix, path in typed.items():

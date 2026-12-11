@@ -15,6 +15,7 @@ FILES = {
     "0.1.0/m.jsonld": b"jsonld",
     "original/p/a.trig": b"trig",
     "original/p/a.trig.in": b"template",
+    "original/p/a.html": b'<a href="b.html">b</a>',
     "m/index.html": b"<html>",
     "index.html": b"<html>",
 }
@@ -40,6 +41,7 @@ def root(tmp_path):
         ("src/semanticdesktop/schema/m.yaml", "m/m.yaml"),
         ("sources/a.trig", "original/p/a.trig"),
         ("sources/a.trig.in", "original/p/a.trig.in"),
+        ("sources/a.html", "original/p/a.html"),
         *((f"releases/{n}", n) for n in FILES if n.startswith("0.1.0/")),
     ):
         path = tmp_path / name
@@ -47,7 +49,8 @@ def root(tmp_path):
         path.write_bytes(FILES[source])
     (tmp_path / "sources/index.yaml").write_text(
         "- {path: a.trig, site_path: original/p/a.trig}\n"
-        "- {path: a.trig.in, site_path: original/p/a.trig.in}\n",
+        "- {path: a.trig.in, site_path: original/p/a.trig.in}\n"
+        "- {path: a.html, site_path: original/p/a.html}\n",
         encoding="utf-8",
     )
     return tmp_path
@@ -178,3 +181,26 @@ def test_command_line_exits_0_when_every_row_passes(root, host, monkeypatch):
     monkeypatch.chdir(root)
     monkeypatch.setenv("NETLIFY_APEX_IP", "127.0.0.1")
     assert smoke.main(["--site-url", host.url]) == 0
+
+
+REWRITTEN = (200, {"Content-Type": "text/html"}, b'<a href="b">b</a>')
+
+
+def test_a_saved_page_may_differ_by_the_hosts_link_rewriting(root, host):
+    host.wrong["/original/p/a.html"] = REWRITTEN
+    assert failures(root, host) == []
+
+
+@pytest.mark.parametrize(
+    "answer",
+    [
+        (404, {}, b""),
+        (200, {"Content-Type": "text/plain"}, b"x"),
+        REWRITTEN[:2] + (b"",),
+    ],
+    ids=["missing", "not html", "empty"],
+)
+def test_a_saved_page_that_is_missing_or_not_a_page_fails(root, host, answer):
+    host.wrong["/original/p/a.html"] = answer
+    [failure] = failures(root, host)
+    assert failure.startswith("page original/p/a.html:")
