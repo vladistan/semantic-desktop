@@ -1,0 +1,624 @@
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1"><title>NIE - Nepomuk Information Element Ontology</title><link rel="stylesheet" type="text/css" href="sdo.css"><meta name="generator" content="DocBook XSL Stylesheets V1.76.1"><meta name="description" content=""><link rel="home" href="index.html" title="Nepomuk Ontologies"><link rel="up" href="index.html" title="Nepomuk Ontologies"><link rel="prev" href="nao.html" title="NAO - Nepomuk Annotation Ontology"><link rel="next" href="nfo.html" title="NFO - Nepomuk File Ontology"></head><body bgcolor="white" text="black" link="#0000FF" vlink="#840084" alink="#0000FF"><div xmlns:fo="http://www.w3.org/1999/XSL/Format" class="nav"><div class="logo"><a href="sdo.html"><img style="border: 0px solid ; width: 180px; height: 88px;" alt="NEPOMUK Logo" src="nepomuk.png"></a></div><div class="menu"><div class="menuitem"><a href="classindex.html">All Classes</a></div><div class="menuitem"><a href="propertyindex.html">All Properties</a></div></div></div><div class="chapter" title="NIE - Nepomuk Information Element Ontology"><div class="titlepage"><div><div><h2 class="title"><a name="nie"></a>NIE - Nepomuk Information Element Ontology</h2></div><div><h3 class="subtitle"><i>Namespace: http://www.semanticdesktop.org/ontologies/2007/01/19/nie# (Version 0.9.0)</i></h3></div><div><div class="authorgroup">
+      <div xmlns:fo="http://www.w3.org/1999/XSL/Format" class="author"><h4 class="editedby">Authors:</h4><h3 class="author"><span class="firstname">Antoni</span> <span class="surname">Mylka</span></h3><div class="affiliation"><span class="org"><span class="orgname">DFKI</span></span></div><code class="email">&lt;<a class="email" href="mailto:antoni.mylka@dfki.de">antoni.mylka@dfki.de</a>&gt;</code></div>
+      <div xmlns:fo="http://www.w3.org/1999/XSL/Format" class="author"><h3 class="author"><span class="firstname">Leo</span> <span class="surname">Sauermann</span></h3><div class="affiliation"><span class="org"><span class="orgname">DFKI</span></span></div><code class="email">&lt;<a class="email" href="mailto:leo.sauermann@dfki.de">leo.sauermann@dfki.de</a>&gt;</code></div>
+      <div xmlns:fo="http://www.w3.org/1999/XSL/Format" class="author"><h3 class="author"><span class="firstname">Michael</span> <span class="surname">Sintek</span></h3><div class="affiliation"><span class="org"><span class="orgname">DFKI</span></span></div><code class="email">&lt;<a class="email" href="mailto:michael.sintek@dfki.de">michael.sintek@dfki.de</a>&gt;</code></div>
+      <div xmlns:fo="http://www.w3.org/1999/XSL/Format" class="author"><h3 class="author"><span class="firstname">Ludger</span> <span class="surname">van Elst</span></h3><div class="affiliation"><span class="org"><span class="orgname">DFKI</span></span></div><code class="email">&lt;<a class="email" href="mailto:elst@dfki.uni-kl.de">elst@dfki.uni-kl.de</a>&gt;</code></div>
+    <div xmlns:fo="http://www.w3.org/1999/XSL/Format" class="editor"><h4 class="editedby">Maintainers:</h4><h3 class="editor"><span class="firstname">Antoni</span> <span class="surname">Mylka</span></h3><div class="affiliation"><span class="org"><span class="orgname">DFKI</span></span></div><code class="email">&lt;<a class="email" href="mailto:antoni.mylka@dfki.de">antoni.mylka@dfki.de</a>&gt;</code></div>
+    <div xmlns:fo="http://www.w3.org/1999/XSL/Format" class="othercredit"><h4 class="editedby">Contributors:</h4><h3 class="othercredit"><span class="firstname">Evgeny</span> <span class="surname">Egorochkin</span></h3><div class="affiliation"><span class="org"><span class="orgname">KDE</span></span></div><code class="email">&lt;<a class="email" href="mailto:phreedom.stdin@gmail.com">phreedom.stdin@gmail.com</a>&gt;</code></div>
+    <div xmlns:fo="http://www.w3.org/1999/XSL/Format" class="othercredit"><h3 class="othercredit"><span class="firstname">Christiaan</span> <span class="surname">Fluit</span></h3><div class="affiliation"><span class="org"><span class="orgname">Aduna</span></span></div><code class="email">&lt;<a class="email" href="mailto:christiaan.fluit@aduna-software.com">christiaan.fluit@aduna-software.com</a>&gt;</code></div>
+    </div></div><div><div class="abstract" title="Abstract"><p class="title"><b>Abstract</b></p>The Nepomuk Information Element Framework provides unified vocabulary for describing native resources available on the desktop. NIE itself contains of classes and properties that comprise the core part of the framework.</div></div></div></div><div class="toc"><p><b>Table of Contents</b></p><dl><dt><span class="section"><a href="nie.html#idp2993408">Classes Overview</a></span></dt><dt><span class="section"><a href="nie.html#idp3012496">Properties Overview</a></span></dt><dt><span class="section"><a href="nie.html#nie:sec-ontology-visualization">Ontology Visualization</a></span></dt><dt><span class="section"><a href="nie.html#nie:sec-introduction">Introduction</a></span></dt><dt><span class="section"><a href="nie.html#nie:sec-background">Background</a></span></dt><dt><span class="section"><a href="nie.html#nie:sec-nepomukontologies">Overview of the Nepomuk ontology architecture</a></span></dt><dt><span class="section"><a href="nie.html#nie:sec-basicdecisions">Basic design decisions</a></span></dt><dd><dl><dt><span class="section"><a href="nie.html#nie:sec-nrl">Use NEPOMUK Representational Language</a></span></dt><dt><span class="section"><a href="nie.html#nie:sec-usefullness">Make NIE useful for the Semantic Desktop</a></span></dt><dt><span class="section"><a href="nie.html#nie:sec-scope">Don't go beyond the intended scope of NIE</a></span></dt><dt><span class="section"><a href="nie.html#nie:sec-migration">Allow for easy migration and conform to the standards</a></span></dt></dl></dd><dt><span class="section"><a href="nie.html#nie:sec-overview">High-level overview of the NIE Framework</a></span></dt><dt><span class="section"><a href="nie.html#nie:sec-dataobjects">Data Objects</a></span></dt><dt><span class="section"><a href="nie.html#nie:sec-informationelements">Information Elements</a></span></dt><dt><span class="section"><a href="nie.html#nie:sec-datasources">Data Sources</a></span></dt><dt><span class="section"><a href="nie.html#nie:sec-guidelines">Guidelines for extending NIE</a></span></dt><dt><span class="section"><a href="nie.html#nie:sec-references">References</a></span></dt><dt><span class="section"><a href="nie.html#idp3186496">NIE Vocabulary Summary</a></span></dt><dd><dl><dt><span class="section"><a href="nie.html#idp3185088">Description of Classes</a></span></dt><dt><span class="section"><a href="nie.html#idp3316672">Description of Properties</a></span></dt></dl></dd></dl></div>
+
+
+
+<div class="section" title="Classes Overview"><div class="titlepage"><div><div><h2 class="title" style="clear: both"><a name="idp2993408"></a>Classes Overview</h2></div></div></div><div class="informaltable"><table border="1"><colgroup><col></colgroup><tbody><tr><td><a class="xref" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a> - A unit of data that is created, annotated and processed on the user desktop. It ...</td></tr><tr><td><a class="xref" href="nie.html#nie:DataSource" title="nie:DataSource">nie:DataSource</a> - A superclass for all entities from which DataObjects can be extracted. Each enti...</td></tr><tr><td><a class="xref" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a> - A unit of content the user works with. This is a superclass for all interpretati...</td></tr></tbody></table></div></div><div class="section" title="Properties Overview"><div class="titlepage"><div><div><h2 class="title" style="clear: both"><a name="idp3012496"></a>Properties Overview</h2></div></div></div><div class="informaltable"><table border="1"><colgroup><col></colgroup><tbody><tr><td><a class="xref" href="nie.html#nie:byteSize" title="nie:byteSize">nie:byteSize</a> - The overall size of the data object in bytes. That means the space taken by the ...</td></tr><tr><td><a class="xref" href="nie.html#nie:characterSet" title="nie:characterSet">nie:characterSet</a> - Characterset in which the content of the InformationElement was created. Example...</td></tr><tr><td><a class="xref" href="nie.html#nie:comment" title="nie:comment">nie:comment</a> - A user comment about an InformationElement.</td></tr><tr><td><a class="xref" href="nie.html#nie:contentCreated" title="nie:contentCreated">nie:contentCreated</a> - The date of the content creation. This may not necessarily be equal to the date ...</td></tr><tr><td><a class="xref" href="nie.html#nie:contentLastModified" title="nie:contentLastModified">nie:contentLastModified</a> - The date of the last modification of the original content (not its corresponding...</td></tr><tr><td><a class="xref" href="nie.html#nie:contentModified" title="nie:contentModified">nie:contentModified</a> - The date of a modification of the original content (not its corresponding DataOb...</td></tr><tr><td><a class="xref" href="nie.html#nie:contentSize" title="nie:contentSize">nie:contentSize</a> - The size of the content. This property can be used whenever the size of the cont...</td></tr><tr><td><a class="xref" href="nie.html#nie:copyright" title="nie:copyright">nie:copyright</a> - Content copyright</td></tr><tr><td><a class="xref" href="nie.html#nie:coreGraph" title="nie:coreGraph (deprecated)">nie:coreGraph <span class="emphasis"><em>(deprecated)</em></span></a> - Connects the data object with the graph that contains information about it. Depr...</td></tr><tr><td><a class="xref" href="nie.html#nie:created" title="nie:created">nie:created</a> - Date of creation of the DataObject. Note that this date refers to the creation o...</td></tr><tr><td><a class="xref" href="nie.html#nie:dataSource" title="nie:dataSource">nie:dataSource</a> - Marks the provenance of a DataObject, what source does a data object come from.</td></tr><tr><td><a class="xref" href="nie.html#nie:depends" title="nie:depends">nie:depends</a> - Dependency relation. A piece of content depends on another piece of data in orde...</td></tr><tr><td><a class="xref" href="nie.html#nie:description" title="nie:description">nie:description</a> - A textual description of the resource. This property may be used for any metadat...</td></tr><tr><td><a class="xref" href="nie.html#nie:disclaimer" title="nie:disclaimer">nie:disclaimer</a> - A disclaimer</td></tr><tr><td><a class="xref" href="nie.html#nie:generator" title="nie:generator">nie:generator</a> - Software used to "generate" the contents. E.g. a word processor name.</td></tr><tr><td><a class="xref" href="nie.html#nie:generatorOption" title="nie:generatorOption">nie:generatorOption</a> - A common superproperty for all settings used by the generating software. This ma...</td></tr><tr><td><a class="xref" href="nie.html#nie:hasLogicalPart" title="nie:hasLogicalPart">nie:hasLogicalPart</a> - Generic property used to express 'logical' containment relationships between Inf...</td></tr><tr><td><a class="xref" href="nie.html#nie:hasPart" title="nie:hasPart">nie:hasPart</a> - Generic property used to express 'physical' containment relationships between Da...</td></tr><tr><td><a class="xref" href="nie.html#nie:htmlContent" title="nie:htmlContent">nie:htmlContent</a> - The HTML content of an information element. This property can be used to store t...</td></tr><tr><td><a class="xref" href="nie.html#nie:identifier" title="nie:identifier">nie:identifier</a> - An unambiguous reference to the InformationElement within a given context. Recom...</td></tr><tr><td><a class="xref" href="nie.html#nie:informationElementDate" title="nie:informationElementDate">nie:informationElementDate</a> - A point or period of time associated with an event in the lifecycle of an Inform...</td></tr><tr><td><a class="xref" href="nie.html#nie:interpretedAs" title="nie:interpretedAs">nie:interpretedAs</a> - Links the DataObject with the InformationElement it is interpreted as.</td></tr><tr><td><a class="xref" href="nie.html#nie:isLogicalPartOf" title="nie:isLogicalPartOf">nie:isLogicalPartOf</a> - Generic property used to express 'logical' containment relationships between Dat...</td></tr><tr><td><a class="xref" href="nie.html#nie:isPartOf" title="nie:isPartOf">nie:isPartOf</a> - Generic property used to express containment relationships between DataObjects. ...</td></tr><tr><td><a class="xref" href="nie.html#nie:isStoredAs" title="nie:isStoredAs">nie:isStoredAs</a> - Links the information element with the DataObject it is stored in.</td></tr><tr><td><a class="xref" href="nie.html#nie:keyword" title="nie:keyword">nie:keyword</a> - Adapted DublinCore: The topic of the content of the resource, as keyword. No sen...</td></tr><tr><td><a class="xref" href="nie.html#nie:language" title="nie:language">nie:language</a> - Language the InformationElement is expressed in. This property applies to the da...</td></tr><tr><td><a class="xref" href="nie.html#nie:lastModified" title="nie:lastModified">nie:lastModified</a> - Last modification date of the DataObject. Note that this date refers to the modi...</td></tr><tr><td><a class="xref" href="nie.html#nie:lastRefreshed" title="nie:lastRefreshed">nie:lastRefreshed</a> - Date when information about this data object was retrieved (for the first time) ...</td></tr><tr><td><a class="xref" href="nie.html#nie:legal" title="nie:legal">nie:legal</a> - A common superproperty for all properties that point at legal information about ...</td></tr><tr><td><a class="xref" href="nie.html#nie:license" title="nie:license">nie:license</a> - Terms and intellectual property rights licensing conditions.</td></tr><tr><td><a class="xref" href="nie.html#nie:licenseType" title="nie:licenseType">nie:licenseType</a> - The type of the license. Possible values for this field may include "GPL", "BSD"...</td></tr><tr><td><a class="xref" href="nie.html#nie:links" title="nie:links">nie:links</a> - A linking relation. A piece of content links/mentions a piece of data</td></tr><tr><td><a class="xref" href="nie.html#nie:mimeType" title="nie:mimeType">nie:mimeType</a> - The mime type of the resource, if available. Example: "text/plain". See http://w...</td></tr><tr><td><a class="xref" href="nie.html#nie:modified" title="nie:modified">nie:modified</a> - Date the DataObject was changed in any way.  Note that this date refers to the m...</td></tr><tr><td><a class="xref" href="nie.html#nie:plainTextContent" title="nie:plainTextContent">nie:plainTextContent</a> - Plain-text representation of the content of a InformationElement with all markup...</td></tr><tr><td><a class="xref" href="nie.html#nie:relatedTo" title="nie:relatedTo">nie:relatedTo</a> - A common superproperty for all relations between a piece of content and other pi...</td></tr><tr><td><a class="xref" href="nie.html#nie:rootElementOf" title="nie:rootElementOf">nie:rootElementOf</a> - DataObjects extracted from a single data source are organized into a containment...</td></tr><tr><td><a class="xref" href="nie.html#nie:subject" title="nie:subject">nie:subject</a> - An overall topic of the content of a InformationElement</td></tr><tr><td><a class="xref" href="nie.html#nie:title" title="nie:title">nie:title</a> - Name given to an InformationElement</td></tr><tr><td><a class="xref" href="nie.html#nie:url" title="nie:url">nie:url</a> - URL of a DataObject. It points to the location of the object. A typial usage is ...</td></tr><tr><td><a class="xref" href="nie.html#nie:version" title="nie:version">nie:version</a> - The current version of the given data object. Exact semantics is unspecified at ...</td></tr></tbody></table></div></div>
+
+<div class="section" title="Ontology Visualization"><div class="titlepage"><div><div><h2 class="title" style="clear: both"><a name="nie:sec-ontology-visualization"></a>Ontology Visualization</h2></div></div></div>
+	
+	
+	
+	<div class="figure"><a name="nie:fig-nie-ontology-visualization"></a><p class="title"><b>Figure 13. </b></p><div class="figure-contents">
+	<a class="ulink" href="nie-ontology-visualization.png" target="_top">
+		<div class="mediaobject"><img src="nie-ontology-visualization.png" width="459"></div>
+	</a>
+	</div></div><br class="figure-break">
+	
+</div>
+
+<div class="section" title="Introduction"><div class="titlepage"><div><div><h2 class="title" style="clear: both"><a name="nie:sec-introduction"></a>Introduction</h2></div></div></div>
+  
+  <p>
+    Since the dawn of the Semantic
+    Web much effort has been exercised to bring its power to the
+    desktop. One of the most important parts of this aim is to
+    leverage existing information sources and make them accessible
+    to 'semantic' systems. This information is contained within
+    various structures maintained by the operating system and a
+    multitude of existing 'legacy' applications. These structures
+    include files, messages, documents, pictures, calendar entries
+    and contacts in addressbooks. Ludger van Elst coined the term
+    `native structures' to describe them and 'native resources' for
+    the pieces of information they contain.
+  </p>
+  <p>
+    A successful Semantic Desktop
+    system cannot deny the existence of native structures. Dealing
+    with them is an issue that needs to be tackled on every attempt
+    to realize the Semantic Desktop vision. What follows is an
+    account of the approach adopted within the NEPOMUK Social
+    Semantic Desktop project, followed by the specification of the
+    NEPOMUK Information Element Framework (NIE), vocabulary
+    developed to express native structures in RDF.
+  </p>
+  <p>
+    Note that the abbreviation NIE
+    may refer to the NIE Framework as a whole or to the NIE
+    Ontology - the core part of the framework. In most cases the
+    former meaning is used, unless explicitly stated
+    otherwise.
+  </p>
+</div>
+
+<div class="section" title="Background"><div class="titlepage"><div><div><h2 class="title" style="clear: both"><a name="nie:sec-background"></a>Background</h2></div></div></div>
+  
+  <p>
+  The problem is a difficult one given
+  the multitude of applications and data formats. Previous semantic
+  desktop projects (e.g.
+  <a class="ulink" href="http://haystack.lcs.mit.edu/" target="_top">Haystack</a> or 
+  <a class="ulink" href="http://www.gnowsis.org/" target="_top">Gnowsis</a>) had to
+  develop their solutions. Some attempts at standardization have
+  been made (<a class="ulink" href="http://www.adobe.com/products/xmp/" target="_top">Adobe
+  XMP</a> or 
+  <a class="ulink" href="http://freedesktop.org/wiki/XesamAbout" target="_top">
+  Freedesktop.org XESAM</a>) but a definite standard hasn't
+  emerged yet.</p>
+  <p>Apart from large metadata description frameworks there
+  exists a considerable number of smaller single-purpose ontologies
+  aimed at specific types of resources (e.g. 
+  <a class="ulink" href="http://www.w3.org/2002/12/cal/ical" target="_top">ICAL</a>or 
+  <a class="ulink" href="http://www.w3.org/TR/vcard-rdf" target="_top">VCARD</a>). A
+  broad array of utilities has been developed for extracting RDF
+  metadata from desktop sources (see 
+  <a class="ulink" href="http://simile.mit.edu/wiki/RDFizers" target="_top">RDFizers
+  website</a>, for an overview).</p>
+  <p>Various problems have been identified with those
+  ontologies. They are expressed in many languages, often aren't as
+  detailed as one would like, sometimes contain outright bugs.
+  NEPOMUK Information Element Framework is an attempt to build upon
+  that experience, to provide unified vocabulary to describe
+  typical native resources that may be of interest to the user.
+  These resources are intended to serve as raw data for other
+  semantic applications. They can be browsed, searched, annotated
+  and linked with each other. It is hoped that this framework will
+  help to achieve the critical mass of raw RDF data that will
+  ignite rapid development of applications which will bring actual
+  value to the user and make everyday work easier and more
+  productive.</p>
+</div>
+
+<div class="section" title="Overview of the Nepomuk ontology architecture"><div class="titlepage"><div><div><h2 class="title" style="clear: both"><a name="nie:sec-nepomukontologies"></a>Overview of the Nepomuk ontology architecture</h2></div></div></div>
+  
+  <p>
+    In order to justify the
+    design decisions that were made when creating NIE, a short
+    introduction on the ontology architecture of NEPOMUK is
+    necessary. It can be conceptually divided in two
+    tiers.
+  </p>
+    <div class="mediaobject"><img src="nepomukUniverse.png"></div>
+  
+  <p>
+    The lower one is the data
+    tier. It stores the native data extracted from various data
+    sources on the desktop. These include filesystems, mailboxes,
+    calendars, and addressbooks. They are usually maintained by
+    external applications, that are not part of NEPOMUK by
+    themselves. The user still uses Kontact or MS Outlook for
+    contacts and events, OpenOffice or Word for writing documents
+    etc. The upper ontology layer is composed of concepts and
+    instances that make up the Personal Information Model. They
+    represent more abstract entities.
+  </p>
+  <p>
+    Native resources are
+    extracted, converted to RDF and made available for Semantic Web
+    software agents. An approach is to store converted RDF in a
+    repository, making it queryable. Another approach is to adapt
+    datasources dynamically, using virtual RDF graphs but in
+    general, extraction and storing RDF in a queryable index is the
+    common approach, also used by the other desktop search
+    engines.
+  </p>
+  <p>
+    Data represented in NIE has
+    three roles. First, NIE data is intended to be generated by an
+    extraction process. Second, RDF-based systems can create NIE
+    structures natively, without building on existing applications.
+    Third, data expressed in NIE can be imported back to native
+    applications. The ontology is therefore a mediator between
+    semantic and native applications.
+  </p>
+  <p>
+    These roles explain some of
+    the design decisions outlined below. They are a direct result
+    of the following assumptions about the NEPOMUK
+    architecture:
+  </p>
+  <div class="itemizedlist"><ul class="itemizedlist" type="disc"><li class="listitem">
+      <p>The 'PIMO' layer can much more easily work with native
+      resources if they are expressed in a single language
+      (see <a class="xref" href="nie.html#nie:sec-nrl" title="Use NEPOMUK Representational Language">Use NEPOMUK Representational Language</a>), using limited vocabulary (see 
+      <a class="xref" href="nie.html#nie:sec-unification" title="Unification of ontologies">Unification of ontologies</a>), where similar entities are
+      always expressed in the same way with the same vocabulary
+      elements (see <a class="xref" href="nie.html#nie:sec-integration" title="Integration of ontologies">Integration of ontologies</a>).</p>
+    </li><li class="listitem">
+      <p>The task of dealing with dynamic nature of the native
+      resources can be more easily tackled when it is divided into
+      two subtasks : 
+      </p><div class="itemizedlist"><ul class="itemizedlist" type="circle"><li class="listitem">
+          <p>synchronizing the 'real-life' with the data
+          repository, that doesn't contain abstract concepts</p>
+        </li><li class="listitem">
+          <p>synchronizing the data repository with the abstract
+          concepts in the personal information model</p>
+        </li></ul></div><p>These subtasks can be assigned to different
+      components that only need limited knowledge to perform them
+      and can thus be much simpler.</p>
+    </li></ul></div>
+  <p>The authors of this document believe that these assumptions
+  would also hold for other semantic desktop systems.
+  </p>
+</div>
+
+ <div class="section" title="Basic design decisions"><div class="titlepage"><div><div><h2 class="title" style="clear: both"><a name="nie:sec-basicdecisions"></a>Basic design decisions</h2></div></div></div>
+   
+  <p>
+    Requirements stated above led
+    to certain guidelines for the ontology design. The following
+    sections contain a brief outline of them. This is by no means a
+    sound and complete set of axioms that are always correct, but a
+    set of factors that were taken into account. They are given in
+    their perceived order of importance. Developers of ontologies
+    that will extend NIE to describe new kinds of data are strongly
+    encouraged to be consistent with them.
+  </p>
+  <div class="section" title="Use NEPOMUK Representational Language"><div class="titlepage"><div><div><h3 class="title"><a name="nie:sec-nrl"></a>Use NEPOMUK Representational Language</h3></div></div></div>
+    
+  <p>
+  NIE is expressed in the NEPOMUK
+  Representational Language as defined in the recently published
+  specification ([<a class="link" href="nie.html#nie:sec-references" title="References">NRLSPEC</a>]). This means, that whenever some
+  existing ontologies are to be reused, they need to be adapted to
+  NRL. Author's experience suggests that such an adaptation would
+  usually entail following steps:</p>
+  <div class="orderedlist"><ol class="orderedlist" type="1"><li class="listitem">
+      <p>Remove language constructs that are not present in
+      RDFS. Some of them have their NRL equivalents (like
+      FunctionalProperty or TransitiveProperty in OWL or Protege
+      ontologies). Others don't (e.g. OWL unions or Protege
+      overriding properties). If a construct has a NRL equivalent -
+      it may be substituted. If not, then the information may be
+      expressed in the, rdfs:comment or in the
+      documentation.</p>
+    </li><li class="listitem">
+      <p>Create a new namespace for the new ontology, to
+      distinguish between the original one and the new
+      representation in NRL.</p>
+    </li><li class="listitem">
+      <p>Let all properties have concrete domains and ranges.
+      Bring the ontology to a state where the data that conforms to
+      it doesn't need to have any untyped nodes.</p>
+    </li><li class="listitem">
+      <p>Provide links with the original ontology (e.g. via
+      rdfs:subClassOf or rdfs:subPropertyOf relationships) if
+      possible.</p>
+    </li><li class="listitem">
+      <p>Examine the ontology for possibilities of alignment
+      with existing NIE ontologies, in accordance with the 
+      <a class="xref" href="nie.html#nie:sec-integration" title="Integration of ontologies">Integration of ontologies</a> guidelines.</p>
+    </li></ol></div>
+  <p>This decision is fundamental in its nature. It could be
+  interpreted as being against the spirit of reuse, pervasive in
+  the Semantic Web community. It brings many benefits though. They
+  include:</p>
+  <div class="orderedlist"><ol class="orderedlist" type="1"><li class="listitem">
+      <p>Easier consistency checking. There are differences
+      between semantics of various ontology languages. Some of them
+      don't specify any constraints. (e.g. RDF/S domains and ranges
+      aren't interpreted as constraints that have to be met, but as
+      rules that entail facts. [<a class="link" href="nie.html#nie:sec-references" title="References">RDFSEMANTICS</a>]) Apart from that many
+      well-established ontologies (like Dublin Core [<a class="link" href="nie.html#nie:sec-references" title="References">DCSPEC</a>], Kanzaki EXIF [<a class="link" href="nie.html#nie:sec-references" title="References">EXIFRDF</a>] or important parts of ICAL
+      [<a class="link" href="nie.html#nie:sec-references" title="References">ICALRDF</a>] don't have the domains and
+      ranges specified at all, so there is nothing to check.</p>
+    </li><li class="listitem">
+      <p>Simpler inference. An inferencer would have to reason
+      over data that uses vocabulary from many ontologies in many
+      languages.</p>
+    </li><li class="listitem">
+      <p>Explicit connections between ontologies. The
+      application developer would need to be aware of the fact that
+      an instance of a class from one ontology, might also be
+      annotated with properties from some other ontology. This is
+      important information, that is not expressed in the ontology
+      itself.</p>
+    </li><li class="listitem">
+      <p>Unified ontology universe. Since the Personal
+      Information Model would definitely be expressed in NRL -
+      leaving the raw data described in its 'original' vocabulary
+      would split the 'NEPOMUK universe' into two parts - one
+      consistent, well checked, where inference is efficient and
+      well-implemented - the part in NRL, and the chaotic,
+      unchecked part in all possible languages.</p>
+    </li><li class="listitem">
+      <p>Easier data integration. Algorithms would need to have
+      knowledge of multiple languages and differences in their
+      semantics. Using single language removes this burden and
+      paves the way for further benefits - described in the next
+      section.</p>
+    </li></ol></div>
+</div>
+
+<div class="section" title="Make NIE useful for the Semantic Desktop"><div class="titlepage"><div><div><h3 class="title"><a name="nie:sec-usefullness"></a>Make NIE useful for the Semantic Desktop</h3></div></div></div>
+  
+  <p>
+    The main goal of the Semantic
+    Desktop is to aid the user in his/her everyday tasks. In order
+    to achieve this goal - the user wants to have a uniform view of
+    all his/her data, where application boundaries are not
+    important. This requirement is a very important one. It implies
+    that wherever data with similar 'meaning' is stored or
+    processed - it needs to be described using the same vocabulary.
+    Having multiple disparate vocabularies for dealing with similar
+    entities would make the task of data integration much more
+    difficult. In the previous section we mentioned that
+    differences between representational languages are to be
+    avoided. Here we fortify that claim by saying that overlap
+    between multiple ontologies in the same domain is also
+    unadvisable.
+  </p>
+  <p>
+    This statement has two practical
+    consequences. They are outlined below.
+  </p>
+
+  <div class="section" title="Unification of ontologies"><div class="titlepage"><div><div><h4 class="title"><a name="nie:sec-unification"></a>Unification of ontologies</h4></div></div></div>
+    
+  <p>
+  In domains where there are many
+  competing 'de facto standard' ontologies - for NIE either one of
+  them is chosen (and adapted - see
+  [<a class="link" href="nie.html#nie:sec-references" title="References">NRLSPEC</a>]) or both are merged into a third one,
+  with incosistencies resolved. It is definitely not the purpose of
+  NEPOMUK to deny existence of publicly available ontologies.
+  NEPOMUK wants to provide a platform that would simplify the
+  development of semantically-enabled applications. To achieve this
+  goal NEPOMUK aims to alleviate the burden of learning and
+  supporting multiple vocabularies.</p>
+  <p>If the user needs to integrate data expressed in the
+  vocabulary of some other ontology into the NEPOMUK knowledge base
+  it needs to be transformed into NRL and aligned with other
+  NEPOMUK ontologies. This will enable NEPOMUK applications to
+  process it easily. Maintaining a single import/export utility is
+  much less costly than having all applications support all
+  vocabularies. In a domain where many applications need to work
+  with many vocabularies, there is an entire matrix of combinations
+  that need to be supported. A unified approach encouraged by
+  NEPOMUK aims to reduce this complexity from quadratic to
+  linear.</p>
+  <p>NEPOMUK doesn't aim to substitute existing data with their
+  RDF counterparts. The complexity of existing and future data
+  formats makes round-trip 1 to 1 transformation between RDF and
+  the native format nearly impossible. There were attempts at
+  creating vocabularies that would express all complexities of a
+  non-rdf data format. (e.g. 
+  [<a class="link" href="nie.html#nie:sec-references" title="References">ICALRDF</a>], or 
+  [<a class="link" href="nie.html#nie:sec-references" title="References">VCARDRDF</a>]). Even if they succeeded in
+  achieving high level of conformance, they didn't explore real
+  benefits of RDF, like common datatypes and URI references.
+  Ontologies that resulted from these attempts have deficiencies
+  that inhibit their usefullness within social semantic desktop
+  context.</p>
+</div>
+
+<div class="section" title="Integration of ontologies"><div class="titlepage"><div><div><h4 class="title"><a name="nie:sec-integration"></a>Integration of ontologies</h4></div></div></div>
+  
+  <p>
+    Tight integration between
+    ontologies is needed. Some data formats contain references to
+    entities that fall beyond their intended scope, but are
+    nevertheless important. Examples might include references to
+    contacts in emails (to, from, cc, bcc fields), calendar events
+    (attendee, rsvp) or text documents (author, reviewer). These
+    references are mostly incomplete. (a 'to' field in an email
+    usually contains only the address, sometimes a name).
+    Nevertheless it is better for these occurences to be described
+    as instances of classes from a specialized ontology (even
+    though these instances might hardly contain more that one or
+    two fields) than leave them as plain string values.
+  </p>
+  <p>
+    Having such incomplete instances
+    facilitates ontology alignment. It is comparatively easy to
+    create and algorithm that browses all instances of a given
+    class and implements some similarity measure to detect
+    duplicates in order to link them with a unique instance of some
+    higher-level concept. If those instances were expressed with
+    plain strings, the problem would become more
+    difficult.
+  </p>
+</div>
+</div>
+
+<div class="section" title="Don't go beyond the intended scope of NIE"><div class="titlepage"><div><div><h3 class="title"><a name="nie:sec-scope"></a>Don't go beyond the intended scope of NIE</h3></div></div></div>
+  
+  <p>
+    NIE contains concepts that are directly
+    related to native resources available on a local desktop or in
+    the network. These are mostly files or can be mapped to parts
+    of files. (like calendar entries are parts of a calendar file,
+    contacts are part of an addressbook file etc.) It doesn't
+    contain abstract concepts that don't have their direct
+    representations as sequences of bytes (like 'Person',
+    'Project', 'Publication', 'Job' etc.) These are delegated to
+    other ontologies. It is the task of appropriate tools to map
+    between the 'raw' data and those 'high-level'
+    concepts.
+  </p>
+</div>
+
+<div class="section" title="Allow for easy migration and conform to the standards"><div class="titlepage"><div><div><h3 class="title"><a name="nie:sec-migration"></a>Allow for easy migration and conform to the standards</h3></div></div></div>
+  
+  <p>
+    The most immediate goal of NIE is to
+    replace ontologies currently used by Aperture, Beagle++ and
+    Strigi. That's why NIE is designed with easy migration in mind,
+    wherever it didn't clash with above objectives. Moreover
+    existing standards are to be observed. This means widespread
+    norms, usually issued by official standardization bodies like
+    World Wide Web Consortium (W3C Recommendations), Internet
+    Engineering Task Force (RFC Documents), International
+    Organization for Standardization etc. Specific attention is
+    given to the standardization effort undertaken by the open
+    source community in the XESAM Project (eXtEnsible Search And
+    Metadata Specification).
+  </p>
+</div>
+</div>
+
+<div class="section" title="High-level overview of the NIE Framework"><div class="titlepage"><div><div><h2 class="title" style="clear: both"><a name="nie:sec-overview"></a>High-level overview of the NIE Framework</h2></div></div></div>
+  
+    <div class="mediaobject"><img src="bigPicture.png"></div>
+  <p>
+  The core of the NEPOMUK
+  Information Element Ontology and the entire NIE Framework
+  revolves around the concepts of
+  <a class="xref" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a> and 
+  <a class="xref" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a>. They express the
+  representation and content of a piece of data. Their specialized
+  subclasses can be used to classify a wide array of desktop
+  resources and express them in RDF.</p>
+</div>
+
+ <div class="section" title="Data Objects"><div class="titlepage"><div><div><h2 class="title" style="clear: both"><a name="nie:sec-dataobjects"></a>Data Objects</h2></div></div></div>
+   
+  <p>
+  <a class="xref" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a> represent physical entities that
+  contain data. They are extracted from filesystems, archives,
+  contact lists, mailboxes etc. The representation itself is
+  usually not interesting to the user. In order for a piece of data
+  to be actually understood, it needs to be interpreted as an
+  appropriate type of an InformationElement. Such an interpretation
+  makes it possible to inspect the content of a 
+  <a class="xref" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a> correctly, and possibly divide it
+  into parts - new 
+  <a class="xref" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a> which can have their own
+  interpretations. This process is iterative and continues as long
+  as needed.</p>
+  <p>All resources on the desktop are basically related to each
+  other with two most fundamental types of relations:
+  interpretation and containment.</p>
+  <div class="mediaobject"><img src="interpretation-containment.png"></div>
+  <p>
+  <a class="xref" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a> represents a native entity the user
+  works with. The usage of the term 'native' is important. It means
+  that a 
+  <a class="xref" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a> can usually be directly mapped to a
+  sequence of bytes. Examples include a file, a set of files or a
+  part of a file. The granularity depends on the user. 
+  <a class="xref" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a> is atomic in the sense, that in
+  order to distinguish any more data objects within, it has to be
+  interpreted first.</p>
+  <p>The detailed list of 
+  <a class="xref" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a> subclasses is subject to extension.
+  It is envisioned that future applications will define their own 
+  <a class="xref" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a> subclasses in their own ontologies.
+  The NEPOMUK Information Element Ontology defines only the most
+  generic properties deemed applicable to all 
+  <a class="xref" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a>. More specific information is to be
+  expressed using vocabularies extending NIE.</p>
+</div>
+
+<div class="section" title="Information Elements"><div class="titlepage"><div><div><h2 class="title" style="clear: both"><a name="nie:sec-informationelements"></a>Information Elements</h2></div></div></div>
+  
+  <p>
+  <a class="xref" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a> is a piece of information
+  stored within a data object. Content-specific properties are
+  defined as properties of an 
+  <a class="xref" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a>. It is separate from the 
+  <a class="xref" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a> in order to make the interpretation
+  independent of the representation. Research has shown that this
+  flexibility is necessary to create a framework flexible enough to
+  accomodate for the complexity of data structures present on the
+  desktop. For example let's consider a mailbox. It is usually
+  stored in a file (this is expressed as a FileDataObject
+  interpreted as a Mailbox). An IMAP mailbox though is stored on a
+  remote server, but from the interpretation point of view it
+  doesn't differ from a file mailbox (in NIE this is expressed as a
+  RemoteHostAddress interpreted as a Mailbox). Another
+  representation may be a software service available through some
+  interprocess communication mechanism (as is the case of the
+  Outlook mailbox available via a COM interface). In NIE this is
+  expressed as a SoftwareService interpreted as a mailbox). We have
+  three completely different representations (file, remote host,
+  software service) with an identical interpretation
+  (Mailbox).</p>
+  <p>For a more thorough example see figure below. We see an
+  in-file mailbox, containing an email, which contains an
+  attachment. Notice that entities appearing on the right side can
+  also appear at different levels. Apart from the already mentioned
+  mailbox, there are other possibilities. A partition may be
+  interpreted as a filesystem, but also a file containing an image
+  of a DVD can be interpreted as a filesystem. A 
+  <a class="xref" href="nmo.html#nmo:MailboxDataObject" title="nmo:MailboxDataObject">nmo:MailboxDataObject</a> can be interpreted as a 
+  <a class="xref" href="nmo.html#nmo:Message" title="nmo:Message">nmo:Message</a>, but an .eml file too. The same applies to 
+  <a class="xref" href="nco.html#nco:Contact" title="nco:Contact">nco:Contact</a>. We may have a single .vcf file containing a
+  single VCARD, which is interpreted as a 
+  <a class="xref" href="nco.html#nco:Contact" title="nco:Contact">nco:Contact</a>, but an email 
+  <a class="xref" href="nfo.html#nfo:Attachment" title="nfo:Attachment">nfo:Attachment</a>, or a 
+  <a class="xref" href="nfo.html#nfo:RemoteDataObject" title="nfo:RemoteDataObject">nfo:RemoteDataObject</a> may have the same interpretation.</p>
+  <div class="mediaobject"><img src="exampleMailAttachment.png"></div>
+  <p>This approach gives a uniform overview of data regardless
+  of how it's represented.</p>
+</div>
+
+<div class="section" title="Data Sources"><div class="titlepage"><div><div><h2 class="title" style="clear: both"><a name="nie:sec-datasources"></a>Data Sources</h2></div></div></div>
+  
+  <p>
+  <a class="xref" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a> instances don't just come out of
+  thin air. They are usually extracted from some data source. These
+  are represented by instances of a 
+  <a class="xref" href="nie.html#nie:DataSource" title="nie:DataSource">nie:DataSource</a> class. Each instance represents a
+  native application or system, that manages information. A 
+  <a class="xref" href="nie.html#nie:DataSource" title="nie:DataSource">nie:DataSource</a> instance aggregates information
+  required by the data extraction component to gain access to the
+  source. In the case of a 
+  <a class="xref" href="nfo.html#nfo:Filesystem" title="nfo:Filesystem">nfo:Filesystem</a>, this may be a path, for a 
+  <a class="xref" href="nmo.html#nmo:Mailbox" title="nmo:Mailbox">nmo:Mailbox</a> this may be the hostname, login and password
+  etc.</p>
+  <p>Various subclasses of a 
+  <a class="xref" href="nie.html#nie:DataSource" title="nie:DataSource">nie:DataSource</a> are envisioned. They may include
+  filesystems data sources, calendar data sources, website data
+  sources etc. The exact choice of types and properties is
+  considered specific to a particular rdf extraction application.
+  Data extraction applications are encouraged to provide their own
+  data source ontologies. Such an ontology should contain data
+  source types supported by the application coupled with properties
+  necessary to gain access to them.</p>
+  <p>It is important to notice that certain entities (such as a
+  mailbox or a filesystem) may appear both as a DataSource and as
+  an InformationElement. They should not be confused though. They
+  are completely different classes with completely different
+  meaning. DataSource is an entity for which an rdf extraction
+  framework of choice has an adapter for. DataObjects are extracted
+  from it, either automatically when they appear (with some kind of
+  monitoring process) or manually at the wish of the user.</p>
+  <p>The choice of subclasses of a DataSource depends
+  specifically on the capabilities of the chosen rdf extraction
+  framework. Some frameworks prefer to use an integrated approach
+  (like the 'personal information space' from Beagle) where the
+  Desktop is treated as a whole, and no specific data sources are
+  distinguished. Other (like Aperture), work with a specific set of
+  data source types (e.g. FilesystemDataSource, IMAPDataSource,
+  IcalDataSource etc.). In the Aperture example a Filesystem
+  instance is extracted from a FilesystemDataSource, just as all
+  files.</p>
+  <p>The provenance of a DataObject is represented by the 
+  <a class="xref" href="nie.html#nie:dataSource" title="nie:dataSource">nie:dataSource</a> property. In many usage scenarios it
+  is important to keep track of the provenance of each data object.
+  This information is useful for a number of reasons.</p>
+  <div class="itemizedlist"><ul class="itemizedlist" type="disc"><li class="listitem">
+      <p>It augments the value of the information contained
+      within the object itself.</p>
+    </li><li class="listitem">
+      <p>It could be used to open a resource in it's native
+      application for editing.</p>
+    </li><li class="listitem">
+      <p>If a user wishes to remove a data source from the
+      system, or stop monitoring it, the dataSource property can be
+      used to identify resources that have been extracted from this
+      data source, so that they can also be removed.</p>
+    </li></ul></div>
+  <p>Note that this approach itself allows for an arbitrary
+  hierarchy of data objects. It makes the structure of the
+  extracted data independent of the capabilities of a particular
+  extraction framework. It can be used by all-encompassing semantic
+  desktop systems, as well as smaller libraries specialized in a
+  single type of data source. The former would probably begin with
+  some high-level concept such as 
+  <a class="xref" href="nfo.html#nfo:HardDiskPartition" title="nfo:HardDiskPartition">nfo:HardDiskPartition</a> or a 
+  <a class="xref" href="nfo.html#nfo:SoftwareItem" title="nfo:SoftwareItem">nfo:SoftwareItem</a> interpreted as an 
+  <a class="xref" href="nfo.html#nfo:OperatingSystem" title="nfo:OperatingSystem">nfo:OperatingSystem</a> and build a containment tree to the very
+  bottom. The latter could begin their work somewhere in the middle
+  (e.g. an mbox file crawler) and proceed as deep as they
+  like.</p>
+</div>
+
+ <div class="section" title="Guidelines for extending NIE"><div class="titlepage"><div><div><h2 class="title" style="clear: both"><a name="nie:sec-guidelines"></a>Guidelines for extending NIE</h2></div></div></div>
+   
+   <p>
+  As said before, The NIE Ontology is
+  intended to serve as a foundation for a broad framework.
+  Extensions are to be added to accomodate for various types of
+  DataObjects and InformationElements. Each extension is a separate
+  ontology, housed within a separate namespace. It should accept
+  the assumptions outlined in section
+  <a class="xref" href="nie.html#nie:sec-basicdecisions" title="Basic design decisions">Basic design decisions</a>- be expressed in NRL and
+  try not to extend beyond native desktop resources. A NIE
+  extension can define its own types of Data entities (subclasses
+  of 
+  <a class="xref" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a>) and their interpretations
+  (subclasses of 
+  <a class="xref" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a>) or simply augment
+  vocabulary provided elsewhere. The developers are encouraged to
+  reuse classes and properties already defined in NIE (as stated 
+  <a class="xref" href="nie.html#nie:sec-integration" title="Integration of ontologies">Integration of ontologies</a>) or provide specializations
+  for them (subclasses and subproperties).</p>
+</div>
+
+ <div class="section" title="References"><div class="titlepage"><div><div><h2 class="title" style="clear: both"><a name="nie:sec-references"></a>References</h2></div></div></div>
+   
+   <div class="variablelist"><dl><dt><span class="term">[NRLSPEC]</span></dt><dd>
+        <p>
+        <a class="link" href="nrl.html" title="NRL - Nepomuk Representation Language">NEPOMUK Representational Language (NRL) Vocabulary Specification.</a>, 
+        NEPOMUK Task-Force Ontologies,
+        http://www.semanticdesktop.org/ontologies/nrl</p>
+      </dd></dl></div>
+  <div class="variablelist"><dl><dt><span class="term">[RDFSEMANTICS]</span></dt><dd>
+        <p>
+        <a class="ulink" href="http://www.w3.org/TR/rdf-mt/" target="_top">RDF
+        Semantics</a>, Patrick Hayes, W3C Recommendation
+        http://www.w3.org/TR/rdf-mt/</p>
+      </dd></dl></div>
+  <div class="variablelist"><dl><dt><span class="term">[DCSPEC]</span></dt><dd>
+        <p>
+        <a class="ulink" href="http://www.dublincore.org/documents/dces/" target="_top">
+        Dublin core metadata element set, version 1.1</a>, DCMI
+        Recommendation
+        http://www.dublincore.org/documents/dces/</p>
+      </dd></dl></div>
+  <div class="variablelist"><dl><dt><span class="term">[ICALRDF]</span></dt><dd>
+        <p>
+        <a class="ulink" href="http://www.w3.org/TR/rdfcal/" target="_top">Rdf calendar - an
+        application of the resource description framework to
+        icalendar data</a>, Dan Connolly and Libby Miller, W3C
+        Interest Group Note 29 September 2005
+        http://www.w3.org/TR/rdfcal/</p>
+      </dd></dl></div>
+  <div class="variablelist"><dl><dt><span class="term">[VCARDRDF]</span></dt><dd>
+        <p>
+        <a class="ulink" href="http://www.w3.org/TR/vcard-rdf" target="_top">Representing
+        vcard objects in rdf/xml</a>, Renato Ianella, W3C Note
+        22 February 2001 http://www.w3.org/TR/vcard-rdf</p>
+      </dd></dl></div>
+  <div class="variablelist"><dl><dt><span class="term">[EXIFRDF]</span></dt><dd>
+        <p>
+        <a class="ulink" href="http://www.kanzaki.com/ns/exif" target="_top">Exif data
+        description vocabulary</a>, Masahide Kanzaki
+        http://www.kanzaki.com/ns/exif</p>
+      </dd></dl></div>
+</div>
+
+
+<div class="section" title="NIE Vocabulary Summary"><div class="titlepage"><div><div><h2 class="title" style="clear: both"><a name="idp3186496"></a>NIE Vocabulary Summary</h2></div></div></div><div class="section" title="Description of Classes"><div class="titlepage"><div><div><h3 class="title"><a name="idp3185088"></a>Description of Classes</h3></div></div></div><div class="section" title="nie:DataObject"><div class="titlepage"><div><div><h4 class="title"><a name="nie:DataObject"></a>nie:DataObject</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>DataObject</td></tr><tr><td align="right">Description</td><td>A unit of data that is created, annotated and processed on the user desktop. It represents a native structure the user works with. The usage of the term 'native' is important. It means that a DataObject can be directly mapped to a data structure maintained by a native application. This may be a file, a set of files or a part of a file. The granularity depends on the user. This class is not intended to be instantiated by itself. Use more specific subclasses.</td></tr><tr><td align="right">Super-classes</td><td> </td></tr><tr><td align="right">Sub-classes</td><td><a class="link" href="ncal.html#ncal:Attachment" title="ncal:Attachment">ncal:Attachment</a>, <a class="link" href="nfo.html#nfo:RemoteDataObject" title="nfo:RemoteDataObject">nfo:RemoteDataObject</a>, <a class="link" href="nfo.html#nfo:RemotePortAddress" title="nfo:RemotePortAddress">nfo:RemotePortAddress</a> (direct), <a class="link" href="nfo.html#nfo:FileDataObject" title="nfo:FileDataObject">nfo:FileDataObject</a> (direct), <a class="link" href="ndo.html#ndo:TorrentedFile" title="ndo:TorrentedFile">ndo:TorrentedFile</a>, <a class="link" href="ncal.html#ncal:CalendarDataObject" title="ncal:CalendarDataObject">ncal:CalendarDataObject</a> (direct), <a class="link" href="nco.html#nco:ContactListDataObject" title="nco:ContactListDataObject">nco:ContactListDataObject</a> (direct), <a class="link" href="nfo.html#nfo:WebDataObject" title="nfo:WebDataObject">nfo:WebDataObject</a> (direct), <a class="link" href="nfo.html#nfo:SoftwareItem" title="nfo:SoftwareItem">nfo:SoftwareItem</a> (direct), <a class="link" href="nfo.html#nfo:Attachment" title="nfo:Attachment">nfo:Attachment</a>, <a class="link" href="nfo.html#nfo:DeletedResource" title="nfo:DeletedResource">nfo:DeletedResource</a>, <a class="link" href="nmo.html#nmo:MailboxDataObject" title="nmo:MailboxDataObject">nmo:MailboxDataObject</a> (direct), <a class="link" href="nfo.html#nfo:MediaStream" title="nfo:MediaStream">nfo:MediaStream</a> (direct), <a class="link" href="nfo.html#nfo:EmbeddedFileDataObject" title="nfo:EmbeddedFileDataObject">nfo:EmbeddedFileDataObject</a>, <a class="link" href="nfo.html#nfo:SoftwareService" title="nfo:SoftwareService">nfo:SoftwareService</a> (direct), <a class="link" href="nfo.html#nfo:LocalFileDataObject" title="nfo:LocalFileDataObject">nfo:LocalFileDataObject</a>, <a class="link" href="nfo.html#nfo:ArchiveItem" title="nfo:ArchiveItem">nfo:ArchiveItem</a>, <a class="link" href="nfo.html#nfo:HardDiskPartition" title="nfo:HardDiskPartition">nfo:HardDiskPartition</a> (direct), <a class="link" href="ndo.html#ndo:P2PFile" title="ndo:P2PFile">ndo:P2PFile</a></td></tr><tr><td align="right">In domain of</td><td><a class="link" href="nfo.html#nfo:belongsToContainer" title="nfo:belongsToContainer">nfo:belongsToContainer</a>, <a class="link" href="nie.html#nie:interpretedAs" title="nie:interpretedAs">nie:interpretedAs</a>, <a class="link" href="nie.html#nie:byteSize" title="nie:byteSize">nie:byteSize</a>, <a class="link" href="nie.html#nie:coreGraph" title="nie:coreGraph (deprecated)">nie:coreGraph</a>, <a class="link" href="nie.html#nie:lastModified" title="nie:lastModified">nie:lastModified</a>, <a class="link" href="nie.html#nie:url" title="nie:url">nie:url</a>, <a class="link" href="nie.html#nie:created" title="nie:created">nie:created</a>, <a class="link" href="nie.html#nie:lastRefreshed" title="nie:lastRefreshed">nie:lastRefreshed</a>, <a class="link" href="nie.html#nie:dataSource" title="nie:dataSource">nie:dataSource</a>, <a class="link" href="nie.html#nie:isPartOf" title="nie:isPartOf">nie:isPartOf</a>, <a class="link" href="nie.html#nie:modified" title="nie:modified">nie:modified</a>, <a class="link" href="ndo.html#ndo:copiedFrom" title="ndo:copiedFrom">ndo:copiedFrom</a></td></tr><tr><td align="right">In range of</td><td><a class="link" href="nfo.html#nfo:bookmarks" title="nfo:bookmarks">nfo:bookmarks</a>, <a class="link" href="nco.html#nco:sound" title="nco:sound">nco:sound</a>, <a class="link" href="nco.html#nco:key" title="nco:key">nco:key</a>, <a class="link" href="ndo.html#ndo:copiedFrom" title="ndo:copiedFrom">ndo:copiedFrom</a>, <a class="link" href="nco.html#nco:photo" title="nco:photo">nco:photo</a>, <a class="link" href="nie.html#nie:links" title="nie:links">nie:links</a>, <a class="link" href="nie.html#nie:depends" title="nie:depends">nie:depends</a>, <a class="link" href="nie.html#nie:hasPart" title="nie:hasPart">nie:hasPart</a>, <a class="link" href="nfo.html#nfo:hasMediaStream" title="nfo:hasMediaStream">nfo:hasMediaStream</a>, <a class="link" href="nie.html#nie:relatedTo" title="nie:relatedTo">nie:relatedTo</a>, <a class="link" href="nie.html#nie:isStoredAs" title="nie:isStoredAs">nie:isStoredAs</a>, <a class="link" href="nco.html#nco:logo" title="nco:logo">nco:logo</a></td></tr><tr><td align="right">Mentioned in</td><td><a class="xref" href="nie.html#nie:sec-datasources" title="Data Sources">Data Sources</a>, <a class="xref" href="nie.html#nie:sec-overview" title="High-level overview of the NIE Framework">High-level overview of the NIE Framework</a>, <a class="xref" href="nie.html#nie:sec-informationelements" title="Information Elements">Information Elements</a>, <a class="xref" href="nie.html#nie:sec-guidelines" title="Guidelines for extending NIE">Guidelines for extending NIE</a>, <a class="xref" href="nie.html#nie:sec-dataobjects" title="Data Objects">Data Objects</a>, <a class="xref" href="ndo.html#ndo:sec-file-downloads" title="File Downloads">File Downloads</a></td></tr></tbody></table></div></div><div class="section" title="nie:DataSource"><div class="titlepage"><div><div><h4 class="title"><a name="nie:DataSource"></a>nie:DataSource</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>DataSource</td></tr><tr><td align="right">Description</td><td>A superclass for all entities from which DataObjects can be extracted. Each entity represents a native application or some other system that manages information that may be of interest to the user of the Semantic Desktop. Subclasses may include FileSystems, Mailboxes, Calendars, websites etc. The exact choice of subclasses and their properties is considered application-specific. Each data extraction application is supposed to provide it's own DataSource ontology. Such an ontology should contain supported data source types coupled with properties necessary for the application to gain access to the data sources.  (paths, urls, passwords  etc...)</td></tr><tr><td align="right">Super-classes</td><td> </td></tr><tr><td align="right">Sub-classes</td><td> </td></tr><tr><td align="right">In domain of</td><td> </td></tr><tr><td align="right">In range of</td><td><a class="link" href="nie.html#nie:dataSource" title="nie:dataSource">nie:dataSource</a>, <a class="link" href="nie.html#nie:rootElementOf" title="nie:rootElementOf">nie:rootElementOf</a></td></tr><tr><td align="right">Mentioned in</td><td><a class="xref" href="nie.html#nie:sec-datasources" title="Data Sources">Data Sources</a></td></tr></tbody></table></div></div><div class="section" title="nie:InformationElement"><div class="titlepage"><div><div><h4 class="title"><a name="nie:InformationElement"></a>nie:InformationElement</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>InformationElement</td></tr><tr><td align="right">Description</td><td>A unit of content the user works with. This is a superclass for all interpretations of a DataObject.</td></tr><tr><td align="right">Super-classes</td><td> </td></tr><tr><td align="right">Sub-classes</td><td><a class="link" href="nfo.html#nfo:MindMap" title="nfo:MindMap">nfo:MindMap</a>, <a class="link" href="nfo.html#nfo:BookmarkFolder" title="nfo:BookmarkFolder">nfo:BookmarkFolder</a> (direct), <a class="link" href="nfo.html#nfo:Software" title="nfo:Software">nfo:Software</a> (direct), <a class="link" href="nfo.html#nfo:Media" title="nfo:Media">nfo:Media</a> (direct), <a class="link" href="nfo.html#nfo:TextDocument" title="nfo:TextDocument">nfo:TextDocument</a>, <a class="link" href="nmm.html#nmm:Movie" title="nmm:Movie">nmm:Movie</a>, <a class="link" href="nmo.html#nmo:MimeEntity" title="nmo:MimeEntity">nmo:MimeEntity</a> (direct), <a class="link" href="nfo.html#nfo:Icon" title="nfo:Icon">nfo:Icon</a>, <a class="link" href="nfo.html#nfo:Audio" title="nfo:Audio">nfo:Audio</a>, <a class="link" href="nco.html#nco:ContactGroup" title="nco:ContactGroup">nco:ContactGroup</a> (direct), <a class="link" href="nfo.html#nfo:Website" title="nfo:Website">nfo:Website</a> (direct), <a class="link" href="ncal.html#ncal:Freebusy" title="ncal:Freebusy">ncal:Freebusy</a> (direct), <a class="link" href="nfo.html#nfo:HtmlDocument" title="nfo:HtmlDocument">nfo:HtmlDocument</a>, <a class="link" href="nfo.html#nfo:Image" title="nfo:Image">nfo:Image</a>, <a class="link" href="nfo.html#nfo:Spreadsheet" title="nfo:Spreadsheet">nfo:Spreadsheet</a>, <a class="link" href="ncal.html#ncal:Alarm" title="ncal:Alarm">ncal:Alarm</a> (direct), <a class="link" href="nfo.html#nfo:DataContainer" title="nfo:DataContainer">nfo:DataContainer</a> (direct), <a class="link" href="nmo.html#nmo:Message" title="nmo:Message">nmo:Message</a> (direct), <a class="link" href="nfo.html#nfo:MediaList" title="nfo:MediaList">nfo:MediaList</a> (direct), <a class="link" href="nexif.html#nexif:Photo" title="nexif:Photo">nexif:Photo</a>, <a class="link" href="nfo.html#nfo:Filesystem" title="nfo:Filesystem">nfo:Filesystem</a>, <a class="link" href="nfo.html#nfo:Video" title="nfo:Video">nfo:Video</a>, <a class="link" href="nfo.html#nfo:Cursor" title="nfo:Cursor">nfo:Cursor</a>, <a class="link" href="nmm.html#nmm:TVSeries" title="nmm:TVSeries">nmm:TVSeries</a> (direct), <a class="link" href="ncal.html#ncal:Journal" title="ncal:Journal">ncal:Journal</a> (direct), <a class="link" href="nfo.html#nfo:Document" title="nfo:Document">nfo:Document</a> (direct), <a class="link" href="nfo.html#nfo:RasterImage" title="nfo:RasterImage">nfo:RasterImage</a>, <a class="link" href="nfo.html#nfo:Trash" title="nfo:Trash">nfo:Trash</a>, <a class="link" href="nfo.html#nfo:Font" title="nfo:Font">nfo:Font</a> (direct), <a class="link" href="nfo.html#nfo:Visual" title="nfo:Visual">nfo:Visual</a>, <a class="link" href="ncal.html#ncal:Calendar" title="ncal:Calendar">ncal:Calendar</a> (direct), <a class="link" href="nco.html#nco:OrganizationContact" title="nco:OrganizationContact">nco:OrganizationContact</a>, <a class="link" href="nfo.html#nfo:SourceCode" title="nfo:SourceCode">nfo:SourceCode</a>, <a class="link" href="ncal.html#ncal:Todo" title="ncal:Todo">ncal:Todo</a> (direct), <a class="link" href="nfo.html#nfo:PaginatedTextDocument" title="nfo:PaginatedTextDocument">nfo:PaginatedTextDocument</a>, <a class="link" href="nmm.html#nmm:MusicPiece" title="nmm:MusicPiece">nmm:MusicPiece</a>, <a class="link" href="nco.html#nco:ContactList" title="nco:ContactList">nco:ContactList</a> (direct), <a class="link" href="nfo.html#nfo:Archive" title="nfo:Archive">nfo:Archive</a>, <a class="link" href="nmm.html#nmm:TVShow" title="nmm:TVShow">nmm:TVShow</a>, <a class="link" href="nmo.html#nmo:IMMessage" title="nmo:IMMessage">nmo:IMMessage</a>, <a class="link" href="ncal.html#ncal:Event" title="ncal:Event">ncal:Event</a> (direct), <a class="link" href="nmo.html#nmo:Email" title="nmo:Email">nmo:Email</a>, <a class="link" href="nmm.html#nmm:MusicAlbum" title="nmm:MusicAlbum">nmm:MusicAlbum</a>, <a class="link" href="nfo.html#nfo:Folder" title="nfo:Folder">nfo:Folder</a>, <a class="link" href="nco.html#nco:Contact" title="nco:Contact">nco:Contact</a> (direct), <a class="link" href="ndo.html#ndo:Torrent" title="ndo:Torrent">ndo:Torrent</a> (direct), <a class="link" href="nfo.html#nfo:FilesystemImage" title="nfo:FilesystemImage (deprecated)">nfo:FilesystemImage</a>, <a class="link" href="nfo.html#nfo:OperatingSystem" title="nfo:OperatingSystem">nfo:OperatingSystem</a>, <a class="link" href="ncal.html#ncal:Timezone" title="ncal:Timezone">ncal:Timezone</a> (direct), <a class="link" href="nco.html#nco:PersonContact" title="nco:PersonContact">nco:PersonContact</a>, <a class="link" href="nfo.html#nfo:Executable" title="nfo:Executable">nfo:Executable</a> (direct), <a class="link" href="nmo.html#nmo:Mailbox" title="nmo:Mailbox">nmo:Mailbox</a> (direct), <a class="link" href="nfo.html#nfo:Bookmark" title="nfo:Bookmark">nfo:Bookmark</a> (direct), <a class="link" href="nfo.html#nfo:PlainTextDocument" title="nfo:PlainTextDocument">nfo:PlainTextDocument</a>, <a class="link" href="nfo.html#nfo:Presentation" title="nfo:Presentation">nfo:Presentation</a>, <a class="link" href="nfo.html#nfo:Application" title="nfo:Application">nfo:Application</a>, <a class="link" href="nfo.html#nfo:VectorImage" title="nfo:VectorImage">nfo:VectorImage</a></td></tr><tr><td align="right">In domain of</td><td><a class="link" href="nco.html#nco:publisher" title="nco:publisher">nco:publisher</a>, <a class="link" href="nie.html#nie:links" title="nie:links">nie:links</a>, <a class="link" href="nie.html#nie:title" title="nie:title">nie:title</a>, <a class="link" href="nco.html#nco:creator" title="nco:creator">nco:creator</a>, <a class="link" href="nie.html#nie:relatedTo" title="nie:relatedTo">nie:relatedTo</a>, <a class="link" href="nie.html#nie:language" title="nie:language">nie:language</a>, <a class="link" href="nie.html#nie:isLogicalPartOf" title="nie:isLogicalPartOf">nie:isLogicalPartOf</a>, <a class="link" href="nie.html#nie:version" title="nie:version">nie:version</a>, <a class="link" href="nie.html#nie:informationElementDate" title="nie:informationElementDate">nie:informationElementDate</a>, <a class="link" href="nie.html#nie:identifier" title="nie:identifier">nie:identifier</a>, <a class="link" href="nie.html#nie:isStoredAs" title="nie:isStoredAs">nie:isStoredAs</a>, <a class="link" href="nie.html#nie:characterSet" title="nie:characterSet">nie:characterSet</a>, <a class="link" href="nie.html#nie:contentSize" title="nie:contentSize">nie:contentSize</a>, <a class="link" href="nie.html#nie:contentLastModified" title="nie:contentLastModified">nie:contentLastModified</a>, <a class="link" href="nie.html#nie:rootElementOf" title="nie:rootElementOf">nie:rootElementOf</a>, <a class="link" href="nie.html#nie:htmlContent" title="nie:htmlContent">nie:htmlContent</a>, <a class="link" href="nie.html#nie:contentModified" title="nie:contentModified">nie:contentModified</a>, <a class="link" href="nie.html#nie:generator" title="nie:generator">nie:generator</a>, <a class="link" href="nie.html#nie:hasPart" title="nie:hasPart">nie:hasPart</a>, <a class="link" href="nie.html#nie:keyword" title="nie:keyword">nie:keyword</a>, <a class="link" href="nco.html#nco:contributor" title="nco:contributor">nco:contributor</a>, <a class="link" href="nie.html#nie:contentCreated" title="nie:contentCreated">nie:contentCreated</a>, <a class="link" href="nie.html#nie:hasLogicalPart" title="nie:hasLogicalPart">nie:hasLogicalPart</a>, <a class="link" href="nie.html#nie:legal" title="nie:legal">nie:legal</a>, <a class="link" href="nie.html#nie:generatorOption" title="nie:generatorOption">nie:generatorOption</a>, <a class="link" href="nfo.html#nfo:encryptionStatus" title="nfo:encryptionStatus">nfo:encryptionStatus</a>, <a class="link" href="nie.html#nie:subject" title="nie:subject">nie:subject</a>, <a class="link" href="nie.html#nie:mimeType" title="nie:mimeType">nie:mimeType</a>, <a class="link" href="nie.html#nie:plainTextContent" title="nie:plainTextContent">nie:plainTextContent</a>, <a class="link" href="nie.html#nie:comment" title="nie:comment">nie:comment</a>, <a class="link" href="nie.html#nie:description" title="nie:description">nie:description</a></td></tr><tr><td align="right">In range of</td><td><a class="link" href="nuao.html#nuao:targettedResource" title="nuao:targettedResource">nuao:targettedResource</a>, <a class="link" href="ndo.html#ndo:referrer" title="ndo:referrer">ndo:referrer</a>, <a class="link" href="nie.html#nie:interpretedAs" title="nie:interpretedAs">nie:interpretedAs</a>, <a class="link" href="nie.html#nie:isLogicalPartOf" title="nie:isLogicalPartOf">nie:isLogicalPartOf</a>, <a class="link" href="nie.html#nie:hasLogicalPart" title="nie:hasLogicalPart">nie:hasLogicalPart</a>, <a class="link" href="pimo.html#pimo:referencingOccurrence" title="pimo:referencingOccurrence">pimo:referencingOccurrence</a>, <a class="link" href="nie.html#nie:isPartOf" title="nie:isPartOf">nie:isPartOf</a>, <a class="link" href="pimo.html#pimo:groundingOccurrence" title="pimo:groundingOccurrence">pimo:groundingOccurrence</a></td></tr><tr><td align="right">Mentioned in</td><td><a class="xref" href="nie.html#nie:sec-informationelements" title="Information Elements">Information Elements</a>, <a class="xref" href="nie.html#nie:sec-guidelines" title="Guidelines for extending NIE">Guidelines for extending NIE</a>, <a class="xref" href="nie.html#nie:sec-overview" title="High-level overview of the NIE Framework">High-level overview of the NIE Framework</a></td></tr></tbody></table></div></div></div><div class="section" title="Description of Properties"><div class="titlepage"><div><div><h3 class="title"><a name="idp3316672"></a>Description of Properties</h3></div></div></div><div class="section" title="nie:byteSize"><div class="titlepage"><div><div><h4 class="title"><a name="nie:byteSize"></a>nie:byteSize</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>byteSize</td></tr><tr><td align="right">Description</td><td>The overall size of the data object in bytes. That means the space taken by the DataObject in its container, and not the size of the content that is of interest to the user. For cases where the content size is different (e.g. in compressed files the content is larger, in messages the content excludes headings and is smaller) use more specific properties, not necessarily subproperties of this one.</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a></td></tr><tr><td align="right">Range</td><td>xsd:integer</td></tr><tr><td align="right">Maximum Cardinality</td><td>1</td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td><a class="link" href="nfo.html#nfo:fileSize" title="nfo:fileSize">nfo:fileSize</a> (direct)</td></tr></tbody></table></div></div><div class="section" title="nie:characterSet"><div class="titlepage"><div><div><h4 class="title"><a name="nie:characterSet"></a>nie:characterSet</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>characterSet</td></tr><tr><td align="right">Description</td><td>Characterset in which the content of the InformationElement was created. Example: ISO-8859-1, UTF-8. One of the registered character sets at http://www.iana.org/assignments/character-sets. This characterSet is used to interpret any textual parts of the content. If more than one characterSet is used within one data object, use more specific properties.</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td>xsd:string</td></tr><tr><td align="right">Maximum Cardinality</td><td>1</td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td> </td></tr></tbody></table></div></div><div class="section" title="nie:comment"><div class="titlepage"><div><div><h4 class="title"><a name="nie:comment"></a>nie:comment</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>comment</td></tr><tr><td align="right">Description</td><td>A user comment about an InformationElement.</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td>xsd:string</td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td><a class="link" href="ncal.html#ncal:comment" title="ncal:comment">ncal:comment</a> (direct)</td></tr></tbody></table></div></div><div class="section" title="nie:contentCreated"><div class="titlepage"><div><div><h4 class="title"><a name="nie:contentCreated"></a>nie:contentCreated</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>contentCreated</td></tr><tr><td align="right">Description</td><td>The date of the content creation. This may not necessarily be equal to the date when the DataObject (i.e. the physical representation) itself was created. Compare with nie:created property.</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td>xsd:dateTime</td></tr><tr><td align="right">Maximum Cardinality</td><td>1</td></tr><tr><td align="right">Super-properties</td><td><a class="link" href="nao.html#nao:created" title="nao:created">nao:created</a> (direct), <a class="link" href="nao.html#nao:modified" title="nao:modified">nao:modified</a>, <a class="link" href="nie.html#nie:contentModified" title="nie:contentModified">nie:contentModified</a> (direct), <a class="link" href="nie.html#nie:informationElementDate" title="nie:informationElementDate">nie:informationElementDate</a> (direct), <a class="link" href="nao.html#nao:annotation" title="nao:annotation">nao:annotation</a></td></tr><tr><td align="right">Sub-properties</td><td><a class="link" href="nmo.html#nmo:sentDate" title="nmo:sentDate">nmo:sentDate</a> (direct)</td></tr></tbody></table></div></div><div class="section" title="nie:contentLastModified"><div class="titlepage"><div><div><h4 class="title"><a name="nie:contentLastModified"></a>nie:contentLastModified</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>contentLastModified</td></tr><tr><td align="right">Description</td><td>The date of the last modification of the original content (not its corresponding DataObject or local copy). Compare with nie:lastModified.</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td>xsd:dateTime</td></tr><tr><td align="right">Maximum Cardinality</td><td>1</td></tr><tr><td align="right">Super-properties</td><td><a class="link" href="nao.html#nao:lastModified" title="nao:lastModified">nao:lastModified</a> (direct), <a class="link" href="nao.html#nao:modified" title="nao:modified">nao:modified</a>, <a class="link" href="nie.html#nie:contentModified" title="nie:contentModified">nie:contentModified</a> (direct), <a class="link" href="nie.html#nie:informationElementDate" title="nie:informationElementDate">nie:informationElementDate</a> (direct), <a class="link" href="nao.html#nao:annotation" title="nao:annotation">nao:annotation</a></td></tr><tr><td align="right">Sub-properties</td><td> </td></tr></tbody></table></div></div><div class="section" title="nie:contentModified"><div class="titlepage"><div><div><h4 class="title"><a name="nie:contentModified"></a>nie:contentModified</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>modified</td></tr><tr><td align="right">Description</td><td>The date of a modification of the original content (not its corresponding DataObject or local copy). Compare with nie:modified.</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td>xsd:dateTime</td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td><a class="link" href="nie.html#nie:contentCreated" title="nie:contentCreated">nie:contentCreated</a> (direct), <a class="link" href="nie.html#nie:contentLastModified" title="nie:contentLastModified">nie:contentLastModified</a> (direct), <a class="link" href="nmo.html#nmo:sentDate" title="nmo:sentDate">nmo:sentDate</a></td></tr><tr><td align="right">Mentioned in</td><td><a class="xref" href="nuao.html#nuao:sec-basic-usage" title="Basic Usage">Basic Usage</a></td></tr></tbody></table></div></div><div class="section" title="nie:contentSize"><div class="titlepage"><div><div><h4 class="title"><a name="nie:contentSize"></a>nie:contentSize</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>contentSize</td></tr><tr><td align="right">Description</td><td>The size of the content. This property can be used whenever the size of the content of an InformationElement differs from the size of the DataObject. (e.g. because of compression, encoding, encryption or any other representation issues). The contentSize in expressed in bytes.</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td>xsd:integer</td></tr><tr><td align="right">Maximum Cardinality</td><td>1</td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td> </td></tr></tbody></table></div></div><div class="section" title="nie:copyright"><div class="titlepage"><div><div><h4 class="title"><a name="nie:copyright"></a>nie:copyright</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>copyright</td></tr><tr><td align="right">Description</td><td>Content copyright</td></tr><tr><td align="right">Domain</td><td> </td></tr><tr><td align="right">Range</td><td>xsd:string</td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td><a class="link" href="nie.html#nie:legal" title="nie:legal">nie:legal</a> (direct)</td></tr><tr><td align="right">Sub-properties</td><td><a class="link" href="nexif.html#nexif:copyright" title="nexif:copyright (deprecated)">nexif:copyright</a> (direct)</td></tr></tbody></table></div></div><div class="section" title="nie:coreGraph (deprecated)"><div class="titlepage"><div><div><h4 class="title"><a name="nie:coreGraph"></a>nie:coreGraph <span class="emphasis"><em>(deprecated)</em></span></h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>coreGraph</td></tr><tr><td align="right">Description</td><td>Connects the data object with the graph that contains information about it. Deprecated in favor of a more generic nao:isDataGraphFor.</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a></td></tr><tr><td align="right">Range</td><td><a class="link" href="nrl.html#nrl:InstanceBase" title="nrl:InstanceBase">nrl:InstanceBase</a></td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td> </td></tr></tbody></table></div></div><div class="section" title="nie:created"><div class="titlepage"><div><div><h4 class="title"><a name="nie:created"></a>nie:created</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>created</td></tr><tr><td align="right">Description</td><td>Date of creation of the DataObject. Note that this date refers to the creation of the DataObject itself (i.e. the physical representation). Compare with nie:contentCreated.</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a></td></tr><tr><td align="right">Range</td><td>xsd:dateTime</td></tr><tr><td align="right">Maximum Cardinality</td><td>1</td></tr><tr><td align="right">Super-properties</td><td><a class="link" href="nao.html#nao:modified" title="nao:modified">nao:modified</a>, <a class="link" href="nie.html#nie:modified" title="nie:modified">nie:modified</a> (direct), <a class="link" href="nao.html#nao:created" title="nao:created">nao:created</a> (direct), <a class="link" href="nao.html#nao:annotation" title="nao:annotation">nao:annotation</a></td></tr><tr><td align="right">Sub-properties</td><td><a class="link" href="nfo.html#nfo:fileCreated" title="nfo:fileCreated">nfo:fileCreated</a> (direct), <a class="link" href="ncal.html#ncal:created" title="ncal:created">ncal:created</a> (direct)</td></tr></tbody></table></div></div><div class="section" title="nie:dataSource"><div class="titlepage"><div><div><h4 class="title"><a name="nie:dataSource"></a>nie:dataSource</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>dataSource</td></tr><tr><td align="right">Description</td><td>Marks the provenance of a DataObject, what source does a data object come from.</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a></td></tr><tr><td align="right">Range</td><td><a class="link" href="nie.html#nie:DataSource" title="nie:DataSource">nie:DataSource</a></td></tr><tr><td align="right">Minimum Cardinality</td><td>1</td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td> </td></tr><tr><td align="right">Mentioned in</td><td><a class="xref" href="nie.html#nie:sec-datasources" title="Data Sources">Data Sources</a></td></tr></tbody></table></div></div><div class="section" title="nie:depends"><div class="titlepage"><div><div><h4 class="title"><a name="nie:depends"></a>nie:depends</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>depends</td></tr><tr><td align="right">Description</td><td>Dependency relation. A piece of content depends on another piece of data in order to be properly understood/used/interpreted.</td></tr><tr><td align="right">Domain</td><td> </td></tr><tr><td align="right">Range</td><td><a class="link" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a></td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td><a class="link" href="nie.html#nie:relatedTo" title="nie:relatedTo">nie:relatedTo</a> (direct)</td></tr><tr><td align="right">Sub-properties</td><td> </td></tr></tbody></table></div></div><div class="section" title="nie:description"><div class="titlepage"><div><div><h4 class="title"><a name="nie:description"></a>nie:description</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>description</td></tr><tr><td align="right">Description</td><td>A textual description of the resource. This property may be used for any metadata fields that provide some meta-information or comment about a resource in the form of a passage of text. This property is not to be confused with nie:plainTextContent. Use more specific subproperties wherever possible.</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td>xsd:string</td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td><a class="link" href="nao.html#nao:annotation" title="nao:annotation">nao:annotation</a>, <a class="link" href="nao.html#nao:description" title="nao:description">nao:description</a> (direct)</td></tr><tr><td align="right">Sub-properties</td><td><a class="link" href="nmm.html#nmm:synopsis" title="nmm:synopsis">nmm:synopsis</a> (direct), <a class="link" href="nco.html#nco:note" title="nco:note">nco:note</a> (direct), <a class="link" href="ncal.html#ncal:description" title="ncal:description">ncal:description</a> (direct)</td></tr></tbody></table></div></div><div class="section" title="nie:disclaimer"><div class="titlepage"><div><div><h4 class="title"><a name="nie:disclaimer"></a>nie:disclaimer</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>disclaimer</td></tr><tr><td align="right">Description</td><td>A disclaimer</td></tr><tr><td align="right">Domain</td><td> </td></tr><tr><td align="right">Range</td><td>xsd:string</td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td><a class="link" href="nie.html#nie:legal" title="nie:legal">nie:legal</a> (direct)</td></tr><tr><td align="right">Sub-properties</td><td> </td></tr></tbody></table></div></div><div class="section" title="nie:generator"><div class="titlepage"><div><div><h4 class="title"><a name="nie:generator"></a>nie:generator</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>generator</td></tr><tr><td align="right">Description</td><td>Software used to "generate" the contents. E.g. a word processor name.</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td>xsd:string</td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td><a class="link" href="ncal.html#ncal:prodid" title="ncal:prodid">ncal:prodid</a> (direct)</td></tr></tbody></table></div></div><div class="section" title="nie:generatorOption"><div class="titlepage"><div><div><h4 class="title"><a name="nie:generatorOption"></a>nie:generatorOption</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>generatorOption</td></tr><tr><td align="right">Description</td><td>A common superproperty for all settings used by the generating software. This may include compression settings, algorithms, autosave, interlaced/non-interlaced etc. Note that this property has no range specified and therefore should not be used directly. Always use more specific properties.</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td> </td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td><a class="link" href="ncal.html#ncal:version" title="ncal:version">ncal:version</a> (direct)</td></tr></tbody></table></div></div><div class="section" title="nie:hasLogicalPart"><div class="titlepage"><div><div><h4 class="title"><a name="nie:hasLogicalPart"></a>nie:hasLogicalPart</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>hasLogicalPart</td></tr><tr><td align="right">Description</td><td>Generic property used to express 'logical' containment relationships between InformationElements. NIE extensions are encouraged to provide more specific subproperties of this one. It is advisable for actual instances of InformationElement to use those specific subproperties. Note the difference between 'physical' containment (hasPart) and logical containment (hasLogicalPart)</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td><a class="link" href="nfo.html#nfo:containsBookmarkFolder" title="nfo:containsBookmarkFolder">nfo:containsBookmarkFolder</a> (direct), <a class="link" href="nfo.html#nfo:containsBookmark" title="nfo:containsBookmark">nfo:containsBookmark</a> (direct)</td></tr><tr><td align="right">Inverse Property</td><td><a class="link" href="nie.html#nie:isLogicalPartOf" title="nie:isLogicalPartOf">nie:isLogicalPartOf</a></td></tr></tbody></table></div></div><div class="section" title="nie:hasPart"><div class="titlepage"><div><div><h4 class="title"><a name="nie:hasPart"></a>nie:hasPart</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>hasPart</td></tr><tr><td align="right">Description</td><td>Generic property used to express 'physical' containment relationships between DataObjects. NIE extensions are encouraged to provide more specific subproperties of this one. It is advisable for actual instances of DataObjects to use those specific subproperties. Note to the developers: Please be aware of the distinction between containment relation and provenance. The hasPart relation models physical containment, an InformationElement (a nmo:Message) can have a 'physical' part (an nfo:Attachment).  Also, please note the difference between physical containment (hasPart) and logical containment (hasLogicalPart) the former has more strict meaning. They may occur independently of each other.</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td><a class="link" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a></td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td><a class="link" href="nie.html#nie:relatedTo" title="nie:relatedTo">nie:relatedTo</a> (direct)</td></tr><tr><td align="right">Sub-properties</td><td><a class="link" href="nco.html#nco:containsContact" title="nco:containsContact">nco:containsContact</a> (direct), <a class="link" href="nco.html#nco:sound" title="nco:sound">nco:sound</a> (direct), <a class="link" href="nco.html#nco:key" title="nco:key">nco:key</a> (direct), <a class="link" href="ncal.html#ncal:hasAlarm" title="ncal:hasAlarm">ncal:hasAlarm</a> (direct), <a class="link" href="nco.html#nco:photo" title="nco:photo">nco:photo</a> (direct), <a class="link" href="nmo.html#nmo:hasAttachment" title="nmo:hasAttachment">nmo:hasAttachment</a> (direct), <a class="link" href="ncal.html#ncal:attach" title="ncal:attach">ncal:attach</a> (direct), <a class="link" href="ncal.html#ncal:component" title="ncal:component">ncal:component</a> (direct), <a class="link" href="nfo.html#nfo:hasMediaStream" title="nfo:hasMediaStream">nfo:hasMediaStream</a> (direct), <a class="link" href="nco.html#nco:logo" title="nco:logo">nco:logo</a> (direct)</td></tr><tr><td align="right">Inverse Property</td><td><a class="link" href="nie.html#nie:isPartOf" title="nie:isPartOf">nie:isPartOf</a></td></tr></tbody></table></div></div><div class="section" title="nie:htmlContent"><div class="titlepage"><div><div><h4 class="title"><a name="nie:htmlContent"></a>nie:htmlContent</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>html content</td></tr><tr><td align="right">Description</td><td>The HTML content of an information element. This property can be used to store text including formatting in a generic fashion.</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td>xsd:string</td></tr><tr><td align="right">Maximum Cardinality</td><td>1</td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td><a class="link" href="nmo.html#nmo:htmlMessageContent" title="nmo:htmlMessageContent">nmo:htmlMessageContent</a> (direct)</td></tr></tbody></table></div></div><div class="section" title="nie:identifier"><div class="titlepage"><div><div><h4 class="title"><a name="nie:identifier"></a>nie:identifier</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>identifier</td></tr><tr><td align="right">Description</td><td>An unambiguous reference to the InformationElement within a given context. Recommended best practice is to identify the resource by means of a string conforming to a formal identification system.</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td>xsd:string</td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td><a class="link" href="nao.html#nao:identifier" title="nao:identifier">nao:identifier</a> (direct)</td></tr><tr><td align="right">Sub-properties</td><td><a class="link" href="nmm.html#nmm:musicBrainzAlbumID" title="nmm:musicBrainzAlbumID">nmm:musicBrainzAlbumID</a> (direct), <a class="link" href="nmm.html#nmm:musicCDIdentifier" title="nmm:musicCDIdentifier">nmm:musicCDIdentifier</a> (direct), <a class="link" href="nmm.html#nmm:internationalStandardRecordingCode" title="nmm:internationalStandardRecordingCode">nmm:internationalStandardRecordingCode</a> (direct), <a class="link" href="ncal.html#ncal:uid" title="ncal:uid">ncal:uid</a> (direct), <a class="link" href="nmm.html#nmm:musicBrainzTrackID" title="nmm:musicBrainzTrackID">nmm:musicBrainzTrackID</a> (direct), <a class="link" href="nexif.html#nexif:imageUniqueID" title="nexif:imageUniqueID">nexif:imageUniqueID</a> (direct), <a class="link" href="nfo.html#nfo:uuid" title="nfo:uuid">nfo:uuid</a> (direct), <a class="link" href="nmo.html#nmo:messageId" title="nmo:messageId">nmo:messageId</a> (direct), <a class="link" href="nco.html#nco:contactUID" title="nco:contactUID">nco:contactUID</a> (direct)</td></tr></tbody></table></div></div><div class="section" title="nie:informationElementDate"><div class="titlepage"><div><div><h4 class="title"><a name="nie:informationElementDate"></a>nie:informationElementDate</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>informationElementDate</td></tr><tr><td align="right">Description</td><td>A point or period of time associated with an event in the lifecycle of an Information Element. A common superproperty for all date-related properties of InformationElements in the NIE Framework.</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td>xsd:dateTime</td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td><a class="link" href="nie.html#nie:contentCreated" title="nie:contentCreated">nie:contentCreated</a> (direct), <a class="link" href="nie.html#nie:contentLastModified" title="nie:contentLastModified">nie:contentLastModified</a> (direct), <a class="link" href="nmm.html#nmm:releaseDate" title="nmm:releaseDate">nmm:releaseDate</a> (direct), <a class="link" href="nmo.html#nmo:sentDate" title="nmo:sentDate">nmo:sentDate</a></td></tr></tbody></table></div></div><div class="section" title="nie:interpretedAs"><div class="titlepage"><div><div><h4 class="title"><a name="nie:interpretedAs"></a>nie:interpretedAs</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>interpretedAs</td></tr><tr><td align="right">Description</td><td>Links the DataObject with the InformationElement it is interpreted as.</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a></td></tr><tr><td align="right">Range</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td> </td></tr><tr><td align="right">Inverse Property</td><td><a class="link" href="nie.html#nie:isStoredAs" title="nie:isStoredAs">nie:isStoredAs</a></td></tr></tbody></table></div></div><div class="section" title="nie:isLogicalPartOf"><div class="titlepage"><div><div><h4 class="title"><a name="nie:isLogicalPartOf"></a>nie:isLogicalPartOf</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>isLogicalPartOf</td></tr><tr><td align="right">Description</td><td>Generic property used to express 'logical' containment relationships between DataObjects. NIE extensions are encouraged to provide more specific subproperties of this one. It is advisable for actual instances of InformationElement to use those specific subproperties. Note the difference between 'physical' containment (isPartOf) and logical containment (isLogicalPartOf)</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td><a class="link" href="nmm.html#nmm:musicAlbum" title="nmm:musicAlbum">nmm:musicAlbum</a> (direct)</td></tr><tr><td align="right">Inverse Property</td><td><a class="link" href="nie.html#nie:hasLogicalPart" title="nie:hasLogicalPart">nie:hasLogicalPart</a></td></tr></tbody></table></div></div><div class="section" title="nie:isPartOf"><div class="titlepage"><div><div><h4 class="title"><a name="nie:isPartOf"></a>nie:isPartOf</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>isPartOf</td></tr><tr><td align="right">Description</td><td>Generic property used to express containment relationships between DataObjects. NIE extensions are encouraged to provide more specific subproperties of this one. It is advisable for actual instances of DataObjects to use those specific subproperties. Note to the developers: Please be aware of the distinction between containment relation and provenance. The isPartOf relation models physical containment, a nie:DataObject (e.g. an nfo:Attachment) is a 'physical' part of an nie:InformationElement (a nmo:Message). Also, please note the difference between physical containment (isPartOf) and logical containment (isLogicalPartOf) the former has more strict meaning. They may occur independently of each other.</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a></td></tr><tr><td align="right">Range</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td><a class="link" href="nfo.html#nfo:belongsToContainer" title="nfo:belongsToContainer">nfo:belongsToContainer</a> (direct)</td></tr><tr><td align="right">Inverse Property</td><td><a class="link" href="nie.html#nie:hasPart" title="nie:hasPart">nie:hasPart</a></td></tr></tbody></table></div></div><div class="section" title="nie:isStoredAs"><div class="titlepage"><div><div><h4 class="title"><a name="nie:isStoredAs"></a>nie:isStoredAs</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>isStoredAs</td></tr><tr><td align="right">Description</td><td>Links the information element with the DataObject it is stored in.</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td><a class="link" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a></td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td> </td></tr><tr><td align="right">Inverse Property</td><td><a class="link" href="nie.html#nie:interpretedAs" title="nie:interpretedAs">nie:interpretedAs</a></td></tr></tbody></table></div></div><div class="section" title="nie:keyword"><div class="titlepage"><div><div><h4 class="title"><a name="nie:keyword"></a>nie:keyword</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>keyword</td></tr><tr><td align="right">Description</td><td>Adapted DublinCore: The topic of the content of the resource, as keyword. No sentences here. Recommended best practice is to select a value from a controlled vocabulary or formal classification scheme. </td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td>xsd:string</td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td> </td></tr></tbody></table></div></div><div class="section" title="nie:language"><div class="titlepage"><div><div><h4 class="title"><a name="nie:language"></a>nie:language</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>language</td></tr><tr><td align="right">Description</td><td>Language the InformationElement is expressed in. This property applies to the data object in its entirety. If the data object is divisible into parts expressed in multiple languages - more specific properties should be used. Users are encouraged to use the two-letter code specified in the RFC 3066</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td>xsd:string</td></tr><tr><td align="right">Maximum Cardinality</td><td>1</td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td> </td></tr></tbody></table></div></div><div class="section" title="nie:lastModified"><div class="titlepage"><div><div><h4 class="title"><a name="nie:lastModified"></a>nie:lastModified</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>lastModified</td></tr><tr><td align="right">Description</td><td>Last modification date of the DataObject. Note that this date refers to the modification of the DataObject itself (i.e. the physical representation). Compare with nie:contentLastModified.</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a></td></tr><tr><td align="right">Range</td><td>xsd:dateTime</td></tr><tr><td align="right">Maximum Cardinality</td><td>1</td></tr><tr><td align="right">Super-properties</td><td><a class="link" href="nao.html#nao:lastModified" title="nao:lastModified">nao:lastModified</a> (direct), <a class="link" href="nao.html#nao:modified" title="nao:modified">nao:modified</a>, <a class="link" href="nie.html#nie:modified" title="nie:modified">nie:modified</a> (direct), <a class="link" href="nao.html#nao:annotation" title="nao:annotation">nao:annotation</a></td></tr><tr><td align="right">Sub-properties</td><td><a class="link" href="nfo.html#nfo:fileLastModified" title="nfo:fileLastModified (deprecated)">nfo:fileLastModified</a> (direct), <a class="link" href="nexif.html#nexif:dateTime" title="nexif:dateTime">nexif:dateTime</a> (direct)</td></tr></tbody></table></div></div><div class="section" title="nie:lastRefreshed"><div class="titlepage"><div><div><h4 class="title"><a name="nie:lastRefreshed"></a>nie:lastRefreshed</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>lastRefreshed</td></tr><tr><td align="right">Description</td><td>Date when information about this data object was retrieved (for the first time) or last refreshed from the data source. This property is important for metadata extraction applications that don't receive any notifications of changes in the data source and have to poll it regularly. This may lead to information becoming out of date. In these cases this property may be used to determine the age of data, which is an important element of it's dependability. </td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a></td></tr><tr><td align="right">Range</td><td>xsd:dateTime</td></tr><tr><td align="right">Maximum Cardinality</td><td>1</td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td> </td></tr></tbody></table></div></div><div class="section" title="nie:legal"><div class="titlepage"><div><div><h4 class="title"><a name="nie:legal"></a>nie:legal</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>legal</td></tr><tr><td align="right">Description</td><td>A common superproperty for all properties that point at legal information about an Information Element</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td>xsd:string</td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td><a class="link" href="nexif.html#nexif:copyright" title="nexif:copyright (deprecated)">nexif:copyright</a>, <a class="link" href="nie.html#nie:disclaimer" title="nie:disclaimer">nie:disclaimer</a> (direct), <a class="link" href="nie.html#nie:copyright" title="nie:copyright">nie:copyright</a> (direct), <a class="link" href="nie.html#nie:license" title="nie:license">nie:license</a> (direct), <a class="link" href="nie.html#nie:licenseType" title="nie:licenseType">nie:licenseType</a> (direct)</td></tr></tbody></table></div></div><div class="section" title="nie:license"><div class="titlepage"><div><div><h4 class="title"><a name="nie:license"></a>nie:license</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>license</td></tr><tr><td align="right">Description</td><td>Terms and intellectual property rights licensing conditions.</td></tr><tr><td align="right">Domain</td><td> </td></tr><tr><td align="right">Range</td><td>xsd:string</td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td><a class="link" href="nie.html#nie:legal" title="nie:legal">nie:legal</a> (direct)</td></tr><tr><td align="right">Sub-properties</td><td> </td></tr></tbody></table></div></div><div class="section" title="nie:licenseType"><div class="titlepage"><div><div><h4 class="title"><a name="nie:licenseType"></a>nie:licenseType</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>licenseType</td></tr><tr><td align="right">Description</td><td>The type of the license. Possible values for this field may include "GPL", "BSD", "Creative Commons" etc.</td></tr><tr><td align="right">Domain</td><td> </td></tr><tr><td align="right">Range</td><td>xsd:string</td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td><a class="link" href="nie.html#nie:legal" title="nie:legal">nie:legal</a> (direct)</td></tr><tr><td align="right">Sub-properties</td><td> </td></tr></tbody></table></div></div><div class="section" title="nie:links"><div class="titlepage"><div><div><h4 class="title"><a name="nie:links"></a>nie:links</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>links</td></tr><tr><td align="right">Description</td><td>A linking relation. A piece of content links/mentions a piece of data</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td><a class="link" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a></td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td><a class="link" href="nie.html#nie:relatedTo" title="nie:relatedTo">nie:relatedTo</a> (direct)</td></tr><tr><td align="right">Sub-properties</td><td><a class="link" href="nfo.html#nfo:bookmarks" title="nfo:bookmarks">nfo:bookmarks</a> (direct)</td></tr></tbody></table></div></div><div class="section" title="nie:mimeType"><div class="titlepage"><div><div><h4 class="title"><a name="nie:mimeType"></a>nie:mimeType</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>mimeType</td></tr><tr><td align="right">Description</td><td>The mime type of the resource, if available. Example: "text/plain". See http://www.iana.org/assignments/media-types/. This property applies to data objects that can be described with one mime type. In cases where the object as a whole has one mime type, while it's parts have other mime types, or there is no mime type that can be applied to the object as a whole, but some parts of the content have mime types - use more specific properties.</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td>xsd:string</td></tr><tr><td align="right">Maximum Cardinality</td><td>1</td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td><a class="link" href="nmo.html#nmo:contentMimeType" title="nmo:contentMimeType">nmo:contentMimeType</a> (direct)</td></tr></tbody></table></div></div><div class="section" title="nie:modified"><div class="titlepage"><div><div><h4 class="title"><a name="nie:modified"></a>nie:modified</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>modified</td></tr><tr><td align="right">Description</td><td>Date the DataObject was changed in any way.  Note that this date refers to the modification of the DataObject itself (i.e. the physical representation). Compare with nie:contentModified.</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a></td></tr><tr><td align="right">Range</td><td>xsd:dateTime</td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td><a class="link" href="nfo.html#nfo:fileCreated" title="nfo:fileCreated">nfo:fileCreated</a>, <a class="link" href="nfo.html#nfo:fileLastModified" title="nfo:fileLastModified (deprecated)">nfo:fileLastModified</a>, <a class="link" href="nexif.html#nexif:dateTime" title="nexif:dateTime">nexif:dateTime</a>, <a class="link" href="nie.html#nie:created" title="nie:created">nie:created</a> (direct), <a class="link" href="nie.html#nie:lastModified" title="nie:lastModified">nie:lastModified</a> (direct), <a class="link" href="ncal.html#ncal:created" title="ncal:created">ncal:created</a></td></tr><tr><td align="right">Mentioned in</td><td><a class="xref" href="nuao.html#nuao:sec-basic-usage" title="Basic Usage">Basic Usage</a></td></tr></tbody></table></div></div><div class="section" title="nie:plainTextContent"><div class="titlepage"><div><div><h4 class="title"><a name="nie:plainTextContent"></a>nie:plainTextContent</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>plainTextContent</td></tr><tr><td align="right">Description</td><td>Plain-text representation of the content of a InformationElement with all markup removed. The main purpose of this property is full-text indexing and search. Its exact content is considered application-specific. The user can make no assumptions about what is and what is not contained within. Applications should use more specific properties wherever possible.</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td>xsd:string</td></tr><tr><td align="right">Maximum Cardinality</td><td>1</td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td><a class="link" href="nmo.html#nmo:plainTextMessageContent" title="nmo:plainTextMessageContent">nmo:plainTextMessageContent</a> (direct)</td></tr></tbody></table></div></div><div class="section" title="nie:relatedTo"><div class="titlepage"><div><div><h4 class="title"><a name="nie:relatedTo"></a>nie:relatedTo</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>relatedTo</td></tr><tr><td align="right">Description</td><td>A common superproperty for all relations between a piece of content and other pieces of data (which may be interpreted as other pieces of content).</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td><a class="link" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a></td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td><a class="link" href="nmo.html#nmo:hasAttachment" title="nmo:hasAttachment">nmo:hasAttachment</a>, <a class="link" href="nie.html#nie:links" title="nie:links">nie:links</a> (direct), <a class="link" href="nco.html#nco:containsContact" title="nco:containsContact">nco:containsContact</a>, <a class="link" href="ncal.html#ncal:component" title="ncal:component">ncal:component</a>, <a class="link" href="nco.html#nco:key" title="nco:key">nco:key</a>, <a class="link" href="ncal.html#ncal:hasAlarm" title="ncal:hasAlarm">ncal:hasAlarm</a>, <a class="link" href="nco.html#nco:photo" title="nco:photo">nco:photo</a>, <a class="link" href="nfo.html#nfo:bookmarks" title="nfo:bookmarks">nfo:bookmarks</a>, <a class="link" href="nie.html#nie:hasPart" title="nie:hasPart">nie:hasPart</a> (direct), <a class="link" href="ncal.html#ncal:attach" title="ncal:attach">ncal:attach</a>, <a class="link" href="nco.html#nco:sound" title="nco:sound">nco:sound</a>, <a class="link" href="nie.html#nie:depends" title="nie:depends">nie:depends</a> (direct), <a class="link" href="nfo.html#nfo:hasMediaStream" title="nfo:hasMediaStream">nfo:hasMediaStream</a>, <a class="link" href="nco.html#nco:logo" title="nco:logo">nco:logo</a></td></tr></tbody></table></div></div><div class="section" title="nie:rootElementOf"><div class="titlepage"><div><div><h4 class="title"><a name="nie:rootElementOf"></a>nie:rootElementOf</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>rootElementOf</td></tr><tr><td align="right">Description</td><td>DataObjects extracted from a single data source are organized into a containment tree. This property links the root of that tree with the datasource it has been extracted from</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td><a class="link" href="nie.html#nie:DataSource" title="nie:DataSource">nie:DataSource</a></td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td> </td></tr></tbody></table></div></div><div class="section" title="nie:subject"><div class="titlepage"><div><div><h4 class="title"><a name="nie:subject"></a>nie:subject</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>subject</td></tr><tr><td align="right">Description</td><td>An overall topic of the content of a InformationElement</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td>xsd:string</td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td><a class="link" href="nmo.html#nmo:messageSubject" title="nmo:messageSubject">nmo:messageSubject</a> (direct)</td></tr></tbody></table></div></div><div class="section" title="nie:title"><div class="titlepage"><div><div><h4 class="title"><a name="nie:title"></a>nie:title</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>title</td></tr><tr><td align="right">Description</td><td>Name given to an InformationElement</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td>xsd:string</td></tr><tr><td align="right">Maximum Cardinality</td><td>1</td></tr><tr><td align="right">Super-properties</td><td><a class="link" href="nao.html#nao:prefLabel" title="nao:prefLabel">nao:prefLabel</a> (direct)</td></tr><tr><td align="right">Sub-properties</td><td><a class="link" href="nco.html#nco:fullname" title="nco:fullname">nco:fullname</a> (direct), <a class="link" href="nexif.html#nexif:imageDescription" title="nexif:imageDescription">nexif:imageDescription</a> (direct)</td></tr></tbody></table></div></div><div class="section" title="nie:url"><div class="titlepage"><div><div><h4 class="title"><a name="nie:url"></a>nie:url</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>url</td></tr><tr><td align="right">Description</td><td>URL of a DataObject. It points to the location of the object. A typial usage is FileDataObject. In cases where creating a simple file:// or http:// URL for a file is difficult (e.g. for files inside compressed archives) the applications are encouraged to use conventions defined by Apache Commons VFS Project at http://jakarta.apache.org/  commons/ vfs/ filesystems.html.</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:DataObject" title="nie:DataObject">nie:DataObject</a></td></tr><tr><td align="right">Range</td><td>rdfs:Resource</td></tr><tr><td align="right">Maximum Cardinality</td><td>1</td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td><a class="link" href="nfo.html#nfo:fileUrl" title="nfo:fileUrl (deprecated)">nfo:fileUrl</a> (direct)</td></tr><tr><td align="right">Mentioned in</td><td><a class="xref" href="nfo.html#nfo:sec-remote-resources" title="Remote Resources">Remote Resources</a></td></tr></tbody></table></div></div><div class="section" title="nie:version"><div class="titlepage"><div><div><h4 class="title"><a name="nie:version"></a>nie:version</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>version</td></tr><tr><td align="right">Description</td><td>The current version of the given data object. Exact semantics is unspecified at this level. Use more specific subproperties if needed.</td></tr><tr><td align="right">Domain</td><td><a class="link" href="nie.html#nie:InformationElement" title="nie:InformationElement">nie:InformationElement</a></td></tr><tr><td align="right">Range</td><td>xsd:string</td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td> </td></tr></tbody></table></div></div></div></div>
+
+</div></body></html>

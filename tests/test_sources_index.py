@@ -4,6 +4,7 @@ from pathlib import Path
 
 import pytest
 import yaml
+from rdflib import Dataset
 
 SOURCES = Path(__file__).parent.parent / "sources"
 FIELDS = {
@@ -62,3 +63,10 @@ def test_record_is_complete(record):
 def test_site_paths_are_unique():
     paths = [record["site_path"] for record in records()]
     assert len(paths) == len(set(paths))
+
+
+@pytest.mark.parametrize(
+    "path", [r["path"] for r in records() if r["source_kind"] == "ontology"]
+)
+def test_ontology_source_parses_as_trig(path):
+    assert len(Dataset().parse(SOURCES / path, format="trig"))

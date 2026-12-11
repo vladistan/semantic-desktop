@@ -18,6 +18,9 @@ NCO, PIMO and TMO drafts are in `schema/`.
 | PIMO, personal information model | `src/semanticdesktop/schema/pimo.yaml` | `sources/v011_pimo.trig.in` |
 | TMO, task management | `src/semanticdesktop/schema/tmo.yaml` | `sources/v011_tmo.trig.in` |
 | NCAL, calendar | none yet | `sources/v011_ncal.trig.in` |
+| NIE, information elements | `src/semanticdesktop/schema/nie.yaml` | `sources/v011_nie.trig.in` |
+| NAO, annotations | `src/semanticdesktop/schema/nao.yaml` | `sources/v011_nao.trig.in` |
+| NRL, representation language | `src/semanticdesktop/schema/nrl.yaml` | `sources/v011_nrl.trig.in` |
 
 `sources/index.yaml` records the origin of every file in `sources/`.
 
