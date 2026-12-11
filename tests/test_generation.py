@@ -14,6 +14,7 @@ import pytest
 import stamp_licence
 from linkml_runtime import SchemaView
 from rdflib import OWL, RDF, RDFS, SKOS, Graph, URIRef
+from rdflib.compare import isomorphic
 
 ROOT = Path(__file__).parent.parent
 SCHEMAS = ROOT / "src/semanticdesktop/schema"
@@ -73,8 +74,9 @@ def test_classes_and_properties_are_in_the_w3id_namespace(graphs, module, suffix
 
 @pytest.mark.parametrize("module", MODULES)
 def test_formats_hold_the_same_triples(graphs, module):
-    sizes = {len(graphs[module, suffix]) for suffix in FORMATS}
-    assert len(sizes) == 1
+    turtle = graphs[module, "ttl"]
+    assert isomorphic(turtle, graphs[module, "owl"])
+    assert isomorphic(turtle, graphs[module, "jsonld"])
 
 
 @pytest.mark.parametrize("module", MODULES)

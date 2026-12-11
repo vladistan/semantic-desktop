@@ -17,6 +17,7 @@ def anchored(text):
 
 
 def main(argv):
+    # A build step with a plain file list, so no CLI framework dependency.
     for name in argv:
         page = Path(name)
         page.write_text(anchored(page.read_text(encoding="utf-8")), encoding="utf-8")

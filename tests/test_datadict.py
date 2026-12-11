@@ -75,4 +75,7 @@ def test_a_module_edit_without_new_pages_is_detected(tmp_path):
         encoding="utf-8",
     )
     committed = pages(ROOT / "docs/nco/datadict")
-    assert render(schema, "nco", tmp_path / "out") != committed
+    rendered = render(schema, "nco", tmp_path / "out")
+    old, new = b"Aggregates three properties", b"Groups three properties"
+    assert old in committed["index.md"]
+    assert rendered == committed | {"index.md": committed["index.md"].replace(old, new)}

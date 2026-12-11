@@ -23,6 +23,10 @@ def load(path):
     return yaml.safe_load(path.read_text(encoding="utf-8"))
 
 
+def source_file(module):
+    return f"v011_{module}.trig.in"
+
+
 def records():
     return {r["path"]: r for r in load(ROOT / "sources/index.yaml")}
 
@@ -35,7 +39,7 @@ MODELLED = {s["prefixes"][f"legacy_{m}"]: m for m, s in MODULES.items()}
 def sources():
     return {
         m: conformance.Source(
-            conformance.graph_of(ROOT / f"sources/v011_{m}.trig.in"), m, MODELLED
+            conformance.graph_of(ROOT / "sources" / source_file(m)), m, MODELLED
         )
         for m in MODULES
     }
@@ -54,7 +58,7 @@ def test_module_matches_source(sources, module, check):
 
 @pytest.mark.parametrize("module", MODULES)
 def test_module_header(sources, module):
-    record = records()[f"v011_{module}.trig.in"]
+    record = records()[source_file(module)]
     assert record["module"] == module
     found = conformance.check_header(MODULES[module], sources[module], record)
     assert found == []

@@ -45,7 +45,7 @@ def local(uri):
 
 
 def graph_of(source):
-    """Return the ontology graph of a source file."""
+    """The metadata graph of the file names the graph that holds the terms."""
     dataset = Dataset()
     dataset.parse(Path(source), format="trig")
     (name,) = {o for _, p, o, _ in dataset.quads() if p == NRL.coreGraphMetadataFor}

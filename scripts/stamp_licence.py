@@ -90,6 +90,7 @@ STAMPS = {".ttl": stamp_rdf, ".py": stamp_python}
 
 
 def main(argv):
+    # A build step with a plain file list, so no CLI framework dependency.
     paths = [Path(name) for name in argv]
     unknown = [str(p) for p in paths if p.suffix not in STAMPS]
     if unknown:

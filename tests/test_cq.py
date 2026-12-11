@@ -41,6 +41,10 @@ def terms(module):
             yield name, value, value.meaning
 
 
+def names(module):
+    return {name for name, _, _ in terms(module)}
+
+
 def note(element, key):
     found = element.annotations
     return found[key].value if found and key in found else None
@@ -87,7 +91,7 @@ def missing_names(module):
         conformance.graph_of(ROOT / f"sources/v011_{module}.trig.in"), module, {}
     )
     wanted = {*source.classes, *source.properties, *source.individuals}
-    return sorted(wanted - {name for name, _, _ in terms(module)})
+    return sorted(wanted - names(module))
 
 
 @cases("cq1")
@@ -119,7 +123,7 @@ def test_cq4_superclasses(asked, answer):
 @cases("cq5")
 def test_cq5_original_names_are_present(asked, answer):
     assert missing_names(asked) == answer["missing"]
-    assert set(answer["present"]) <= {name for name, _, _ in terms(asked)}
+    assert set(answer["present"]) <= names(asked)
 
 
 @cases("cq6")
@@ -138,7 +142,7 @@ def test_cq7_deprecated_terms(asked, answer):
     marked = sorted(name for name, element, _ in terms(asked) if element.deprecated)
     assert marked == answer["deprecated"]
     assert not set(answer["not_deprecated"]) & set(marked)
-    assert set(answer["not_deprecated"]) <= {name for name, _, _ in terms(asked)}
+    assert set(answer["not_deprecated"]) <= names(asked)
 
 
 @cases("cq8")
