@@ -9,9 +9,10 @@ taken under the BSD-style terms, with no endorsement by the original authors.
 ## Vocabularies
 
 Modules live in `src/semanticdesktop/schema/`. `base.yaml` holds the root class;
-each vocabulary module is added with its schema file.
+each vocabulary module is added with its schema file. Until then, the earlier
+NCO, PIMO and TMO drafts are in `schema/`.
 
-| Vocabulary | LinkML module | Source |
+| Vocabulary | LinkML module (planned path) | Source |
 |---|---|---|
 | NCO, contacts | `src/semanticdesktop/schema/nco.yaml` | `sources/v011_nco.trig.in` |
 | PIMO, personal information model | `src/semanticdesktop/schema/pimo.yaml` | `sources/v011_pimo.trig.in` |
