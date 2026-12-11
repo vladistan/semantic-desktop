@@ -71,6 +71,10 @@ extra_javascript:
 
 nav:
   - Home: index.md
+  - Data dictionary:
+    - NCO: nco/datadict/index.md
+    - PIMO: pimo/datadict/index.md
+    - TMO: tmo/datadict/index.md
 
 copyright: >-
   Upstream vocabularies copyright the NEPOMUK Consortium and others.

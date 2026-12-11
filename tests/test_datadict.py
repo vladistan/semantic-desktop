@@ -1,0 +1,78 @@
+"""Each committed data dictionary matches its module."""
+
+import os
+import re
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+import anchor_deprecated
+import pytest
+
+ROOT = Path(__file__).parent.parent
+SCHEMAS = ROOT / "src/semanticdesktop/schema"
+GENERATOR = Path(sys.executable).parent / "gen-markdown-datadict"
+MODULES = ("nco", "pimo", "tmo")
+NO_SERVER = "http://127.0.0.1:1"
+
+
+def flags():
+    text = (ROOT / "justfile").read_text(encoding="utf-8")
+    return re.search(r'^datadict_flags := "(.*)"$', text, re.MULTILINE)[1].split()
+
+
+def pages(folder):
+    """Return the bytes of the page and of every diagram."""
+    files = [folder / "index.md", *sorted((folder / "images").glob("*.svg"))]
+    return {str(p.relative_to(folder)): p.read_bytes() for p in files}
+
+
+def render(schema, module, target):
+    """Render from the committed diagram cache; no diagram server answers."""
+    cache = ROOT / f"docs/{module}/datadict/images/.kroki-cache"
+    shutil.copytree(cache, target / "images/.kroki-cache")
+    result = subprocess.run(
+        [
+            GENERATOR,
+            "--anchor-style",
+            "mkdocs",
+            *flags(),
+            "--kroki-server",
+            NO_SERVER,
+            "--diagram-dir",
+            target / "images",
+            schema,
+        ],
+        env={**os.environ, "PYTHONHASHSEED": "0"},
+        capture_output=True,
+        text=True,
+        check=True,
+    )
+    text = result.stdout.replace(f"{target}/", "")
+    (target / "index.md").write_text(text, encoding="utf-8")
+    anchor_deprecated.main([str(target / "index.md")])
+    return pages(target)
+
+
+@pytest.mark.slow
+@pytest.mark.parametrize("module", MODULES)
+def test_committed_pages_match_the_module(tmp_path, module):
+    committed = pages(ROOT / f"docs/{module}/datadict")
+    assert "images/erd_diagram.svg" in committed
+    assert render(SCHEMAS / f"{module}.yaml", module, tmp_path) == committed
+
+
+@pytest.mark.slow
+def test_a_module_edit_without_new_pages_is_detected(tmp_path):
+    for name in ("base", "nco"):
+        shutil.copy(SCHEMAS / f"{name}.yaml", tmp_path)
+    schema = tmp_path / "nco.yaml"
+    text = schema.read_text(encoding="utf-8")
+    assert "Aggregates three properties" in text
+    schema.write_text(
+        text.replace("Aggregates three properties", "Groups three properties"),
+        encoding="utf-8",
+    )
+    committed = pages(ROOT / "docs/nco/datadict")
+    assert render(schema, "nco", tmp_path / "out") != committed

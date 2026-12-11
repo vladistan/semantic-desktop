@@ -27,7 +27,7 @@ config_yaml := "--config-file config.yaml"
 #   --diagram-focus-style STR     Mermaid style of the focused class
 # Example:
 # datadict_flags := "--uris --erd-legend --erd-exclude-slots id --erd-exclude-slots label --diagram-theme-vars docs/assets/diagram-theme.json"
-datadict_flags := ""
+datadict_flags := "--single-erd"
 
 # Netlify site that serves the docs.
 netlify_site_id := env('NETLIFY_SITE_ID', '')
@@ -116,6 +116,7 @@ gen-datadict: _require-kroki _clean-datadict
         --diagram-dir $dir/images \
         {{source_schema_dir}}/$m.yaml > $dir/index.md 2> $log || { cat $log >&2; exit 1; }
       cat $log >&2
+      uv run --group dev python scripts/anchor_deprecated.py $dir/index.md
       if grep -q "Failed to render" $log; then
         echo "error: the diagram server refused a render; the page holds inline Mermaid" >&2; exit 1; fi
       test -s $dir/images/erd_diagram.svg \
