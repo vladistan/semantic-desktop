@@ -26,6 +26,15 @@ def header():
     return [*notice(), f"Licence: {LICENCE}"]
 
 
+class SortedGraph(Graph):
+    """A graph that lists triples in one order, whatever the hash seed."""
+
+    def triples(self, pattern):
+        yield from sorted(
+            super().triples(pattern), key=lambda t: [x.n3() for x in t[:3]]
+        )
+
+
 def canonical(source):
     """Return the graph with the notice triples, stable labels and sorted triples."""
     graph = Graph().parse(source, format="turtle")
@@ -33,10 +42,10 @@ def canonical(source):
         graph.remove((ontology, DCTERMS.license, None))
         graph.add((ontology, DCTERMS.license, URIRef(LICENCE)))
         graph.add((ontology, DCTERMS.rights, Literal("\n".join(notice()))))
-    ordered = Graph()
+    ordered = SortedGraph()
     for prefix, namespace in graph.namespaces():
         ordered.bind(prefix, namespace)
-    for triple in sorted(to_canonical_graph(graph), key=lambda t: [x.n3() for x in t]):
+    for triple in to_canonical_graph(graph):
         ordered.add(triple)
     return ordered
 

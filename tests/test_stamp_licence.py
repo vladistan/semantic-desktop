@@ -1,6 +1,9 @@
 """The stamp step puts the upstream notice on every generated file."""
 
 import json
+import os
+import subprocess
+import sys
 
 import pytest
 import stamp_licence
@@ -77,3 +80,19 @@ def test_python_header_is_added_once(tmp_path):
 def test_unknown_file_type_exits_2(tmp_path, capsys):
     assert stamp_licence.main([str(tmp_path / "a.txt")]) == 2
     assert "a.txt" in capsys.readouterr().err
+
+
+def test_bytes_do_not_depend_on_the_hash_seed(tmp_path):
+    written = []
+    for seed in ("1", "2"):
+        path = tmp_path / seed / "ex.ttl"
+        path.parent.mkdir()
+        classes = "".join(f"ex:C{n} a owl:Class .\n" for n in range(30))
+        path.write_text(TURTLE + classes, encoding="utf-8")
+        subprocess.run(
+            [sys.executable, stamp_licence.__file__, str(path)],
+            env={**os.environ, "PYTHONHASHSEED": seed},
+            check=True,
+        )
+        written.append([path.with_suffix(f".{s}").read_bytes() for s in FORMATS])
+    assert written[0] == written[1]
