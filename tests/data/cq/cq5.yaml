@@ -1,0 +1,20 @@
+nco:
+  missing: []
+  present:
+  - Role
+  - role
+  - EmailAddress
+  - emailAddress
+pimo:
+  missing: []
+  present:
+  - Task
+  - creator
+  - hasDeprecatedRepresentation
+tmo:
+  missing: []
+  present:
+  - Task
+  - Role
+  - Priority
+  - priority

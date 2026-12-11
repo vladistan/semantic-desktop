@@ -6,7 +6,7 @@ The rules are read from the graph here, apart from the importer that drafts modu
 import re
 from pathlib import Path
 
-from rdflib import RDF, RDFS, XSD, Dataset, Namespace, URIRef
+from rdflib import RDF, RDFS, XSD, Dataset, Namespace
 
 W3ID = "https://w3id.org/semanticdesktop/"
 SITE = "https://semanticdesktop.link/"

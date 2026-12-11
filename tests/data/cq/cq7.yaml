@@ -1,0 +1,15 @@
+nco:
+  deprecated:
+  - AudioIMAccount
+  - VideoIMAccount
+  - contactMediumComment
+  not_deprecated:
+  - IMAccount
+pimo:
+  deprecated: []
+  not_deprecated:
+  - hasDeprecatedRepresentation
+tmo:
+  deprecated: []
+  not_deprecated:
+  - Task

@@ -1,0 +1,21 @@
+tmo:Task:
+- Resource
+- https://w3id.org/semanticdesktop/pimo#Task
+tmo:TaskContainer:
+- Resource
+- https://w3id.org/semanticdesktop/pimo#Collection
+nco:Contact:
+- Role
+- http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement
+- http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Party
+nco:Affiliation:
+- Role
+pimo:Person:
+- Agent
+- Locatable
+- http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Party
+pimo:Location:
+- Thing
+- http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing
+pimo:Thing:
+- ClassOrThing

@@ -1,0 +1,45 @@
+nco:addressLocation:
+  domain: PostalAddress
+  range: http://www.w3.org/2003/01/geo/wgs84_pos#Point
+  multivalued: false
+  required: false
+nco:creator:
+  domain: http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement
+  range: Contact
+  multivalued: true
+  required: false
+nco:hasEmailAddress:
+  domain: Role
+  range: EmailAddress
+  multivalued: true
+  required: false
+pimo:classRole:
+  domain: none declared
+  range: ClassRole
+  multivalued: false
+  required: false
+pimo:datatypeProperty:
+  domain: Thing
+  range: none declared
+  multivalued: true
+  required: false
+tmo:actualTime:
+  domain: none declared
+  range: datetime
+  multivalued: false
+  required: false
+tmo:dependencyDescription:
+  domain: TaskDependency
+  range: none declared
+  multivalued: false
+  required: false
+pimo:hasOtherSlot:
+  domain: http://www.w3.org/1999/02/22-rdf-syntax-ns#Property
+  range: http://www.w3.org/1999/02/22-rdf-syntax-ns#Property http://www.w3.org/2000/01/rdf-schema#Resource
+  multivalued: true
+  required: false
+tmo:createdBy:
+  domain: Attachment
+  range: https://w3id.org/semanticdesktop/pimo#Person
+  multivalued: false
+  required: false
