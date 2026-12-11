@@ -6,6 +6,7 @@ Such paths collide on a case-insensitive file system. Git then shows changes tha
 import collections
 import subprocess
 import sys
+from pathlib import Path
 
 
 def project_paths():
@@ -16,6 +17,11 @@ def project_paths():
         check=True,
     ).stdout
     return [line for line in out.splitlines() if line]
+
+
+def built_paths(site):
+    """Return the files of a built site; a missing folder holds none."""
+    return [p.as_posix() for p in Path(site).rglob("*") if p.is_file()]
 
 
 def collisions(paths):
@@ -32,7 +38,7 @@ def collisions(paths):
 
 
 if __name__ == "__main__":
-    found = collisions(project_paths())
+    found = collisions(project_paths() + built_paths("tmp/site"))
     print(f"case collisions={len(found)}")
     for group in found:
         print("  " + "  <->  ".join(group))

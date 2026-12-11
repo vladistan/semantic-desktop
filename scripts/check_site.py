@@ -1,9 +1,12 @@
-"""Build the site into tmp/site; fail on a warning, a missing anchor, or a remote or missing image."""
+"""Build and assemble the site into tmp/site; fail on a warning, a missing anchor, or a remote or missing image."""
 
 import re
 import subprocess
 import sys
 from pathlib import Path
+
+import assemble_site
+import gen_pages
 
 SITE = Path("tmp/site")
 IMG = re.compile(r'<img[^>]+src="([^"]+)"')
@@ -19,9 +22,18 @@ def build():
     return result.returncode, (result.stdout + result.stderr).splitlines()
 
 
+def pages():
+    """Return the built pages; saved upstream pages are copies, not pages."""
+    return [
+        p
+        for p in SITE.rglob("*.html")
+        if p.relative_to(SITE).parts[0] != "original" or p.name == "index.html"
+    ]
+
+
 def check_images():
     total = remote = missing = 0
-    for page in SITE.rglob("*.html"):
+    for page in pages():
         for src in IMG.findall(page.read_text(encoding="utf-8")):
             total += 1
             if src.startswith(("http:", "https:")):
@@ -40,7 +52,10 @@ def check_images():
 
 
 if __name__ == "__main__":
+    gen_pages.generate(Path.cwd())
     code, log = build()
+    if code == 0:
+        assemble_site.assemble(Path.cwd(), SITE)
     anchors = [line for line in log if "no such anchor" in line]
     warnings = [
         line for line in log if line.startswith("WARNING") and line not in anchors

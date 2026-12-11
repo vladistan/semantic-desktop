@@ -1,0 +1,131 @@
+"""The generated pages: front, licence, changelog, vocabularies, modules, originals."""
+
+import html
+import re
+from pathlib import Path
+
+import gen_pages
+import pytest
+import yaml
+
+ROOT = Path(__file__).parent.parent
+MODULES = ("nco", "pimo", "tmo")
+
+
+def page(root, path):
+    return (root / "site" / path).read_text(encoding="utf-8")
+
+
+def text_of(markup):
+    return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", markup)).split())
+
+
+@pytest.mark.parametrize(
+    "statement",
+    [
+        "attributed adaptation",
+        "BSD-style terms",
+        "no endorsement by the original authors",
+        "no longer resolve",
+        "mirror until the official site is resolved",
+        "Authors, please contact us",
+    ],
+)
+def test_front_page_statements(built_site, statement):
+    assert statement in text_of(page(built_site, "index.html"))
+
+
+@pytest.mark.parametrize("link", ["nco/", "original/", "vocabularies/", "licence/"])
+def test_front_page_links(built_site, link):
+    content = page(built_site, "index.html").split("<article", 1)[1]
+    assert f'href="{link}"' in content.split("</article>")[0]
+
+
+def test_licence_page_holds_the_full_licence(built_site):
+    block = re.search(
+        r"<pre[^>]*>(.*?)</pre>", page(built_site, "licence/index.html"), re.S
+    )
+    licence = (ROOT / "LICENSE").read_text(encoding="utf-8")
+    assert html.unescape(block[1]).strip() == licence.strip()
+
+
+def test_changelog_page_holds_each_entry(built_site):
+    entries = re.findall(r"^## (\S+)", (ROOT / "CHANGELOG.md").read_text(), re.M)
+    shown = text_of(page(built_site, "changelog/index.html"))
+    assert entries
+    assert [v for v in entries if v not in shown] == []
+
+
+@pytest.mark.parametrize("module", MODULES)
+def test_module_page_links_to_the_live_page_and_the_site_copy(built_site, module):
+    content = page(built_site, f"{module}/index.html")
+    assert f'href="https://oscaf.sourceforge.net/{module}.html"' in content
+    assert f'href="../original/oscaf/{module}.html"' in content
+    assert f'href="{module}.yaml"' in content
+
+
+@pytest.mark.parametrize("module", MODULES)
+def test_each_term_has_one_row_with_both_uris(built_site, module):
+    content = page(built_site, f"{module}/index.html")
+    terms = gen_pages.terms(built_site, module)
+    ids = re.findall(r'<tr id="([^"]+)"', content)
+    assert sorted(ids) == sorted(t.name for t in terms)
+    for term in terms:
+        assert term.uri.startswith(f"https://w3id.org/semanticdesktop/{module}#")
+        assert term.legacy.startswith("http://www.semanticdesktop.org/ontologies/")
+
+
+def test_term_rows_cover_classes_properties_and_individuals():
+    terms = {t.name: t for t in gen_pages.terms(ROOT, "nco")}
+    schema = yaml.safe_load((ROOT / "src/semanticdesktop/schema/nco.yaml").read_text())
+    individuals = [v for e in schema["enums"].values() for v in e["permissible_values"]]
+    assert terms["Affiliation"].kind == "class"
+    assert terms["org"].kind == "property"
+    assert terms[individuals[0]].kind == "individual"
+    assert terms["AudioIMAccount"].deprecated
+    assert not terms["Affiliation"].deprecated
+    assert len(terms) == len(schema["classes"]) + len(schema["slots"]) + len(
+        set(individuals)
+    )
+
+
+@pytest.mark.parametrize(
+    "folder", ["oscaf", "wayback", "debsources", "shared-desktop-ontologies/0.11.0-1"]
+)
+def test_listing_page_holds_the_notices(built_site, folder):
+    records = [
+        r
+        for r in yaml.safe_load((ROOT / "sources/index.yaml").read_text())
+        if r["site_path"].startswith(f"original/{folder}/")
+    ]
+    shown = text_of(page(built_site, f"original/{folder}/index.html"))
+    assert records
+    for record in records:
+        assert Path(record["site_path"]).name in shown
+        assert " ".join(record["notice"].split()) in shown
+        assert record["legacy_namespace"] in shown
+        assert record["version"] in shown
+
+
+@pytest.mark.parametrize(
+    "row",
+    [
+        "nco http://www.semanticdesktop.org/ontologies/2007/03/22/nco# https://w3id.org/semanticdesktop/nco#",
+        "nfo http://www.semanticdesktop.org/ontologies/2007/03/22/nfo# not yet modelled",
+        "ndo not recorded not yet modelled",
+    ],
+)
+def test_vocabularies_page_names_each_upstream_vocabulary(built_site, row):
+    assert row in text_of(page(built_site, "vocabularies/index.html"))
+
+
+def test_missing_page_lists_the_modules(built_site):
+    content = page(built_site, "404.html")
+    for target in (*MODULES, "vocabularies"):
+        assert f'href="/{target}/"' in content
+
+
+def test_reference_pages_hold_no_remote_diagram(built_site):
+    assert 'class="mermaid"' not in page(
+        built_site, "nco/reference/classes/Role/index.html"
+    )

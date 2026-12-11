@@ -3,6 +3,7 @@
 import socket
 
 import pytest
+from site_project import build, copy_project
 
 _connect = socket.socket.connect
 
@@ -20,3 +21,9 @@ def _local_connect(sock, address):
 @pytest.fixture(autouse=True)
 def no_network(monkeypatch):
     monkeypatch.setattr(socket.socket, "connect", _local_connect)
+
+
+@pytest.fixture(scope="session")
+def built_site(tmp_path_factory):
+    """Build and assemble the whole site once, in a copy of the project."""
+    return build(copy_project(tmp_path_factory.mktemp("site")))

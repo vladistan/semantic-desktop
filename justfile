@@ -50,7 +50,9 @@ install:
 # Remove generated files; the committed Kroki cache stays
 [group('project management')]
 clean:
-    rm -rf {{proj}} tmp reference site
+    rm -rf {{proj}} tmp reference site overrides {{docdir}}/original
+    rm -f {{docdir}}/index.md {{docdir}}/licence.md {{docdir}}/changelog.md {{docdir}}/vocabularies.md
+    for m in {{modules}}; do rm -rf {{docdir}}/$m/index.md {{docdir}}/$m/$m.yaml {{docdir}}/$m/reference; done
     for m in {{modules}}; do rm -rf {{docdir}}/$m/datadict/index.md {{docdir}}/$m/datadict/images/*.svg {{gendir}}/$m {{pkg}}/$m; done
 
 # --- Model development ------------------------------------------------------
@@ -166,7 +168,7 @@ check-docs:
 check-comments:
     uv run --group dev python scripts/check_comments.py
 
-# Fail when two paths differ only by case; they collide on a case-insensitive file system
+# Fail when two tracked or built paths differ only by case; they collide on a case-insensitive file system
 [group('refactor safety')]
 check-paths:
     uv run --group dev python scripts/check_paths.py
@@ -195,19 +197,42 @@ _test-closure:
 [group('documentation')]
 update-docs: gen-project
 
+# Write the site pages that are not committed
+[group('documentation')]
+gen-pages:
+    uv run --group dev python scripts/gen_pages.py
+
 # Serve the site; 0.0.0.0 exposes it on the network, 127.0.0.1 keeps it local
 [group('documentation')]
-serve-docs: update-docs
+serve-docs: update-docs gen-pages
     uv run --group dev mkdocs serve -a 127.0.0.1:9029
 
 # Alias for serve-docs
 [group('documentation')]
 serve-data-dict: serve-docs
 
-# Build the site into site/; fail on any warning
+# Build and assemble the site into site/ from committed files; fail on any warning
 [group('documentation')]
-build-docs: update-docs
-    uv run --group dev mkdocs build --strict
+build-site: gen-pages
+    uv run --group dev mkdocs build --strict -d site
+    uv run --group dev python scripts/assemble_site.py site
+
+# --- Release ------------------------------------------------------------------
+
+# Copy the stamped files and base.yaml into releases/<version>/; fails when it exists
+[group('release')]
+freeze-release version:
+    uv run --group dev python scripts/release_check.py freeze {{version}}
+
+# Build the site and stop on anything that must not deploy
+[group('release')]
+release-check version: build-site
+    uv run --group dev python scripts/release_check.py check {{version}} --site site
+
+# Check the live site; add --w3id after the w3id registration is merged
+[group('release')]
+smoke *flags:
+    uv run --group dev python scripts/smoke.py {{flags}}
 
 # --- Deployment ---------------------------------------------------------------
 # The Netlify CLI uploads the built site; the host does not build from git.
@@ -215,5 +240,5 @@ build-docs: update-docs
 
 # Upload the site as a draft and print its preview URL; production stays as it is
 [group('deployment')]
-deploy-preview: build-docs
+deploy-preview: build-site
     NETLIFY_SITE_ID={{netlify_site_id}} netlify deploy --no-build --dir site --message "preview $(git describe --tags --always --dirty)"

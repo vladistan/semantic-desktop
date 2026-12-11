@@ -7,6 +7,8 @@ repo_name: vladistan/semantic-desktop
 theme:
   name: material
   font: false
+  # gen_pages writes the 404 page here.
+  custom_dir: overrides
   # Brand assets come from mockups/brand; copy them into docs/assets, then uncomment.
   # logo: assets/logo.png
   # favicon: assets/favicon.png
@@ -71,10 +73,18 @@ extra_javascript:
 
 nav:
   - Home: index.md
+  - Vocabularies: vocabularies.md
+  - Modules:
+    - NCO: nco/index.md
+    - PIMO: pimo/index.md
+    - TMO: tmo/index.md
   - Data dictionary:
     - NCO: nco/datadict/index.md
     - PIMO: pimo/datadict/index.md
     - TMO: tmo/datadict/index.md
+  - Original files: original/index.md
+  - Licence: licence.md
+  - Changelog: changelog.md
 
 copyright: >-
   Upstream vocabularies copyright the NEPOMUK Consortium and others.
