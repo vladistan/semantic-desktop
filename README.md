@@ -36,6 +36,10 @@ other model files.
 | `just gen-project` | Regenerate the Python models and OWL |
 | `just gen-datadict` | Render the data dictionaries; needs `KROKI_SERVER` |
 | `just check-docs` | Build the site; fail on a warning or a missing image |
+| `just build-site` | Build and assemble the site into `site/` |
+| `just freeze-release <v>` | Copy the release files into `releases/<v>/` |
+| `just release-check <v>` | Stop a release that must not deploy |
+| `just smoke` | Check the live site |
 | `just verify` | Compare induced slots, run the tests, build the site |
 
 ## Attribution
