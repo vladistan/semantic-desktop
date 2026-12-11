@@ -187,7 +187,7 @@ def reference_pages(root, module):
         check=True,
         stdout=subprocess.DEVNULL,
     )
-    # Mermaid blocks load a script from another host; the data dictionary has the diagrams.
+    # The site renders no Mermaid; the data dictionary has the diagrams as SVG.
     for page in target.rglob("*.md"):
         page.write_text(
             MERMAID.sub("", page.read_text(encoding="utf-8")), encoding="utf-8"

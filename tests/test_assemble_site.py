@@ -123,3 +123,9 @@ def test_command_line_assembles_into_the_named_folder(tmp_path, monkeypatch):
     monkeypatch.chdir(tmp_path)
     assert assemble_site.main(["out"]) == 0
     assert (tmp_path / "out/_headers").is_file()
+
+
+def test_site_configuration_never_loads_mermaid():
+    # The theme fetches Mermaid from another host for any element a mermaid fence makes.
+    config = (Path(__file__).parent.parent / "mkdocs.yml").read_text(encoding="utf-8")
+    assert "mermaid" not in config
