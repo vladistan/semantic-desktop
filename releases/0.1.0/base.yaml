@@ -1,0 +1,41 @@
+id: https://w3id.org/semanticdesktop/base
+name: base
+title: Semantic Desktop base
+description: >-
+  The root of the class hierarchy that every vocabulary module imports.
+license: >-
+  BSD-style terms of the upstream LICENSE (upstream offers BSD-style or
+  CC BY-SA 3.0): https://semanticdesktop.link/licence/
+version: 0.1.0
+prefixes:
+  linkml: https://w3id.org/linkml/
+  rdfs: http://www.w3.org/2000/01/rdf-schema#
+  xsd: http://www.w3.org/2001/XMLSchema#
+  base: https://w3id.org/semanticdesktop/base#
+default_prefix: base
+default_range: string
+imports:
+  - linkml:types
+
+types:
+  xsdDuration:
+    description: A length of time in the XML Schema duration form.
+    uri: xsd:duration
+    typeof: string
+    repr: str
+
+slots:
+  id:
+    description: Identifier of a resource.
+    identifier: true
+    required: true
+    range: uriorcurie
+    slot_uri: base:id
+
+classes:
+  Resource:
+    description: Anything that has an identifier; the root of every module.
+    class_uri: rdfs:Resource
+    tree_root: true
+    slots:
+      - id

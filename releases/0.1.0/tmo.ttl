@@ -1,0 +1,2102 @@
+# Copyright 2007, NEPOMUK Consortium
+# Copyright 2007-2009, DFKI
+# Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+# Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+# Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+# Copyright 2010, Andrew Lake <jamboarder@yahoo.com>
+# Licence: https://semanticdesktop.link/licence/
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix legacy_tmo: <http://www.semanticdesktop.org/ontologies/2008/05/20/tmo#> .
+@prefix linkml: <https://w3id.org/linkml/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tmo: <https://w3id.org/semanticdesktop/tmo#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/semanticdesktop/base#XsdDuration> a owl:Class,
+        linkml:TypeDefinition ;
+    rdfs:subClassOf linkml:String .
+
+tmo:containsTask a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "containsTask" ;
+    dcterms:title "containsTask" ;
+    rdfs:domain tmo:TaskContainer ;
+    rdfs:range tmo:Task ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/pimo#hasPart> ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:containsTask ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:dependency a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "dependency" ;
+    dcterms:title "dependency" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range tmo:TaskDependency ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:dependency ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:dependencyType a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "dependencyType" ;
+    dcterms:title "dependencyType" ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:dependencyType ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    tmo:domain_declared "false" .
+
+tmo:logEntry a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "logEntry" ;
+    dcterms:title "logEntry" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:logEntry ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:taskGoal a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "taskGoal" ;
+    dcterms:title "taskGoal" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:taskGoal ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+<https://w3id.org/semanticdesktop/base#id> a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "id" ;
+    rdfs:range linkml:Uriorcurie ;
+    skos:definition "Identifier of a resource." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/base> .
+
+tmo:AgentAbilityCarrier a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "AgentAbilityCarrier" ;
+    dcterms:title "AgentAbilityCarrier" ;
+    rdfs:subClassOf tmo:AbilityCarrier ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:AgentAbilityCarrier,
+        tmo:AgentAbilityCarrier ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    tmo:role "abstract" .
+
+tmo:AssociationDependency a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "AssociationDependency" ;
+    dcterms:title "AssociationDependency" ;
+    rdfs:subClassOf tmo:UndirectedDependency ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:AssociationDependency,
+        tmo:AssociationDependency ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:Interdependence a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Interdependence" ;
+    dcterms:title "Interdependence" ;
+    rdfs:subClassOf tmo:UndirectedDependency ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:Interdependence,
+        tmo:Interdependence ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:PredecessorDependency a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "PredecessorDependency" ;
+    dcterms:title "PredecessorDependency" ;
+    rdfs:subClassOf tmo:PredecessorSuccessorDependency ;
+    skos:definition "In a  PredecessorDependency the dependencyMemberA is the task which is to be executed before dependencyMemberB." ;
+    skos:exactMatch legacy_tmo:PredecessorDependency,
+        tmo:PredecessorDependency ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:Role a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Role" ;
+    dcterms:title "Role" ;
+    rdfs:subClassOf tmo:AbilityCarrier ;
+    skos:definition "examples: Architect, Developer, ..." ;
+    skos:exactMatch legacy_tmo:Role,
+        tmo:Role ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:SimilarityDependence a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "SimilarityDependence" ;
+    dcterms:title "SimilarityDependence" ;
+    rdfs:subClassOf tmo:UndirectedDependency ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:SimilarityDependence,
+        tmo:SimilarityDependence ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:Skill a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Skill" ;
+    dcterms:title "Skill" ;
+    rdfs:subClassOf tmo:AbilityCarrier ;
+    skos:definition "examples are e.g. technologies like Java, XML,  ..." ;
+    skos:exactMatch legacy_tmo:Skill,
+        tmo:Skill ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:SuccessorDependency a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "SuccessorDependency" ;
+    dcterms:title "SuccessorDependency" ;
+    rdfs:subClassOf tmo:PredecessorSuccessorDependency ;
+    skos:definition "In a SuccessorrDependency the dependencyMemberA is the task which is to be executed after dependencyMemberB." ;
+    skos:exactMatch legacy_tmo:SuccessorDependency,
+        tmo:SuccessorDependency ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:SuperSubTaskDependency a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "SuperSubTaskDependency" ;
+    dcterms:title "SuperSubTaskDependency" ;
+    rdfs:subClassOf tmo:TaskDependency ;
+    skos:definition "By means of the SuperSubTaskDependency one can further describe the subtask-supertask relation .e.g by an descriptin. This enables an n-ary relation between subtask and supertask." ;
+    skos:exactMatch legacy_tmo:SuperSubTaskDependency,
+        tmo:SuperSubTaskDependency ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:abilityCarrier a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "abilityCarrier" ;
+    dcterms:title "abilityCarrier" ;
+    rdfs:domain tmo:AbilityCarrierInvolvement ;
+    rdfs:range tmo:AbilityCarrier ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/pimo#associationMember> ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:abilityCarrier ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:abilityCarrierInvolvement a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "abilityCarrierInvolvement" ;
+    dcterms:title "abilityCarrierInvolvement" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range tmo:AbilityCarrierInvolvement ;
+    owl:inverseOf tmo:abilityCarrierTask ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:abilityCarrierInvolvement ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:abilityCarrierRole a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "abilityCarrierRole" ;
+    dcterms:title "abilityCarrierRole" ;
+    rdfs:domain tmo:AbilityCarrierInvolvement ;
+    rdfs:range tmo:AbilityCarrierRole ;
+    rdfs:subPropertyOf tmo:stateTypeRole ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:abilityCarrierRole ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:actualCompletion a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "actualCompletion" ;
+    dcterms:title "actualCompletion" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range linkml:String ;
+    rdfs:subPropertyOf tmo:progress ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:actualCompletion ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:actualEndTime a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "actualEndTime" ;
+    dcterms:title "actualEndTime" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range linkml:Datetime ;
+    rdfs:subPropertyOf tmo:actualTime,
+        tmo:endTime ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:actualEndTime ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:actualStartTime a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "actualStartTime" ;
+    dcterms:title "actualStartTime" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range linkml:Datetime ;
+    rdfs:subPropertyOf tmo:actualTime,
+        tmo:startTime ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:actualStartTime ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:attachment a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "attachment" ;
+    dcterms:title "attachment" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range tmo:Attachment ;
+    owl:inverseOf tmo:attachmentTask ;
+    skos:definition "connects a Task with an Attachment object. Attachments are associations of Things." ;
+    skos:exactMatch legacy_tmo:attachment ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:attachmentReference a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "attachmentReference" ;
+    dcterms:title "attachmentReference" ;
+    rdfs:domain tmo:Attachment ;
+    rdfs:range rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/pimo#associationMember> ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:attachmentReference ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:attachmentRole a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "attachmentRole" ;
+    dcterms:title "attachmentRole" ;
+    rdfs:domain tmo:Attachment ;
+    rdfs:range tmo:AttachmentRole ;
+    rdfs:subPropertyOf tmo:stateTypeRole ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:attachmentRole ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:contextTask a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "contextTask" ;
+    dcterms:title "contextTask" ;
+    rdfs:range tmo:Task ;
+    owl:inverseOf tmo:contextThread ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:contextTask ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    tmo:domain_declared "false" .
+
+tmo:createdBy a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "createdBy" ;
+    dcterms:title "createdBy" ;
+    rdfs:domain tmo:Attachment ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:createdBy ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    tmo:range_term "https://w3id.org/semanticdesktop/pimo#Person" .
+
+tmo:delegability a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "delegability" ;
+    dcterms:title "delegability" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range tmo:Delegability ;
+    rdfs:subPropertyOf tmo:timemanagement ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:delegability ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:dependencyDescription a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "dependencyDescription" ;
+    dcterms:title "dependencyDescription" ;
+    rdfs:domain tmo:TaskDependency ;
+    rdfs:range rdfs:Resource ;
+    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/08/15/nao#description> ;
+    skos:definition "Endusers can clarify why they created a depedency." ;
+    skos:exactMatch legacy_tmo:dependencyDescription ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    tmo:range_declared "false" .
+
+tmo:dependencyMemberA a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "dependencyMemberA" ;
+    dcterms:title "dependencyMemberA" ;
+    rdfs:domain tmo:TaskDependency ;
+    rdfs:range tmo:Task ;
+    rdfs:subPropertyOf tmo:taskReference ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/pimo#associationMember> ;
+    skos:definition "The semantic of this relation is defined in the sublclass of undirected Dependency on which this property is stated. (The subject of the statment where this property is expressed)" ;
+    skos:exactMatch legacy_tmo:dependencyMemberA ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:dependencyMemberB a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "dependencyMemberB" ;
+    dcterms:title "dependencyMemberB" ;
+    rdfs:domain tmo:TaskDependency ;
+    rdfs:range tmo:Task ;
+    rdfs:subPropertyOf tmo:taskReference ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/pimo#associationMember> ;
+    skos:definition "The semantic of this relation is defined in the sublclass of undirected Dependency on which this property is stated. (The subject of the statment where this property is expressed)" ;
+    skos:exactMatch legacy_tmo:dependencyMemberB ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:dependencyOrderNumber a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "dependencyOrderNumber" ;
+    dcterms:title "dependencyOrderNumber" ;
+    rdfs:domain tmo:TaskDependency ;
+    rdfs:range linkml:Integer ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:dependencyOrderNumber ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:dueDate a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "dueDate" ;
+    dcterms:title "dueDate" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range linkml:Datetime ;
+    rdfs:subPropertyOf tmo:dateTime ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/pimo#taskDueTime> ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:dueDate ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:importance a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "importance" ;
+    dcterms:title "importance" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range tmo:Importance ;
+    rdfs:subPropertyOf tmo:timemanagement ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:importance ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:indexPosition a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "indexPosition" ;
+    dcterms:title "indexPosition" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range linkml:String ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:indexPosition ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:involvedPerson a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "involvedPerson" ;
+    dcterms:title "involvedPerson" ;
+    rdfs:domain tmo:PersonInvolvement ;
+    rdfs:range rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/pimo#associationMember> ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:involvedPerson ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    tmo:range_term "https://w3id.org/semanticdesktop/pimo#Person" .
+
+tmo:involvedPersonRole a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "involvedPersonRole" ;
+    dcterms:title "involvedPersonRole" ;
+    rdfs:domain tmo:PersonInvolvement ;
+    rdfs:range tmo:PersonInvolvementRole ;
+    rdfs:subPropertyOf tmo:stateTypeRole ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:involvedPersonRole ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:involvedPersons a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "involvedPersons" ;
+    dcterms:title "involvedPersons" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range tmo:PersonInvolvement ;
+    owl:inverseOf tmo:involvedPersonTask ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:involvedPersons ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:lastReviewDate a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "lastReviewDate" ;
+    dcterms:title "lastReviewDate" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range linkml:Datetime ;
+    rdfs:subPropertyOf tmo:dateTime ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:lastReviewDate ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:nextReviewIntervall a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "nextReviewIntervall" ;
+    dcterms:title "nextReviewIntervall" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range linkml:Integer ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:nextReviewIntervall ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:priority a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "priority" ;
+    dcterms:title "priority" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range tmo:Priority ;
+    rdfs:subPropertyOf tmo:timemanagement ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:priority ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:receiveDateTime a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "receiveDateTime" ;
+    dcterms:title "receiveDateTime" ;
+    rdfs:domain tmo:TaskTransmission ;
+    rdfs:range linkml:Datetime ;
+    rdfs:subPropertyOf tmo:dateTime ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:receiveDateTime ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:sendDateTime a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "sendDateTime" ;
+    dcterms:title "sendDateTime" ;
+    rdfs:domain tmo:TaskTransmission ;
+    rdfs:range linkml:Datetime ;
+    rdfs:subPropertyOf tmo:dateTime ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:sendDateTime ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:subTask a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "subTask" ;
+    dcterms:title "subTask" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range tmo:Task ;
+    owl:inverseOf tmo:superTask ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/pimo#hasPart> ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:subTask ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:subTaskOrdering a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "subTaskOrdering" ;
+    dcterms:title "subTaskOrdering" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "Ordering of the subtasks listed in the tmo:subTasks property of this Task. This is only for ordering/sorting in GUIs, the semantic relation is defined in subTasks, and if this and subTasks differ, subTasks is the correct list." ;
+    skos:exactMatch legacy_tmo:subTaskOrdering ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    tmo:range_term "http://www.w3.org/1999/02/22-rdf-syntax-ns#List" .
+
+tmo:targetCompletion a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "targetCompletion" ;
+    dcterms:title "targetCompletion" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range linkml:String ;
+    rdfs:subPropertyOf tmo:progress ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:targetCompletion ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:targetEndTime a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "targetEndTime" ;
+    dcterms:title "targetEndTime" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range linkml:Datetime ;
+    rdfs:subPropertyOf tmo:endTime,
+        tmo:targetTime ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:targetEndTime ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:targetStartTime a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "targetStartTime" ;
+    dcterms:title "targetStartTime" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range linkml:Datetime ;
+    rdfs:subPropertyOf tmo:startTime,
+        tmo:targetTime ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:targetStartTime ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:taskDescription a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "taskDescription" ;
+    dcterms:title "taskDescription" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range rdfs:Resource ;
+    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/08/15/nao#description> ;
+    skos:definition """The task description helps users to understand the goal and the proceeding of a task. It can also describe the context of a task. The task description is composed at minimum of a summary of what is done to reach the goal. The task description is the main source for identifying related information, e.g., suitable patterns.
+A Task Description can be either an informal, described textual content (?TextualDescription) or it can be a more formally structured representation (àFormalDescription).
+Technology considerations: Informal descriptions allow for text similarity processing, a formal description allows for applying case based similarity measures.""" ;
+    skos:exactMatch legacy_tmo:taskDescription ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    tmo:range_declared "false" .
+
+tmo:taskId a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "taskId" ;
+    dcterms:title "taskId" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range linkml:String ;
+    skos:definition """The Task Identifier allows a unique identification of a task object within the range of all Nepomuk objects.
+The Task Identifier is automatically generated during the creation of a task. The generation of identifiers (IDs) is a Nepomuk architecture issue (Wp2000/WP6000).""" ;
+    skos:exactMatch legacy_tmo:taskId ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:taskName a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "taskName" ;
+    dcterms:title "taskName" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range linkml:String ;
+    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/08/15/nao#prefLabel> ;
+    skos:definition "The Task Name helps the user to identify a task in a list. It should be expressive enough to give a meaningful recognition. Details should be written in the description attribute instead. A name attribute is not allowed to contain line breaks." ;
+    skos:exactMatch legacy_tmo:taskName ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:taskPrivacyState a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "taskPrivacyState" ;
+    dcterms:title "taskPrivacyState" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range tmo:TaskPrivacyState ;
+    rdfs:subPropertyOf tmo:stateTypeRole ;
+    skos:definition """For the separation between professional and private purpose of a task, this attribute provides with the values "professional/private" a high level separation of privacy in terms of setting distribution rights to other users for the task.
+This separation may arise as a general Nepomuk issue and may therefore be handled in conjunction with a privacy preserving SSD architecture.""" ;
+    skos:exactMatch legacy_tmo:taskPrivacyState ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:taskSource a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "taskSource" ;
+    dcterms:title "taskSource" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range rdfs:Resource ;
+    rdfs:subPropertyOf tmo:taskReference ;
+    skos:definition "here can be stated from which sources a task was derived. e.g from another task or from an task pattern" ;
+    skos:exactMatch legacy_tmo:taskSource ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:taskState a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "taskState" ;
+    dcterms:title "taskState" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range tmo:TaskState ;
+    rdfs:subPropertyOf tmo:stateTypeRole ;
+    skos:definition "The task state describes the current state of the task as described in Section 5.2.7." ;
+    skos:exactMatch legacy_tmo:taskState ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:taskStateChangesFrom a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "taskStateChangesFrom" ;
+    dcterms:title "taskStateChangesFrom" ;
+    rdfs:domain tmo:TaskState ;
+    rdfs:range tmo:TaskState ;
+    rdfs:subPropertyOf tmo:stateTypeRole ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:taskStateChangesFrom ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:taskStateChangesTo a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "taskStateChangesTo" ;
+    dcterms:title "taskStateChangesTo" ;
+    rdfs:domain tmo:TaskState ;
+    rdfs:range tmo:TaskState ;
+    rdfs:subPropertyOf tmo:stateTypeRole ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:taskStateChangesTo ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:taskTransmission a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "taskTransmission" ;
+    dcterms:title "taskTransmission" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range tmo:TaskTransmission ;
+    owl:inverseOf tmo:transmissionTask ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:taskTransmission ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:transmissionFrom a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "transmissionFrom" ;
+    dcterms:title "transmissionFrom" ;
+    rdfs:domain tmo:TaskTransmission ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:transmissionFrom ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    tmo:range_term "https://w3id.org/semanticdesktop/pimo#Person" .
+
+tmo:transmissionState a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "transmissionState" ;
+    dcterms:title "transmissionState" ;
+    rdfs:domain tmo:TaskTransmission ;
+    rdfs:range tmo:TransmissionState ;
+    rdfs:subPropertyOf tmo:stateTypeRole ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:transmissionState ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:transmissionStateChangesFrom a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "transmissionStateChangesFrom" ;
+    dcterms:title "transmissionStateChangesFrom" ;
+    rdfs:domain tmo:TransmissionState ;
+    rdfs:range tmo:TransmissionState ;
+    rdfs:subPropertyOf tmo:stateTypeRole ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:transmissionStateChangesFrom ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:transmissionStateChangesTo a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "transmissionStateChangesTo" ;
+    dcterms:title "transmissionStateChangesTo" ;
+    rdfs:domain tmo:TransmissionState ;
+    rdfs:range tmo:TransmissionState ;
+    rdfs:subPropertyOf tmo:stateTypeRole ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:transmissionStateChangesTo ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:transmissionTo a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "transmissionTo" ;
+    dcterms:title "transmissionTo" ;
+    rdfs:domain tmo:TaskTransmission ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:transmissionTo ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    tmo:range_term "https://w3id.org/semanticdesktop/pimo#Person" .
+
+tmo:transmissionType a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "transmissionType" ;
+    dcterms:title "transmissionType" ;
+    rdfs:domain tmo:TaskTransmission ;
+    rdfs:range tmo:TransmissionType ;
+    rdfs:subPropertyOf tmo:stateTypeRole ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:transmissionType ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:urgency a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "urgency" ;
+    dcterms:title "urgency" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range tmo:Urgency ;
+    rdfs:subPropertyOf tmo:timemanagement ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:urgency ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:AbilityCarrierRole a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "AbilityCarrierRole" ;
+    dcterms:title "AbilityCarrierRole" ;
+    rdfs:subClassOf tmo:StateTypeRole ;
+    skos:definition "Examples instances  of AbilityCarrirRoles are e.g. \"requested\", \"required\" and \"used\" which further specify the type a person was involved in." ;
+    skos:exactMatch legacy_tmo:AbilityCarrierRole,
+        tmo:AbilityCarrierRole ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:AttachmentRole a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "AttachmentRole" ;
+    dcterms:title "AttachmentRole" ;
+    rdfs:subClassOf tmo:StateTypeRole ;
+    skos:definition "AttachmentRoles further specify the type of how an attachment relates to a task. Example instances  of AttachmentRoles are e.g. \"desired_request\", \"required\" and \"used\"." ;
+    skos:exactMatch legacy_tmo:AttachmentRole,
+        tmo:AttachmentRole ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:Delegability a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Delegability" ;
+    dcterms:title "Delegability" ;
+    rdfs:subClassOf tmo:StateTypeRole ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:Delegability,
+        tmo:Delegability ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:Importance a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Importance" ;
+    dcterms:title "Importance" ;
+    rdfs:subClassOf tmo:StateTypeRole ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:Importance,
+        tmo:Importance ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:PersonInvolvementRole a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "PersonInvolvementRole" ;
+    dcterms:title "PersonInvolvementRole" ;
+    rdfs:subClassOf tmo:StateTypeRole ;
+    skos:definition """They further specify the type a person was related to an task.
+Examples instances  of AttachmentRoles are e.g.""" ;
+    skos:exactMatch legacy_tmo:PersonInvolvementRole,
+        tmo:PersonInvolvementRole ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:Priority a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Priority" ;
+    dcterms:title "Priority" ;
+    rdfs:subClassOf tmo:StateTypeRole ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:Priority,
+        tmo:Priority ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:TMO_Instance_AbilityCarrierRole_Requested a owl:Class,
+        tmo:AbilityCarrierRoleEnum ;
+    rdfs:label "TMO_Instance_AbilityCarrierRole_Requested" ;
+    dcterms:title "TMO_Instance_AbilityCarrierRole_Requested" ;
+    rdfs:subClassOf tmo:AbilityCarrierRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_AbilityCarrierRole_Requested .
+
+tmo:TMO_Instance_AbilityCarrierRole_Required a owl:Class,
+        tmo:AbilityCarrierRoleEnum ;
+    rdfs:label "TMO_Instance_AbilityCarrierRole_Required" ;
+    dcterms:title "TMO_Instance_AbilityCarrierRole_Required" ;
+    rdfs:subClassOf tmo:AbilityCarrierRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_AbilityCarrierRole_Required .
+
+tmo:TMO_Instance_AbilityCarrierRole_Used a owl:Class,
+        tmo:AbilityCarrierRoleEnum ;
+    rdfs:label "TMO_Instance_AbilityCarrierRole_Used" ;
+    dcterms:title "TMO_Instance_AbilityCarrierRole_Used" ;
+    rdfs:subClassOf tmo:AbilityCarrierRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_AbilityCarrierRole_Used .
+
+tmo:TMO_Instance_AttachmentRole_Desired_Requested a owl:Class,
+        tmo:AttachmentRoleEnum ;
+    rdfs:label "TMO_Instance_AttachmentRole_Desired_Requested" ;
+    dcterms:title "TMO_Instance_AttachmentRole_Desired_Requested" ;
+    rdfs:subClassOf tmo:AttachmentRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_AttachmentRole_Desired_Requested .
+
+tmo:TMO_Instance_AttachmentRole_Related a owl:Class,
+        tmo:AttachmentRoleEnum ;
+    rdfs:label "TMO_Instance_AttachmentRole_Related" ;
+    dcterms:title "TMO_Instance_AttachmentRole_Related" ;
+    rdfs:subClassOf tmo:AttachmentRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_AttachmentRole_Related .
+
+tmo:TMO_Instance_AttachmentRole_Required a owl:Class,
+        tmo:AttachmentRoleEnum ;
+    rdfs:label "TMO_Instance_AttachmentRole_Required" ;
+    dcterms:title "TMO_Instance_AttachmentRole_Required" ;
+    rdfs:subClassOf tmo:AttachmentRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_AttachmentRole_Required .
+
+tmo:TMO_Instance_AttachmentRole_Used a owl:Class,
+        tmo:AttachmentRoleEnum ;
+    rdfs:label "TMO_Instance_AttachmentRole_Used" ;
+    dcterms:title "TMO_Instance_AttachmentRole_Used" ;
+    rdfs:subClassOf tmo:AttachmentRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_AttachmentRole_Used .
+
+tmo:TMO_Instance_Delegability_High a owl:Class,
+        tmo:DelegabilityEnum ;
+    rdfs:label "TMO_Instance_Delegability_High" ;
+    dcterms:title "TMO_Instance_Delegability_High" ;
+    rdfs:subClassOf tmo:DelegabilityEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Delegability_High .
+
+tmo:TMO_Instance_Delegability_Low a owl:Class,
+        tmo:DelegabilityEnum ;
+    rdfs:label "TMO_Instance_Delegability_Low" ;
+    dcterms:title "TMO_Instance_Delegability_Low" ;
+    rdfs:subClassOf tmo:DelegabilityEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Delegability_Low .
+
+tmo:TMO_Instance_Delegability_Medium a owl:Class,
+        tmo:DelegabilityEnum ;
+    rdfs:label "TMO_Instance_Delegability_Medium" ;
+    dcterms:title "TMO_Instance_Delegability_Medium" ;
+    rdfs:subClassOf tmo:DelegabilityEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Delegability_Medium .
+
+tmo:TMO_Instance_Delegability_Never a owl:Class,
+        tmo:DelegabilityEnum ;
+    rdfs:label "TMO_Instance_Delegability_Never" ;
+    dcterms:title "TMO_Instance_Delegability_Never" ;
+    rdfs:subClassOf tmo:DelegabilityEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Delegability_Never .
+
+tmo:TMO_Instance_Delegability_Unrestricted a owl:Class,
+        tmo:DelegabilityEnum ;
+    rdfs:label "TMO_Instance_Delegability_Unrestricted" ;
+    dcterms:title "TMO_Instance_Delegability_Unrestricted" ;
+    rdfs:subClassOf tmo:DelegabilityEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Delegability_Unrestricted .
+
+tmo:TMO_Instance_Importance_01 a owl:Class,
+        tmo:ImportanceEnum ;
+    rdfs:label "TMO_Instance_Importance_01" ;
+    dcterms:title "TMO_Instance_Importance_01" ;
+    rdfs:subClassOf tmo:ImportanceEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Importance_01 .
+
+tmo:TMO_Instance_Importance_02 a owl:Class,
+        tmo:ImportanceEnum ;
+    rdfs:label "TMO_Instance_Importance_02" ;
+    dcterms:title "TMO_Instance_Importance_02" ;
+    rdfs:subClassOf tmo:ImportanceEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Importance_02 .
+
+tmo:TMO_Instance_Importance_03 a owl:Class,
+        tmo:ImportanceEnum ;
+    rdfs:label "TMO_Instance_Importance_03" ;
+    dcterms:title "TMO_Instance_Importance_03" ;
+    rdfs:subClassOf tmo:ImportanceEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Importance_03 .
+
+tmo:TMO_Instance_Importance_04 a owl:Class,
+        tmo:ImportanceEnum ;
+    rdfs:label "TMO_Instance_Importance_04" ;
+    dcterms:title "TMO_Instance_Importance_04" ;
+    rdfs:subClassOf tmo:ImportanceEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Importance_04 .
+
+tmo:TMO_Instance_Importance_05 a owl:Class,
+        tmo:ImportanceEnum ;
+    rdfs:label "TMO_Instance_Importance_05" ;
+    dcterms:title "TMO_Instance_Importance_05" ;
+    rdfs:subClassOf tmo:ImportanceEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Importance_05 .
+
+tmo:TMO_Instance_Importance_06 a owl:Class,
+        tmo:ImportanceEnum ;
+    rdfs:label "TMO_Instance_Importance_06" ;
+    dcterms:title "TMO_Instance_Importance_06" ;
+    rdfs:subClassOf tmo:ImportanceEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Importance_06 .
+
+tmo:TMO_Instance_Importance_07 a owl:Class,
+        tmo:ImportanceEnum ;
+    rdfs:label "TMO_Instance_Importance_07" ;
+    dcterms:title "TMO_Instance_Importance_07" ;
+    rdfs:subClassOf tmo:ImportanceEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Importance_07 .
+
+tmo:TMO_Instance_Importance_08 a owl:Class,
+        tmo:ImportanceEnum ;
+    rdfs:label "TMO_Instance_Importance_08" ;
+    dcterms:title "TMO_Instance_Importance_08" ;
+    rdfs:subClassOf tmo:ImportanceEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Importance_08 .
+
+tmo:TMO_Instance_Importance_09 a owl:Class,
+        tmo:ImportanceEnum ;
+    rdfs:label "TMO_Instance_Importance_09" ;
+    dcterms:title "TMO_Instance_Importance_09" ;
+    rdfs:subClassOf tmo:ImportanceEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Importance_09 .
+
+tmo:TMO_Instance_Importance_10 a owl:Class,
+        tmo:ImportanceEnum ;
+    rdfs:label "TMO_Instance_Importance_10" ;
+    dcterms:title "TMO_Instance_Importance_10" ;
+    rdfs:subClassOf tmo:ImportanceEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Importance_10 .
+
+tmo:TMO_Instance_PersonInvolvementRole_Analyst a owl:Class,
+        tmo:PersonInvolvementRoleEnum ;
+    rdfs:label "TMO_Instance_PersonInvolvementRole_Analyst" ;
+    dcterms:title "TMO_Instance_PersonInvolvementRole_Analyst" ;
+    rdfs:subClassOf tmo:PersonInvolvementRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_PersonInvolvementRole_Analyst .
+
+tmo:TMO_Instance_PersonInvolvementRole_Co-worker a owl:Class,
+        tmo:PersonInvolvementRoleEnum ;
+    rdfs:label "TMO_Instance_PersonInvolvementRole_Co-worker" ;
+    dcterms:title "TMO_Instance_PersonInvolvementRole_Co-worker" ;
+    rdfs:subClassOf tmo:PersonInvolvementRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_PersonInvolvementRole_Co-worker .
+
+tmo:TMO_Instance_PersonInvolvementRole_Collaborator a owl:Class,
+        tmo:PersonInvolvementRoleEnum ;
+    rdfs:label "TMO_Instance_PersonInvolvementRole_Collaborator" ;
+    dcterms:title "TMO_Instance_PersonInvolvementRole_Collaborator" ;
+    rdfs:subClassOf tmo:PersonInvolvementRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_PersonInvolvementRole_Collaborator .
+
+tmo:TMO_Instance_PersonInvolvementRole_Controller a owl:Class,
+        tmo:PersonInvolvementRoleEnum ;
+    rdfs:label "TMO_Instance_PersonInvolvementRole_Controller" ;
+    dcterms:title "TMO_Instance_PersonInvolvementRole_Controller" ;
+    rdfs:subClassOf tmo:PersonInvolvementRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_PersonInvolvementRole_Controller .
+
+tmo:TMO_Instance_PersonInvolvementRole_Creator a owl:Class,
+        tmo:PersonInvolvementRoleEnum ;
+    rdfs:label "TMO_Instance_PersonInvolvementRole_Creator" ;
+    dcterms:title "TMO_Instance_PersonInvolvementRole_Creator" ;
+    rdfs:subClassOf tmo:PersonInvolvementRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_PersonInvolvementRole_Creator .
+
+tmo:TMO_Instance_PersonInvolvementRole_Delegate a owl:Class,
+        tmo:PersonInvolvementRoleEnum ;
+    rdfs:label "TMO_Instance_PersonInvolvementRole_Delegate" ;
+    dcterms:title "TMO_Instance_PersonInvolvementRole_Delegate" ;
+    rdfs:subClassOf tmo:PersonInvolvementRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_PersonInvolvementRole_Delegate .
+
+tmo:TMO_Instance_PersonInvolvementRole_Executor a owl:Class,
+        tmo:PersonInvolvementRoleEnum ;
+    rdfs:label "TMO_Instance_PersonInvolvementRole_Executor" ;
+    dcterms:title "TMO_Instance_PersonInvolvementRole_Executor" ;
+    rdfs:subClassOf tmo:PersonInvolvementRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_PersonInvolvementRole_Executor .
+
+tmo:TMO_Instance_PersonInvolvementRole_ExternalObserver a owl:Class,
+        tmo:PersonInvolvementRoleEnum ;
+    rdfs:label "TMO_Instance_PersonInvolvementRole_ExternalObserver" ;
+    dcterms:title "TMO_Instance_PersonInvolvementRole_ExternalObserver" ;
+    rdfs:subClassOf tmo:PersonInvolvementRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_PersonInvolvementRole_ExternalObserver .
+
+tmo:TMO_Instance_PersonInvolvementRole_Initiator a owl:Class,
+        tmo:PersonInvolvementRoleEnum ;
+    rdfs:label "TMO_Instance_PersonInvolvementRole_Initiator" ;
+    dcterms:title "TMO_Instance_PersonInvolvementRole_Initiator" ;
+    rdfs:subClassOf tmo:PersonInvolvementRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_PersonInvolvementRole_Initiator .
+
+tmo:TMO_Instance_PersonInvolvementRole_InternalObserver a owl:Class,
+        tmo:PersonInvolvementRoleEnum ;
+    rdfs:label "TMO_Instance_PersonInvolvementRole_InternalObserver" ;
+    dcterms:title "TMO_Instance_PersonInvolvementRole_InternalObserver" ;
+    rdfs:subClassOf tmo:PersonInvolvementRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_PersonInvolvementRole_InternalObserver .
+
+tmo:TMO_Instance_PersonInvolvementRole_Involved a owl:Class,
+        tmo:PersonInvolvementRoleEnum ;
+    rdfs:label "TMO_Instance_PersonInvolvementRole_Involved" ;
+    dcterms:title "TMO_Instance_PersonInvolvementRole_Involved" ;
+    rdfs:subClassOf tmo:PersonInvolvementRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_PersonInvolvementRole_Involved .
+
+tmo:TMO_Instance_PersonInvolvementRole_Observer a owl:Class,
+        tmo:PersonInvolvementRoleEnum ;
+    rdfs:label "TMO_Instance_PersonInvolvementRole_Observer" ;
+    dcterms:title "TMO_Instance_PersonInvolvementRole_Observer" ;
+    rdfs:subClassOf tmo:PersonInvolvementRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_PersonInvolvementRole_Observer .
+
+tmo:TMO_Instance_PersonInvolvementRole_Owner a owl:Class,
+        tmo:PersonInvolvementRoleEnum ;
+    rdfs:label "TMO_Instance_PersonInvolvementRole_Owner" ;
+    dcterms:title "TMO_Instance_PersonInvolvementRole_Owner" ;
+    rdfs:subClassOf tmo:PersonInvolvementRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_PersonInvolvementRole_Owner .
+
+tmo:TMO_Instance_PersonInvolvementRole_Receiver a owl:Class,
+        tmo:PersonInvolvementRoleEnum ;
+    rdfs:label "TMO_Instance_PersonInvolvementRole_Receiver" ;
+    dcterms:title "TMO_Instance_PersonInvolvementRole_Receiver" ;
+    rdfs:subClassOf tmo:PersonInvolvementRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_PersonInvolvementRole_Receiver .
+
+tmo:TMO_Instance_PersonInvolvementRole_Related a owl:Class,
+        tmo:PersonInvolvementRoleEnum ;
+    rdfs:label "TMO_Instance_PersonInvolvementRole_Related" ;
+    dcterms:title "TMO_Instance_PersonInvolvementRole_Related" ;
+    rdfs:subClassOf tmo:PersonInvolvementRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_PersonInvolvementRole_Related .
+
+tmo:TMO_Instance_PersonInvolvementRole_Reviewer a owl:Class,
+        tmo:PersonInvolvementRoleEnum ;
+    rdfs:label "TMO_Instance_PersonInvolvementRole_Reviewer" ;
+    dcterms:title "TMO_Instance_PersonInvolvementRole_Reviewer" ;
+    rdfs:subClassOf tmo:PersonInvolvementRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_PersonInvolvementRole_Reviewer .
+
+tmo:TMO_Instance_PersonInvolvementRole_Suggested a owl:Class,
+        tmo:PersonInvolvementRoleEnum ;
+    rdfs:label "TMO_Instance_PersonInvolvementRole_Suggested" ;
+    dcterms:title "TMO_Instance_PersonInvolvementRole_Suggested" ;
+    rdfs:subClassOf tmo:PersonInvolvementRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_PersonInvolvementRole_Suggested .
+
+tmo:TMO_Instance_Priority_High a owl:Class,
+        tmo:PriorityEnum ;
+    rdfs:label "TMO_Instance_Priority_High" ;
+    dcterms:title "TMO_Instance_Priority_High" ;
+    rdfs:subClassOf tmo:PriorityEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Priority_High .
+
+tmo:TMO_Instance_Priority_Low a owl:Class,
+        tmo:PriorityEnum ;
+    rdfs:label "TMO_Instance_Priority_Low" ;
+    dcterms:title "TMO_Instance_Priority_Low" ;
+    rdfs:subClassOf tmo:PriorityEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Priority_Low .
+
+tmo:TMO_Instance_Priority_Medium a owl:Class,
+        tmo:PriorityEnum ;
+    rdfs:label "TMO_Instance_Priority_Medium" ;
+    dcterms:title "TMO_Instance_Priority_Medium" ;
+    rdfs:subClassOf tmo:PriorityEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Priority_Medium .
+
+tmo:TMO_Instance_TaskContainer_activetasks a owl:Class,
+        tmo:TaskContainerEnum ;
+    rdfs:label "TMO_Instance_TaskContainer_activetasks" ;
+    dcterms:title "TMO_Instance_TaskContainer_activetasks" ;
+    rdfs:subClassOf tmo:TaskContainerEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_TaskContainer_activetasks .
+
+tmo:TMO_Instance_TaskContainer_archive a owl:Class,
+        tmo:TaskContainerEnum ;
+    rdfs:label "TMO_Instance_TaskContainer_archive" ;
+    dcterms:title "TMO_Instance_TaskContainer_archive" ;
+    rdfs:subClassOf tmo:TaskContainerEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_TaskContainer_archive .
+
+tmo:TMO_Instance_TaskContainer_inbox a owl:Class,
+        tmo:TaskContainerEnum ;
+    rdfs:label "TMO_Instance_TaskContainer_inbox" ;
+    dcterms:title "TMO_Instance_TaskContainer_inbox" ;
+    rdfs:subClassOf tmo:TaskContainerEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_TaskContainer_inbox .
+
+tmo:TMO_Instance_TaskContainer_outbox a owl:Class,
+        tmo:TaskContainerEnum ;
+    rdfs:label "TMO_Instance_TaskContainer_outbox" ;
+    dcterms:title "TMO_Instance_TaskContainer_outbox" ;
+    rdfs:subClassOf tmo:TaskContainerEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_TaskContainer_outbox .
+
+tmo:TMO_Instance_TaskContainer_trashtasks a owl:Class,
+        tmo:TaskContainerEnum ;
+    rdfs:label "TMO_Instance_TaskContainer_trashtasks" ;
+    dcterms:title "TMO_Instance_TaskContainer_trashtasks" ;
+    rdfs:subClassOf tmo:TaskContainerEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_TaskContainer_trashtasks .
+
+tmo:TMO_Instance_TaskPrivacy_Private a owl:Class,
+        tmo:TaskPrivacyStateEnum ;
+    rdfs:label "TMO_Instance_TaskPrivacy_Private" ;
+    dcterms:title "TMO_Instance_TaskPrivacy_Private" ;
+    rdfs:subClassOf tmo:TaskPrivacyStateEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_TaskPrivacy_Private .
+
+tmo:TMO_Instance_TaskPrivacy_Professional a owl:Class,
+        tmo:TaskPrivacyStateEnum ;
+    rdfs:label "TMO_Instance_TaskPrivacy_Professional" ;
+    dcterms:title "TMO_Instance_TaskPrivacy_Professional" ;
+    rdfs:subClassOf tmo:TaskPrivacyStateEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_TaskPrivacy_Professional .
+
+tmo:TMO_Instance_TaskState_Archived a owl:Class,
+        tmo:TaskStateEnum ;
+    rdfs:label "TMO_Instance_TaskState_Archived" ;
+    dcterms:title "TMO_Instance_TaskState_Archived" ;
+    rdfs:subClassOf tmo:TaskStateEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_TaskState_Archived .
+
+tmo:TMO_Instance_TaskState_Completed a owl:Class,
+        tmo:TaskStateEnum ;
+    rdfs:label "TMO_Instance_TaskState_Completed" ;
+    dcterms:title "TMO_Instance_TaskState_Completed" ;
+    rdfs:subClassOf tmo:TaskStateEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_TaskState_Completed .
+
+tmo:TMO_Instance_TaskState_Deleted a owl:Class,
+        tmo:TaskStateEnum ;
+    rdfs:label "TMO_Instance_TaskState_Deleted" ;
+    dcterms:title "TMO_Instance_TaskState_Deleted" ;
+    rdfs:subClassOf tmo:TaskStateEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_TaskState_Deleted .
+
+tmo:TMO_Instance_TaskState_Finalized a owl:Class,
+        tmo:TaskStateEnum ;
+    rdfs:label "TMO_Instance_TaskState_Finalized" ;
+    dcterms:title "TMO_Instance_TaskState_Finalized" ;
+    rdfs:subClassOf tmo:TaskStateEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_TaskState_Finalized .
+
+tmo:TMO_Instance_TaskState_New a owl:Class,
+        tmo:TaskStateEnum ;
+    rdfs:label "TMO_Instance_TaskState_New" ;
+    dcterms:title "TMO_Instance_TaskState_New" ;
+    rdfs:subClassOf tmo:TaskStateEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_TaskState_New .
+
+tmo:TMO_Instance_TaskState_Running a owl:Class,
+        tmo:TaskStateEnum ;
+    rdfs:label "TMO_Instance_TaskState_Running" ;
+    dcterms:title "TMO_Instance_TaskState_Running" ;
+    rdfs:subClassOf tmo:TaskStateEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_TaskState_Running .
+
+tmo:TMO_Instance_TaskState_Suspended a owl:Class,
+        tmo:TaskStateEnum ;
+    rdfs:label "TMO_Instance_TaskState_Suspended" ;
+    dcterms:title "TMO_Instance_TaskState_Suspended" ;
+    rdfs:subClassOf tmo:TaskStateEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_TaskState_Suspended .
+
+tmo:TMO_Instance_TaskState_Terminated a owl:Class,
+        tmo:TaskStateEnum ;
+    rdfs:label "TMO_Instance_TaskState_Terminated" ;
+    dcterms:title "TMO_Instance_TaskState_Terminated" ;
+    rdfs:subClassOf tmo:TaskStateEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_TaskState_Terminated .
+
+tmo:TMO_Instance_TransmissionState_Accepted_NotTransmitted a owl:Class,
+        tmo:TransmissionStateEnum ;
+    rdfs:label "TMO_Instance_TransmissionState_Accepted_NotTransmitted" ;
+    dcterms:title "TMO_Instance_TransmissionState_Accepted_NotTransmitted" ;
+    rdfs:subClassOf tmo:TransmissionStateEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_TransmissionState_Accepted_NotTransmitted .
+
+tmo:TMO_Instance_TransmissionState_Accepted_Transmitted a owl:Class,
+        tmo:TransmissionStateEnum ;
+    rdfs:label "TMO_Instance_TransmissionState_Accepted_Transmitted" ;
+    dcterms:title "TMO_Instance_TransmissionState_Accepted_Transmitted" ;
+    rdfs:subClassOf tmo:TransmissionStateEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_TransmissionState_Accepted_Transmitted .
+
+tmo:TMO_Instance_TransmissionState_NotTransmitted a owl:Class,
+        tmo:TransmissionStateEnum ;
+    rdfs:label "TMO_Instance_TransmissionState_NotTransmitted" ;
+    dcterms:title "TMO_Instance_TransmissionState_NotTransmitted" ;
+    rdfs:subClassOf tmo:TransmissionStateEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_TransmissionState_NotTransmitted .
+
+tmo:TMO_Instance_TransmissionState_Rejected_NotTransmitted a owl:Class,
+        tmo:TransmissionStateEnum ;
+    rdfs:label "TMO_Instance_TransmissionState_Rejected_NotTransmitted" ;
+    dcterms:title "TMO_Instance_TransmissionState_Rejected_NotTransmitted" ;
+    rdfs:subClassOf tmo:TransmissionStateEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_TransmissionState_Rejected_NotTransmitted .
+
+tmo:TMO_Instance_TransmissionState_Rejected_Transmitted a owl:Class,
+        tmo:TransmissionStateEnum ;
+    rdfs:label "TMO_Instance_TransmissionState_Rejected_Transmitted" ;
+    dcterms:title "TMO_Instance_TransmissionState_Rejected_Transmitted" ;
+    rdfs:subClassOf tmo:TransmissionStateEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_TransmissionState_Rejected_Transmitted .
+
+tmo:TMO_Instance_TransmissionState_Transmitted a owl:Class,
+        tmo:TransmissionStateEnum ;
+    rdfs:label "TMO_Instance_TransmissionState_Transmitted" ;
+    dcterms:title "TMO_Instance_TransmissionState_Transmitted" ;
+    rdfs:subClassOf tmo:TransmissionStateEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_TransmissionState_Transmitted .
+
+tmo:TMO_Instance_TransmissionType_Delegation a owl:Class,
+        tmo:TransmissionTypeEnum ;
+    rdfs:label "TMO_Instance_TransmissionType_Delegation" ;
+    dcterms:title "TMO_Instance_TransmissionType_Delegation" ;
+    rdfs:subClassOf tmo:TransmissionTypeEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_TransmissionType_Delegation .
+
+tmo:TMO_Instance_TransmissionType_Join a owl:Class,
+        tmo:TransmissionTypeEnum ;
+    rdfs:label "TMO_Instance_TransmissionType_Join" ;
+    dcterms:title "TMO_Instance_TransmissionType_Join" ;
+    rdfs:subClassOf tmo:TransmissionTypeEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_TransmissionType_Join .
+
+tmo:TMO_Instance_TransmissionType_Transfer a owl:Class,
+        tmo:TransmissionTypeEnum ;
+    rdfs:label "TMO_Instance_TransmissionType_Transfer" ;
+    dcterms:title "TMO_Instance_TransmissionType_Transfer" ;
+    rdfs:subClassOf tmo:TransmissionTypeEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_TransmissionType_Transfer .
+
+tmo:TMO_Instance_Urgency_01 a owl:Class,
+        tmo:UrgencyEnum ;
+    rdfs:label "TMO_Instance_Urgency_01" ;
+    dcterms:title "TMO_Instance_Urgency_01" ;
+    rdfs:subClassOf tmo:UrgencyEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Urgency_01 .
+
+tmo:TMO_Instance_Urgency_02 a owl:Class,
+        tmo:UrgencyEnum ;
+    rdfs:label "TMO_Instance_Urgency_02" ;
+    dcterms:title "TMO_Instance_Urgency_02" ;
+    rdfs:subClassOf tmo:UrgencyEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Urgency_02 .
+
+tmo:TMO_Instance_Urgency_03 a owl:Class,
+        tmo:UrgencyEnum ;
+    rdfs:label "TMO_Instance_Urgency_03" ;
+    dcterms:title "TMO_Instance_Urgency_03" ;
+    rdfs:subClassOf tmo:UrgencyEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Urgency_03 .
+
+tmo:TMO_Instance_Urgency_04 a owl:Class,
+        tmo:UrgencyEnum ;
+    rdfs:label "TMO_Instance_Urgency_04" ;
+    dcterms:title "TMO_Instance_Urgency_04" ;
+    rdfs:subClassOf tmo:UrgencyEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Urgency_04 .
+
+tmo:TMO_Instance_Urgency_05 a owl:Class,
+        tmo:UrgencyEnum ;
+    rdfs:label "TMO_Instance_Urgency_05" ;
+    dcterms:title "TMO_Instance_Urgency_05" ;
+    rdfs:subClassOf tmo:UrgencyEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Urgency_05 .
+
+tmo:TMO_Instance_Urgency_06 a owl:Class,
+        tmo:UrgencyEnum ;
+    rdfs:label "TMO_Instance_Urgency_06" ;
+    dcterms:title "TMO_Instance_Urgency_06" ;
+    rdfs:subClassOf tmo:UrgencyEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Urgency_06 .
+
+tmo:TMO_Instance_Urgency_07 a owl:Class,
+        tmo:UrgencyEnum ;
+    rdfs:label "TMO_Instance_Urgency_07" ;
+    dcterms:title "TMO_Instance_Urgency_07" ;
+    rdfs:subClassOf tmo:UrgencyEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Urgency_07 .
+
+tmo:TMO_Instance_Urgency_08 a owl:Class,
+        tmo:UrgencyEnum ;
+    rdfs:label "TMO_Instance_Urgency_08" ;
+    dcterms:title "TMO_Instance_Urgency_08" ;
+    rdfs:subClassOf tmo:UrgencyEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Urgency_08 .
+
+tmo:TMO_Instance_Urgency_09 a owl:Class,
+        tmo:UrgencyEnum ;
+    rdfs:label "TMO_Instance_Urgency_09" ;
+    dcterms:title "TMO_Instance_Urgency_09" ;
+    rdfs:subClassOf tmo:UrgencyEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Urgency_09 .
+
+tmo:TMO_Instance_Urgency_10 a owl:Class,
+        tmo:UrgencyEnum ;
+    rdfs:label "TMO_Instance_Urgency_10" ;
+    dcterms:title "TMO_Instance_Urgency_10" ;
+    rdfs:subClassOf tmo:UrgencyEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TMO_Instance_Urgency_10 .
+
+tmo:TaskContainer a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "TaskContainer" ;
+    dcterms:title "TaskContainer" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/pimo#Collection> ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:TaskContainer,
+        tmo:TaskContainer ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:TaskPrivacyState a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "TaskPrivacyState" ;
+    dcterms:title "TaskPrivacyState" ;
+    rdfs:subClassOf tmo:StateTypeRole ;
+    skos:definition """Privacy Status serves for the separation between a professional and a private purpose of a task. This attribute provides with the values "professional/private" a high-level separation of privacy in terms of setting distribution and access
+rights to other users for the task.
+This separation may arise as a general Nepomuk issue and may therefore be handled in conjunction with a privacy preserving SSD architecture.""" ;
+    skos:exactMatch legacy_tmo:TaskPrivacyState,
+        tmo:TaskPrivacyState ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:TransmissionType a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "TransmissionType" ;
+    dcterms:title "TransmissionType" ;
+    rdfs:subClassOf tmo:StateTypeRole ;
+    skos:definition "By means of the TransmissionType one can distinguish several different types which might imply a different business logic. e.g. delegation can mean that the results of the task fulfillment care to be reported back to the sender of the task." ;
+    skos:exactMatch legacy_tmo:TransmissionType,
+        tmo:TransmissionType ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:Urgency a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Urgency" ;
+    dcterms:title "Urgency" ;
+    rdfs:subClassOf tmo:StateTypeRole ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:Urgency,
+        tmo:Urgency ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:abilityCarrierTask a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "abilityCarrierTask" ;
+    dcterms:title "abilityCarrierTask" ;
+    rdfs:domain tmo:AbilityCarrierInvolvement ;
+    rdfs:range tmo:Task ;
+    owl:inverseOf tmo:abilityCarrierInvolvement ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/pimo#associationMember> ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:abilityCarrierTask ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:actualTime a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "actualTime" ;
+    dcterms:title "actualTime" ;
+    rdfs:range linkml:Datetime ;
+    rdfs:subPropertyOf tmo:dateTime ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:actualTime ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    tmo:domain_declared "false" .
+
+tmo:attachmentTask a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "attachmentTask" ;
+    dcterms:title "attachmentTask" ;
+    rdfs:domain tmo:Attachment ;
+    rdfs:range tmo:Task ;
+    owl:inverseOf tmo:attachment ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/pimo#associationMember> ;
+    skos:definition "Inverse of attachment, connects an Attachment Association to the associated Task. Is required for every instance of Attachment." ;
+    skos:exactMatch legacy_tmo:attachmentTask ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:contextThread a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "contextThread" ;
+    dcterms:title "contextThread" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range rdfs:Resource ;
+    owl:inverseOf tmo:contextTask ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:contextThread ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    tmo:range_term "http://ontologies.opendfki.de/repos/ontologies/wcon/workcontext#MediumTermContextThread" .
+
+tmo:endTime a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "endTime" ;
+    dcterms:title "endTime" ;
+    rdfs:range linkml:Datetime ;
+    rdfs:subPropertyOf tmo:dateTime ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:endTime ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    tmo:domain_declared "false" .
+
+tmo:involvedPersonTask a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "involvedPersonTask" ;
+    dcterms:title "involvedPersonTask" ;
+    rdfs:domain tmo:PersonInvolvement ;
+    rdfs:range tmo:Task ;
+    owl:inverseOf tmo:involvedPersons ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/pimo#associationMember> ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:involvedPersonTask ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:progress a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "progress" ;
+    dcterms:title "progress" ;
+    rdfs:range linkml:String ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:progress ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    tmo:domain_declared "false" .
+
+tmo:startTime a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "startTime" ;
+    dcterms:title "startTime" ;
+    rdfs:range linkml:Datetime ;
+    rdfs:subPropertyOf tmo:dateTime ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:startTime ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    tmo:domain_declared "false" .
+
+tmo:superTask a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "superTask" ;
+    dcterms:title "superTask" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range tmo:Task ;
+    rdfs:subPropertyOf tmo:taskReference ;
+    owl:inverseOf tmo:subTask ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/pimo#partOf> ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:superTask ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:targetTime a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "targetTime" ;
+    dcterms:title "targetTime" ;
+    rdfs:range linkml:Datetime ;
+    rdfs:subPropertyOf tmo:dateTime ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:targetTime ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    tmo:domain_declared "false" .
+
+tmo:transmissionTask a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "transmissionTask" ;
+    dcterms:title "transmissionTask" ;
+    rdfs:domain tmo:TaskTransmission ;
+    rdfs:range tmo:Task ;
+    rdfs:subPropertyOf tmo:taskReference ;
+    owl:inverseOf tmo:taskTransmission ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:transmissionTask ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:PredecessorSuccessorDependency a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "PredecessorSuccessorDependency" ;
+    dcterms:title "PredecessorSuccessorDependency" ;
+    rdfs:subClassOf tmo:TaskDependency ;
+    skos:definition "The PredecessorSuccessorDependency enables a directed relation between task. By means of the concrete sublcasses one can further distinguish from which point of view this relation is created." ;
+    skos:exactMatch legacy_tmo:PredecessorSuccessorDependency,
+        tmo:PredecessorSuccessorDependency ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    tmo:role "abstract" .
+
+tmo:TaskPrivacyStateEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "TaskPrivacyStateEnum" ;
+    owl:unionOf ( tmo:TMO_Instance_TaskPrivacy_Private tmo:TMO_Instance_TaskPrivacy_Professional ) ;
+    skos:definition "Individuals of the class TaskPrivacyState." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    linkml:permissible_values tmo:TMO_Instance_TaskPrivacy_Private,
+        tmo:TMO_Instance_TaskPrivacy_Professional ;
+    tmo:instances_of "https://w3id.org/semanticdesktop/tmo#TaskPrivacyState" .
+
+tmo:UndirectedDependency a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "UndirectedDependency" ;
+    dcterms:title "UndirectedDependency" ;
+    rdfs:subClassOf tmo:TaskDependency ;
+    skos:definition "A symmetric relations between task." ;
+    skos:exactMatch legacy_tmo:UndirectedDependency,
+        tmo:UndirectedDependency ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:timemanagement a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "timemanagement" ;
+    dcterms:title "timemanagement" ;
+    rdfs:range linkml:String ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:timemanagement ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    tmo:domain_declared "false" .
+
+tmo:AbilityCarrier a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "AbilityCarrier" ;
+    dcterms:title "AbilityCarrier" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition """AbilityCarrier is an abstract class which circumferences all entities which can take action or which are somehow involved in tasks.
+This is in other task conceptualizations rather named "actor". But here it is named AbilityCarrier because it is not neccessarily "active".
+
+The execution of a task relies on certain abilities. The abstract concept of
+Abilitiy_Carriers circumference all those more concrete concepts
+of which one can think of while working on tasks. Using this abstract
+class enables to substitute such Ability Carrier's in the process of
+generating patterns from task instances and vice versa in the process of
+instantiating task instances from patterns without violating the schema.
+With this attribute, a series of ability carrying entities (Person, Role,
+Skill, OrganizationalUnit, InformalDescribedAbility)
+and the role of involvement (required, request, used) is enabled. The role
+hereby allows specifying how the ability carrying entity is or was
+involved.""" ;
+    skos:exactMatch legacy_tmo:AbilityCarrier,
+        tmo:AbilityCarrier ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    tmo:role "abstract" .
+
+tmo:AbilityCarrierInvolvement a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "AbilityCarrierInvolvement" ;
+    dcterms:title "AbilityCarrierInvolvement" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty tmo:abilityCarrierRole ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:abilityCarrierTask ],
+        [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty tmo:abilityCarrier ],
+        rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/pimo#Association> ;
+    skos:definition "The class AbilityCarrier_Involvement ties together an AbilityCarrier with an AbilityCarrier_Role. This is a role based modelling approach. An n-ary relation is realized." ;
+    skos:exactMatch legacy_tmo:AbilityCarrierInvolvement,
+        tmo:AbilityCarrierInvolvement ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:PersonInvolvement a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "PersonInvolvement" ;
+    dcterms:title "PersonInvolvement" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:involvedPersonTask ],
+        [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty tmo:involvedPerson ],
+        [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty tmo:involvedPersonRole ],
+        rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/pimo#Association> ;
+    skos:definition "PersonInvolvement  realizes n-ary associations to Persons which are realtedd to an task. The involvement is further characterized by an PersonTaskRole." ;
+    skos:exactMatch legacy_tmo:PersonInvolvement,
+        tmo:PersonInvolvement ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:AbilityCarrierRoleEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "AbilityCarrierRoleEnum" ;
+    owl:unionOf ( tmo:TMO_Instance_AbilityCarrierRole_Requested tmo:TMO_Instance_AbilityCarrierRole_Required tmo:TMO_Instance_AbilityCarrierRole_Used ) ;
+    skos:definition "Individuals of the class AbilityCarrierRole." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    linkml:permissible_values tmo:TMO_Instance_AbilityCarrierRole_Requested,
+        tmo:TMO_Instance_AbilityCarrierRole_Required,
+        tmo:TMO_Instance_AbilityCarrierRole_Used ;
+    tmo:instances_of "https://w3id.org/semanticdesktop/tmo#AbilityCarrierRole" .
+
+tmo:Attachment a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Attachment" ;
+    dcterms:title "Attachment" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:attachmentRole ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:createdBy ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:attachmentTask ],
+        [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty tmo:attachmentReference ],
+        rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/pimo#Association> ;
+    skos:definition "By means of attachments, references to other resources can be established. Resources are information objects. Every Thing, which can be referenced, on the SSD is an information object. In contrast to the usual SSD references/associations, here additionally information can be specified. Further metadata about the role an attachment plays can be stated by means of instances of AttachmentRole. It can be expressed what the Role of attachment is e.g., regarding \"desired/requested\" or \"required\" or \"potentially useful / somehow related\" or \"used/produced/achieved\". The reference property models the actual link to the attached piece of information." ;
+    skos:exactMatch legacy_tmo:Attachment,
+        tmo:Attachment ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:PriorityEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "PriorityEnum" ;
+    owl:unionOf ( tmo:TMO_Instance_Priority_High tmo:TMO_Instance_Priority_Low tmo:TMO_Instance_Priority_Medium ) ;
+    skos:definition "Individuals of the class Priority." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    linkml:permissible_values tmo:TMO_Instance_Priority_High,
+        tmo:TMO_Instance_Priority_Low,
+        tmo:TMO_Instance_Priority_Medium ;
+    tmo:instances_of "https://w3id.org/semanticdesktop/tmo#Priority" .
+
+tmo:TaskState a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "TaskState" ;
+    dcterms:title "TaskState" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:taskStateChangesTo ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:taskStateChangesFrom ],
+        tmo:StateTypeRole ;
+    skos:definition """The task state property allows tracking a task during its lifecycle. Initially the state is just "created". 
+The TaskState class was modeled so that for each state can be set which the typical prior and posterior states are. This has the advantage that e.g. a UI can retrieve the allowed states at runtime from the ontology; rather can having this potentially changing knowledge hard coded. But the prior and posterior states are only defaults; the human user is always free to change the state.""" ;
+    skos:exactMatch legacy_tmo:TaskState,
+        tmo:TaskState ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:TransmissionState a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "TransmissionState" ;
+    dcterms:title "TransmissionState" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:transmissionStateChangesFrom ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:transmissionStateChangesTo ],
+        tmo:StateTypeRole ;
+    skos:definition "States a task can go through during transmission of an task." ;
+    skos:exactMatch legacy_tmo:TransmissionState,
+        tmo:TransmissionState ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:TransmissionTypeEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "TransmissionTypeEnum" ;
+    owl:unionOf ( tmo:TMO_Instance_TransmissionType_Delegation tmo:TMO_Instance_TransmissionType_Join tmo:TMO_Instance_TransmissionType_Transfer ) ;
+    skos:definition "Individuals of the class TransmissionType." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    linkml:permissible_values tmo:TMO_Instance_TransmissionType_Delegation,
+        tmo:TMO_Instance_TransmissionType_Join,
+        tmo:TMO_Instance_TransmissionType_Transfer ;
+    tmo:instances_of "https://w3id.org/semanticdesktop/tmo#TransmissionType" .
+
+tmo:taskReference a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "taskReference" ;
+    dcterms:title "taskReference" ;
+    rdfs:domain tmo:Task ;
+    rdfs:range tmo:Task ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:taskReference ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:AttachmentRoleEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "AttachmentRoleEnum" ;
+    owl:unionOf ( tmo:TMO_Instance_AttachmentRole_Desired_Requested tmo:TMO_Instance_AttachmentRole_Related tmo:TMO_Instance_AttachmentRole_Required tmo:TMO_Instance_AttachmentRole_Used ) ;
+    skos:definition "Individuals of the class AttachmentRole." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    linkml:permissible_values tmo:TMO_Instance_AttachmentRole_Desired_Requested,
+        tmo:TMO_Instance_AttachmentRole_Related,
+        tmo:TMO_Instance_AttachmentRole_Required,
+        tmo:TMO_Instance_AttachmentRole_Used ;
+    tmo:instances_of "https://w3id.org/semanticdesktop/tmo#AttachmentRole" .
+
+tmo:dateTime a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "dateTime" ;
+    dcterms:title "dateTime" ;
+    rdfs:range linkml:Datetime ;
+    skos:definition "dateTime subsumes various properties with Range XMLSchema:dateTime. If possible they are further grouped by \"abstract\" properties." ;
+    skos:exactMatch legacy_tmo:dateTime ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    tmo:domain_declared "false" .
+
+tmo:TaskDependency a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "TaskDependency" ;
+    dcterms:title "TaskDependency" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty tmo:dependencyOrderNumber ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:dependencyDescription ],
+        [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty tmo:dependencyMemberA ],
+        [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty tmo:dependencyMemberB ],
+        rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/pimo#Association> ;
+    skos:definition """Between the tasks, further dependencies may exist. These dependencies allow for a graph network structure. For ease of use, dependencies should not be too frequent, otherwise the primarily character of a hierarchy would be diminished and a consequent graph representation would become considerable. However, such a graph representation has other drawbacks, the user is likely to loose oversight, tree structures are more helpful in structuring the work.
+
+A dependency relation is characterized by the type of the relation and by an additional description. There are different possibilities for dependency relations between tasks.""" ;
+    skos:exactMatch legacy_tmo:TaskDependency,
+        tmo:TaskDependency ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    tmo:role "abstract" .
+
+tmo:TaskTransmission a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "TaskTransmission" ;
+    dcterms:title "TaskTransmission" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty tmo:transmissionType ],
+        [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty tmo:transmissionTo ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:sendDateTime ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:receiveDateTime ],
+        [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty tmo:transmissionState ],
+        [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty tmo:transmissionTask ],
+        [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty tmo:transmissionFrom ],
+        rdfs:Resource ;
+    skos:definition """On the SSD, tasks are not restricted to one person and may cross from
+the PTM of one person to the PTM of another. With transmission, we
+refer to the process of sending a task – from one person (sender) to one
+or more other persons (receiver(s)) (see Section 5.2.1.3 Task
+Transmission). Task delegation and task transfer are two special kinds of
+task transmission which are described at the end of this section. In
+addition, the collaborative task is realized by task transmission.
+For the process of sending a task, some information is required. This
+information is also modelled in the task ontology. This information is still
+useful after the process of sending a task was completed. Task Delegation is a process where the sender of the task restricts the
+access rights of the receiver. This includes the right to distribute further
+this task and additionally the obligation to give feedback to the sender.
+The person that receives a task by delegation usually has not the full
+control about the task. The attributes described in the following section
+have the purpose to enable such "access rights". The receiver will also
+probably have obligations regarding what to report to whom at which
+time.
+In contrast, the simplest case is that all rights are granted to the receiver
+and there is no feedback desired by the sender. What to do with the task
+may be apparent by the organization context, or it may be left to the
+receiver. This is like sending an email – but with the advantage that the
+information is transferred in the "task space" of the participating persons.""" ;
+    skos:exactMatch legacy_tmo:TaskTransmission,
+        tmo:TaskTransmission ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:DelegabilityEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "DelegabilityEnum" ;
+    owl:unionOf ( tmo:TMO_Instance_Delegability_High tmo:TMO_Instance_Delegability_Low tmo:TMO_Instance_Delegability_Medium tmo:TMO_Instance_Delegability_Never tmo:TMO_Instance_Delegability_Unrestricted ) ;
+    skos:definition "Individuals of the class Delegability." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    linkml:permissible_values tmo:TMO_Instance_Delegability_High,
+        tmo:TMO_Instance_Delegability_Low,
+        tmo:TMO_Instance_Delegability_Medium,
+        tmo:TMO_Instance_Delegability_Never,
+        tmo:TMO_Instance_Delegability_Unrestricted ;
+    tmo:instances_of "https://w3id.org/semanticdesktop/tmo#Delegability" .
+
+tmo:TaskContainerEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "TaskContainerEnum" ;
+    owl:unionOf ( tmo:TMO_Instance_TaskContainer_activetasks tmo:TMO_Instance_TaskContainer_archive tmo:TMO_Instance_TaskContainer_inbox tmo:TMO_Instance_TaskContainer_outbox tmo:TMO_Instance_TaskContainer_trashtasks ) ;
+    skos:definition "Individuals of the class TaskContainer." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    linkml:permissible_values tmo:TMO_Instance_TaskContainer_activetasks,
+        tmo:TMO_Instance_TaskContainer_archive,
+        tmo:TMO_Instance_TaskContainer_inbox,
+        tmo:TMO_Instance_TaskContainer_outbox,
+        tmo:TMO_Instance_TaskContainer_trashtasks ;
+    tmo:instances_of "https://w3id.org/semanticdesktop/tmo#TaskContainer" .
+
+tmo:stateTypeRole a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "stateTypeRole" ;
+    dcterms:title "stateTypeRole" ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_tmo:stateTypeRole ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    tmo:domain_declared "false" .
+
+tmo:StateTypeRole a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "StateTypeRole" ;
+    dcterms:title "StateTypeRole" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "StateTypeRole is an abstract class which subsumes various other classes which represent \"states\" or roles e.g. in role based modelling conpetualisations." ;
+    skos:exactMatch legacy_tmo:StateTypeRole,
+        tmo:StateTypeRole ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:TransmissionStateEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "TransmissionStateEnum" ;
+    owl:unionOf ( tmo:TMO_Instance_TransmissionState_Accepted_NotTransmitted tmo:TMO_Instance_TransmissionState_Accepted_Transmitted tmo:TMO_Instance_TransmissionState_NotTransmitted tmo:TMO_Instance_TransmissionState_Rejected_NotTransmitted tmo:TMO_Instance_TransmissionState_Rejected_Transmitted tmo:TMO_Instance_TransmissionState_Transmitted ) ;
+    skos:definition "Individuals of the class TransmissionState." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    linkml:permissible_values tmo:TMO_Instance_TransmissionState_Accepted_NotTransmitted,
+        tmo:TMO_Instance_TransmissionState_Accepted_Transmitted,
+        tmo:TMO_Instance_TransmissionState_NotTransmitted,
+        tmo:TMO_Instance_TransmissionState_Rejected_NotTransmitted,
+        tmo:TMO_Instance_TransmissionState_Rejected_Transmitted,
+        tmo:TMO_Instance_TransmissionState_Transmitted ;
+    tmo:instances_of "https://w3id.org/semanticdesktop/tmo#TransmissionState" .
+
+tmo:TaskStateEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "TaskStateEnum" ;
+    owl:unionOf ( tmo:TMO_Instance_TaskState_Archived tmo:TMO_Instance_TaskState_Completed tmo:TMO_Instance_TaskState_Deleted tmo:TMO_Instance_TaskState_Finalized tmo:TMO_Instance_TaskState_New tmo:TMO_Instance_TaskState_Running tmo:TMO_Instance_TaskState_Suspended tmo:TMO_Instance_TaskState_Terminated ) ;
+    skos:definition "Individuals of the class TaskState." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    linkml:permissible_values tmo:TMO_Instance_TaskState_Archived,
+        tmo:TMO_Instance_TaskState_Completed,
+        tmo:TMO_Instance_TaskState_Deleted,
+        tmo:TMO_Instance_TaskState_Finalized,
+        tmo:TMO_Instance_TaskState_New,
+        tmo:TMO_Instance_TaskState_Running,
+        tmo:TMO_Instance_TaskState_Suspended,
+        tmo:TMO_Instance_TaskState_Terminated ;
+    tmo:instances_of "https://w3id.org/semanticdesktop/tmo#TaskState" .
+
+tmo:ImportanceEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "ImportanceEnum" ;
+    owl:unionOf ( tmo:TMO_Instance_Importance_01 tmo:TMO_Instance_Importance_02 tmo:TMO_Instance_Importance_03 tmo:TMO_Instance_Importance_04 tmo:TMO_Instance_Importance_05 tmo:TMO_Instance_Importance_06 tmo:TMO_Instance_Importance_07 tmo:TMO_Instance_Importance_08 tmo:TMO_Instance_Importance_09 tmo:TMO_Instance_Importance_10 ) ;
+    skos:definition "Individuals of the class Importance." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    linkml:permissible_values tmo:TMO_Instance_Importance_01,
+        tmo:TMO_Instance_Importance_02,
+        tmo:TMO_Instance_Importance_03,
+        tmo:TMO_Instance_Importance_04,
+        tmo:TMO_Instance_Importance_05,
+        tmo:TMO_Instance_Importance_06,
+        tmo:TMO_Instance_Importance_07,
+        tmo:TMO_Instance_Importance_08,
+        tmo:TMO_Instance_Importance_09,
+        tmo:TMO_Instance_Importance_10 ;
+    tmo:instances_of "https://w3id.org/semanticdesktop/tmo#Importance" .
+
+tmo:UrgencyEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "UrgencyEnum" ;
+    owl:unionOf ( tmo:TMO_Instance_Urgency_01 tmo:TMO_Instance_Urgency_02 tmo:TMO_Instance_Urgency_03 tmo:TMO_Instance_Urgency_04 tmo:TMO_Instance_Urgency_05 tmo:TMO_Instance_Urgency_06 tmo:TMO_Instance_Urgency_07 tmo:TMO_Instance_Urgency_08 tmo:TMO_Instance_Urgency_09 tmo:TMO_Instance_Urgency_10 ) ;
+    skos:definition "Individuals of the class Urgency." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    linkml:permissible_values tmo:TMO_Instance_Urgency_01,
+        tmo:TMO_Instance_Urgency_02,
+        tmo:TMO_Instance_Urgency_03,
+        tmo:TMO_Instance_Urgency_04,
+        tmo:TMO_Instance_Urgency_05,
+        tmo:TMO_Instance_Urgency_06,
+        tmo:TMO_Instance_Urgency_07,
+        tmo:TMO_Instance_Urgency_08,
+        tmo:TMO_Instance_Urgency_09,
+        tmo:TMO_Instance_Urgency_10 ;
+    tmo:instances_of "https://w3id.org/semanticdesktop/tmo#Urgency" .
+
+rdfs:Resource a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Resource" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty <https://w3id.org/semanticdesktop/base#id> ] ;
+    skos:definition "Anything that has an identifier; the root of every module." ;
+    skos:exactMatch <https://w3id.org/semanticdesktop/base#Resource> ;
+    skos:inScheme <https://w3id.org/semanticdesktop/base> .
+
+tmo:PersonInvolvementRoleEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "PersonInvolvementRoleEnum" ;
+    owl:unionOf ( tmo:TMO_Instance_PersonInvolvementRole_Analyst tmo:TMO_Instance_PersonInvolvementRole_Co-worker tmo:TMO_Instance_PersonInvolvementRole_Collaborator tmo:TMO_Instance_PersonInvolvementRole_Controller tmo:TMO_Instance_PersonInvolvementRole_Creator tmo:TMO_Instance_PersonInvolvementRole_Delegate tmo:TMO_Instance_PersonInvolvementRole_Executor tmo:TMO_Instance_PersonInvolvementRole_ExternalObserver tmo:TMO_Instance_PersonInvolvementRole_Initiator tmo:TMO_Instance_PersonInvolvementRole_InternalObserver tmo:TMO_Instance_PersonInvolvementRole_Involved tmo:TMO_Instance_PersonInvolvementRole_Observer tmo:TMO_Instance_PersonInvolvementRole_Owner tmo:TMO_Instance_PersonInvolvementRole_Receiver tmo:TMO_Instance_PersonInvolvementRole_Related tmo:TMO_Instance_PersonInvolvementRole_Reviewer tmo:TMO_Instance_PersonInvolvementRole_Suggested ) ;
+    skos:definition "Individuals of the class PersonInvolvementRole." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
+    linkml:permissible_values tmo:TMO_Instance_PersonInvolvementRole_Analyst,
+        tmo:TMO_Instance_PersonInvolvementRole_Co-worker,
+        tmo:TMO_Instance_PersonInvolvementRole_Collaborator,
+        tmo:TMO_Instance_PersonInvolvementRole_Controller,
+        tmo:TMO_Instance_PersonInvolvementRole_Creator,
+        tmo:TMO_Instance_PersonInvolvementRole_Delegate,
+        tmo:TMO_Instance_PersonInvolvementRole_Executor,
+        tmo:TMO_Instance_PersonInvolvementRole_ExternalObserver,
+        tmo:TMO_Instance_PersonInvolvementRole_Initiator,
+        tmo:TMO_Instance_PersonInvolvementRole_InternalObserver,
+        tmo:TMO_Instance_PersonInvolvementRole_Involved,
+        tmo:TMO_Instance_PersonInvolvementRole_Observer,
+        tmo:TMO_Instance_PersonInvolvementRole_Owner,
+        tmo:TMO_Instance_PersonInvolvementRole_Receiver,
+        tmo:TMO_Instance_PersonInvolvementRole_Related,
+        tmo:TMO_Instance_PersonInvolvementRole_Reviewer,
+        tmo:TMO_Instance_PersonInvolvementRole_Suggested ;
+    tmo:instances_of "https://w3id.org/semanticdesktop/tmo#PersonInvolvementRole" .
+
+tmo:Task a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Task" ;
+    dcterms:title "Task" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:urgency ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:targetEndTime ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:actualEndTime ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:targetCompletion ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:priority ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:taskDescription ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:delegability ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:taskPrivacyState ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:taskName ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:subTaskOrdering ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:actualCompletion ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:taskReference ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:lastReviewDate ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:contextThread ],
+        [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty tmo:taskId ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:importance ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:dueDate ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:superTask ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:indexPosition ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:taskSource ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:actualStartTime ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:nextReviewIntervall ],
+        [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty tmo:taskState ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty tmo:targetStartTime ],
+        rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/pimo#Task> ;
+    skos:definition "The tmo:task is the central entitiey of the tmo. Task can range from vague things to be possibly done in e distant future to concrete things to be done in a precise forseeable manner. It is not unrealisitc to assume that knowledge worker have hundred or more tasks a day." ;
+    skos:exactMatch legacy_tmo:Task,
+        tmo:Task ;
+    skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+<https://w3id.org/semanticdesktop/tmo> a owl:Ontology ;
+    rdfs:label "tmo" ;
+    dcterms:license <https://semanticdesktop.link/licence/> ;
+    dcterms:rights """Copyright 2007, NEPOMUK Consortium
+Copyright 2007-2009, DFKI
+Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+Copyright 2010, Andrew Lake <jamboarder@yahoo.com>""" ;
+    dcterms:source <https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/tmo/tmo.trig.in> ;
+    dcterms:title "TMO vocabulary" ;
+    pav:version "0.1.0" ;
+    rdfs:seeAlso <https://oscaf.sourceforge.net/tmo.html>,
+        <https://semanticdesktop.link/original/oscaf/tmo.html> ;
+    skos:definition "The TMO vocabulary, adapted from its upstream source." ;
+    tmo:source_file "sources/v011_tmo.trig.in" ;
+    tmo:upstream_package "shared-desktop-ontologies" ;
+    tmo:upstream_version "0.11.0-1" .
+
