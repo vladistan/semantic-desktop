@@ -9,10 +9,9 @@ theme:
   font: false
   # gen_pages writes the 404 page here.
   custom_dir: overrides
-  # Brand assets come from mockups/brand; copy them into docs/assets, then uncomment.
-  # logo: assets/logo.png
-  # favicon: assets/favicon.png
-  # The favicon is the icon variant: a full mark is unreadable below 32 px.
+  # The symbol mark; extra.css swaps in the dark-ground variant.
+  logo: assets/mark-light.svg
+  favicon: assets/favicon.svg
   # custom: the brand colours come from docs/stylesheets/extra.css.
   palette:
     - scheme: default

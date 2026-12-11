@@ -1,33 +1,93 @@
-/* Brand colours, one block per colour scheme. Take the values from the
-   brand owner's spec. Body text needs a contrast of 4.5:1 or more. */
+/* Brand colours, one block per colour scheme, from the semanticdesktop brand kit.
+   Body text needs a contrast of 4.5:1 or more. */
 :root,
 [data-md-color-scheme="default"] {
-    --brand-primary: #1f5f8b;
-    --brand-on-primary: #ffffff;
-    --brand-link: #1f5f8b;
-
-    --md-primary-fg-color: var(--brand-primary);
-    --md-primary-bg-color: var(--brand-on-primary);
-    --md-accent-fg-color: var(--brand-link);
-    --md-typeset-a-color: var(--brand-link);
+    --brand-bg: #ffffff;
+    --brand-surface: #f0f0f0;
+    --brand-surface-raised: #e3f5ff;
+    --brand-border: #b1e5ff;
+    --brand-text: #000000;
+    --brand-text-muted: #4c4c4c;
+    --brand-heading: #005a9c;
+    --brand-link: #0000cc;
+    --brand-link-hover: #660099;
+    --brand-code-bg: #f0f0f0;
+    --brand-code-fg: #000000;
+    --brand-footer-bg: #f0f0f0;
+    --brand-footer-text: #4c4c4c;
+    --brand-footer-link: #0000cc;
+    --brand-focus-ring: #005a9c;
 }
 
 [data-md-color-scheme="slate"] {
-    --brand-primary: #1b2a36;
-    --brand-on-primary: #e6f1f8;
-    --brand-link: #8ec5e8;
+    --brand-bg: #101418;
+    --brand-surface: #1a2027;
+    --brand-surface-raised: #152836;
+    --brand-border: #2c4657;
+    --brand-text: #e8e8e8;
+    --brand-text-muted: #b0bac2;
+    --brand-heading: #7cc8f5;
+    --brand-link: #8fb4ff;
+    --brand-link-hover: #cfa8ff;
+    --brand-code-bg: #1a2027;
+    --brand-code-fg: #e8e8e8;
+    --brand-footer-bg: #1a2027;
+    --brand-footer-text: #b0bac2;
+    --brand-footer-link: #8fb4ff;
+    --brand-focus-ring: #7cc8f5;
+}
 
-    --md-primary-fg-color: var(--brand-primary);
-    --md-primary-bg-color: var(--brand-on-primary);
-    --md-accent-fg-color: var(--brand-link);
+/* Both schemes read the brand roles through the theme's own properties. */
+[data-md-color-scheme] {
+    --md-default-bg-color: var(--brand-bg);
+    --md-default-fg-color: var(--brand-text);
+    --md-default-fg-color--light: var(--brand-text-muted);
+    --md-primary-fg-color: var(--brand-bg);
+    --md-primary-bg-color: var(--brand-heading);
+    --md-primary-bg-color--light: var(--brand-text-muted);
+    --md-accent-fg-color: var(--brand-link-hover);
+    --md-typeset-color: var(--brand-text);
     --md-typeset-a-color: var(--brand-link);
+    --md-code-bg-color: var(--brand-code-bg);
+    --md-code-fg-color: var(--brand-code-fg);
+    --md-footer-bg-color: var(--brand-footer-bg);
+    --md-footer-bg-color--dark: var(--brand-footer-bg);
+    --md-footer-fg-color: var(--brand-footer-link);
+    --md-footer-fg-color--light: var(--brand-footer-text);
+    --md-footer-fg-color--lighter: var(--brand-footer-text);
+    --md-text-font-family: Helvetica, Arial, "Liberation Sans", sans-serif;
+    --md-code-font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
-/* Diagrams take their colours from docs/assets/diagram-theme.json. */
+.md-header,
+.md-tabs {
+    border-bottom: 1px solid var(--brand-border);
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+    color: var(--brand-heading);
+    font-weight: 700;
+}
+
+.md-typeset table:not([class]) th {
+    background-color: var(--brand-surface-raised);
+    color: var(--brand-text);
+}
+
+:focus-visible {
+    outline-color: var(--brand-focus-ring);
+}
+
+[data-md-color-scheme="slate"] .md-logo img {
+    content: url("../assets/mark.svg");
+}
+
+/* Diagrams are drawn for a light ground. */
 [data-md-color-scheme="slate"] .md-content img[src$=".svg"] {
-    background-color: #ffffff;
+    background-color: white;
 }
-
 /* The tabs at the top replace the left navigation sidebar. */
 .md-sidebar--primary {
     display: none;
@@ -90,6 +150,18 @@
 /* Header logo about 45 px high. */
 .md-header__button.md-logo img,
 .md-header__button.md-logo svg {
-    height: 2.25rem;
+    height: 2.8rem;
     width: auto;
+}
+
+/* The theme fades inactive tabs below the 4.5:1 contrast limit. */
+.md-tabs__link {
+    opacity: 1;
+    color: var(--brand-text-muted);
+}
+
+.md-tabs__link--active,
+.md-tabs__link:hover {
+    color: var(--brand-heading);
+    font-weight: 700;
 }

@@ -1,6 +1,7 @@
 """The assembled site: releases, originals, host rules and element pages."""
 
 import hashlib
+import re
 import shutil
 from pathlib import Path
 
@@ -129,3 +130,11 @@ def test_site_configuration_never_loads_mermaid():
     # The theme fetches Mermaid from another host for any element a mermaid fence makes.
     config = (Path(__file__).parent.parent / "mkdocs.yml").read_text(encoding="utf-8")
     assert "mermaid" not in config
+
+
+@pytest.mark.parametrize("key", ["logo", "favicon"])
+def test_theme_images_are_committed(key):
+    root = Path(__file__).parent.parent
+    config = (root / "mkdocs.yml").read_text(encoding="utf-8")
+    (named,) = re.findall(rf"^  {key}: (\S+)$", config, re.MULTILINE)
+    assert (root / "docs" / named).is_file()
