@@ -1,34 +1,57 @@
 # semantic-desktop
 
-A private mirror of Semantic Desktop (NEPOMUK / OSCAF) ontologies, kept uncut as
-the reference for task-model.
+LinkML adaptation of the Semantic Desktop (NEPOMUK / OSCAF) vocabularies, with a
+mirror of the original files.
+
+The LinkML modules are an attributed adaptation of the upstream ontologies,
+taken under the BSD-style terms, with no endorsement by the original authors.
+
+## Vocabularies
+
+Modules live in `src/semanticdesktop/schema/`. `base.yaml` holds the root class;
+each vocabulary module is added with its schema file.
 
 | Vocabulary | LinkML module | Source |
 |---|---|---|
-| NCO, contacts | `schema/nco.yaml` | `sources/v011_nco.trig.in` |
-| PIMO, personal information model | `schema/pimo.yaml` | `sources/v011_pimo.trig.in` |
-| TMO, task management | `schema/tmo.yaml` | `sources/v011_tmo.trig.in` |
-| NCAL, calendar | none, sources only | `sources/v011_ncal.trig.in` |
+| NCO, contacts | `src/semanticdesktop/schema/nco.yaml` | `sources/v011_nco.trig.in` |
+| PIMO, personal information model | `src/semanticdesktop/schema/pimo.yaml` | `sources/v011_pimo.trig.in` |
+| TMO, task management | `src/semanticdesktop/schema/tmo.yaml` | `sources/v011_tmo.trig.in` |
+| NCAL, calendar | none yet | `sources/v011_ncal.trig.in` |
 
-The schema modules are adaptations: LinkML restatements of the upstream TriG.
-Each module's header says what it leaves out or renames.
+`sources/index.yaml` records the origin of every file in `sources/`.
+
+## Commands
+
+Edit only `src/semanticdesktop/schema/`. `just gen-project` regenerates the
+other model files.
+
+| Command | Does |
+|---|---|
+| `just install` | Install dependencies |
+| `just lint` | Lint the schema and the Python |
+| `just test` | Run the tests and the name closure check |
+| `just gen-project` | Regenerate the Python models and OWL |
+| `just gen-datadict` | Render the data dictionaries; needs `KROKI_SERVER` |
+| `just check-docs` | Build the site; fail on a warning or a missing image |
+| `just verify` | Compare induced slots, run the tests, build the site |
 
 ## Attribution
 
 The ontologies come from
 [shared-desktop-ontologies](https://sources.debian.org/src/shared-desktop-ontologies/0.11.0-1/)
 as packaged by Debian, by the NEPOMUK Consortium, DFKI, Sebastian Trueg and the
-other holders listed in [LICENSE](LICENSE). Their use here implies no
-endorsement.
+other holders listed in [LICENSE](LICENSE).
 
 ## Licences
 
 | Files | Terms |
 |---|---|
-| `schema/`, `sources/*.trig`, `sources/*.trig.in`, `sources/*.ttl` | Upstream: BSD-style or CC BY-SA 3.0. Taken here under the BSD-style terms in `LICENSE`. |
-| `sources/*oscaf.sourceforge.net*.html` and the Wayback copy | No licence statement in the pages. The [OSCAF project page](https://sourceforge.net/projects/oscaf/) declares "BSD License". |
-| `sources/*_extract.txt` | Extracts of the vocabulary definitions. |
-| `sources/https___sources.debian.org_src_*` | Debsources directory listings, saved as provenance. No licence claimed. |
+| `src/semanticdesktop/schema/`, `schema/`, `sources/*.trig`, `sources/*.trig.in` | Upstream: BSD-style or CC BY-SA 3.0. Taken here under the BSD-style terms in `LICENSE`. |
+| `sources/https___oscaf.sourceforge.net_*.html` | Saved from https://oscaf.sourceforge.net/. The pages state no licence; the Debian package states BSD-style or CC BY-SA 3.0. A copy is removed on request. |
+| `sources/http___web.archive.org_*` | Saved from https://web.archive.org/ (OSCAF TMO page). The page states no licence; the Debian package states BSD-style or CC BY-SA 3.0. The copy is removed on request. |
+| `sources/https___sources.debian.org_src_*` | Directory listings saved from https://sources.debian.org/src/ as provenance. The Debian package states BSD-style or CC BY-SA 3.0. A copy is removed on request. |
+
+To ask for removal, open an issue on this repository.
 
 The source file headers say "CC-BY or BSD". The upstream package's
-`LICENSE.CC-BY` is in fact Creative Commons Attribution-ShareAlike 3.0.
+`LICENSE.CC-BY` is Creative Commons Attribution-ShareAlike 3.0.
