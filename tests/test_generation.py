@@ -145,3 +145,21 @@ def test_generation_writes_the_committed_bytes_every_time():
         )
         assert hashes() == committed
     assert not [p for p in (ROOT / "proj").rglob("*") if p.is_file()]
+
+
+@pytest.fixture
+def stray_file():
+    path = ROOT / "proj" / "stray.txt"
+    path.parent.mkdir(exist_ok=True)
+    path.write_text("left over", encoding="utf-8")
+    yield path
+    path.unlink()
+
+
+@pytest.mark.slow
+def test_a_file_left_in_proj_fails_generation(stray_file):
+    result = subprocess.run(
+        ["just", "gen-project"], cwd=ROOT, capture_output=True, text=True, check=False
+    )
+    assert result.returncode != 0
+    assert f"unpromoted files: proj/{stray_file.name}" in result.stderr
