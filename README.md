@@ -11,15 +11,15 @@ taken under the BSD-style terms, with no endorsement by the original authors.
 Modules live in `src/semanticdesktop/schema/`. `base.yaml` holds the root class;
 each vocabulary module is added with its schema file.
 
-| Vocabulary | LinkML module (planned path) | Source |
+| Vocabulary | LinkML module | Source |
 |---|---|---|
 | NCO, contacts | `src/semanticdesktop/schema/nco.yaml` | `sources/v011_nco.trig.in` |
 | PIMO, personal information model | `src/semanticdesktop/schema/pimo.yaml` | `sources/v011_pimo.trig.in` |
 | TMO, task management | `src/semanticdesktop/schema/tmo.yaml` | `sources/v011_tmo.trig.in` |
 | NCAL, calendar | none yet | `sources/v011_ncal.trig.in` |
-| NIE, information elements | `src/semanticdesktop/schema/nie.yaml` | `sources/v011_nie.trig.in` |
-| NAO, annotations | `src/semanticdesktop/schema/nao.yaml` | `sources/v011_nao.trig.in` |
-| NRL, representation language | `src/semanticdesktop/schema/nrl.yaml` | `sources/v011_nrl.trig.in` |
+| NIE, information elements | none yet | `sources/v011_nie.trig.in` |
+| NAO, annotations | none yet | `sources/v011_nao.trig.in` |
+| NRL, representation language | none yet | `sources/v011_nrl.trig.in` |
 
 `sources/index.yaml` records the origin of every file in `sources/`.
 

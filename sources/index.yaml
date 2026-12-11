@@ -7,7 +7,7 @@
   source_kind: saved page
   notice: 'Origin: https://web.archive.org/web/2020/http://oscaf.sourceforge.net/tmo.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
   site_path: original/wayback/tmo.html
-  module: ''
+  module: tmo
 - path: https___oscaf.sourceforge.net_ncal.html
   upstream_url: https://oscaf.sourceforge.net/ncal.html
   package: oscaf
@@ -43,7 +43,7 @@
   source_kind: saved page
   notice: 'Origin: https://oscaf.sourceforge.net/tmo.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
   site_path: original/oscaf/tmo.html
-  module: ''
+  module: tmo
 - path: https___sources.debian.org_data_main_s_shared-desktop-ontologies_0.5-1_nco_nco.trig
   upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.5-1/nco/nco.trig
   package: shared-desktop-ontologies
@@ -115,7 +115,7 @@
   source_kind: ontology
   notice: ''
   site_path: original/shared-desktop-ontologies/0.11.0-1/tmo/tmo.trig.in
-  module: ''
+  module: tmo
 - path: https___oscaf.sourceforge.net_nie.html
   upstream_url: https://oscaf.sourceforge.net/nie.html
   package: oscaf

@@ -4,7 +4,7 @@
 kroki_server := env('KROKI_SERVER', '')
 
 # Vocabulary modules; a module is added with its schema file.
-modules := "nco pimo"
+modules := "nco pimo tmo"
 
 pkg := "src/semanticdesktop"
 source_schema_dir := pkg / "schema"
