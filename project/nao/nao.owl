@@ -1,0 +1,587 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Copyright 2007, NEPOMUK Consortium
+Copyright 2007-2009, DFKI
+Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+Copyright 2010, Andrew Lake <jamboarder@yahoo.com>
+Licence: https://semanticdesktop.link/licence/
+-->
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:nao="https://w3id.org/semanticdesktop/nao#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:pav="http://purl.org/pav/"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#Resource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Resource</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="cb99c5291d7bca521d8d533659f9a281098302989dc581461fe1235fbeffeaf299"/>
+    <skos:definition>Anything that has an identifier; the root of every module.</skos:definition>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/base#Resource"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/base"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/base#XsdDuration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/TypeDefinition"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/linkml/String"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/base#id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>id</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Uriorcurie"/>
+    <skos:definition>Identifier of a resource.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/base"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#Agent">
+    <dcterms:title>agent</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Agent</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>An agent is the artificial counterpart to nao:Party. It can be a software component or some service.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Agent"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nao#Agent"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#FreeDesktopIcon">
+    <dcterms:title>freedesktopicon</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>FreeDesktopIcon</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nao#Symbol"/>
+    <rdfs:subClassOf rdf:nodeID="cbafdea61e094ce60065fe4854b2e9b0b734cded41a308b8155bb437eeaeb51858"/>
+    <skos:definition>Represents a desktop icon as defined in the FreeDesktop Icon Naming Standard (http://standards.freedesktop.org/icon-naming-spec/icon-naming-spec-latest.html).</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#FreeDesktopIcon"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nao#FreeDesktopIcon"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#Party">
+    <dcterms:title>party</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Party</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>Represents a single or a group of individuals</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Party"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nao#Party"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#Symbol">
+    <dcterms:title>symbol</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Symbol</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>Represents a symbol, a visual representation of a resource. Typically a local or remote file would be double-typed to be used as a symbol. An alternative is nao:FreeDesktopIcon.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Symbol"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nao#Symbol"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#Tag">
+    <dcterms:title>tag</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Tag</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>Represents a generic tag</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Tag"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nao#Tag"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#altLabel">
+    <dcterms:title>alternative label</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>altLabel</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:broadMatch rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+    <skos:definition>An alternative label alongside the preferred label for a resource</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#altLabel"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_declared>false</nao:domain_declared>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#altSymbol">
+    <dcterms:title>alternative symbol</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>altSymbol</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nao#Symbol"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#hasSymbol"/>
+    <skos:definition>An alternative symbol representation for a resource</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#altSymbol"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#annotation">
+    <dcterms:title>annotation</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>annotation</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>Generic annotation for a resource</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#annotation"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nao:domain_term>
+    <nao:range_declared>false</nao:range_declared>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#contributor">
+    <dcterms:title>contributor</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>contributor</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nao#Party"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#annotation"/>
+    <skos:broadMatch rdf:resource="http://purl.org/dc/elements/1.1/contributor"/>
+    <skos:definition>Refers to a single or a group of individuals that contributed to a resource</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#contributor"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#created">
+    <dcterms:title>created at</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>created</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Datetime"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#modified"/>
+    <skos:definition>States the creation, or first modification time for a resource</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#created"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#creator">
+    <dcterms:title>creator</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>creator</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nao#Party"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#annotation"/>
+    <skos:broadMatch rdf:resource="http://purl.org/dc/elements/1.1/creator"/>
+    <skos:definition>Refers to the single or group of individuals that created the resource</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#creator"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#deprecated">
+    <dcterms:title>deprecated</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>deprecated</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>If this property is assigned, the subject class, property, or resource, is deprecated and should not be used in production systems any longer. It may be removed without further notice.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#deprecated"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#description">
+    <dcterms:title>description</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>description</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#annotation"/>
+    <skos:broadMatch rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
+    <skos:definition>A non-technical textual annotation for a resource</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#description"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_declared>false</nao:domain_declared>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#engineeringTool">
+    <dcterms:title>engineering tool</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>engineeringTool</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#annotation"/>
+    <skos:definition>Specifies the engineering tool used to generate the graph</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#engineeringTool"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_term>https://w3id.org/semanticdesktop/nrl#Data</nao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#hasDefaultNamespace">
+    <dcterms:title>has default namespace</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>hasDefaultNamespace</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#annotation"/>
+    <skos:definition>Defines the default static namespace for a graph</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasDefaultNamespace"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_term>https://w3id.org/semanticdesktop/nrl#Data</nao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#hasDefaultNamespaceAbbreviation">
+    <dcterms:title>has default namespace abbreviation</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>hasDefaultNamespaceAbbreviation</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#annotation"/>
+    <skos:definition>Defines the default static namespace abbreviation for a graph</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasDefaultNamespaceAbbreviation"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_term>https://w3id.org/semanticdesktop/nrl#Data</nao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#hasSubResource">
+    <dcterms:title>has Subresource</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>hasSubResource</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#isRelated"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/nao#hasSuperResource"/>
+    <skos:definition>Defines a relationship between a resource and one or more sub resources. Descriptions of sub-resources are only interpretable when the super-resource exists. Deleting a super-resource should then also delete all sub-resources, and transferring a super-resource (for example, sending it to another user) must also include the sub-resource.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasSubResource"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_declared>false</nao:domain_declared>
+    <nao:userVisible>false</nao:userVisible>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#hasSuperResource">
+    <dcterms:title>has Superresource</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>hasSuperResource</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#isRelated"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/nao#hasSubResource"/>
+    <skos:definition>Defines a relationship between a resource and one or more super resources</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasSuperResource"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_declared>false</nao:domain_declared>
+    <nao:userVisible>false</nao:userVisible>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#hasSymbol">
+    <dcterms:title>has symbol</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>hasSymbol</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nao#Symbol"/>
+    <skos:definition>Annotation for a resource in the form of a visual representation. Typically the symbol is a double-typed image file or a nao:FreeDesktopIcon.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasSymbol"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#hasTag">
+    <dcterms:title>has tag</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>hasTag</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nao#Tag"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#annotation"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/nao#isTagFor"/>
+    <skos:definition>Defines an existing tag for a resource</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#hasTopic">
+    <dcterms:title>has topic</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>hasTopic</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#isRelated"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/nao#isTopicOf"/>
+    <skos:definition>Defines a relationship between two resources, where the object is a topic of the subject</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTopic"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_declared>false</nao:domain_declared>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#iconName">
+    <dcterms:title>iconname</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nao#FreeDesktopIcon"/>
+    <rdfs:label>iconName</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#identifier"/>
+    <skos:definition>Defines a name for a FreeDesktop Icon as defined in the FreeDesktop Icon Naming Standard</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#iconName"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#identifier">
+    <dcterms:title>identifier</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>identifier</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>Defines a generic identifier for a resource</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#identifier"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nao:domain_term>
+    <nao:range_declared>false</nao:range_declared>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#isDataGraphFor">
+    <dcterms:title>is data graph for</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>isDataGraphFor</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>Links a named graph to the resource for which it contains metadata. Its typical usage would be to link the graph containing extracted file metadata to the file resource. This allows for easy maintenance later on.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isDataGraphFor"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_term>https://w3id.org/semanticdesktop/nrl#InstanceBase</nao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#isRelated">
+    <dcterms:title>is related to</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>isRelated</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#annotation"/>
+    <skos:definition>Defines an annotation for a resource in the form of a relationship between the subject resource and another resource</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_declared>false</nao:domain_declared>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#isTagFor">
+    <dcterms:title>is tag for</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nao#Tag"/>
+    <rdfs:label>isTagFor</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#annotation"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/nao#hasTag"/>
+    <skos:definition>States which resources a tag is associated with</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isTagFor"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#isTopicOf">
+    <dcterms:title>is topic of</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>isTopicOf</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#isRelated"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/nao#hasTopic"/>
+    <skos:definition>Defines a relationship between two resources, where the subject is a topic of the object</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isTopicOf"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_declared>false</nao:domain_declared>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#lastModified">
+    <dcterms:title>last modified at</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>lastModified</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Datetime"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#modified"/>
+    <skos:definition>States the last modification time for a resource</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#lastModified"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#maintainedBy">
+    <dcterms:title>maintained by</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>maintainedBy</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nao#Agent"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#annotation"/>
+    <skos:definition>The agent that maintains this resource, ie. created it and knows what to do with it.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#maintainedBy"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#modified">
+    <dcterms:title>modified at</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>modified</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Datetime"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#annotation"/>
+    <skos:broadMatch rdf:resource="http://purl.org/dc/terms/modified"/>
+    <skos:definition>States the modification time for a resource</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#modified"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#numericRating">
+    <dcterms:title>numeric rating</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>numericRating</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#rating"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#scoreParameter"/>
+    <skos:definition> Annotation for a resource in the form of a numeric rating (float value), allowed values are between 1 and 10 whereas 0 is interpreted as not set</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#numericRating"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#personalIdentifier">
+    <dcterms:title>personal identifier</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>personalIdentifier</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#identifier"/>
+    <skos:definition>Defines a personal string identifier for a resource</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#personalIdentifier"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_declared>false</nao:domain_declared>
+    <nao:source_property_type>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty</nao:source_property_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#pluralPrefLabel">
+    <dcterms:title>preferred label plural form</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>pluralPrefLabel</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:broadMatch rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+    <skos:definition>The plural form of the preferred label for a resource</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#pluralPrefLabel"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_declared>false</nao:domain_declared>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#prefLabel">
+    <dcterms:title>preferred label</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>prefLabel</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:broadMatch rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+    <skos:definition>A preferred label for a resource</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#prefLabel"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_declared>false</nao:domain_declared>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#prefSymbol">
+    <dcterms:title>preferred symbol</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>prefSymbol</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nao#Symbol"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#hasSymbol"/>
+    <skos:definition>A unique preferred symbol representation for a resource</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#prefSymbol"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#rating">
+    <dcterms:title>rating</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>rating</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#annotation"/>
+    <skos:definition>Annotation for a resource in the form of an unrestricted rating</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#rating"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nao:domain_term>
+    <nao:range_declared>false</nao:range_declared>
+    <nao:source_property_type>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#NonDefiningProperty</nao:source_property_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#score">
+    <dcterms:title>score</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>score</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Float"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#annotation"/>
+    <skos:definition>An authoritative score for an item valued between 0 and 1</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#score"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nao:domain_term>
+    <nao:userVisible>false</nao:userVisible>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#scoreParameter">
+    <dcterms:title>scoreparameter</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>scoreParameter</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Float"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#annotation"/>
+    <skos:definition>A marker property to mark selected properties which are input to a mathematical algorithm to generate scores for resources. Properties are marked by being defined as subproperties of this property</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#scoreParameter"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#serializationLanguage">
+    <dcterms:title>serialization language</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>serializationLanguage</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>States the serialization language for a named graph that is represented within a document</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#serializationLanguage"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_term>https://w3id.org/semanticdesktop/nrl#DocumentGraph</nao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#status">
+    <dcterms:title>status</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>status</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#annotation"/>
+    <skos:definition>Specifies the status of a graph, stable, unstable or testing</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#status"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_term>https://w3id.org/semanticdesktop/nrl#Data</nao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#userVisible">
+    <dcterms:title>user visible</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>userVisible</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Boolean"/>
+    <skos:definition>Mark a property, class, or even resource as user visible or not. Non-user-visible entities should never be presented to the user. By default everything is user-visible.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#userVisible"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nao:domain_term>
+    <nao:userVisible>false</nao:userVisible>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao#version">
+    <dcterms:title>version</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>version</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Float"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nao#annotation"/>
+    <skos:definition>Specifies the version of a graph, in numeric format</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#version"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nao"/>
+    <nao:domain_term>https://w3id.org/semanticdesktop/nrl#Data</nao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nao">
+    <dcterms:license rdf:resource="https://semanticdesktop.link/licence/"/>
+    <dcterms:rights>Copyright 2007, NEPOMUK Consortium
+Copyright 2007-2009, DFKI
+Copyright 2009-2010, Evgeny Egorochkin &lt;phreedom.stdin@gmail.com&gt;
+Copyright 2009, Leo Sauermann &lt;leo.sauermann@dfki.de&gt;
+Copyright 2009-2012, Sebastian Trueg &lt;trueg@kde.org&gt;
+Copyright 2010, Andrew Lake &lt;jamboarder@yahoo.com&gt;</dcterms:rights>
+    <dcterms:source rdf:resource="https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nao/nao.trig.in"/>
+    <dcterms:title>NAO vocabulary</dcterms:title>
+    <pav:version>0.1.0</pav:version>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label>nao</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://oscaf.sourceforge.net/nao.html"/>
+    <rdfs:seeAlso rdf:resource="https://semanticdesktop.link/original/oscaf/nao.html"/>
+    <skos:definition>The NAO vocabulary, adapted from its upstream source.</skos:definition>
+    <nao:skipped_subjects>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#Graph http://www.w3.org/1999/02/22-rdf-syntax-ns#Property http://www.w3.org/2000/01/rdf-schema#Class http://www.w3.org/2000/01/rdf-schema#Resource</nao:skipped_subjects>
+    <nao:source_file>sources/v011_nao.trig.in</nao:source_file>
+    <nao:upstream_package>shared-desktop-ontologies</nao:upstream_package>
+    <nao:upstream_version>0.11.0-1</nao:upstream_version>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb99c5291d7bca521d8d533659f9a281098302989dc581461fe1235fbeffeaf299">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:cardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/base#id"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbafdea61e094ce60065fe4854b2e9b0b734cded41a308b8155bb437eeaeb51858">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nao#iconName"/>
+  </rdf:Description>
+</rdf:RDF>

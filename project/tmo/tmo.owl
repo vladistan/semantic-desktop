@@ -1586,7 +1586,7 @@ information is transferred in the "task space" of the participating persons.</sk
     <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/tmo#TaskDependency"/>
     <rdfs:label>dependencyDescription</rdfs:label>
     <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#description"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nao#description"/>
     <skos:definition>Endusers can clarify why they created a depedency.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2008/05/20/tmo#dependencyDescription"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/tmo"/>
@@ -1938,7 +1938,7 @@ information is transferred in the "task space" of the participating persons.</sk
     <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/tmo#Task"/>
     <rdfs:label>taskDescription</rdfs:label>
     <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#description"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nao#description"/>
     <skos:definition>The task description helps users to understand the goal and the proceeding of a task. It can also describe the context of a task. The task description is composed at minimum of a summary of what is done to reach the goal. The task description is the main source for identifying related information, e.g., suitable patterns.
 A Task Description can be either an informal, described textual content (?TextualDescription) or it can be a more formally structured representation (àFormalDescription).
 Technology considerations: Informal descriptions allow for text similarity processing, a formal description allows for applying case based similarity measures.</skos:definition>
@@ -1976,7 +1976,7 @@ The Task Identifier is automatically generated during the creation of a task. Th
     <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/tmo#Task"/>
     <rdfs:label>taskName</rdfs:label>
     <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#prefLabel"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nao#prefLabel"/>
     <skos:definition>The Task Name helps the user to identify a task in a list. It should be expressive enough to give a meaningful recognition. Details should be written in the description attribute instead. A name attribute is not allowed to contain line breaks.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2008/05/20/tmo#taskName"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/tmo"/>

@@ -76,6 +76,22 @@ def test_reference_into_a_modelled_vocabulary_uses_its_w3id_address():
     assert task["broad_mappings"] == [f"{conformance.W3ID}pimo#Task"]
 
 
+@pytest.mark.parametrize("module", MODULES)
+def test_no_reference_keeps_the_source_address_of_a_modelled_term(module):
+    schema = MODULES[module]
+    stale = []
+    for name, element, _ in conformance.elements(schema):
+        referred = list(element.get("broad_mappings", []))
+        for key in ("domain_term", "range_term", "instances_of"):
+            referred += (conformance.annotation(element, key) or "").split()
+        stale += [
+            f"{name}: {value}"
+            for value in referred
+            if conformance.expand(schema, value).startswith(tuple(MODELLED))
+        ]
+    assert stale == []
+
+
 @pytest.fixture
 def fixture_module(tmp_path, monkeypatch):
     """Import the graph that holds one construct per mapping rule."""

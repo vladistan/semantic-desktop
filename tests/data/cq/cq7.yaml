@@ -13,3 +13,16 @@ tmo:
   deprecated: []
   not_deprecated:
   - Task
+nrl:
+  deprecated: []
+  not_deprecated:
+  - Graph
+nao:
+  deprecated: []
+  not_deprecated:
+  - deprecated
+nie:
+  deprecated:
+  - coreGraph
+  not_deprecated:
+  - DataObject

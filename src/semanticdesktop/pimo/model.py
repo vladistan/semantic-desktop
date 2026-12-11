@@ -407,7 +407,7 @@ linkml_meta = LinkMLMeta({'annotations': {'skipped_subjects': {'tag': 'skipped_s
                                         'name': 'OrganizationMember',
                                         'slots': ['organization'],
                                         'title': 'Member'},
-                 'Person': {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Party'],
+                 'Person': {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#Party'],
                             'class_uri': 'pimo:Person',
                             'description': 'Represents a person. Either living, '
                                            'dead, real or imaginary. (Definition '
@@ -447,7 +447,7 @@ linkml_meta = LinkMLMeta({'annotations': {'skipped_subjects': {'tag': 'skipped_s
                                 'name': 'PersonRole',
                                 'slots': ['roleContext', 'roleHolder'],
                                 'title': 'Role of Person'},
-                 'PersonalInformationModel': {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#KnowledgeBase'],
+                 'PersonalInformationModel': {'broad_mappings': ['https://w3id.org/semanticdesktop/nrl#KnowledgeBase'],
                                               'class_uri': 'pimo:PersonalInformationModel',
                                               'description': 'A Personal '
                                                              'Information Model '
@@ -542,7 +542,7 @@ linkml_meta = LinkMLMeta({'annotations': {'skipped_subjects': {'tag': 'skipped_s
                                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#AbstractClass'},
                                          'role': {'tag': 'role',
                                                   'value': 'abstract'}},
-                         'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Tag'],
+                         'broad_mappings': ['https://w3id.org/semanticdesktop/nao#Tag'],
                          'class_uri': 'pimo:Tag',
                          'description': 'Tags in the context of PIMO. A marker '
                                         'class for Things that are used to '
@@ -630,7 +630,7 @@ linkml_meta = LinkMLMeta({'annotations': {'skipped_subjects': {'tag': 'skipped_s
                                                                           'text': 'ConcreteClass',
                                                                           'title': 'ConcreteClass'}}},
                'GraphViewEnum': {'annotations': {'instances_of': {'tag': 'instances_of',
-                                                                  'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#GraphView'}},
+                                                                  'value': 'https://w3id.org/semanticdesktop/nrl#GraphView'}},
                                  'description': 'Individuals of the class '
                                                 'GraphView.',
                                  'from_schema': 'https://w3id.org/semanticdesktop/pimo',
@@ -672,7 +672,7 @@ linkml_meta = LinkMLMeta({'annotations': {'skipped_subjects': {'tag': 'skipped_s
                                                                               'text': 'OccurrenceClosure',
                                                                               'title': 'OccurrenceClosure'}}},
                'RuleViewSpecificationEnum': {'annotations': {'instances_of': {'tag': 'instances_of',
-                                                                              'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#RuleViewSpecification'}},
+                                                                              'value': 'https://w3id.org/semanticdesktop/nrl#RuleViewSpecification'}},
                                              'description': 'Individuals of the '
                                                             'class '
                                                             'RuleViewSpecification.',
@@ -851,7 +851,7 @@ linkml_meta = LinkMLMeta({'annotations': {'skipped_subjects': {'tag': 'skipped_s
                                'required': False,
                                'slot_uri': 'pimo:createdPimo',
                                'title': 'created Pimo'},
-               'creator': {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#creator'],
+               'creator': {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#creator'],
                            'description': 'The creator of the Personal Information '
                                           'Model. A subproperty of NAO:creator. '
                                           'The human being whose mental models are '
@@ -961,7 +961,7 @@ linkml_meta = LinkMLMeta({'annotations': {'skipped_subjects': {'tag': 'skipped_s
                                             'slot_uri': 'pimo:groundingForDeletedThing',
                                             'title': 'grounding for deleted thing'},
                'groundingOccurrence': {'annotations': {'range_term': {'tag': 'range_term',
-                                                                      'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                                                      'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                                                        'source_property_type': {'tag': 'source_property_type',
                                                                                 'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
                                        'description': 'The subject Thing '
@@ -1283,7 +1283,7 @@ linkml_meta = LinkMLMeta({'annotations': {'skipped_subjects': {'tag': 'skipped_s
                                 'required': False,
                                 'slot_uri': 'pimo:hasRootTopic',
                                 'title': 'root topic'},
-               'hasTag': {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+               'hasTag': {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
                           'description': "The subject's contents describes the "
                                          'object. Or the subject can be seen as '
                                          'belonging to the thing described by the '
@@ -1347,7 +1347,7 @@ linkml_meta = LinkMLMeta({'annotations': {'skipped_subjects': {'tag': 'skipped_s
                                           'required': False,
                                           'slot_uri': 'pimo:isOrganizationMemberOf',
                                           'title': 'is member of organization'},
-               'isRelated': {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+               'isRelated': {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
                              'description': 'The thing is related to the other '
                                             'thing. Similar in meaning to '
                                             'skos:related. Symmetric but not '
@@ -1364,7 +1364,7 @@ linkml_meta = LinkMLMeta({'annotations': {'skipped_subjects': {'tag': 'skipped_s
                              'required': False,
                              'slot_uri': 'pimo:isRelated',
                              'title': 'is related'},
-               'isTagFor': {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isTagFor'],
+               'isTagFor': {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isTagFor'],
                             'description': 'This thing is described further in the '
                                            'object thing. Similar  semantics as '
                                            'skos:isSubjectOf.',
@@ -1501,7 +1501,7 @@ linkml_meta = LinkMLMeta({'annotations': {'skipped_subjects': {'tag': 'skipped_s
                           'slot_uri': 'pimo:partOf',
                           'title': 'part of'},
                'referencingOccurrence': {'annotations': {'range_term': {'tag': 'range_term',
-                                                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
                                          'description': 'The subject thing is '
                                                         'described in the object '
                                                         'document. Ideally, the '
@@ -1595,8 +1595,8 @@ linkml_meta = LinkMLMeta({'annotations': {'skipped_subjects': {'tag': 'skipped_s
                               'slot_uri': 'pimo:superTopic',
                               'title': 'broader topic',
                               'transitive': True},
-               'tagLabel': {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#personalIdentifier',
-                                               'http://www.semanticdesktop.org/ontologies/2007/08/15/nao#prefLabel'],
+               'tagLabel': {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#personalIdentifier',
+                                               'https://w3id.org/semanticdesktop/nao#prefLabel'],
                             'description': 'The unique label of the tag. The label '
                                            'must be unique within the scope of one '
                                            'PersonalInformationModel. It is '
@@ -2282,7 +2282,7 @@ class PersonalInformationModel(Resource):
     """
     A Personal Information Model (PIMO) of a user. Represents the sum of all information from the personal knowledge workspace (in literature also referred to as Personal Space of Information (PSI)) which a user needs for Personal Information Management (PIM).
     """
-    linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#KnowledgeBase'],
+    linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'broad_mappings': ['https://w3id.org/semanticdesktop/nrl#KnowledgeBase'],
          'class_uri': 'pimo:PersonalInformationModel',
          'description': 'A Personal Information Model (PIMO) of a user. Represents the '
                         'sum of all information from the personal knowledge workspace '
@@ -2299,7 +2299,7 @@ class PersonalInformationModel(Resource):
                    'hasRootTopic'],
          'title': 'Personal Information Model'})
 
-    creator: str = Field(default=..., title="creator", description="""The creator of the Personal Information Model. A subproperty of NAO:creator. The human being whose mental models are represented in the PIMO. Range is an Agent.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#creator'],
+    creator: str = Field(default=..., title="creator", description="""The creator of the Personal Information Model. A subproperty of NAO:creator. The human being whose mental models are represented in the PIMO. Range is an Agent.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#creator'],
          'description': 'The creator of the Personal Information Model. A subproperty '
                         'of NAO:creator. The human being whose mental models are '
                         'represented in the PIMO. Range is an Agent.',
@@ -2411,7 +2411,7 @@ class Thing(ClassOrThing):
          'slot_uri': 'pimo:datatypeProperty',
          'title': 'datatype property'} })
     groundingOccurrence: Optional[list[str]] = Field(default=None, title="grounding occurrence", description="""The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                          'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
          'description': 'The subject Thing represents the entity that is described in '
@@ -2512,7 +2512,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasPart',
          'title': 'has part'} })
-    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
          'description': "The subject's contents describes the object. Or the subject "
                         'can be seen as belonging to the thing described by the '
                         'object.  Similar semantics as skos:subject.',
@@ -2529,7 +2529,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasTag',
          'title': 'has tag'} })
-    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
          'description': 'The thing is related to the other thing. Similar in meaning '
                         'to skos:related. Symmetric but not transitive.',
          'domain': 'Thing',
@@ -2596,7 +2596,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:partOf',
          'title': 'part of'} })
     referencingOccurrence: Optional[list[str]] = Field(default=None, title="referencing occurrence", description="""The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
          'description': 'The subject thing is described in the object document. '
                         'Ideally, the document is public and its primary topic is the '
                         'thing. Although this property is not inverse-functional '
@@ -2745,7 +2745,7 @@ class Agent(Thing):
          'slot_uri': 'pimo:datatypeProperty',
          'title': 'datatype property'} })
     groundingOccurrence: Optional[list[str]] = Field(default=None, title="grounding occurrence", description="""The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                          'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
          'description': 'The subject Thing represents the entity that is described in '
@@ -2846,7 +2846,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasPart',
          'title': 'has part'} })
-    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
          'description': "The subject's contents describes the object. Or the subject "
                         'can be seen as belonging to the thing described by the '
                         'object.  Similar semantics as skos:subject.',
@@ -2863,7 +2863,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasTag',
          'title': 'has tag'} })
-    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
          'description': 'The thing is related to the other thing. Similar in meaning '
                         'to skos:related. Symmetric but not transitive.',
          'domain': 'Thing',
@@ -2930,7 +2930,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:partOf',
          'title': 'part of'} })
     referencingOccurrence: Optional[list[str]] = Field(default=None, title="referencing occurrence", description="""The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
          'description': 'The subject thing is described in the object document. '
                         'Ideally, the document is public and its primary topic is the '
                         'thing. Although this property is not inverse-functional '
@@ -3049,7 +3049,7 @@ class Collection(Thing):
          'slot_uri': 'pimo:datatypeProperty',
          'title': 'datatype property'} })
     groundingOccurrence: Optional[list[str]] = Field(default=None, title="grounding occurrence", description="""The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                          'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
          'description': 'The subject Thing represents the entity that is described in '
@@ -3150,7 +3150,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasPart',
          'title': 'has part'} })
-    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
          'description': "The subject's contents describes the object. Or the subject "
                         'can be seen as belonging to the thing described by the '
                         'object.  Similar semantics as skos:subject.',
@@ -3167,7 +3167,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasTag',
          'title': 'has tag'} })
-    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
          'description': 'The thing is related to the other thing. Similar in meaning '
                         'to skos:related. Symmetric but not transitive.',
          'domain': 'Thing',
@@ -3234,7 +3234,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:partOf',
          'title': 'part of'} })
     referencingOccurrence: Optional[list[str]] = Field(default=None, title="referencing occurrence", description="""The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
          'description': 'The subject thing is described in the object document. '
                         'Ideally, the document is public and its primary topic is the '
                         'thing. Although this property is not inverse-functional '
@@ -3363,7 +3363,7 @@ class Locatable(Thing):
          'slot_uri': 'pimo:datatypeProperty',
          'title': 'datatype property'} })
     groundingOccurrence: Optional[list[str]] = Field(default=None, title="grounding occurrence", description="""The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                          'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
          'description': 'The subject Thing represents the entity that is described in '
@@ -3464,7 +3464,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasPart',
          'title': 'has part'} })
-    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
          'description': "The subject's contents describes the object. Or the subject "
                         'can be seen as belonging to the thing described by the '
                         'object.  Similar semantics as skos:subject.',
@@ -3481,7 +3481,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasTag',
          'title': 'has tag'} })
-    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
          'description': 'The thing is related to the other thing. Similar in meaning '
                         'to skos:related. Symmetric but not transitive.',
          'domain': 'Thing',
@@ -3548,7 +3548,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:partOf',
          'title': 'part of'} })
     referencingOccurrence: Optional[list[str]] = Field(default=None, title="referencing occurrence", description="""The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
          'description': 'The subject thing is described in the object document. '
                         'Ideally, the document is public and its primary topic is the '
                         'thing. Although this property is not inverse-functional '
@@ -3710,7 +3710,7 @@ class Location(Thing):
          'slot_uri': 'pimo:datatypeProperty',
          'title': 'datatype property'} })
     groundingOccurrence: Optional[list[str]] = Field(default=None, title="grounding occurrence", description="""The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                          'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
          'description': 'The subject Thing represents the entity that is described in '
@@ -3811,7 +3811,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasPart',
          'title': 'has part'} })
-    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
          'description': "The subject's contents describes the object. Or the subject "
                         'can be seen as belonging to the thing described by the '
                         'object.  Similar semantics as skos:subject.',
@@ -3828,7 +3828,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasTag',
          'title': 'has tag'} })
-    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
          'description': 'The thing is related to the other thing. Similar in meaning '
                         'to skos:related. Symmetric but not transitive.',
          'domain': 'Thing',
@@ -3895,7 +3895,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:partOf',
          'title': 'part of'} })
     referencingOccurrence: Optional[list[str]] = Field(default=None, title="referencing occurrence", description="""The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
          'description': 'The subject thing is described in the object document. '
                         'Ideally, the document is public and its primary topic is the '
                         'thing. Although this property is not inverse-functional '
@@ -4053,7 +4053,7 @@ class Building(Location):
          'slot_uri': 'pimo:datatypeProperty',
          'title': 'datatype property'} })
     groundingOccurrence: Optional[list[str]] = Field(default=None, title="grounding occurrence", description="""The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                          'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
          'description': 'The subject Thing represents the entity that is described in '
@@ -4154,7 +4154,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasPart',
          'title': 'has part'} })
-    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
          'description': "The subject's contents describes the object. Or the subject "
                         'can be seen as belonging to the thing described by the '
                         'object.  Similar semantics as skos:subject.',
@@ -4171,7 +4171,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasTag',
          'title': 'has tag'} })
-    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
          'description': 'The thing is related to the other thing. Similar in meaning '
                         'to skos:related. Symmetric but not transitive.',
          'domain': 'Thing',
@@ -4238,7 +4238,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:partOf',
          'title': 'part of'} })
     referencingOccurrence: Optional[list[str]] = Field(default=None, title="referencing occurrence", description="""The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
          'description': 'The subject thing is described in the object document. '
                         'Ideally, the document is public and its primary topic is the '
                         'thing. Although this property is not inverse-functional '
@@ -4395,7 +4395,7 @@ class City(Location):
          'slot_uri': 'pimo:datatypeProperty',
          'title': 'datatype property'} })
     groundingOccurrence: Optional[list[str]] = Field(default=None, title="grounding occurrence", description="""The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                          'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
          'description': 'The subject Thing represents the entity that is described in '
@@ -4496,7 +4496,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasPart',
          'title': 'has part'} })
-    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
          'description': "The subject's contents describes the object. Or the subject "
                         'can be seen as belonging to the thing described by the '
                         'object.  Similar semantics as skos:subject.',
@@ -4513,7 +4513,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasTag',
          'title': 'has tag'} })
-    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
          'description': 'The thing is related to the other thing. Similar in meaning '
                         'to skos:related. Symmetric but not transitive.',
          'domain': 'Thing',
@@ -4580,7 +4580,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:partOf',
          'title': 'part of'} })
     referencingOccurrence: Optional[list[str]] = Field(default=None, title="referencing occurrence", description="""The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
          'description': 'The subject thing is described in the object document. '
                         'Ideally, the document is public and its primary topic is the '
                         'thing. Although this property is not inverse-functional '
@@ -4737,7 +4737,7 @@ class Country(Location):
          'slot_uri': 'pimo:datatypeProperty',
          'title': 'datatype property'} })
     groundingOccurrence: Optional[list[str]] = Field(default=None, title="grounding occurrence", description="""The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                          'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
          'description': 'The subject Thing represents the entity that is described in '
@@ -4838,7 +4838,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasPart',
          'title': 'has part'} })
-    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
          'description': "The subject's contents describes the object. Or the subject "
                         'can be seen as belonging to the thing described by the '
                         'object.  Similar semantics as skos:subject.',
@@ -4855,7 +4855,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasTag',
          'title': 'has tag'} })
-    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
          'description': 'The thing is related to the other thing. Similar in meaning '
                         'to skos:related. Symmetric but not transitive.',
          'domain': 'Thing',
@@ -4922,7 +4922,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:partOf',
          'title': 'part of'} })
     referencingOccurrence: Optional[list[str]] = Field(default=None, title="referencing occurrence", description="""The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
          'description': 'The subject thing is described in the object document. '
                         'Ideally, the document is public and its primary topic is the '
                         'thing. Although this property is not inverse-functional '
@@ -5045,7 +5045,7 @@ class LogicalMediaType(Thing):
          'slot_uri': 'pimo:datatypeProperty',
          'title': 'datatype property'} })
     groundingOccurrence: Optional[list[str]] = Field(default=None, title="grounding occurrence", description="""The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                          'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
          'description': 'The subject Thing represents the entity that is described in '
@@ -5146,7 +5146,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasPart',
          'title': 'has part'} })
-    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
          'description': "The subject's contents describes the object. Or the subject "
                         'can be seen as belonging to the thing described by the '
                         'object.  Similar semantics as skos:subject.',
@@ -5163,7 +5163,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasTag',
          'title': 'has tag'} })
-    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
          'description': 'The thing is related to the other thing. Similar in meaning '
                         'to skos:related. Symmetric but not transitive.',
          'domain': 'Thing',
@@ -5230,7 +5230,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:partOf',
          'title': 'part of'} })
     referencingOccurrence: Optional[list[str]] = Field(default=None, title="referencing occurrence", description="""The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
          'description': 'The subject thing is described in the object document. '
                         'Ideally, the document is public and its primary topic is the '
                         'thing. Although this property is not inverse-functional '
@@ -5347,7 +5347,7 @@ class Document(LogicalMediaType):
          'slot_uri': 'pimo:datatypeProperty',
          'title': 'datatype property'} })
     groundingOccurrence: Optional[list[str]] = Field(default=None, title="grounding occurrence", description="""The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                          'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
          'description': 'The subject Thing represents the entity that is described in '
@@ -5448,7 +5448,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasPart',
          'title': 'has part'} })
-    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
          'description': "The subject's contents describes the object. Or the subject "
                         'can be seen as belonging to the thing described by the '
                         'object.  Similar semantics as skos:subject.',
@@ -5465,7 +5465,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasTag',
          'title': 'has tag'} })
-    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
          'description': 'The thing is related to the other thing. Similar in meaning '
                         'to skos:related. Symmetric but not transitive.',
          'domain': 'Thing',
@@ -5532,7 +5532,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:partOf',
          'title': 'part of'} })
     referencingOccurrence: Optional[list[str]] = Field(default=None, title="referencing occurrence", description="""The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
          'description': 'The subject thing is described in the object document. '
                         'Ideally, the document is public and its primary topic is the '
                         'thing. Although this property is not inverse-functional '
@@ -5644,7 +5644,7 @@ class BlogPost(Document):
          'slot_uri': 'pimo:datatypeProperty',
          'title': 'datatype property'} })
     groundingOccurrence: Optional[list[str]] = Field(default=None, title="grounding occurrence", description="""The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                          'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
          'description': 'The subject Thing represents the entity that is described in '
@@ -5745,7 +5745,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasPart',
          'title': 'has part'} })
-    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
          'description': "The subject's contents describes the object. Or the subject "
                         'can be seen as belonging to the thing described by the '
                         'object.  Similar semantics as skos:subject.',
@@ -5762,7 +5762,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasTag',
          'title': 'has tag'} })
-    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
          'description': 'The thing is related to the other thing. Similar in meaning '
                         'to skos:related. Symmetric but not transitive.',
          'domain': 'Thing',
@@ -5829,7 +5829,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:partOf',
          'title': 'part of'} })
     referencingOccurrence: Optional[list[str]] = Field(default=None, title="referencing occurrence", description="""The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
          'description': 'The subject thing is described in the object document. '
                         'Ideally, the document is public and its primary topic is the '
                         'thing. Although this property is not inverse-functional '
@@ -5941,7 +5941,7 @@ class Contract(Document):
          'slot_uri': 'pimo:datatypeProperty',
          'title': 'datatype property'} })
     groundingOccurrence: Optional[list[str]] = Field(default=None, title="grounding occurrence", description="""The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                          'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
          'description': 'The subject Thing represents the entity that is described in '
@@ -6042,7 +6042,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasPart',
          'title': 'has part'} })
-    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
          'description': "The subject's contents describes the object. Or the subject "
                         'can be seen as belonging to the thing described by the '
                         'object.  Similar semantics as skos:subject.',
@@ -6059,7 +6059,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasTag',
          'title': 'has tag'} })
-    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
          'description': 'The thing is related to the other thing. Similar in meaning '
                         'to skos:related. Symmetric but not transitive.',
          'domain': 'Thing',
@@ -6126,7 +6126,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:partOf',
          'title': 'part of'} })
     referencingOccurrence: Optional[list[str]] = Field(default=None, title="referencing occurrence", description="""The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
          'description': 'The subject thing is described in the object document. '
                         'Ideally, the document is public and its primary topic is the '
                         'thing. Although this property is not inverse-functional '
@@ -6236,7 +6236,7 @@ class Note(Document):
          'slot_uri': 'pimo:datatypeProperty',
          'title': 'datatype property'} })
     groundingOccurrence: Optional[list[str]] = Field(default=None, title="grounding occurrence", description="""The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                          'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
          'description': 'The subject Thing represents the entity that is described in '
@@ -6337,7 +6337,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasPart',
          'title': 'has part'} })
-    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
          'description': "The subject's contents describes the object. Or the subject "
                         'can be seen as belonging to the thing described by the '
                         'object.  Similar semantics as skos:subject.',
@@ -6354,7 +6354,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasTag',
          'title': 'has tag'} })
-    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
          'description': 'The thing is related to the other thing. Similar in meaning '
                         'to skos:related. Symmetric but not transitive.',
          'domain': 'Thing',
@@ -6421,7 +6421,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:partOf',
          'title': 'part of'} })
     referencingOccurrence: Optional[list[str]] = Field(default=None, title="referencing occurrence", description="""The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
          'description': 'The subject thing is described in the object document. '
                         'Ideally, the document is public and its primary topic is the '
                         'thing. Although this property is not inverse-functional '
@@ -6592,7 +6592,7 @@ class Organization(Locatable, Agent):
          'slot_uri': 'pimo:datatypeProperty',
          'title': 'datatype property'} })
     groundingOccurrence: Optional[list[str]] = Field(default=None, title="grounding occurrence", description="""The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                          'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
          'description': 'The subject Thing represents the entity that is described in '
@@ -6693,7 +6693,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasPart',
          'title': 'has part'} })
-    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
          'description': "The subject's contents describes the object. Or the subject "
                         'can be seen as belonging to the thing described by the '
                         'object.  Similar semantics as skos:subject.',
@@ -6710,7 +6710,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasTag',
          'title': 'has tag'} })
-    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
          'description': 'The thing is related to the other thing. Similar in meaning '
                         'to skos:related. Symmetric but not transitive.',
          'domain': 'Thing',
@@ -6777,7 +6777,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:partOf',
          'title': 'part of'} })
     referencingOccurrence: Optional[list[str]] = Field(default=None, title="referencing occurrence", description="""The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
          'description': 'The subject thing is described in the object document. '
                         'Ideally, the document is public and its primary topic is the '
                         'thing. Although this property is not inverse-functional '
@@ -6861,7 +6861,7 @@ class Person(Locatable, Agent):
     """
     Represents a person. Either living, dead, real or imaginary. (Definition from foaf:Person)
     """
-    linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Party'],
+    linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'broad_mappings': ['https://w3id.org/semanticdesktop/nao#Party'],
          'class_uri': 'pimo:Person',
          'description': 'Represents a person. Either living, dead, real or imaginary. '
                         '(Definition from foaf:Person)',
@@ -6964,7 +6964,7 @@ class Person(Locatable, Agent):
          'slot_uri': 'pimo:datatypeProperty',
          'title': 'datatype property'} })
     groundingOccurrence: Optional[list[str]] = Field(default=None, title="grounding occurrence", description="""The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                          'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
          'description': 'The subject Thing represents the entity that is described in '
@@ -7065,7 +7065,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasPart',
          'title': 'has part'} })
-    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
          'description': "The subject's contents describes the object. Or the subject "
                         'can be seen as belonging to the thing described by the '
                         'object.  Similar semantics as skos:subject.',
@@ -7082,7 +7082,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasTag',
          'title': 'has tag'} })
-    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
          'description': 'The thing is related to the other thing. Similar in meaning '
                         'to skos:related. Symmetric but not transitive.',
          'domain': 'Thing',
@@ -7149,7 +7149,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:partOf',
          'title': 'part of'} })
     referencingOccurrence: Optional[list[str]] = Field(default=None, title="referencing occurrence", description="""The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
          'description': 'The subject thing is described in the object document. '
                         'Ideally, the document is public and its primary topic is the '
                         'thing. Although this property is not inverse-functional '
@@ -7292,7 +7292,7 @@ class PersonGroup(Collection, Agent):
          'slot_uri': 'pimo:datatypeProperty',
          'title': 'datatype property'} })
     groundingOccurrence: Optional[list[str]] = Field(default=None, title="grounding occurrence", description="""The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                          'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
          'description': 'The subject Thing represents the entity that is described in '
@@ -7393,7 +7393,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasPart',
          'title': 'has part'} })
-    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
          'description': "The subject's contents describes the object. Or the subject "
                         'can be seen as belonging to the thing described by the '
                         'object.  Similar semantics as skos:subject.',
@@ -7410,7 +7410,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasTag',
          'title': 'has tag'} })
-    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
          'description': 'The thing is related to the other thing. Similar in meaning '
                         'to skos:related. Symmetric but not transitive.',
          'domain': 'Thing',
@@ -7477,7 +7477,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:partOf',
          'title': 'part of'} })
     referencingOccurrence: Optional[list[str]] = Field(default=None, title="referencing occurrence", description="""The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
          'description': 'The subject thing is described in the object document. '
                         'Ideally, the document is public and its primary topic is the '
                         'thing. Although this property is not inverse-functional '
@@ -7634,7 +7634,7 @@ class ProcessConcept(Thing):
          'slot_uri': 'pimo:datatypeProperty',
          'title': 'datatype property'} })
     groundingOccurrence: Optional[list[str]] = Field(default=None, title="grounding occurrence", description="""The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                          'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
          'description': 'The subject Thing represents the entity that is described in '
@@ -7735,7 +7735,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasPart',
          'title': 'has part'} })
-    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
          'description': "The subject's contents describes the object. Or the subject "
                         'can be seen as belonging to the thing described by the '
                         'object.  Similar semantics as skos:subject.',
@@ -7752,7 +7752,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasTag',
          'title': 'has tag'} })
-    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
          'description': 'The thing is related to the other thing. Similar in meaning '
                         'to skos:related. Symmetric but not transitive.',
          'domain': 'Thing',
@@ -7819,7 +7819,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:partOf',
          'title': 'part of'} })
     referencingOccurrence: Optional[list[str]] = Field(default=None, title="referencing occurrence", description="""The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
          'description': 'The subject thing is described in the object document. '
                         'Ideally, the document is public and its primary topic is the '
                         'thing. Although this property is not inverse-functional '
@@ -7973,7 +7973,7 @@ class Event(ProcessConcept):
          'slot_uri': 'pimo:datatypeProperty',
          'title': 'datatype property'} })
     groundingOccurrence: Optional[list[str]] = Field(default=None, title="grounding occurrence", description="""The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                          'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
          'description': 'The subject Thing represents the entity that is described in '
@@ -8074,7 +8074,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasPart',
          'title': 'has part'} })
-    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
          'description': "The subject's contents describes the object. Or the subject "
                         'can be seen as belonging to the thing described by the '
                         'object.  Similar semantics as skos:subject.',
@@ -8091,7 +8091,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasTag',
          'title': 'has tag'} })
-    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
          'description': 'The thing is related to the other thing. Similar in meaning '
                         'to skos:related. Symmetric but not transitive.',
          'domain': 'Thing',
@@ -8158,7 +8158,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:partOf',
          'title': 'part of'} })
     referencingOccurrence: Optional[list[str]] = Field(default=None, title="referencing occurrence", description="""The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
          'description': 'The subject thing is described in the object document. '
                         'Ideally, the document is public and its primary topic is the '
                         'thing. Although this property is not inverse-functional '
@@ -8311,7 +8311,7 @@ class Project(ProcessConcept):
          'slot_uri': 'pimo:datatypeProperty',
          'title': 'datatype property'} })
     groundingOccurrence: Optional[list[str]] = Field(default=None, title="grounding occurrence", description="""The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                          'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
          'description': 'The subject Thing represents the entity that is described in '
@@ -8412,7 +8412,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasPart',
          'title': 'has part'} })
-    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
          'description': "The subject's contents describes the object. Or the subject "
                         'can be seen as belonging to the thing described by the '
                         'object.  Similar semantics as skos:subject.',
@@ -8429,7 +8429,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasTag',
          'title': 'has tag'} })
-    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
          'description': 'The thing is related to the other thing. Similar in meaning '
                         'to skos:related. Symmetric but not transitive.',
          'domain': 'Thing',
@@ -8496,7 +8496,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:partOf',
          'title': 'part of'} })
     referencingOccurrence: Optional[list[str]] = Field(default=None, title="referencing occurrence", description="""The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
          'description': 'The subject thing is described in the object document. '
                         'Ideally, the document is public and its primary topic is the '
                         'thing. Although this property is not inverse-functional '
@@ -8655,7 +8655,7 @@ class Room(Location):
          'slot_uri': 'pimo:datatypeProperty',
          'title': 'datatype property'} })
     groundingOccurrence: Optional[list[str]] = Field(default=None, title="grounding occurrence", description="""The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                          'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
          'description': 'The subject Thing represents the entity that is described in '
@@ -8756,7 +8756,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasPart',
          'title': 'has part'} })
-    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
          'description': "The subject's contents describes the object. Or the subject "
                         'can be seen as belonging to the thing described by the '
                         'object.  Similar semantics as skos:subject.',
@@ -8773,7 +8773,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasTag',
          'title': 'has tag'} })
-    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
          'description': 'The thing is related to the other thing. Similar in meaning '
                         'to skos:related. Symmetric but not transitive.',
          'domain': 'Thing',
@@ -8840,7 +8840,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:partOf',
          'title': 'part of'} })
     referencingOccurrence: Optional[list[str]] = Field(default=None, title="referencing occurrence", description="""The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
          'description': 'The subject thing is described in the object document. '
                         'Ideally, the document is public and its primary topic is the '
                         'thing. Although this property is not inverse-functional '
@@ -9023,7 +9023,7 @@ class SocialEvent(Event, Locatable):
          'slot_uri': 'pimo:datatypeProperty',
          'title': 'datatype property'} })
     groundingOccurrence: Optional[list[str]] = Field(default=None, title="grounding occurrence", description="""The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                          'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
          'description': 'The subject Thing represents the entity that is described in '
@@ -9124,7 +9124,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasPart',
          'title': 'has part'} })
-    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
          'description': "The subject's contents describes the object. Or the subject "
                         'can be seen as belonging to the thing described by the '
                         'object.  Similar semantics as skos:subject.',
@@ -9141,7 +9141,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasTag',
          'title': 'has tag'} })
-    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
          'description': 'The thing is related to the other thing. Similar in meaning '
                         'to skos:related. Symmetric but not transitive.',
          'domain': 'Thing',
@@ -9208,7 +9208,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:partOf',
          'title': 'part of'} })
     referencingOccurrence: Optional[list[str]] = Field(default=None, title="referencing occurrence", description="""The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
          'description': 'The subject thing is described in the object document. '
                         'Ideally, the document is public and its primary topic is the '
                         'thing. Although this property is not inverse-functional '
@@ -9390,7 +9390,7 @@ class Meeting(SocialEvent):
          'slot_uri': 'pimo:datatypeProperty',
          'title': 'datatype property'} })
     groundingOccurrence: Optional[list[str]] = Field(default=None, title="grounding occurrence", description="""The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                          'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
          'description': 'The subject Thing represents the entity that is described in '
@@ -9491,7 +9491,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasPart',
          'title': 'has part'} })
-    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
          'description': "The subject's contents describes the object. Or the subject "
                         'can be seen as belonging to the thing described by the '
                         'object.  Similar semantics as skos:subject.',
@@ -9508,7 +9508,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasTag',
          'title': 'has tag'} })
-    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
          'description': 'The thing is related to the other thing. Similar in meaning '
                         'to skos:related. Symmetric but not transitive.',
          'domain': 'Thing',
@@ -9575,7 +9575,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:partOf',
          'title': 'part of'} })
     referencingOccurrence: Optional[list[str]] = Field(default=None, title="referencing occurrence", description="""The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
          'description': 'The subject thing is described in the object document. '
                         'Ideally, the document is public and its primary topic is the '
                         'thing. Although this property is not inverse-functional '
@@ -9734,7 +9734,7 @@ class State(Location):
          'slot_uri': 'pimo:datatypeProperty',
          'title': 'datatype property'} })
     groundingOccurrence: Optional[list[str]] = Field(default=None, title="grounding occurrence", description="""The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                          'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
          'description': 'The subject Thing represents the entity that is described in '
@@ -9835,7 +9835,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasPart',
          'title': 'has part'} })
-    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
          'description': "The subject's contents describes the object. Or the subject "
                         'can be seen as belonging to the thing described by the '
                         'object.  Similar semantics as skos:subject.',
@@ -9852,7 +9852,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasTag',
          'title': 'has tag'} })
-    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
          'description': 'The thing is related to the other thing. Similar in meaning '
                         'to skos:related. Symmetric but not transitive.',
          'domain': 'Thing',
@@ -9919,7 +9919,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:partOf',
          'title': 'part of'} })
     referencingOccurrence: Optional[list[str]] = Field(default=None, title="referencing occurrence", description="""The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
          'description': 'The subject thing is described in the object document. '
                         'Ideally, the document is public and its primary topic is the '
                         'thing. Although this property is not inverse-functional '
@@ -10006,7 +10006,7 @@ class Tag(Thing):
     linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'annotations': {'classRole': {'tag': 'classRole',
                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#AbstractClass'},
                          'role': {'tag': 'role', 'value': 'abstract'}},
-         'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Tag'],
+         'broad_mappings': ['https://w3id.org/semanticdesktop/nao#Tag'],
          'class_uri': 'pimo:Tag',
          'description': 'Tags in the context of PIMO. A marker class for Things that '
                         'are used to categorize documents (or other things). Tags must '
@@ -10019,7 +10019,7 @@ class Tag(Thing):
          'slots': ['isTagFor', 'tagLabel'],
          'title': 'Tag'})
 
-    isTagFor: Optional[list[str]] = Field(default=None, title="is tag for", description="""This thing is described further in the object thing. Similar  semantics as skos:isSubjectOf.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isTagFor'],
+    isTagFor: Optional[list[str]] = Field(default=None, title="is tag for", description="""This thing is described further in the object thing. Similar  semantics as skos:isSubjectOf.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isTagFor'],
          'description': 'This thing is described further in the object thing. Similar  '
                         'semantics as skos:isSubjectOf.',
          'domain': 'Tag',
@@ -10035,8 +10035,8 @@ class Tag(Thing):
          'required': False,
          'slot_uri': 'pimo:isTagFor',
          'title': 'is tag for'} })
-    tagLabel: str = Field(default=..., title="tag label", description="""The unique label of the tag. The label must be unique within the scope of one PersonalInformationModel. It is required and a subproperty of nao:prefLabel. It clarifies the use of nao:personalIdentifier by restricting the scope to tags. Semantically equivalent to skos:prefLabel, where uniqueness of labels is also recommended.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#personalIdentifier',
-                            'http://www.semanticdesktop.org/ontologies/2007/08/15/nao#prefLabel'],
+    tagLabel: str = Field(default=..., title="tag label", description="""The unique label of the tag. The label must be unique within the scope of one PersonalInformationModel. It is required and a subproperty of nao:prefLabel. It clarifies the use of nao:personalIdentifier by restricting the scope to tags. Semantically equivalent to skos:prefLabel, where uniqueness of labels is also recommended.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#personalIdentifier',
+                            'https://w3id.org/semanticdesktop/nao#prefLabel'],
          'description': 'The unique label of the tag. The label must be unique within '
                         'the scope of one PersonalInformationModel. It is required and '
                         'a subproperty of nao:prefLabel. It clarifies the use of '
@@ -10071,7 +10071,7 @@ class Tag(Thing):
          'slot_uri': 'pimo:datatypeProperty',
          'title': 'datatype property'} })
     groundingOccurrence: Optional[list[str]] = Field(default=None, title="grounding occurrence", description="""The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                          'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
          'description': 'The subject Thing represents the entity that is described in '
@@ -10172,7 +10172,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasPart',
          'title': 'has part'} })
-    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
          'description': "The subject's contents describes the object. Or the subject "
                         'can be seen as belonging to the thing described by the '
                         'object.  Similar semantics as skos:subject.',
@@ -10189,7 +10189,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasTag',
          'title': 'has tag'} })
-    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
          'description': 'The thing is related to the other thing. Similar in meaning '
                         'to skos:related. Symmetric but not transitive.',
          'domain': 'Thing',
@@ -10256,7 +10256,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:partOf',
          'title': 'part of'} })
     referencingOccurrence: Optional[list[str]] = Field(default=None, title="referencing occurrence", description="""The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
          'description': 'The subject thing is described in the object document. '
                         'Ideally, the document is public and its primary topic is the '
                         'thing. Although this property is not inverse-functional '
@@ -10423,7 +10423,7 @@ class Task(ProcessConcept):
          'slot_uri': 'pimo:datatypeProperty',
          'title': 'datatype property'} })
     groundingOccurrence: Optional[list[str]] = Field(default=None, title="grounding occurrence", description="""The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                          'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
          'description': 'The subject Thing represents the entity that is described in '
@@ -10524,7 +10524,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasPart',
          'title': 'has part'} })
-    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
          'description': "The subject's contents describes the object. Or the subject "
                         'can be seen as belonging to the thing described by the '
                         'object.  Similar semantics as skos:subject.',
@@ -10541,7 +10541,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasTag',
          'title': 'has tag'} })
-    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
          'description': 'The thing is related to the other thing. Similar in meaning '
                         'to skos:related. Symmetric but not transitive.',
          'domain': 'Thing',
@@ -10608,7 +10608,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:partOf',
          'title': 'part of'} })
     referencingOccurrence: Optional[list[str]] = Field(default=None, title="referencing occurrence", description="""The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
          'description': 'The subject thing is described in the object document. '
                         'Ideally, the document is public and its primary topic is the '
                         'thing. Although this property is not inverse-functional '
@@ -10758,7 +10758,7 @@ class Topic(Tag, Thing):
          'slot_uri': 'pimo:datatypeProperty',
          'title': 'datatype property'} })
     groundingOccurrence: Optional[list[str]] = Field(default=None, title="grounding occurrence", description="""The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                          'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty'}},
          'description': 'The subject Thing represents the entity that is described in '
@@ -10859,7 +10859,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasPart',
          'title': 'has part'} })
-    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag'],
+    hasTag: Optional[list[str]] = Field(default=None, title="has tag", description="""The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#hasTag'],
          'description': "The subject's contents describes the object. Or the subject "
                         'can be seen as belonging to the thing described by the '
                         'object.  Similar semantics as skos:subject.',
@@ -10876,7 +10876,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:hasTag',
          'title': 'has tag'} })
-    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated'],
+    isRelated: Optional[list[str]] = Field(default=None, title="is related", description="""The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isRelated'],
          'description': 'The thing is related to the other thing. Similar in meaning '
                         'to skos:related. Symmetric but not transitive.',
          'domain': 'Thing',
@@ -10943,7 +10943,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:partOf',
          'title': 'part of'} })
     referencingOccurrence: Optional[list[str]] = Field(default=None, title="referencing occurrence", description="""The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'}},
          'description': 'The subject thing is described in the object document. '
                         'Ideally, the document is public and its primary topic is the '
                         'thing. Although this property is not inverse-functional '
@@ -10963,7 +10963,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:referencingOccurrence',
          'title': 'referencing occurrence'} })
-    isTagFor: Optional[list[str]] = Field(default=None, title="is tag for", description="""This thing is described further in the object thing. Similar  semantics as skos:isSubjectOf.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isTagFor'],
+    isTagFor: Optional[list[str]] = Field(default=None, title="is tag for", description="""This thing is described further in the object thing. Similar  semantics as skos:isSubjectOf.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#isTagFor'],
          'description': 'This thing is described further in the object thing. Similar  '
                         'semantics as skos:isSubjectOf.',
          'domain': 'Tag',
@@ -10979,8 +10979,8 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'required': False,
          'slot_uri': 'pimo:isTagFor',
          'title': 'is tag for'} })
-    tagLabel: str = Field(default=..., title="tag label", description="""The unique label of the tag. The label must be unique within the scope of one PersonalInformationModel. It is required and a subproperty of nao:prefLabel. It clarifies the use of nao:personalIdentifier by restricting the scope to tags. Semantically equivalent to skos:prefLabel, where uniqueness of labels is also recommended.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#personalIdentifier',
-                            'http://www.semanticdesktop.org/ontologies/2007/08/15/nao#prefLabel'],
+    tagLabel: str = Field(default=..., title="tag label", description="""The unique label of the tag. The label must be unique within the scope of one PersonalInformationModel. It is required and a subproperty of nao:prefLabel. It clarifies the use of nao:personalIdentifier by restricting the scope to tags. Semantically equivalent to skos:prefLabel, where uniqueness of labels is also recommended.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#personalIdentifier',
+                            'https://w3id.org/semanticdesktop/nao#prefLabel'],
          'description': 'The unique label of the tag. The label must be unique within '
                         'the scope of one PersonalInformationModel. It is required and '
                         'a subproperty of nao:prefLabel. It clarifies the use of '

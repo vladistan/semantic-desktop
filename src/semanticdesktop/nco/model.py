@@ -141,8 +141,8 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
                                      'mixins': ['VoicePhoneNumber'],
                                      'name': 'CellPhoneNumber',
                                      'title': 'CellPhoneNumber'},
-                 'Contact': {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement',
-                                                'http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Party'],
+                 'Contact': {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#Party',
+                                                'https://w3id.org/semanticdesktop/nie#InformationElement'],
                              'class_uri': 'nco:Contact',
                              'description': 'A Contact. A piece of data that can '
                                             'provide means to identify or '
@@ -163,7 +163,7 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
                                        'representative',
                                        'sound'],
                              'title': 'Contact'},
-                 'ContactGroup': {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'],
+                 'ContactGroup': {'broad_mappings': ['https://w3id.org/semanticdesktop/nie#InformationElement'],
                                   'class_uri': 'nco:ContactGroup',
                                   'description': 'A group of Contacts. Could be '
                                                  'used to express a group in an '
@@ -177,7 +177,7 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
                                   'name': 'ContactGroup',
                                   'slots': ['contactGroupName'],
                                   'title': 'ContactGroup'},
-                 'ContactList': {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'],
+                 'ContactList': {'broad_mappings': ['https://w3id.org/semanticdesktop/nie#InformationElement'],
                                  'class_uri': 'nco:ContactList',
                                  'description': 'A contact list, this class '
                                                 'represents an addressbook or a '
@@ -191,7 +191,7 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
                                  'name': 'ContactList',
                                  'slots': ['containsContact'],
                                  'title': 'ContactList'},
-                 'ContactListDataObject': {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject'],
+                 'ContactListDataObject': {'broad_mappings': ['https://w3id.org/semanticdesktop/nie#DataObject'],
                                            'class_uri': 'nco:ContactListDataObject',
                                            'description': 'An entity occuring on a '
                                                           'contact list (usually '
@@ -731,7 +731,7 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
                                         'required': False,
                                         'slot_uri': 'nco:contactMediumComment',
                                         'title': 'contactMediumComment'},
-               'contactUID': {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#identifier'],
+               'contactUID': {'broad_mappings': ['https://w3id.org/semanticdesktop/nie#identifier'],
                               'description': 'A value that represents a globally '
                                              'unique  identifier corresponding to '
                                              'the individual or resource '
@@ -750,7 +750,7 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
                               'title': 'contactUID'},
                'containsContact': {'annotations': {'source_property_type': {'tag': 'source_property_type',
                                                                             'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty'}},
-                                   'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart'],
+                                   'broad_mappings': ['https://w3id.org/semanticdesktop/nie#hasPart'],
                                    'description': 'A property used to group '
                                                   'contacts into contact groups. '
                                                   'This \n'
@@ -770,11 +770,11 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
                                    'slot_uri': 'nco:containsContact',
                                    'title': 'containsContact'},
                'contributor': {'annotations': {'domain_term': {'tag': 'domain_term',
-                                                               'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                                               'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                                                'source_property_type': {'tag': 'source_property_type',
                                                                         'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty'}},
                                'broad_mappings': ['http://purl.org/dc/elements/1.1/contributor',
-                                                  'http://www.semanticdesktop.org/ontologies/2007/08/15/nao#contributor'],
+                                                  'https://w3id.org/semanticdesktop/nao#contributor'],
                                'description': 'An entity responsible for making '
                                               'contributions to the content of the '
                                               'InformationElement.',
@@ -801,11 +801,11 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
                            'slot_uri': 'nco:country',
                            'title': 'country'},
                'creator': {'annotations': {'domain_term': {'tag': 'domain_term',
-                                                           'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                                           'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                                            'source_property_type': {'tag': 'source_property_type',
                                                                     'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty'}},
                            'broad_mappings': ['http://purl.org/dc/elements/1.1/creator',
-                                              'http://www.semanticdesktop.org/ontologies/2007/08/15/nao#creator'],
+                                              'https://w3id.org/semanticdesktop/nao#creator'],
                            'description': 'Creator of an information element, an '
                                           'entity primarily responsible for the '
                                           'creation of the content of the data '
@@ -831,7 +831,7 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
                               'required': False,
                               'slot_uri': 'nco:department',
                               'title': 'department'},
-               'emailAddress': {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#identifier'],
+               'emailAddress': {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#identifier'],
                                 'description': 'The source gives no description.',
                                 'domain': 'EmailAddress',
                                 'domain_of': ['EmailAddress'],
@@ -898,7 +898,7 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
                            'required': False,
                            'slot_uri': 'nco:foafUrl',
                            'title': 'foafUrl'},
-               'fullname': {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#title'],
+               'fullname': {'broad_mappings': ['https://w3id.org/semanticdesktop/nie#title'],
                             'description': 'To specify the formatted text '
                                            'corresponding to the name of the '
                                            'object the Contact represents. An '
@@ -1076,7 +1076,7 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
                                  'required': False,
                                  'slot_uri': 'nco:imAccountType',
                                  'title': 'imAccountType'},
-               'imID': {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#identifier'],
+               'imID': {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#identifier'],
                         'description': 'Identifier of the IM account. Examples of '
                                        'such identifier might include ICQ UINs, '
                                        'Jabber IDs, Skype names etc.',
@@ -1193,8 +1193,8 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
                              'slot_uri': 'nco:isBlocked',
                              'title': 'isBlocked'},
                'key': {'annotations': {'range_term': {'tag': 'range_term',
-                                                      'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject'}},
-                       'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart'],
+                                                      'value': 'https://w3id.org/semanticdesktop/nie#DataObject'}},
+                       'broad_mappings': ['https://w3id.org/semanticdesktop/nie#hasPart'],
                        'description': 'An encryption key attached to a contact. '
                                       'Inspired by the KEY property defined in RFC '
                                       '2426 sec. 3.7.2',
@@ -1223,8 +1223,8 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
                             'slot_uri': 'nco:locality',
                             'title': 'locality'},
                'logo': {'annotations': {'range_term': {'tag': 'range_term',
-                                                       'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject'}},
-                        'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart'],
+                                                       'value': 'https://w3id.org/semanticdesktop/nie#DataObject'}},
+                        'broad_mappings': ['https://w3id.org/semanticdesktop/nie#hasPart'],
                         'description': 'Logo of a company. Inspired by the LOGO '
                                        'property defined in RFC 2426 sec. 3.5.3',
                         'domain': 'OrganizationContact',
@@ -1341,7 +1341,7 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
                             'required': False,
                             'slot_uri': 'nco:nickname',
                             'title': 'nickname'},
-               'note': {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#description'],
+               'note': {'broad_mappings': ['https://w3id.org/semanticdesktop/nie#description'],
                         'description': 'A note about the object represented by '
                                        "this Contact. An equivalent for the 'NOTE' "
                                        'property defined in RFC 2426 Sec. 3.6.2',
@@ -1384,8 +1384,8 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
                                'slot_uri': 'nco:phoneNumber',
                                'title': 'phoneNumber'},
                'photo': {'annotations': {'range_term': {'tag': 'range_term',
-                                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject'}},
-                         'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart'],
+                                                        'value': 'https://w3id.org/semanticdesktop/nie#DataObject'}},
+                         'broad_mappings': ['https://w3id.org/semanticdesktop/nie#hasPart'],
                          'description': 'Photograph attached to a Contact. The '
                                         'DataObject referred to by this property '
                                         'is usually interpreted as an nfo:Image. '
@@ -1429,7 +1429,7 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
                               'slot_uri': 'nco:postalcode',
                               'title': 'postalcode'},
                'publisher': {'annotations': {'domain_term': {'tag': 'domain_term',
-                                                             'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'},
+                                                             'value': 'https://w3id.org/semanticdesktop/nie#InformationElement'},
                                              'source_property_type': {'tag': 'source_property_type',
                                                                       'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty'}},
                              'broad_mappings': ['http://purl.org/dc/elements/1.1/publisher'],
@@ -1530,8 +1530,8 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
                         'slot_uri': 'nco:role',
                         'title': 'role'},
                'sound': {'annotations': {'range_term': {'tag': 'range_term',
-                                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject'}},
-                         'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart'],
+                                                        'value': 'https://w3id.org/semanticdesktop/nie#DataObject'}},
+                         'broad_mappings': ['https://w3id.org/semanticdesktop/nie#hasPart'],
                          'description': 'Sound clip attached to a Contact. The '
                                         'DataObject referred to by this property '
                                         'is usually interpreted as an nfo:Audio. '
@@ -1734,7 +1734,7 @@ class ContactGroup(Resource):
     """
     A group of Contacts. Could be used to express a group in an addressbook or on a contact list of an IM application. One contact can belong to many groups.
     """
-    linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'],
+    linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'broad_mappings': ['https://w3id.org/semanticdesktop/nie#InformationElement'],
          'class_uri': 'nco:ContactGroup',
          'description': 'A group of Contacts. Could be used to express a group in an '
                         'addressbook or on a contact list of an IM application. One '
@@ -1780,7 +1780,7 @@ class ContactList(Resource):
     """
     A contact list, this class represents an addressbook or a contact list of an IM application. Contacts inside a contact list can belong to contact groups.
     """
-    linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement'],
+    linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'broad_mappings': ['https://w3id.org/semanticdesktop/nie#InformationElement'],
          'class_uri': 'nco:ContactList',
          'description': 'A contact list, this class represents an addressbook or a '
                         'contact list of an IM application. Contacts inside a contact '
@@ -1796,7 +1796,7 @@ class ContactList(Resource):
     property was NOT defined in the VCARD standard. See documentation for the 
     'ContactList' class for details""", json_schema_extra = { "linkml_meta": {'annotations': {'source_property_type': {'tag': 'source_property_type',
                                                   'value': 'http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty'}},
-         'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart'],
+         'broad_mappings': ['https://w3id.org/semanticdesktop/nie#hasPart'],
          'description': 'A property used to group contacts into contact groups. This \n'
                         '    property was NOT defined in the VCARD standard. See '
                         'documentation for the \n'
@@ -1827,7 +1827,7 @@ class ContactListDataObject(Resource):
     """
     An entity occuring on a contact list (usually interpreted as an nco:Contact)
     """
-    linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject'],
+    linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'broad_mappings': ['https://w3id.org/semanticdesktop/nie#DataObject'],
          'class_uri': 'nco:ContactListDataObject',
          'description': 'An entity occuring on a contact list (usually interpreted as '
                         'an nco:Contact)',
@@ -1913,7 +1913,7 @@ class EmailAddress(ContactMedium):
          'slots': ['emailAddress'],
          'title': 'EmailAddress'})
 
-    emailAddress: Optional[str] = Field(default=None, title="emailAddress", description="""The source gives no description.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#identifier'],
+    emailAddress: Optional[str] = Field(default=None, title="emailAddress", description="""The source gives no description.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#identifier'],
          'description': 'The source gives no description.',
          'domain': 'EmailAddress',
          'domain_of': ['EmailAddress'],
@@ -2025,7 +2025,7 @@ class IMAccount(ContactMedium):
          'required': False,
          'slot_uri': 'nco:imAccountType',
          'title': 'imAccountType'} })
-    imID: Optional[list[str]] = Field(default=None, title="imID", description="""Identifier of the IM account. Examples of such identifier might include ICQ UINs, Jabber IDs, Skype names etc.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#identifier'],
+    imID: Optional[list[str]] = Field(default=None, title="imID", description="""Identifier of the IM account. Examples of such identifier might include ICQ UINs, Jabber IDs, Skype names etc.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#identifier'],
          'description': 'Identifier of the IM account. Examples of such identifier '
                         'might include ICQ UINs, Jabber IDs, Skype names etc.',
          'domain': 'IMAccount',
@@ -2224,7 +2224,7 @@ class AudioIMAccount(IMAccount):
          'required': False,
          'slot_uri': 'nco:imAccountType',
          'title': 'imAccountType'} })
-    imID: Optional[list[str]] = Field(default=None, title="imID", description="""Identifier of the IM account. Examples of such identifier might include ICQ UINs, Jabber IDs, Skype names etc.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#identifier'],
+    imID: Optional[list[str]] = Field(default=None, title="imID", description="""Identifier of the IM account. Examples of such identifier might include ICQ UINs, Jabber IDs, Skype names etc.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#identifier'],
          'description': 'Identifier of the IM account. Examples of such identifier '
                         'might include ICQ UINs, Jabber IDs, Skype names etc.',
          'domain': 'IMAccount',
@@ -3797,8 +3797,8 @@ class Contact(Role):
     """
     A Contact. A piece of data that can provide means to identify or communicate with an entity.
     """
-    linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement',
-                            'http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Party'],
+    linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'broad_mappings': ['https://w3id.org/semanticdesktop/nao#Party',
+                            'https://w3id.org/semanticdesktop/nie#InformationElement'],
          'class_uri': 'nco:Contact',
          'description': 'A Contact. A piece of data that can provide means to identify '
                         'or communicate with an entity.',
@@ -3846,7 +3846,7 @@ class Contact(Role):
          'required': False,
          'slot_uri': 'nco:birthDate',
          'title': 'birthDate'} })
-    contactUID: Optional[str] = Field(default=None, title="contactUID", description="""A value that represents a globally unique  identifier corresponding to the individual or resource associated with the Contact. An equivalent of the 'UID' property defined in RFC 2426 Sec. 3.6.7""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#identifier'],
+    contactUID: Optional[str] = Field(default=None, title="contactUID", description="""A value that represents a globally unique  identifier corresponding to the individual or resource associated with the Contact. An equivalent of the 'UID' property defined in RFC 2426 Sec. 3.6.7""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nie#identifier'],
          'description': 'A value that represents a globally unique  identifier '
                         'corresponding to the individual or resource associated with '
                         "the Contact. An equivalent of the 'UID' property defined in "
@@ -3862,7 +3862,7 @@ class Contact(Role):
          'required': False,
          'slot_uri': 'nco:contactUID',
          'title': 'contactUID'} })
-    fullname: Optional[str] = Field(default=None, title="fullname", description="""To specify the formatted text corresponding to the name of the object the Contact represents. An equivalent of the FN property as defined in RFC 2426 Sec. 3.1.1.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#title'],
+    fullname: Optional[str] = Field(default=None, title="fullname", description="""To specify the formatted text corresponding to the name of the object the Contact represents. An equivalent of the FN property as defined in RFC 2426 Sec. 3.1.1.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nie#title'],
          'description': 'To specify the formatted text corresponding to the name of '
                         'the object the Contact represents. An equivalent of the FN '
                         'property as defined in RFC 2426 Sec. 3.1.1.',
@@ -3893,8 +3893,8 @@ class Contact(Role):
          'slot_uri': 'nco:hasLocation',
          'title': 'hasLocation'} })
     key: Optional[list[str]] = Field(default=None, title="key", description="""An encryption key attached to a contact. Inspired by the KEY property defined in RFC 2426 sec. 3.7.2""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject'}},
-         'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart'],
+                                        'value': 'https://w3id.org/semanticdesktop/nie#DataObject'}},
+         'broad_mappings': ['https://w3id.org/semanticdesktop/nie#hasPart'],
          'description': 'An encryption key attached to a contact. Inspired by the KEY '
                         'property defined in RFC 2426 sec. 3.7.2',
          'domain': 'Contact',
@@ -3922,7 +3922,7 @@ class Contact(Role):
          'required': False,
          'slot_uri': 'nco:nickname',
          'title': 'nickname'} })
-    note: Optional[list[str]] = Field(default=None, title="note", description="""A note about the object represented by this Contact. An equivalent for the 'NOTE' property defined in RFC 2426 Sec. 3.6.2""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#description'],
+    note: Optional[list[str]] = Field(default=None, title="note", description="""A note about the object represented by this Contact. An equivalent for the 'NOTE' property defined in RFC 2426 Sec. 3.6.2""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nie#description'],
          'description': 'A note about the object represented by this Contact. An '
                         "equivalent for the 'NOTE' property defined in RFC 2426 Sec. "
                         '3.6.2',
@@ -3938,8 +3938,8 @@ class Contact(Role):
          'slot_uri': 'nco:note',
          'title': 'note'} })
     photo: Optional[list[str]] = Field(default=None, title="photo", description="""Photograph attached to a Contact. The DataObject referred to by this property is usually interpreted as an nfo:Image. Inspired by the PHOTO property defined in RFC 2426 sec. 3.1.4""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject'}},
-         'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart'],
+                                        'value': 'https://w3id.org/semanticdesktop/nie#DataObject'}},
+         'broad_mappings': ['https://w3id.org/semanticdesktop/nie#hasPart'],
          'description': 'Photograph attached to a Contact. The DataObject referred to '
                         'by this property is usually interpreted as an nfo:Image. '
                         'Inspired by the PHOTO property defined in RFC 2426 sec. 3.1.4',
@@ -3973,8 +3973,8 @@ class Contact(Role):
          'slot_uri': 'nco:representative',
          'title': 'representative'} })
     sound: Optional[list[str]] = Field(default=None, title="sound", description="""Sound clip attached to a Contact. The DataObject referred to by this property is usually interpreted as an nfo:Audio. Inspired by the SOUND property defined in RFC 2425 sec. 3.6.6.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject'}},
-         'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart'],
+                                        'value': 'https://w3id.org/semanticdesktop/nie#DataObject'}},
+         'broad_mappings': ['https://w3id.org/semanticdesktop/nie#hasPart'],
          'description': 'Sound clip attached to a Contact. The DataObject referred to '
                         'by this property is usually interpreted as an nfo:Audio. '
                         'Inspired by the SOUND property defined in RFC 2425 sec. '
@@ -4174,8 +4174,8 @@ class OrganizationContact(Contact):
          'title': 'OrganizationContact'})
 
     logo: Optional[list[str]] = Field(default=None, title="logo", description="""Logo of a company. Inspired by the LOGO property defined in RFC 2426 sec. 3.5.3""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject'}},
-         'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart'],
+                                        'value': 'https://w3id.org/semanticdesktop/nie#DataObject'}},
+         'broad_mappings': ['https://w3id.org/semanticdesktop/nie#hasPart'],
          'description': 'Logo of a company. Inspired by the LOGO property defined in '
                         'RFC 2426 sec. 3.5.3',
          'domain': 'OrganizationContact',
@@ -4216,7 +4216,7 @@ class OrganizationContact(Contact):
          'required': False,
          'slot_uri': 'nco:birthDate',
          'title': 'birthDate'} })
-    contactUID: Optional[str] = Field(default=None, title="contactUID", description="""A value that represents a globally unique  identifier corresponding to the individual or resource associated with the Contact. An equivalent of the 'UID' property defined in RFC 2426 Sec. 3.6.7""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#identifier'],
+    contactUID: Optional[str] = Field(default=None, title="contactUID", description="""A value that represents a globally unique  identifier corresponding to the individual or resource associated with the Contact. An equivalent of the 'UID' property defined in RFC 2426 Sec. 3.6.7""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nie#identifier'],
          'description': 'A value that represents a globally unique  identifier '
                         'corresponding to the individual or resource associated with '
                         "the Contact. An equivalent of the 'UID' property defined in "
@@ -4232,7 +4232,7 @@ class OrganizationContact(Contact):
          'required': False,
          'slot_uri': 'nco:contactUID',
          'title': 'contactUID'} })
-    fullname: Optional[str] = Field(default=None, title="fullname", description="""To specify the formatted text corresponding to the name of the object the Contact represents. An equivalent of the FN property as defined in RFC 2426 Sec. 3.1.1.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#title'],
+    fullname: Optional[str] = Field(default=None, title="fullname", description="""To specify the formatted text corresponding to the name of the object the Contact represents. An equivalent of the FN property as defined in RFC 2426 Sec. 3.1.1.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nie#title'],
          'description': 'To specify the formatted text corresponding to the name of '
                         'the object the Contact represents. An equivalent of the FN '
                         'property as defined in RFC 2426 Sec. 3.1.1.',
@@ -4263,8 +4263,8 @@ class OrganizationContact(Contact):
          'slot_uri': 'nco:hasLocation',
          'title': 'hasLocation'} })
     key: Optional[list[str]] = Field(default=None, title="key", description="""An encryption key attached to a contact. Inspired by the KEY property defined in RFC 2426 sec. 3.7.2""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject'}},
-         'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart'],
+                                        'value': 'https://w3id.org/semanticdesktop/nie#DataObject'}},
+         'broad_mappings': ['https://w3id.org/semanticdesktop/nie#hasPart'],
          'description': 'An encryption key attached to a contact. Inspired by the KEY '
                         'property defined in RFC 2426 sec. 3.7.2',
          'domain': 'Contact',
@@ -4292,7 +4292,7 @@ class OrganizationContact(Contact):
          'required': False,
          'slot_uri': 'nco:nickname',
          'title': 'nickname'} })
-    note: Optional[list[str]] = Field(default=None, title="note", description="""A note about the object represented by this Contact. An equivalent for the 'NOTE' property defined in RFC 2426 Sec. 3.6.2""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#description'],
+    note: Optional[list[str]] = Field(default=None, title="note", description="""A note about the object represented by this Contact. An equivalent for the 'NOTE' property defined in RFC 2426 Sec. 3.6.2""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nie#description'],
          'description': 'A note about the object represented by this Contact. An '
                         "equivalent for the 'NOTE' property defined in RFC 2426 Sec. "
                         '3.6.2',
@@ -4308,8 +4308,8 @@ class OrganizationContact(Contact):
          'slot_uri': 'nco:note',
          'title': 'note'} })
     photo: Optional[list[str]] = Field(default=None, title="photo", description="""Photograph attached to a Contact. The DataObject referred to by this property is usually interpreted as an nfo:Image. Inspired by the PHOTO property defined in RFC 2426 sec. 3.1.4""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject'}},
-         'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart'],
+                                        'value': 'https://w3id.org/semanticdesktop/nie#DataObject'}},
+         'broad_mappings': ['https://w3id.org/semanticdesktop/nie#hasPart'],
          'description': 'Photograph attached to a Contact. The DataObject referred to '
                         'by this property is usually interpreted as an nfo:Image. '
                         'Inspired by the PHOTO property defined in RFC 2426 sec. 3.1.4',
@@ -4343,8 +4343,8 @@ class OrganizationContact(Contact):
          'slot_uri': 'nco:representative',
          'title': 'representative'} })
     sound: Optional[list[str]] = Field(default=None, title="sound", description="""Sound clip attached to a Contact. The DataObject referred to by this property is usually interpreted as an nfo:Audio. Inspired by the SOUND property defined in RFC 2425 sec. 3.6.6.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject'}},
-         'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart'],
+                                        'value': 'https://w3id.org/semanticdesktop/nie#DataObject'}},
+         'broad_mappings': ['https://w3id.org/semanticdesktop/nie#hasPart'],
          'description': 'Sound clip attached to a Contact. The DataObject referred to '
                         'by this property is usually interpreted as an nfo:Audio. '
                         'Inspired by the SOUND property defined in RFC 2425 sec. '
@@ -4694,7 +4694,7 @@ class PersonContact(Contact):
          'required': False,
          'slot_uri': 'nco:birthDate',
          'title': 'birthDate'} })
-    contactUID: Optional[str] = Field(default=None, title="contactUID", description="""A value that represents a globally unique  identifier corresponding to the individual or resource associated with the Contact. An equivalent of the 'UID' property defined in RFC 2426 Sec. 3.6.7""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#identifier'],
+    contactUID: Optional[str] = Field(default=None, title="contactUID", description="""A value that represents a globally unique  identifier corresponding to the individual or resource associated with the Contact. An equivalent of the 'UID' property defined in RFC 2426 Sec. 3.6.7""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nie#identifier'],
          'description': 'A value that represents a globally unique  identifier '
                         'corresponding to the individual or resource associated with '
                         "the Contact. An equivalent of the 'UID' property defined in "
@@ -4710,7 +4710,7 @@ class PersonContact(Contact):
          'required': False,
          'slot_uri': 'nco:contactUID',
          'title': 'contactUID'} })
-    fullname: Optional[str] = Field(default=None, title="fullname", description="""To specify the formatted text corresponding to the name of the object the Contact represents. An equivalent of the FN property as defined in RFC 2426 Sec. 3.1.1.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#title'],
+    fullname: Optional[str] = Field(default=None, title="fullname", description="""To specify the formatted text corresponding to the name of the object the Contact represents. An equivalent of the FN property as defined in RFC 2426 Sec. 3.1.1.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nie#title'],
          'description': 'To specify the formatted text corresponding to the name of '
                         'the object the Contact represents. An equivalent of the FN '
                         'property as defined in RFC 2426 Sec. 3.1.1.',
@@ -4741,8 +4741,8 @@ class PersonContact(Contact):
          'slot_uri': 'nco:hasLocation',
          'title': 'hasLocation'} })
     key: Optional[list[str]] = Field(default=None, title="key", description="""An encryption key attached to a contact. Inspired by the KEY property defined in RFC 2426 sec. 3.7.2""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject'}},
-         'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart'],
+                                        'value': 'https://w3id.org/semanticdesktop/nie#DataObject'}},
+         'broad_mappings': ['https://w3id.org/semanticdesktop/nie#hasPart'],
          'description': 'An encryption key attached to a contact. Inspired by the KEY '
                         'property defined in RFC 2426 sec. 3.7.2',
          'domain': 'Contact',
@@ -4770,7 +4770,7 @@ class PersonContact(Contact):
          'required': False,
          'slot_uri': 'nco:nickname',
          'title': 'nickname'} })
-    note: Optional[list[str]] = Field(default=None, title="note", description="""A note about the object represented by this Contact. An equivalent for the 'NOTE' property defined in RFC 2426 Sec. 3.6.2""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#description'],
+    note: Optional[list[str]] = Field(default=None, title="note", description="""A note about the object represented by this Contact. An equivalent for the 'NOTE' property defined in RFC 2426 Sec. 3.6.2""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nie#description'],
          'description': 'A note about the object represented by this Contact. An '
                         "equivalent for the 'NOTE' property defined in RFC 2426 Sec. "
                         '3.6.2',
@@ -4786,8 +4786,8 @@ class PersonContact(Contact):
          'slot_uri': 'nco:note',
          'title': 'note'} })
     photo: Optional[list[str]] = Field(default=None, title="photo", description="""Photograph attached to a Contact. The DataObject referred to by this property is usually interpreted as an nfo:Image. Inspired by the PHOTO property defined in RFC 2426 sec. 3.1.4""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject'}},
-         'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart'],
+                                        'value': 'https://w3id.org/semanticdesktop/nie#DataObject'}},
+         'broad_mappings': ['https://w3id.org/semanticdesktop/nie#hasPart'],
          'description': 'Photograph attached to a Contact. The DataObject referred to '
                         'by this property is usually interpreted as an nfo:Image. '
                         'Inspired by the PHOTO property defined in RFC 2426 sec. 3.1.4',
@@ -4821,8 +4821,8 @@ class PersonContact(Contact):
          'slot_uri': 'nco:representative',
          'title': 'representative'} })
     sound: Optional[list[str]] = Field(default=None, title="sound", description="""Sound clip attached to a Contact. The DataObject referred to by this property is usually interpreted as an nfo:Audio. Inspired by the SOUND property defined in RFC 2425 sec. 3.6.6.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject'}},
-         'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart'],
+                                        'value': 'https://w3id.org/semanticdesktop/nie#DataObject'}},
+         'broad_mappings': ['https://w3id.org/semanticdesktop/nie#hasPart'],
          'description': 'Sound clip attached to a Contact. The DataObject referred to '
                         'by this property is usually interpreted as an nfo:Audio. '
                         'Inspired by the SOUND property defined in RFC 2425 sec. '
@@ -5049,7 +5049,7 @@ class VideoIMAccount(AudioIMAccount):
          'required': False,
          'slot_uri': 'nco:imAccountType',
          'title': 'imAccountType'} })
-    imID: Optional[list[str]] = Field(default=None, title="imID", description="""Identifier of the IM account. Examples of such identifier might include ICQ UINs, Jabber IDs, Skype names etc.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#identifier'],
+    imID: Optional[list[str]] = Field(default=None, title="imID", description="""Identifier of the IM account. Examples of such identifier might include ICQ UINs, Jabber IDs, Skype names etc.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#identifier'],
          'description': 'Identifier of the IM account. Examples of such identifier '
                         'might include ICQ UINs, Jabber IDs, Skype names etc.',
          'domain': 'IMAccount',

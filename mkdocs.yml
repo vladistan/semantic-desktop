@@ -70,10 +70,16 @@ nav:
   - Home: index.md
   - Vocabularies: vocabularies.md
   - Modules:
+    - NRL: nrl/index.md
+    - NAO: nao/index.md
+    - NIE: nie/index.md
     - NCO: nco/index.md
     - PIMO: pimo/index.md
     - TMO: tmo/index.md
   - Data dictionary:
+    - NRL: nrl/datadict/index.md
+    - NAO: nao/datadict/index.md
+    - NIE: nie/datadict/index.md
     - NCO: nco/datadict/index.md
     - PIMO: pimo/datadict/index.md
     - TMO: tmo/datadict/index.md

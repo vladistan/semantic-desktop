@@ -11,7 +11,7 @@ import yaml
 from linkml_runtime import SchemaView
 
 ROOT = Path(__file__).parent.parent
-MODULES = ("nco", "pimo", "tmo")
+MODULES = ("nrl", "nao", "nie", "nco", "pimo", "tmo")
 RECORDS = yaml.safe_load((ROOT / "sources/index.yaml").read_text(encoding="utf-8"))
 
 

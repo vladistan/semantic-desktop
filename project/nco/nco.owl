@@ -108,8 +108,8 @@ Licence: https://semanticdesktop.link/licence/
     <rdfs:subClassOf rdf:nodeID="cb2a2c53fc4fb0686ed8644e4956164f161ed7781178425e7f85b01ce6c8cfb6ae1"/>
     <rdfs:subClassOf rdf:nodeID="cb2c317f4abcc46fdfd571d12c1eafd783907e4bdfd47c8efacee3e167339740fbc"/>
     <rdfs:subClassOf rdf:nodeID="cb2cb65a187ae9ff0c2bc327e1b5ee474f8810444115915050a433f7af61d61ba3f"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Party"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nao#Party"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#InformationElement"/>
     <skos:definition>A Contact. A piece of data that can provide means to identify or communicate with an entity.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nco#Contact"/>
     <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nco#Contact"/>
@@ -122,7 +122,7 @@ Licence: https://semanticdesktop.link/licence/
     <rdfs:label>ContactGroup</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
     <rdfs:subClassOf rdf:nodeID="cb1a3c199fd6640d1d8f815536d3e5688c2b04867c8c863b7c49200becaeac181b4"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#InformationElement"/>
     <skos:definition>A group of Contacts. Could be used to express a group in an addressbook or on a contact list of an IM application. One contact can belong to many groups.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nco#ContactGroup"/>
     <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nco#ContactGroup"/>
@@ -134,7 +134,7 @@ Licence: https://semanticdesktop.link/licence/
     <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
     <rdfs:label>ContactList</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#InformationElement"/>
     <skos:definition>A contact list, this class represents an addressbook or a contact list of an IM application. Contacts inside a contact list can belong to contact groups.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nco#ContactList"/>
     <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nco#ContactList"/>
@@ -146,7 +146,7 @@ Licence: https://semanticdesktop.link/licence/
     <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
     <rdfs:label>ContactListDataObject</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#DataObject"/>
     <skos:definition>An entity occuring on a contact list (usually interpreted as an nco:Contact)</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nco#ContactListDataObject"/>
     <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nco#ContactListDataObject"/>
@@ -609,7 +609,7 @@ Licence: https://semanticdesktop.link/licence/
     <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nco#Contact"/>
     <rdfs:label>contactUID</rdfs:label>
     <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/01/19/nie#identifier"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#identifier"/>
     <skos:definition>A value that represents a globally unique  identifier corresponding to the individual or resource associated with the Contact. An equivalent of the 'UID' property defined in RFC 2426 Sec. 3.6.7</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nco#contactUID"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nco"/>
@@ -621,7 +621,7 @@ Licence: https://semanticdesktop.link/licence/
     <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nco#ContactList"/>
     <rdfs:label>containsContact</rdfs:label>
     <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nco#ContactListDataObject"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#hasPart"/>
     <skos:definition>A property used to group contacts into contact groups. This 
     property was NOT defined in the VCARD standard. See documentation for the 
     'ContactList' class for details</skos:definition>
@@ -636,11 +636,11 @@ Licence: https://semanticdesktop.link/licence/
     <rdfs:label>contributor</rdfs:label>
     <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nco#Contact"/>
     <skos:broadMatch rdf:resource="http://purl.org/dc/elements/1.1/contributor"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#contributor"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nao#contributor"/>
     <skos:definition>An entity responsible for making contributions to the content of the InformationElement.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nco#contributor"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nco"/>
-    <nco:domain_term>http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement</nco:domain_term>
+    <nco:domain_term>https://w3id.org/semanticdesktop/nie#InformationElement</nco:domain_term>
     <nco:source_property_type>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty</nco:source_property_type>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nco#country">
@@ -662,11 +662,11 @@ Licence: https://semanticdesktop.link/licence/
     <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nco#Contact"/>
     <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nco#contributor"/>
     <skos:broadMatch rdf:resource="http://purl.org/dc/elements/1.1/creator"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#creator"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nao#creator"/>
     <skos:definition>Creator of an information element, an entity primarily responsible for the creation of the content of the data object.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nco#creator"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nco"/>
-    <nco:domain_term>http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement</nco:domain_term>
+    <nco:domain_term>https://w3id.org/semanticdesktop/nie#InformationElement</nco:domain_term>
     <nco:source_property_type>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty</nco:source_property_type>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nco#department">
@@ -687,7 +687,7 @@ Licence: https://semanticdesktop.link/licence/
     <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nco#EmailAddress"/>
     <rdfs:label>emailAddress</rdfs:label>
     <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#identifier"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nao#identifier"/>
     <skos:definition>The source gives no description.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nco#emailAddress"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nco"/>
@@ -742,7 +742,7 @@ Licence: https://semanticdesktop.link/licence/
     <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nco#Contact"/>
     <rdfs:label>fullname</rdfs:label>
     <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/01/19/nie#title"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#title"/>
     <skos:definition>To specify the formatted text corresponding to the name of the object the Contact represents. An equivalent of the FN property as defined in RFC 2426 Sec. 3.1.1.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nco#fullname"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nco"/>
@@ -907,7 +907,7 @@ Licence: https://semanticdesktop.link/licence/
     <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nco#IMAccount"/>
     <rdfs:label>imID</rdfs:label>
     <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#identifier"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nao#identifier"/>
     <skos:definition>Identifier of the IM account. Examples of such identifier might include ICQ UINs, Jabber IDs, Skype names etc.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nco#imID"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nco"/>
@@ -987,11 +987,11 @@ Licence: https://semanticdesktop.link/licence/
     <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nco#Contact"/>
     <rdfs:label>key</rdfs:label>
     <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#hasPart"/>
     <skos:definition>An encryption key attached to a contact. Inspired by the KEY property defined in RFC 2426 sec. 3.7.2</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nco#key"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nco"/>
-    <nco:range_term>http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject</nco:range_term>
+    <nco:range_term>https://w3id.org/semanticdesktop/nie#DataObject</nco:range_term>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nco#locality">
     <dcterms:title>locality</dcterms:title>
@@ -1011,11 +1011,11 @@ Licence: https://semanticdesktop.link/licence/
     <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nco#OrganizationContact"/>
     <rdfs:label>logo</rdfs:label>
     <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#hasPart"/>
     <skos:definition>Logo of a company. Inspired by the LOGO property defined in RFC 2426 sec. 3.5.3</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nco#logo"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nco"/>
-    <nco:range_term>http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject</nco:range_term>
+    <nco:range_term>https://w3id.org/semanticdesktop/nie#DataObject</nco:range_term>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nco#male">
     <dcterms:title>male</dcterms:title>
@@ -1099,7 +1099,7 @@ Licence: https://semanticdesktop.link/licence/
     <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nco#Contact"/>
     <rdfs:label>note</rdfs:label>
     <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/01/19/nie#description"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#description"/>
     <skos:definition>A note about the object represented by this Contact. An equivalent for the 'NOTE' property defined in RFC 2426 Sec. 3.6.2</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nco#note"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nco"/>
@@ -1134,11 +1134,11 @@ Licence: https://semanticdesktop.link/licence/
     <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nco#Contact"/>
     <rdfs:label>photo</rdfs:label>
     <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#hasPart"/>
     <skos:definition>Photograph attached to a Contact. The DataObject referred to by this property is usually interpreted as an nfo:Image. Inspired by the PHOTO property defined in RFC 2426 sec. 3.1.4</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nco#photo"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nco"/>
-    <nco:range_term>http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject</nco:range_term>
+    <nco:range_term>https://w3id.org/semanticdesktop/nie#DataObject</nco:range_term>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nco#pobox">
     <dcterms:title>pobox</dcterms:title>
@@ -1172,7 +1172,7 @@ Licence: https://semanticdesktop.link/licence/
     <skos:definition>An entity responsible for making the InformationElement available.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nco#publisher"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nco"/>
-    <nco:domain_term>http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement</nco:domain_term>
+    <nco:domain_term>https://w3id.org/semanticdesktop/nie#InformationElement</nco:domain_term>
     <nco:source_property_type>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty</nco:source_property_type>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nco#publishesPresenceTo">
@@ -1238,11 +1238,11 @@ Licence: https://semanticdesktop.link/licence/
     <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nco#Contact"/>
     <rdfs:label>sound</rdfs:label>
     <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#hasPart"/>
     <skos:definition>Sound clip attached to a Contact. The DataObject referred to by this property is usually interpreted as an nfo:Audio. Inspired by the SOUND property defined in RFC 2425 sec. 3.6.6.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nco#sound"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nco"/>
-    <nco:range_term>http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject</nco:range_term>
+    <nco:range_term>https://w3id.org/semanticdesktop/nie#DataObject</nco:range_term>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nco#start">
     <dcterms:title>start</dcterms:title>

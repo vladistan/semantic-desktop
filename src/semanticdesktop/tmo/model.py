@@ -1665,7 +1665,7 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
                               'title': 'dependency'},
                'dependencyDescription': {'annotations': {'range_declared': {'tag': 'range_declared',
                                                                             'value': 'false'}},
-                                         'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#description'],
+                                         'broad_mappings': ['https://w3id.org/semanticdesktop/nao#description'],
                                          'description': 'Endusers can clarify why '
                                                         'they created a depedency.',
                                          'domain': 'TaskDependency',
@@ -2048,7 +2048,7 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
                               'title': 'targetTime'},
                'taskDescription': {'annotations': {'range_declared': {'tag': 'range_declared',
                                                                       'value': 'false'}},
-                                   'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#description'],
+                                   'broad_mappings': ['https://w3id.org/semanticdesktop/nao#description'],
                                    'description': 'The task description helps '
                                                   'users to understand the goal '
                                                   'and the proceeding of a task. '
@@ -2113,7 +2113,7 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
                           'required': True,
                           'slot_uri': 'tmo:taskId',
                           'title': 'taskId'},
-               'taskName': {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#prefLabel'],
+               'taskName': {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#prefLabel'],
                             'description': 'The Task Name helps the user to '
                                            'identify a task in a list. It should '
                                            'be expressive enough to give a '
@@ -3636,7 +3636,7 @@ class Task(Resource):
     taskDescription: Optional[str] = Field(default=None, title="taskDescription", description="""The task description helps users to understand the goal and the proceeding of a task. It can also describe the context of a task. The task description is composed at minimum of a summary of what is done to reach the goal. The task description is the main source for identifying related information, e.g., suitable patterns.
 A Task Description can be either an informal, described textual content (?TextualDescription) or it can be a more formally structured representation (àFormalDescription).
 Technology considerations: Informal descriptions allow for text similarity processing, a formal description allows for applying case based similarity measures.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_declared': {'tag': 'range_declared', 'value': 'false'}},
-         'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#description'],
+         'broad_mappings': ['https://w3id.org/semanticdesktop/nao#description'],
          'description': 'The task description helps users to understand the goal and '
                         'the proceeding of a task. It can also describe the context of '
                         'a task. The task description is composed at minimum of a '
@@ -3689,7 +3689,7 @@ The Task Identifier is automatically generated during the creation of a task. Th
          'required': True,
          'slot_uri': 'tmo:taskId',
          'title': 'taskId'} })
-    taskName: Optional[str] = Field(default=None, title="taskName", description="""The Task Name helps the user to identify a task in a list. It should be expressive enough to give a meaningful recognition. Details should be written in the description attribute instead. A name attribute is not allowed to contain line breaks.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#prefLabel'],
+    taskName: Optional[str] = Field(default=None, title="taskName", description="""The Task Name helps the user to identify a task in a list. It should be expressive enough to give a meaningful recognition. Details should be written in the description attribute instead. A name attribute is not allowed to contain line breaks.""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['https://w3id.org/semanticdesktop/nao#prefLabel'],
          'description': 'The Task Name helps the user to identify a task in a list. It '
                         'should be expressive enough to give a meaningful recognition. '
                         'Details should be written in the description attribute '
@@ -3875,7 +3875,7 @@ class TaskDependency(Resource):
          'title': 'TaskDependency'})
 
     dependencyDescription: Optional[str] = Field(default=None, title="dependencyDescription", description="""Endusers can clarify why they created a depedency.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_declared': {'tag': 'range_declared', 'value': 'false'}},
-         'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#description'],
+         'broad_mappings': ['https://w3id.org/semanticdesktop/nao#description'],
          'description': 'Endusers can clarify why they created a depedency.',
          'domain': 'TaskDependency',
          'domain_of': ['TaskDependency'],
@@ -3960,7 +3960,7 @@ class PredecessorSuccessorDependency(TaskDependency):
          'title': 'PredecessorSuccessorDependency'})
 
     dependencyDescription: Optional[str] = Field(default=None, title="dependencyDescription", description="""Endusers can clarify why they created a depedency.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_declared': {'tag': 'range_declared', 'value': 'false'}},
-         'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#description'],
+         'broad_mappings': ['https://w3id.org/semanticdesktop/nao#description'],
          'description': 'Endusers can clarify why they created a depedency.',
          'domain': 'TaskDependency',
          'domain_of': ['TaskDependency'],
@@ -4042,7 +4042,7 @@ class PredecessorDependency(PredecessorSuccessorDependency):
          'title': 'PredecessorDependency'})
 
     dependencyDescription: Optional[str] = Field(default=None, title="dependencyDescription", description="""Endusers can clarify why they created a depedency.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_declared': {'tag': 'range_declared', 'value': 'false'}},
-         'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#description'],
+         'broad_mappings': ['https://w3id.org/semanticdesktop/nao#description'],
          'description': 'Endusers can clarify why they created a depedency.',
          'domain': 'TaskDependency',
          'domain_of': ['TaskDependency'],
@@ -4124,7 +4124,7 @@ class SuccessorDependency(PredecessorSuccessorDependency):
          'title': 'SuccessorDependency'})
 
     dependencyDescription: Optional[str] = Field(default=None, title="dependencyDescription", description="""Endusers can clarify why they created a depedency.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_declared': {'tag': 'range_declared', 'value': 'false'}},
-         'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#description'],
+         'broad_mappings': ['https://w3id.org/semanticdesktop/nao#description'],
          'description': 'Endusers can clarify why they created a depedency.',
          'domain': 'TaskDependency',
          'domain_of': ['TaskDependency'],
@@ -4208,7 +4208,7 @@ class SuperSubTaskDependency(TaskDependency):
          'title': 'SuperSubTaskDependency'})
 
     dependencyDescription: Optional[str] = Field(default=None, title="dependencyDescription", description="""Endusers can clarify why they created a depedency.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_declared': {'tag': 'range_declared', 'value': 'false'}},
-         'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#description'],
+         'broad_mappings': ['https://w3id.org/semanticdesktop/nao#description'],
          'description': 'Endusers can clarify why they created a depedency.',
          'domain': 'TaskDependency',
          'domain_of': ['TaskDependency'],
@@ -4646,7 +4646,7 @@ class UndirectedDependency(TaskDependency):
          'title': 'UndirectedDependency'})
 
     dependencyDescription: Optional[str] = Field(default=None, title="dependencyDescription", description="""Endusers can clarify why they created a depedency.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_declared': {'tag': 'range_declared', 'value': 'false'}},
-         'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#description'],
+         'broad_mappings': ['https://w3id.org/semanticdesktop/nao#description'],
          'description': 'Endusers can clarify why they created a depedency.',
          'domain': 'TaskDependency',
          'domain_of': ['TaskDependency'],
@@ -4727,7 +4727,7 @@ class AssociationDependency(UndirectedDependency):
          'title': 'AssociationDependency'})
 
     dependencyDescription: Optional[str] = Field(default=None, title="dependencyDescription", description="""Endusers can clarify why they created a depedency.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_declared': {'tag': 'range_declared', 'value': 'false'}},
-         'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#description'],
+         'broad_mappings': ['https://w3id.org/semanticdesktop/nao#description'],
          'description': 'Endusers can clarify why they created a depedency.',
          'domain': 'TaskDependency',
          'domain_of': ['TaskDependency'],
@@ -4808,7 +4808,7 @@ class Interdependence(UndirectedDependency):
          'title': 'Interdependence'})
 
     dependencyDescription: Optional[str] = Field(default=None, title="dependencyDescription", description="""Endusers can clarify why they created a depedency.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_declared': {'tag': 'range_declared', 'value': 'false'}},
-         'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#description'],
+         'broad_mappings': ['https://w3id.org/semanticdesktop/nao#description'],
          'description': 'Endusers can clarify why they created a depedency.',
          'domain': 'TaskDependency',
          'domain_of': ['TaskDependency'],
@@ -4889,7 +4889,7 @@ class SimilarityDependence(UndirectedDependency):
          'title': 'SimilarityDependence'})
 
     dependencyDescription: Optional[str] = Field(default=None, title="dependencyDescription", description="""Endusers can clarify why they created a depedency.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_declared': {'tag': 'range_declared', 'value': 'false'}},
-         'broad_mappings': ['http://www.semanticdesktop.org/ontologies/2007/08/15/nao#description'],
+         'broad_mappings': ['https://w3id.org/semanticdesktop/nao#description'],
          'description': 'Endusers can clarify why they created a depedency.',
          'domain': 'TaskDependency',
          'domain_of': ['TaskDependency'],

@@ -1,0 +1,2182 @@
+[
+  {
+    "@id": "_:cb99c5291d7bca521d8d533659f9a281098302989dc581461fe1235fbeffeaf299",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#cardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/base#id"
+      }
+    ]
+  },
+  {
+    "@id": "_:cbafdea61e094ce60065fe4854b2e9b0b734cded41a308b8155bb437eeaeb51858",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#minCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#iconName"
+      }
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2000/01/rdf-schema#Resource",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Resource"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb99c5291d7bca521d8d533659f9a281098302989dc581461fe1235fbeffeaf299"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Anything that has an identifier; the root of every module."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/base#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/base"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/base#XsdDuration",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/TypeDefinition"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/base#id",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "id"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Uriorcurie"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Identifier of a resource."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/base"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Ontology"
+    ],
+    "http://purl.org/dc/terms/license": [
+      {
+        "@id": "https://semanticdesktop.link/licence/"
+      }
+    ],
+    "http://purl.org/dc/terms/rights": [
+      {
+        "@value": "Copyright 2007, NEPOMUK Consortium\nCopyright 2007-2009, DFKI\nCopyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>\nCopyright 2009, Leo Sauermann <leo.sauermann@dfki.de>\nCopyright 2009-2012, Sebastian Trueg <trueg@kde.org>\nCopyright 2010, Andrew Lake <jamboarder@yahoo.com>"
+      }
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nao/nao.trig.in"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "NAO vocabulary"
+      }
+    ],
+    "http://purl.org/pav/version": [
+      {
+        "@value": "0.1.0"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "nao"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "https://oscaf.sourceforge.net/nao.html"
+      },
+      {
+        "@id": "https://semanticdesktop.link/original/oscaf/nao.html"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The NAO vocabulary, adapted from its upstream source."
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#skipped_subjects": [
+      {
+        "@value": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#Graph http://www.w3.org/1999/02/22-rdf-syntax-ns#Property http://www.w3.org/2000/01/rdf-schema#Class http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#source_file": [
+      {
+        "@value": "sources/v011_nao.trig.in"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#upstream_package": [
+      {
+        "@value": "shared-desktop-ontologies"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#upstream_version": [
+      {
+        "@value": "0.11.0-1"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#Agent",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "agent"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Agent"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "An agent is the artificial counterpart to nao:Party. It can be a software component or some service."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Agent"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#Agent"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#FreeDesktopIcon",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "freedesktopicon"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "FreeDesktopIcon"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cbafdea61e094ce60065fe4854b2e9b0b734cded41a308b8155bb437eeaeb51858"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#Symbol"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Represents a desktop icon as defined in the FreeDesktop Icon Naming Standard (http://standards.freedesktop.org/icon-naming-spec/icon-naming-spec-latest.html)."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#FreeDesktopIcon"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#FreeDesktopIcon"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#Party",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "party"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Party"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Represents a single or a group of individuals"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Party"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#Party"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#Symbol",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "symbol"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Symbol"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Represents a symbol, a visual representation of a resource. Typically a local or remote file would be double-typed to be used as a symbol. An alternative is nao:FreeDesktopIcon."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Symbol"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#Symbol"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#Tag",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "tag"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Tag"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Represents a generic tag"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Tag"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#Tag"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#altLabel",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "alternative label"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "altLabel"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "An alternative label alongside the preferred label for a resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#altLabel"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_declared": [
+      {
+        "@value": "false"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#altSymbol",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "alternative symbol"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "altSymbol"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#Symbol"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#hasSymbol"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "An alternative symbol representation for a resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#altSymbol"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_term": [
+      {
+        "@value": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#annotation",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "annotation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "annotation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Generic annotation for a resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#annotation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_term": [
+      {
+        "@value": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#range_declared": [
+      {
+        "@value": "false"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#contributor",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "contributor"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "contributor"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#Party"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#annotation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://purl.org/dc/elements/1.1/contributor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Refers to a single or a group of individuals that contributed to a resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#contributor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_term": [
+      {
+        "@value": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#created",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "created at"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "created"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Datetime"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#modified"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "States the creation, or first modification time for a resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#created"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_term": [
+      {
+        "@value": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#creator",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "creator"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "creator"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#Party"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#annotation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://purl.org/dc/elements/1.1/creator"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Refers to the single or group of individuals that created the resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#creator"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_term": [
+      {
+        "@value": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#deprecated",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "deprecated"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "deprecated"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "If this property is assigned, the subject class, property, or resource, is deprecated and should not be used in production systems any longer. It may be removed without further notice."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#deprecated"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_term": [
+      {
+        "@value": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#description",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "description"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "description"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#annotation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#comment"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A non-technical textual annotation for a resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#description"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_declared": [
+      {
+        "@value": "false"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#engineeringTool",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "engineering tool"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "engineeringTool"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#annotation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Specifies the engineering tool used to generate the graph"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#engineeringTool"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nrl#Data"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#hasDefaultNamespace",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "has default namespace"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "hasDefaultNamespace"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#annotation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Defines the default static namespace for a graph"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasDefaultNamespace"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nrl#Data"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#hasDefaultNamespaceAbbreviation",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "has default namespace abbreviation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "hasDefaultNamespaceAbbreviation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#annotation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Defines the default static namespace abbreviation for a graph"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasDefaultNamespaceAbbreviation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nrl#Data"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#hasSubResource",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "has Subresource"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "hasSubResource"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#isRelated"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#hasSuperResource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Defines a relationship between a resource and one or more sub resources. Descriptions of sub-resources are only interpretable when the super-resource exists. Deleting a super-resource should then also delete all sub-resources, and transferring a super-resource (for example, sending it to another user) must also include the sub-resource."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasSubResource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_declared": [
+      {
+        "@value": "false"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#userVisible": [
+      {
+        "@value": "false"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#hasSuperResource",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "has Superresource"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "hasSuperResource"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#isRelated"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#hasSubResource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Defines a relationship between a resource and one or more super resources"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasSuperResource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_declared": [
+      {
+        "@value": "false"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#userVisible": [
+      {
+        "@value": "false"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#hasSymbol",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "has symbol"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "hasSymbol"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#Symbol"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Annotation for a resource in the form of a visual representation. Typically the symbol is a double-typed image file or a nao:FreeDesktopIcon."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasSymbol"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_term": [
+      {
+        "@value": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#hasTag",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "has tag"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "hasTag"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#Tag"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#annotation"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#isTagFor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Defines an existing tag for a resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_term": [
+      {
+        "@value": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#hasTopic",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "has topic"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "hasTopic"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#isRelated"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#isTopicOf"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Defines a relationship between two resources, where the object is a topic of the subject"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTopic"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_declared": [
+      {
+        "@value": "false"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#iconName",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "iconname"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#FreeDesktopIcon"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "iconName"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#identifier"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Defines a name for a FreeDesktop Icon as defined in the FreeDesktop Icon Naming Standard"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#iconName"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#identifier",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "identifier"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "identifier"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Defines a generic identifier for a resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#identifier"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_term": [
+      {
+        "@value": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#range_declared": [
+      {
+        "@value": "false"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#isDataGraphFor",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "is data graph for"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "isDataGraphFor"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Links a named graph to the resource for which it contains metadata. Its typical usage would be to link the graph containing extracted file metadata to the file resource. This allows for easy maintenance later on."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isDataGraphFor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nrl#InstanceBase"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#isRelated",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "http://www.w3.org/2002/07/owl#SymmetricProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "is related to"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "isRelated"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#annotation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Defines an annotation for a resource in the form of a relationship between the subject resource and another resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_declared": [
+      {
+        "@value": "false"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#isTagFor",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "is tag for"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#Tag"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "isTagFor"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#annotation"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#hasTag"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "States which resources a tag is associated with"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isTagFor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#isTopicOf",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "is topic of"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "isTopicOf"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#isRelated"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#hasTopic"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Defines a relationship between two resources, where the subject is a topic of the object"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isTopicOf"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_declared": [
+      {
+        "@value": "false"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#lastModified",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "last modified at"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "lastModified"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Datetime"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#modified"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "States the last modification time for a resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#lastModified"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_term": [
+      {
+        "@value": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#maintainedBy",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "maintained by"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "maintainedBy"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#Agent"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#annotation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The agent that maintains this resource, ie. created it and knows what to do with it."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#maintainedBy"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_term": [
+      {
+        "@value": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#modified",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "modified at"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "modified"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Datetime"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#annotation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://purl.org/dc/terms/modified"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "States the modification time for a resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#modified"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_term": [
+      {
+        "@value": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#numericRating",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "numeric rating"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "numericRating"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#rating"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#scoreParameter"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": " Annotation for a resource in the form of a numeric rating (float value), allowed values are between 1 and 10 whereas 0 is interpreted as not set"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#numericRating"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_term": [
+      {
+        "@value": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#personalIdentifier",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "personal identifier"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "personalIdentifier"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#identifier"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Defines a personal string identifier for a resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#personalIdentifier"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_declared": [
+      {
+        "@value": "false"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#source_property_type": [
+      {
+        "@value": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#pluralPrefLabel",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "preferred label plural form"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "pluralPrefLabel"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The plural form of the preferred label for a resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#pluralPrefLabel"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_declared": [
+      {
+        "@value": "false"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#prefLabel",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "preferred label"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "prefLabel"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A preferred label for a resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#prefLabel"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_declared": [
+      {
+        "@value": "false"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#prefSymbol",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "preferred symbol"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "prefSymbol"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#Symbol"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#hasSymbol"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A unique preferred symbol representation for a resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#prefSymbol"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_term": [
+      {
+        "@value": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#rating",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "rating"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "rating"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#annotation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Annotation for a resource in the form of an unrestricted rating"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#rating"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_term": [
+      {
+        "@value": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#range_declared": [
+      {
+        "@value": "false"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#source_property_type": [
+      {
+        "@value": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#NonDefiningProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#score",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "score"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "score"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Float"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#annotation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "An authoritative score for an item valued between 0 and 1"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#score"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_term": [
+      {
+        "@value": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#userVisible": [
+      {
+        "@value": "false"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#scoreParameter",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "scoreparameter"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "scoreParameter"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Float"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#annotation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A marker property to mark selected properties which are input to a mathematical algorithm to generate scores for resources. Properties are marked by being defined as subproperties of this property"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#scoreParameter"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_term": [
+      {
+        "@value": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#serializationLanguage",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "serialization language"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "serializationLanguage"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "States the serialization language for a named graph that is represented within a document"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#serializationLanguage"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nrl#DocumentGraph"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#status",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "status"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "status"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#annotation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Specifies the status of a graph, stable, unstable or testing"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#status"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nrl#Data"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#userVisible",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "user visible"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "userVisible"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Boolean"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Mark a property, class, or even resource as user visible or not. Non-user-visible entities should never be presented to the user. By default everything is user-visible."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#userVisible"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_term": [
+      {
+        "@value": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#userVisible": [
+      {
+        "@value": "false"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nao#version",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "version"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "version"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Float"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#annotation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Specifies the version of a graph, in numeric format"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#version"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nao#domain_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nrl#Data"
+      }
+    ]
+  }
+]

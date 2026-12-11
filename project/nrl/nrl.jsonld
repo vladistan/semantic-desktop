@@ -1,0 +1,2020 @@
+[
+  {
+    "@id": "_:cb75a441d8aaa33009b2985b73279b8a3c26d0de539a2a0125d43f3c2ee9a8dddd",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#updatable"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb99c5291d7bca521d8d533659f9a281098302989dc581461fe1235fbeffeaf299",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#cardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/base#id"
+      }
+    ]
+  },
+  {
+    "@id": "_:cbafdea61e094ce60065fe4854b2e9b0b734cded41a308b8155bb437eeaeb51858",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#minCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#graphMetadataFor"
+      }
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2000/01/rdf-schema#Resource",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Resource"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb99c5291d7bca521d8d533659f9a281098302989dc581461fe1235fbeffeaf299"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Anything that has an identifier; the root of every module."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/base#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/base"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/base#XsdDuration",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/TypeDefinition"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/base#id",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "id"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Uriorcurie"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Identifier of a resource."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/base"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Ontology"
+    ],
+    "http://purl.org/dc/terms/license": [
+      {
+        "@id": "https://semanticdesktop.link/licence/"
+      }
+    ],
+    "http://purl.org/dc/terms/rights": [
+      {
+        "@value": "Copyright 2007, NEPOMUK Consortium\nCopyright 2007-2009, DFKI\nCopyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>\nCopyright 2009, Leo Sauermann <leo.sauermann@dfki.de>\nCopyright 2009-2012, Sebastian Trueg <trueg@kde.org>\nCopyright 2010, Andrew Lake <jamboarder@yahoo.com>"
+      }
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nrl/nrl.trig.in"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "NRL vocabulary"
+      }
+    ],
+    "http://purl.org/pav/version": [
+      {
+        "@value": "0.1.0"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "nrl"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "https://oscaf.sourceforge.net/nrl.html"
+      },
+      {
+        "@id": "https://semanticdesktop.link/original/oscaf/nrl.html"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The NRL vocabulary, adapted from its upstream source."
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nrl#source_file": [
+      {
+        "@value": "sources/v011_nrl.trig.in"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nrl#upstream_package": [
+      {
+        "@value": "shared-desktop-ontologies"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nrl#upstream_version": [
+      {
+        "@value": "0.11.0-1"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#AsymmetricProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "AsymmetricProperty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "AsymmetricProperty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A marker class to identify asymmetric properties"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#AsymmetricProperty"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#AsymmetricProperty"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#Configuration",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Configuration"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Configuration"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Data"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Represents a named graph containing configuration data"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#Configuration"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Configuration"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#Data",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Data"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Data"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Graph"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "An abstract class representing all named graph roles"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#Data"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Data"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#DefaultGraph",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/semanticdesktop/nrl#GraphEnum"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "DefaultGraph"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "DefaultGraph"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#GraphEnum"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Represents the default graph, the graph which contains any triple that does not belong to any other named graph"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefaultGraph"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#DefiningProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "defining property"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "DefiningProperty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A defining property's value is part of what defines a resource, changing it means\n                          means chaning the identity of the resource. The set of values of all defining\n                          properties of a resource make up its identify.\n                          Whenever comparing resources or sharing them the value of this property should\n                          be taken into account. By default all properties with a literal range are to be\n                          treated as defining properties unless they are marked as nrl:NonDefiningProperty."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#DefiningProperty"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#DiscardableInstanceBase",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "DiscardableInstanceBase"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "DiscardableInstanceBase"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#InstanceBase"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A named graph containing instance data that can be recreated by analyzing the original resources. Intended to be used by metadata extractors."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DiscardableInstanceBase"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#DiscardableInstanceBase"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#DocumentGraph",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "DocumentGraph"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "DocumentGraph"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Graph"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A marker class to identify named graphs that exist within a physical document"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DocumentGraph"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#DocumentGraph"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#ExternalViewSpecification",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "ExternalViewSpecification"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "ExternalViewSpecification"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#ViewSpecification"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Represents an external view specification, this usually being a program which automatically generates the required view for an input graph"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#ExternalViewSpecification"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#ExternalViewSpecification"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#FunctionalProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "FunctionalProperty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "FunctionalProperty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A marker class to identify functional properties"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#FunctionalProperty"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#FunctionalProperty"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#Graph",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Graph"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Graph"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb75a441d8aaa33009b2985b73279b8a3c26d0de539a2a0125d43f3c2ee9a8dddd"
+      },
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Represents a named graph"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#Graph"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Graph"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#GraphEnum",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/EnumDefinition"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "GraphEnum"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Individuals of the class Graph."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ],
+    "https://w3id.org/linkml/permissible_values": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#DefaultGraph"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nrl#instances_of": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nrl#Graph"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#GraphMetadata",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "GraphMetadata"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "GraphMetadata"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cbafdea61e094ce60065fe4854b2e9b0b734cded41a308b8155bb437eeaeb51858"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Data"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Represents a special named graph that contains metadata for another graph"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#GraphMetadata"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#GraphMetadata"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#GraphView",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "GraphView"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "GraphView"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Graph"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Identifies a graph which is itself a view of another named graph"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#GraphView"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#GraphView"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#InstanceBase",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "InstanceBase"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "InstanceBase"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Data"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Represents a named graph containing instance data"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InstanceBase"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#InstanceBase"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#InverseFunctionalProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "InverseFunctionalProperty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "InverseFunctionalProperty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A marker class to identify inverse functional properties"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#InverseFunctionalProperty"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#KnowledgeBase",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "KnowledgeBase"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "KnowledgeBase"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#InstanceBase"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Ontology"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Represents a named graph containing both schematic and instance data"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#KnowledgeBase"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#KnowledgeBase"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#NonDefiningProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "non-defining property"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "NonDefiningProperty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A non-defining property's value is not part of what defines a resource, it rather\n                          is part of the resource's state or expresses an opinion about the resource. Whenever\n                          comparing resources or sharing them the value of this property should not be taken into\n                          account. By default all properties with a resource range are to be treated as\n                          non-defining properties unless they are marked as nrl:DefiningProperty."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#NonDefiningProperty"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#NonDefiningProperty"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#Ontology",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Ontology"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Ontology"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Schema"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Represents a named graph having the role of an Ontology"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#Ontology"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Ontology"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#ReflexiveProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "ReflexiveProperty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "ReflexiveProperty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A marker class to identify reflexive properties"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#ReflexiveProperty"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#ReflexiveProperty"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#RuleViewSpecification",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "RuleViewSpecification"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "RuleViewSpecification"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#ViewSpecification"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Represents a view specification that is composed of a set of rules which generate the required view from the input graph upon firing"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#RuleViewSpecification"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#RuleViewSpecification"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#Schema",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Schema"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Schema"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Data"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Represents a named graph containing schematic data"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#Schema"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Schema"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#Semantics",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Semantics"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Semantics"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Represents some declarative semantics"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#Semantics"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Semantics"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#SymmetricProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "SymmetricProperty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "SymmetricProperty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A marker class to identify symmetric properties"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#SymmetricProperty"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#SymmetricProperty"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#TransitiveProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "TransitiveProperty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "TransitiveProperty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A marker class to identify transitive properties"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#TransitiveProperty"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#TransitiveProperty"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#ViewSpecification",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "ViewSpecification"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "ViewSpecification"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Represents a specification of the means to achieve a transformation of an input graph into the required graph view"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#ViewSpecification"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#ViewSpecification"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#cardinality",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "cardinality"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "cardinality"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Specifies the precise value cardinality for a specific property"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#cardinality"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nrl#domain_term": [
+      {
+        "@value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#coreGraphMetadataFor",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "coreGraphMetadataFor"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#GraphMetadata"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "coreGraphMetadataFor"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Graph"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#graphMetadataFor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Links a metadata graph to the graph for which it specifies the core graph properties including the semantics and the graph namespace. A graph can have only one unique core metadata graph"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#coreGraphMetadataFor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nrl#source_property_type": [
+      {
+        "@value": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#equivalentGraph",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "http://www.w3.org/2002/07/owl#SymmetricProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "equivalentGraph"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Graph"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "equivalentGraph"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Graph"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Links two equivalent named graphs. A symmetric property"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#equivalentGraph"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#externalRealizer",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "externalRealizer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#ExternalViewSpecification"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "externalRealizer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Points to the location of the realizer for the external view specification"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#externalRealizer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#graphMetadataFor",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "graphMetadataFor"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#GraphMetadata"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "graphMetadataFor"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Graph"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Links a metadata graph to the graph that is being described. A unique value is compulsory"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#graphMetadataFor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#hasSemantics",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "hasSemantics"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Data"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "hasSemantics"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Semantics"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Points to a representation of the declarative semantics for a graph role"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#hasSemantics"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#hasSpecification",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "hasSpecification"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#GraphView"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "hasSpecification"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#ViewSpecification"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Points to the representation of the view specification required to generate the graph view in question"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#hasSpecification"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#imports",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "imports"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Data"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "imports"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Data"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#superGraphOf"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Models a subsumption relationship between two graphs, stating that the object graph is imported and included in the subject graph"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#imports"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#inverseProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "inverseProperty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "inverseProperty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Links two properties and specifies their inverse behaviour"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#inverseProperty"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nrl#domain_term": [
+      {
+        "@value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nrl#range_term": [
+      {
+        "@value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#maxCardinality",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "maxCardinality"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "maxCardinality"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Specifies a maximum value cardinality for a specific property"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#maxCardinality"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nrl#domain_term": [
+      {
+        "@value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#minCardinality",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "minCardinality"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "minCardinality"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Specifies a minimum value cardinality for a specific property"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#minCardinality"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nrl#domain_term": [
+      {
+        "@value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#realizes",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "realizes"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#ViewSpecification"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "realizes"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Semantics"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Points to a representation of the declarative semantics that the view specification realizes"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#realizes"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#rule",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "rule"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#RuleViewSpecification"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "rule"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Specifies rules for a view specification that is driven by rules"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#rule"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#ruleLanguage",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "ruleLanguage"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#RuleViewSpecification"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "ruleLanguage"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Specifies the rule language for a view specification that is driven by rules"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#ruleLanguage"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#semanticsDefinedBy",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "semanticsDefinedBy"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Semantics"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "semanticsDefinedBy"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Points to the human readable specifications for a representation of some declarative semantics"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#semanticsDefinedBy"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#subGraphOf",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "subGraphOf"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Graph"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "subGraphOf"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Graph"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#superGraphOf"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Specifies a containment relationship between two graphs, meaning that the subject graph is included in the object graph"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#subGraphOf"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#superGraphOf",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "superGraphOf"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Graph"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "superGraphOf"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Graph"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#subGraphOf"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Specifies a subsumption relationship between two graphs, meaning that the object graph is included in the subject graph"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#superGraphOf"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#updatable",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "updatable"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Graph"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "updatable"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Boolean"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A core graph metadata property, this defines whether a graph can be freely updated '1' or otherwise '0'"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#updatable"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nrl#viewOn",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "viewOn"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#GraphView"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "viewOn"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl#Graph"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Points to a graph view over the subject named graph"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#viewOn"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nrl"
+      }
+    ]
+  }
+]

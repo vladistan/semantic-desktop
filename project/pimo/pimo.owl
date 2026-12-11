@@ -254,7 +254,7 @@ An Event is conceived as compact in time. (Definition from Merriam-Webster)</sko
     <linkml:permissible_values rdf:resource="https://w3id.org/semanticdesktop/pimo#GroundingClosure"/>
     <linkml:permissible_values rdf:resource="https://w3id.org/semanticdesktop/pimo#InferOccurrences"/>
     <linkml:permissible_values rdf:resource="https://w3id.org/semanticdesktop/pimo#OccurrenceClosure"/>
-    <pimo:instances_of>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#GraphView</pimo:instances_of>
+    <pimo:instances_of>https://w3id.org/semanticdesktop/nrl#GraphView</pimo:instances_of>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#GroundingClosure">
     <dcterms:title>GroundingClosure</dcterms:title>
@@ -376,7 +376,7 @@ The groundingOccurrence of a LogicalMediaType is the Document that stores the co
     <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Agent"/>
     <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Locatable"/>
     <rdfs:subClassOf rdf:nodeID="cb16cdb117f803fbd048995d3264f256e13379c39865f83856e37b0873080c9c28a"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Party"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nao#Party"/>
     <skos:definition>Represents a person. Either living, dead, real or imaginary. (Definition from foaf:Person)</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#Person"/>
     <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#Person"/>
@@ -412,7 +412,7 @@ The groundingOccurrence of a LogicalMediaType is the Document that stores the co
     <rdfs:label>PersonalInformationModel</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
     <rdfs:subClassOf rdf:nodeID="cb1a04bba284767bb456a5916f52767d8f110cb7dfc44a9b138bbf9d8fef0966658"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#KnowledgeBase"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nrl#KnowledgeBase"/>
     <skos:definition>A Personal Information Model (PIMO) of a user. Represents the sum of all information from the personal knowledge workspace (in literature also referred to as Personal Space of Information (PSI)) which a user needs for Personal Information Management (PIM).</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#PersonalInformationModel"/>
     <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#PersonalInformationModel"/>
@@ -466,7 +466,7 @@ The groundingOccurrence of a LogicalMediaType is the Document that stores the co
     <linkml:permissible_values rdf:resource="https://w3id.org/semanticdesktop/pimo#RuleViewSpecificationGroundingClosure"/>
     <linkml:permissible_values rdf:resource="https://w3id.org/semanticdesktop/pimo#RuleViewSpecificationInferOccurrences"/>
     <linkml:permissible_values rdf:resource="https://w3id.org/semanticdesktop/pimo#RuleViewSpecificationOccurrenceClosure"/>
-    <pimo:instances_of>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#RuleViewSpecification</pimo:instances_of>
+    <pimo:instances_of>https://w3id.org/semanticdesktop/nrl#RuleViewSpecification</pimo:instances_of>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#RuleViewSpecificationGroundingClosure">
     <dcterms:title>RuleViewSpecificationGroundingClosure</dcterms:title>
@@ -525,7 +525,7 @@ The groundingOccurrence of a LogicalMediaType is the Document that stores the co
     <rdfs:label>Tag</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
     <rdfs:subClassOf rdf:nodeID="cb1f2b88bf3b5d6b4005b4f0cf41840b37d7ea9f24289f4f587ffe3959f82994a30"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Tag"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nao#Tag"/>
     <skos:definition>Tags in the context of PIMO. A marker class for Things that are used to categorize documents (or other things). Tags must be a kind of Thing and must have a unique label. Documents should not be Tags by default.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#Tag"/>
     <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/pimo#Tag"/>
@@ -673,7 +673,7 @@ There can be multiple effectual periods.</skos:definition>
     <rdfs:label>creator</rdfs:label>
     <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#Agent"/>
     <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/pimo#createdPimo"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#creator"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nao#creator"/>
     <skos:definition>The creator of the Personal Information Model. A subproperty of NAO:creator. The human being whose mental models are represented in the PIMO. Range is an Agent.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#creator"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
@@ -748,7 +748,7 @@ There can be multiple effectual periods.</skos:definition>
     <skos:definition>The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#groundingOccurrence"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
-    <pimo:range_term>http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement</pimo:range_term>
+    <pimo:range_term>https://w3id.org/semanticdesktop/nie#InformationElement</pimo:range_term>
     <pimo:source_property_type>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty</pimo:source_property_type>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#hasDeprecatedRepresentation">
@@ -906,7 +906,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?</skos:def
     <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#Tag"/>
     <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#objectProperty"/>
     <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/pimo#isTagFor"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nao#hasTag"/>
     <skos:definition>The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#hasTag"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
@@ -957,7 +957,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?</skos:def
     <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
     <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#objectProperty"/>
     <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/pimo#isRelated"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nao#isRelated"/>
     <skos:definition>The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#isRelated"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
@@ -971,7 +971,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?</skos:def
     <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/pimo#Thing"/>
     <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/pimo#objectProperty"/>
     <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/pimo#hasTag"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isTagFor"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nao#isTagFor"/>
     <skos:definition>This thing is described further in the object thing. Similar  semantics as skos:isSubjectOf.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#isTagFor"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
@@ -1068,7 +1068,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?</skos:def
     <skos:definition>The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#referencingOccurrence"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
-    <pimo:range_term>http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement</pimo:range_term>
+    <pimo:range_term>https://w3id.org/semanticdesktop/nie#InformationElement</pimo:range_term>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#roleContext">
     <dcterms:title>role context</dcterms:title>
@@ -1131,8 +1131,8 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?</skos:def
     <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/pimo#Tag"/>
     <rdfs:label>tagLabel</rdfs:label>
     <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#personalIdentifier"/>
-    <skos:broadMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nao#prefLabel"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nao#personalIdentifier"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nao#prefLabel"/>
     <skos:definition>The unique label of the tag. The label must be unique within the scope of one PersonalInformationModel. It is required and a subproperty of nao:prefLabel. It clarifies the use of nao:personalIdentifier by restricting the scope to tags. Semantically equivalent to skos:prefLabel, where uniqueness of labels is also recommended.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#tagLabel"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>

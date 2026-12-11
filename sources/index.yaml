@@ -124,7 +124,7 @@
   source_kind: saved page
   notice: 'Origin: https://oscaf.sourceforge.net/nie.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
   site_path: original/oscaf/nie.html
-  module: ''
+  module: nie
 - path: v011_nie.trig.in
   upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nie/nie.trig.in
   package: shared-desktop-ontologies
@@ -133,7 +133,7 @@
   source_kind: ontology
   notice: ''
   site_path: original/shared-desktop-ontologies/0.11.0-1/nie/nie.trig.in
-  module: ''
+  module: nie
 - path: https___oscaf.sourceforge.net_nao.html
   upstream_url: https://oscaf.sourceforge.net/nao.html
   package: oscaf
@@ -142,7 +142,7 @@
   source_kind: saved page
   notice: 'Origin: https://oscaf.sourceforge.net/nao.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
   site_path: original/oscaf/nao.html
-  module: ''
+  module: nao
 - path: v011_nao.trig.in
   upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nao/nao.trig.in
   package: shared-desktop-ontologies
@@ -151,7 +151,7 @@
   source_kind: ontology
   notice: ''
   site_path: original/shared-desktop-ontologies/0.11.0-1/nao/nao.trig.in
-  module: ''
+  module: nao
 - path: https___oscaf.sourceforge.net_nrl.html
   upstream_url: https://oscaf.sourceforge.net/nrl.html
   package: oscaf
@@ -160,7 +160,7 @@
   source_kind: saved page
   notice: 'Origin: https://oscaf.sourceforge.net/nrl.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
   site_path: original/oscaf/nrl.html
-  module: ''
+  module: nrl
 - path: v011_nrl.trig.in
   upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nrl/nrl.trig.in
   package: shared-desktop-ontologies
@@ -169,4 +169,4 @@
   source_kind: ontology
   notice: ''
   site_path: original/shared-desktop-ontologies/0.11.0-1/nrl/nrl.trig.in
-  module: ''
+  module: nrl

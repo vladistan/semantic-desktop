@@ -683,7 +683,7 @@ slots:
     multivalued: false
     required: false
     broad_mappings:
-    - http://www.semanticdesktop.org/ontologies/2007/08/15/nao#description
+    - https://w3id.org/semanticdesktop/nao#description
     annotations:
       range_declared: 'false'
   dependencyMemberA:
@@ -1040,7 +1040,7 @@ slots:
     multivalued: false
     required: false
     broad_mappings:
-    - http://www.semanticdesktop.org/ontologies/2007/08/15/nao#description
+    - https://w3id.org/semanticdesktop/nao#description
     annotations:
       range_declared: 'false'
   taskGoal:
@@ -1080,7 +1080,7 @@ slots:
     multivalued: false
     required: false
     broad_mappings:
-    - http://www.semanticdesktop.org/ontologies/2007/08/15/nao#prefLabel
+    - https://w3id.org/semanticdesktop/nao#prefLabel
   taskPrivacyState:
     title: taskPrivacyState
     description: 'For the separation between professional and private purpose of a task, this

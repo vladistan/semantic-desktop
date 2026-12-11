@@ -18,3 +18,21 @@ tmo:
   - Role
   - Priority
   - priority
+nrl:
+  missing: []
+  present:
+  - Graph
+  - DefaultGraph
+  - updatable
+nao:
+  missing: []
+  present:
+  - Party
+  - deprecated
+  - userVisible
+nie:
+  missing: []
+  present:
+  - DataSource
+  - dataSource
+  - coreGraph

@@ -309,7 +309,7 @@ tmo:dependencyDescription a owl:ObjectProperty,
     dcterms:title "dependencyDescription" ;
     rdfs:domain tmo:TaskDependency ;
     rdfs:range rdfs:Resource ;
-    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/08/15/nao#description> ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nao#description> ;
     skos:definition "Endusers can clarify why they created a depedency." ;
     skos:exactMatch legacy_tmo:dependencyDescription ;
     skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
@@ -534,7 +534,7 @@ tmo:taskDescription a owl:ObjectProperty,
     dcterms:title "taskDescription" ;
     rdfs:domain tmo:Task ;
     rdfs:range rdfs:Resource ;
-    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/08/15/nao#description> ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nao#description> ;
     skos:definition """The task description helps users to understand the goal and the proceeding of a task. It can also describe the context of a task. The task description is composed at minimum of a summary of what is done to reach the goal. The task description is the main source for identifying related information, e.g., suitable patterns.
 A Task Description can be either an informal, described textual content (?TextualDescription) or it can be a more formally structured representation (àFormalDescription).
 Technology considerations: Informal descriptions allow for text similarity processing, a formal description allows for applying case based similarity measures.""" ;
@@ -559,7 +559,7 @@ tmo:taskName a owl:ObjectProperty,
     dcterms:title "taskName" ;
     rdfs:domain tmo:Task ;
     rdfs:range linkml:String ;
-    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/08/15/nao#prefLabel> ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nao#prefLabel> ;
     skos:definition "The Task Name helps the user to identify a task in a list. It should be expressive enough to give a meaningful recognition. Details should be written in the description attribute instead. A name attribute is not allowed to contain line breaks." ;
     skos:exactMatch legacy_tmo:taskName ;
     skos:inScheme <https://w3id.org/semanticdesktop/tmo> .

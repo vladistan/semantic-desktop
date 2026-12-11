@@ -1,0 +1,552 @@
+id: https://w3id.org/semanticdesktop/nao
+name: nao
+title: NAO vocabulary
+description: The NAO vocabulary, adapted from its upstream source.
+version: 0.1.0
+license: 'BSD-style terms of the upstream LICENSE (upstream offers BSD-style or CC BY-SA 3.0):
+  https://semanticdesktop.link/licence/'
+source: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nao/nao.trig.in
+annotations:
+  source_file: sources/v011_nao.trig.in
+  upstream_package: shared-desktop-ontologies
+  upstream_version: 0.11.0-1
+  skipped_subjects: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#Graph http://www.w3.org/1999/02/22-rdf-syntax-ns#Property
+    http://www.w3.org/2000/01/rdf-schema#Class http://www.w3.org/2000/01/rdf-schema#Resource
+see_also:
+- https://oscaf.sourceforge.net/nao.html
+- https://semanticdesktop.link/original/oscaf/nao.html
+prefixes:
+  linkml: https://w3id.org/linkml/
+  nao: https://w3id.org/semanticdesktop/nao#
+  legacy_nao: http://www.semanticdesktop.org/ontologies/2007/08/15/nao#
+default_prefix: nao
+default_range: string
+imports:
+- linkml:types
+- base
+classes:
+  Agent:
+    title: agent
+    description: An agent is the artificial counterpart to nao:Party. It can be a software
+      component or some service.
+    class_uri: nao:Agent
+    exact_mappings:
+    - legacy_nao:Agent
+    is_a: Resource
+  FreeDesktopIcon:
+    title: freedesktopicon
+    description: Represents a desktop icon as defined in the FreeDesktop Icon Naming Standard
+      (http://standards.freedesktop.org/icon-naming-spec/icon-naming-spec-latest.html).
+    class_uri: nao:FreeDesktopIcon
+    exact_mappings:
+    - legacy_nao:FreeDesktopIcon
+    is_a: Symbol
+    slots:
+    - iconName
+  Party:
+    title: party
+    description: Represents a single or a group of individuals
+    class_uri: nao:Party
+    exact_mappings:
+    - legacy_nao:Party
+    is_a: Resource
+  Symbol:
+    title: symbol
+    description: Represents a symbol, a visual representation of a resource. Typically a local
+      or remote file would be double-typed to be used as a symbol. An alternative is nao:FreeDesktopIcon.
+    class_uri: nao:Symbol
+    exact_mappings:
+    - legacy_nao:Symbol
+    is_a: Resource
+  Tag:
+    title: tag
+    description: Represents a generic tag
+    class_uri: nao:Tag
+    exact_mappings:
+    - legacy_nao:Tag
+    is_a: Resource
+    slots:
+    - isTagFor
+slots:
+  altLabel:
+    title: alternative label
+    description: An alternative label alongside the preferred label for a resource
+    slot_uri: nao:altLabel
+    exact_mappings:
+    - legacy_nao:altLabel
+    range: string
+    multivalued: true
+    required: false
+    broad_mappings:
+    - http://www.w3.org/2000/01/rdf-schema#label
+    annotations:
+      domain_declared: 'false'
+  altSymbol:
+    title: alternative symbol
+    description: An alternative symbol representation for a resource
+    slot_uri: nao:altSymbol
+    exact_mappings:
+    - legacy_nao:altSymbol
+    range: Symbol
+    multivalued: true
+    required: false
+    is_a: hasSymbol
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  annotation:
+    title: annotation
+    description: Generic annotation for a resource
+    slot_uri: nao:annotation
+    exact_mappings:
+    - legacy_nao:annotation
+    range: Resource
+    multivalued: true
+    required: false
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+      range_declared: 'false'
+  contributor:
+    title: contributor
+    description: Refers to a single or a group of individuals that contributed to a resource
+    slot_uri: nao:contributor
+    exact_mappings:
+    - legacy_nao:contributor
+    range: Party
+    multivalued: true
+    required: false
+    is_a: annotation
+    broad_mappings:
+    - http://purl.org/dc/elements/1.1/contributor
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  created:
+    title: created at
+    description: States the creation, or first modification time for a resource
+    slot_uri: nao:created
+    exact_mappings:
+    - legacy_nao:created
+    range: datetime
+    multivalued: false
+    required: false
+    is_a: modified
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  creator:
+    title: creator
+    description: Refers to the single or group of individuals that created the resource
+    slot_uri: nao:creator
+    exact_mappings:
+    - legacy_nao:creator
+    range: Party
+    multivalued: false
+    required: false
+    is_a: annotation
+    broad_mappings:
+    - http://purl.org/dc/elements/1.1/creator
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  deprecated:
+    title: deprecated
+    description: If this property is assigned, the subject class, property, or resource, is
+      deprecated and should not be used in production systems any longer. It may be removed
+      without further notice.
+    slot_uri: nao:deprecated
+    exact_mappings:
+    - legacy_nao:deprecated
+    range: Resource
+    multivalued: false
+    required: false
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  description:
+    title: description
+    description: A non-technical textual annotation for a resource
+    slot_uri: nao:description
+    exact_mappings:
+    - legacy_nao:description
+    range: string
+    multivalued: true
+    required: false
+    is_a: annotation
+    broad_mappings:
+    - http://www.w3.org/2000/01/rdf-schema#comment
+    annotations:
+      domain_declared: 'false'
+  engineeringTool:
+    title: engineering tool
+    description: Specifies the engineering tool used to generate the graph
+    slot_uri: nao:engineeringTool
+    exact_mappings:
+    - legacy_nao:engineeringTool
+    range: string
+    multivalued: true
+    required: false
+    is_a: annotation
+    annotations:
+      domain_term: https://w3id.org/semanticdesktop/nrl#Data
+  hasDefaultNamespace:
+    title: has default namespace
+    description: Defines the default static namespace for a graph
+    slot_uri: nao:hasDefaultNamespace
+    exact_mappings:
+    - legacy_nao:hasDefaultNamespace
+    range: string
+    multivalued: false
+    required: false
+    is_a: annotation
+    annotations:
+      domain_term: https://w3id.org/semanticdesktop/nrl#Data
+  hasDefaultNamespaceAbbreviation:
+    title: has default namespace abbreviation
+    description: Defines the default static namespace abbreviation for a graph
+    slot_uri: nao:hasDefaultNamespaceAbbreviation
+    exact_mappings:
+    - legacy_nao:hasDefaultNamespaceAbbreviation
+    range: string
+    multivalued: false
+    required: false
+    is_a: annotation
+    annotations:
+      domain_term: https://w3id.org/semanticdesktop/nrl#Data
+  hasSubResource:
+    title: has Subresource
+    description: Defines a relationship between a resource and one or more sub resources.
+      Descriptions of sub-resources are only interpretable when the super-resource exists.
+      Deleting a super-resource should then also delete all sub-resources, and transferring
+      a super-resource (for example, sending it to another user) must also include the sub-resource.
+    slot_uri: nao:hasSubResource
+    exact_mappings:
+    - legacy_nao:hasSubResource
+    range: Resource
+    multivalued: true
+    required: false
+    is_a: isRelated
+    inverse: hasSuperResource
+    annotations:
+      userVisible: 'false'
+      domain_declared: 'false'
+  hasSuperResource:
+    title: has Superresource
+    description: Defines a relationship between a resource and one or more super resources
+    slot_uri: nao:hasSuperResource
+    exact_mappings:
+    - legacy_nao:hasSuperResource
+    range: Resource
+    multivalued: true
+    required: false
+    is_a: isRelated
+    inverse: hasSubResource
+    annotations:
+      userVisible: 'false'
+      domain_declared: 'false'
+  hasSymbol:
+    title: has symbol
+    description: Annotation for a resource in the form of a visual representation. Typically
+      the symbol is a double-typed image file or a nao:FreeDesktopIcon.
+    slot_uri: nao:hasSymbol
+    exact_mappings:
+    - legacy_nao:hasSymbol
+    range: Symbol
+    multivalued: true
+    required: false
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  hasTag:
+    title: has tag
+    description: Defines an existing tag for a resource
+    slot_uri: nao:hasTag
+    exact_mappings:
+    - legacy_nao:hasTag
+    range: Tag
+    multivalued: true
+    required: false
+    is_a: annotation
+    inverse: isTagFor
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  hasTopic:
+    title: has topic
+    description: Defines a relationship between two resources, where the object is a topic
+      of the subject
+    slot_uri: nao:hasTopic
+    exact_mappings:
+    - legacy_nao:hasTopic
+    range: Resource
+    multivalued: true
+    required: false
+    is_a: isRelated
+    inverse: isTopicOf
+    annotations:
+      domain_declared: 'false'
+  iconName:
+    title: iconname
+    description: Defines a name for a FreeDesktop Icon as defined in the FreeDesktop Icon
+      Naming Standard
+    slot_uri: nao:iconName
+    exact_mappings:
+    - legacy_nao:iconName
+    domain: FreeDesktopIcon
+    range: string
+    multivalued: true
+    required: true
+    is_a: identifier
+  identifier:
+    title: identifier
+    description: Defines a generic identifier for a resource
+    slot_uri: nao:identifier
+    exact_mappings:
+    - legacy_nao:identifier
+    range: Resource
+    multivalued: true
+    required: false
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+      range_declared: 'false'
+  isDataGraphFor:
+    title: is data graph for
+    description: Links a named graph to the resource for which it contains metadata. Its typical
+      usage would be to link the graph containing extracted file metadata to the file resource.
+      This allows for easy maintenance later on.
+    slot_uri: nao:isDataGraphFor
+    exact_mappings:
+    - legacy_nao:isDataGraphFor
+    range: Resource
+    multivalued: true
+    required: false
+    annotations:
+      domain_term: https://w3id.org/semanticdesktop/nrl#InstanceBase
+  isRelated:
+    title: is related to
+    description: Defines an annotation for a resource in the form of a relationship between
+      the subject resource and another resource
+    slot_uri: nao:isRelated
+    exact_mappings:
+    - legacy_nao:isRelated
+    symmetric: true
+    range: Resource
+    multivalued: true
+    required: false
+    is_a: annotation
+    annotations:
+      domain_declared: 'false'
+  isTagFor:
+    title: is tag for
+    description: States which resources a tag is associated with
+    slot_uri: nao:isTagFor
+    exact_mappings:
+    - legacy_nao:isTagFor
+    domain: Tag
+    range: Resource
+    multivalued: true
+    required: false
+    is_a: annotation
+    inverse: hasTag
+  isTopicOf:
+    title: is topic of
+    description: Defines a relationship between two resources, where the subject is a topic
+      of the object
+    slot_uri: nao:isTopicOf
+    exact_mappings:
+    - legacy_nao:isTopicOf
+    range: Resource
+    multivalued: true
+    required: false
+    is_a: isRelated
+    inverse: hasTopic
+    annotations:
+      domain_declared: 'false'
+  lastModified:
+    title: last modified at
+    description: States the last modification time for a resource
+    slot_uri: nao:lastModified
+    exact_mappings:
+    - legacy_nao:lastModified
+    range: datetime
+    multivalued: false
+    required: false
+    is_a: modified
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  maintainedBy:
+    title: maintained by
+    description: The agent that maintains this resource, ie. created it and knows what to
+      do with it.
+    slot_uri: nao:maintainedBy
+    exact_mappings:
+    - legacy_nao:maintainedBy
+    range: Agent
+    multivalued: true
+    required: false
+    is_a: annotation
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  modified:
+    title: modified at
+    description: States the modification time for a resource
+    slot_uri: nao:modified
+    exact_mappings:
+    - legacy_nao:modified
+    range: datetime
+    multivalued: true
+    required: false
+    is_a: annotation
+    broad_mappings:
+    - http://purl.org/dc/terms/modified
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  numericRating:
+    title: numeric rating
+    description: ' Annotation for a resource in the form of a numeric rating (float value),
+      allowed values are between 1 and 10 whereas 0 is interpreted as not set'
+    slot_uri: nao:numericRating
+    exact_mappings:
+    - legacy_nao:numericRating
+    range: integer
+    multivalued: false
+    required: false
+    is_a: rating
+    mixins:
+    - scoreParameter
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  personalIdentifier:
+    title: personal identifier
+    description: Defines a personal string identifier for a resource
+    slot_uri: nao:personalIdentifier
+    exact_mappings:
+    - legacy_nao:personalIdentifier
+    range: string
+    multivalued: true
+    required: false
+    is_a: identifier
+    annotations:
+      source_property_type: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty
+      domain_declared: 'false'
+  pluralPrefLabel:
+    title: preferred label plural form
+    description: The plural form of the preferred label for a resource
+    slot_uri: nao:pluralPrefLabel
+    exact_mappings:
+    - legacy_nao:pluralPrefLabel
+    range: string
+    multivalued: false
+    required: false
+    broad_mappings:
+    - http://www.w3.org/2000/01/rdf-schema#label
+    annotations:
+      domain_declared: 'false'
+  prefLabel:
+    title: preferred label
+    description: A preferred label for a resource
+    slot_uri: nao:prefLabel
+    exact_mappings:
+    - legacy_nao:prefLabel
+    range: string
+    multivalued: false
+    required: false
+    broad_mappings:
+    - http://www.w3.org/2000/01/rdf-schema#label
+    annotations:
+      domain_declared: 'false'
+  prefSymbol:
+    title: preferred symbol
+    description: A unique preferred symbol representation for a resource
+    slot_uri: nao:prefSymbol
+    exact_mappings:
+    - legacy_nao:prefSymbol
+    range: Symbol
+    multivalued: false
+    required: false
+    is_a: hasSymbol
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  rating:
+    title: rating
+    description: Annotation for a resource in the form of an unrestricted rating
+    slot_uri: nao:rating
+    exact_mappings:
+    - legacy_nao:rating
+    range: Resource
+    multivalued: true
+    required: false
+    is_a: annotation
+    annotations:
+      source_property_type: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#NonDefiningProperty
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+      range_declared: 'false'
+  score:
+    title: score
+    description: An authoritative score for an item valued between 0 and 1
+    slot_uri: nao:score
+    exact_mappings:
+    - legacy_nao:score
+    range: float
+    multivalued: false
+    required: false
+    is_a: annotation
+    annotations:
+      userVisible: 'false'
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  scoreParameter:
+    title: scoreparameter
+    description: A marker property to mark selected properties which are input to a mathematical
+      algorithm to generate scores for resources. Properties are marked by being defined as
+      subproperties of this property
+    slot_uri: nao:scoreParameter
+    exact_mappings:
+    - legacy_nao:scoreParameter
+    range: float
+    multivalued: true
+    required: false
+    is_a: annotation
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  serializationLanguage:
+    title: serialization language
+    description: States the serialization language for a named graph that is represented within
+      a document
+    slot_uri: nao:serializationLanguage
+    exact_mappings:
+    - legacy_nao:serializationLanguage
+    range: string
+    multivalued: false
+    required: false
+    annotations:
+      domain_term: https://w3id.org/semanticdesktop/nrl#DocumentGraph
+  status:
+    title: status
+    description: Specifies the status of a graph, stable, unstable or testing
+    slot_uri: nao:status
+    exact_mappings:
+    - legacy_nao:status
+    range: string
+    multivalued: false
+    required: false
+    is_a: annotation
+    annotations:
+      domain_term: https://w3id.org/semanticdesktop/nrl#Data
+  userVisible:
+    title: user visible
+    description: Mark a property, class, or even resource as user visible or not. Non-user-visible
+      entities should never be presented to the user. By default everything is user-visible.
+    slot_uri: nao:userVisible
+    exact_mappings:
+    - legacy_nao:userVisible
+    range: boolean
+    multivalued: false
+    required: false
+    annotations:
+      userVisible: 'false'
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  version:
+    title: version
+    description: Specifies the version of a graph, in numeric format
+    slot_uri: nao:version
+    exact_mappings:
+    - legacy_nao:version
+    range: float
+    multivalued: false
+    required: false
+    is_a: annotation
+    annotations:
+      domain_term: https://w3id.org/semanticdesktop/nrl#Data

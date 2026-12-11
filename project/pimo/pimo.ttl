@@ -68,7 +68,7 @@ pimo:groundingOccurrence a owl:ObjectProperty,
     skos:definition "The subject Thing represents the entity that is described in the object InformationElement. The subject Thing is the canonical, unique representation in the personal information model for the entity described in the object. Multiple InformationElements can be the grounding occurrence of the same Thing,  one InformationElement can be the groundingOccurrence of only one Thing." ;
     skos:exactMatch legacy_pimo:groundingOccurrence ;
     skos:inScheme <https://w3id.org/semanticdesktop/pimo> ;
-    pimo:range_term "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement" ;
+    pimo:range_term "https://w3id.org/semanticdesktop/nie#InformationElement" ;
     pimo:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty" .
 
 pimo:hasDeprecatedRepresentation a owl:ObjectProperty,
@@ -200,7 +200,7 @@ pimo:referencingOccurrence a owl:ObjectProperty,
     skos:definition "The subject thing is described in the object document. Ideally, the document is public and its primary topic is the thing. Although this property is not inverse-functional (because the Occurrences are not canonical elements of a formal ontology) this property allows to use public documents, such as wikipedia pages, as indicators identity.  The more formal hasOtherRepresentation property can be used when an ontology about the subject exists." ;
     skos:exactMatch legacy_pimo:referencingOccurrence ;
     skos:inScheme <https://w3id.org/semanticdesktop/pimo> ;
-    pimo:range_term "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement" .
+    pimo:range_term "https://w3id.org/semanticdesktop/nie#InformationElement" .
 
 pimo:roleHolder a owl:ObjectProperty,
         linkml:SlotDefinition ;
@@ -435,7 +435,7 @@ pimo:hasTag a owl:ObjectProperty,
     rdfs:range pimo:Tag ;
     rdfs:subPropertyOf pimo:objectProperty ;
     owl:inverseOf pimo:isTagFor ;
-    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag> ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nao#hasTag> ;
     skos:definition "The subject's contents describes the object. Or the subject can be seen as belonging to the thing described by the object.  Similar semantics as skos:subject." ;
     skos:exactMatch legacy_pimo:hasTag ;
     skos:inScheme <https://w3id.org/semanticdesktop/pimo> .
@@ -482,7 +482,7 @@ pimo:isTagFor a owl:ObjectProperty,
     rdfs:range pimo:Thing ;
     rdfs:subPropertyOf pimo:objectProperty ;
     owl:inverseOf pimo:hasTag ;
-    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isTagFor> ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nao#isTagFor> ;
     skos:definition "This thing is described further in the object thing. Similar  semantics as skos:isSubjectOf." ;
     skos:exactMatch legacy_pimo:isTagFor ;
     skos:inScheme <https://w3id.org/semanticdesktop/pimo> .
@@ -554,8 +554,8 @@ pimo:tagLabel a owl:ObjectProperty,
     dcterms:title "tag label" ;
     rdfs:domain pimo:Tag ;
     rdfs:range linkml:String ;
-    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/08/15/nao#personalIdentifier>,
-        <http://www.semanticdesktop.org/ontologies/2007/08/15/nao#prefLabel> ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nao#personalIdentifier>,
+        <https://w3id.org/semanticdesktop/nao#prefLabel> ;
     skos:definition "The unique label of the tag. The label must be unique within the scope of one PersonalInformationModel. It is required and a subproperty of nao:prefLabel. It clarifies the use of nao:personalIdentifier by restricting the scope to tags. Semantically equivalent to skos:prefLabel, where uniqueness of labels is also recommended." ;
     skos:exactMatch legacy_pimo:tagLabel ;
     skos:inScheme <https://w3id.org/semanticdesktop/pimo> .
@@ -737,7 +737,7 @@ pimo:creator a owl:ObjectProperty,
     rdfs:domain pimo:PersonalInformationModel ;
     rdfs:range pimo:Agent ;
     owl:inverseOf pimo:createdPimo ;
-    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/08/15/nao#creator> ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nao#creator> ;
     skos:definition "The creator of the Personal Information Model. A subproperty of NAO:creator. The human being whose mental models are represented in the PIMO. Range is an Agent." ;
     skos:exactMatch legacy_pimo:creator ;
     skos:inScheme <https://w3id.org/semanticdesktop/pimo> .
@@ -904,7 +904,7 @@ pimo:Person a owl:Class,
             owl:onProperty pimo:jabberId ],
         pimo:Agent,
         pimo:Locatable ;
-    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Party> ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nao#Party> ;
     skos:definition "Represents a person. Either living, dead, real or imaginary. (Definition from foaf:Person)" ;
     skos:exactMatch legacy_pimo:Person,
         pimo:Person ;
@@ -939,7 +939,7 @@ pimo:Tag a owl:Class,
             owl:cardinality 1 ;
             owl:onProperty pimo:tagLabel ],
         pimo:Thing ;
-    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Tag> ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nao#Tag> ;
     skos:definition "Tags in the context of PIMO. A marker class for Things that are used to categorize documents (or other things). Tags must be a kind of Thing and must have a unique label. Documents should not be Tags by default." ;
     skos:exactMatch legacy_pimo:Tag,
         pimo:Tag ;
@@ -955,7 +955,7 @@ pimo:isRelated a owl:ObjectProperty,
     rdfs:range pimo:Thing ;
     rdfs:subPropertyOf pimo:objectProperty ;
     owl:inverseOf pimo:isRelated ;
-    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated> ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nao#isRelated> ;
     skos:definition "The thing is related to the other thing. Similar in meaning to skos:related. Symmetric but not transitive." ;
     skos:exactMatch legacy_pimo:isRelated ;
     skos:inScheme <https://w3id.org/semanticdesktop/pimo> .
@@ -969,7 +969,7 @@ pimo:RuleViewSpecificationEnum a owl:Class,
     linkml:permissible_values pimo:RuleViewSpecificationGroundingClosure,
         pimo:RuleViewSpecificationInferOccurrences,
         pimo:RuleViewSpecificationOccurrenceClosure ;
-    pimo:instances_of "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#RuleViewSpecification" .
+    pimo:instances_of "https://w3id.org/semanticdesktop/nrl#RuleViewSpecification" .
 
 pimo:Topic a owl:Class,
         linkml:ClassDefinition ;
@@ -990,7 +990,7 @@ pimo:PersonalInformationModel a owl:Class,
             owl:cardinality 1 ;
             owl:onProperty pimo:creator ],
         rdfs:Resource ;
-    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#KnowledgeBase> ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nrl#KnowledgeBase> ;
     skos:definition "A Personal Information Model (PIMO) of a user. Represents the sum of all information from the personal knowledge workspace (in literature also referred to as Personal Space of Information (PSI)) which a user needs for Personal Information Management (PIM)." ;
     skos:exactMatch legacy_pimo:PersonalInformationModel,
         pimo:PersonalInformationModel ;
@@ -1051,7 +1051,7 @@ pimo:GraphViewEnum a owl:Class,
         pimo:GroundingClosure,
         pimo:InferOccurrences,
         pimo:OccurrenceClosure ;
-    pimo:instances_of "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#GraphView" .
+    pimo:instances_of "https://w3id.org/semanticdesktop/nrl#GraphView" .
 
 pimo:Location a owl:Class,
         linkml:ClassDefinition ;

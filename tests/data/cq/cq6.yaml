@@ -16,3 +16,18 @@ tmo:
   version: 0.11.0-1
   license: 'BSD-style terms of the upstream LICENSE (upstream offers BSD-style or CC BY-SA
     3.0): https://semanticdesktop.link/licence/'
+nrl:
+  source_file: sources/v011_nrl.trig.in
+  package: shared-desktop-ontologies
+  version: 0.11.0-1
+  license: 'BSD-style terms of the upstream LICENSE (upstream offers BSD-style or CC BY-SA 3.0): https://semanticdesktop.link/licence/'
+nao:
+  source_file: sources/v011_nao.trig.in
+  package: shared-desktop-ontologies
+  version: 0.11.0-1
+  license: 'BSD-style terms of the upstream LICENSE (upstream offers BSD-style or CC BY-SA 3.0): https://semanticdesktop.link/licence/'
+nie:
+  source_file: sources/v011_nie.trig.in
+  package: shared-desktop-ontologies
+  version: 0.11.0-1
+  license: 'BSD-style terms of the upstream LICENSE (upstream offers BSD-style or CC BY-SA 3.0): https://semanticdesktop.link/licence/'

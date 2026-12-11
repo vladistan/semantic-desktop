@@ -871,10 +871,10 @@
     ],
     "http://www.w3.org/2004/02/skos/core#broadMatch": [
       {
-        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement"
+        "@id": "https://w3id.org/semanticdesktop/nao#Party"
       },
       {
-        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Party"
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
@@ -922,7 +922,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#broadMatch": [
       {
-        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement"
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
@@ -967,7 +967,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#broadMatch": [
       {
-        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement"
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
@@ -1012,7 +1012,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#broadMatch": [
       {
-        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject"
+        "@id": "https://w3id.org/semanticdesktop/nie#DataObject"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
@@ -2728,7 +2728,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#broadMatch": [
       {
-        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#identifier"
+        "@id": "https://w3id.org/semanticdesktop/nie#identifier"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
@@ -2775,7 +2775,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#broadMatch": [
       {
-        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart"
+        "@id": "https://w3id.org/semanticdesktop/nie#hasPart"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
@@ -2825,7 +2825,7 @@
         "@id": "http://purl.org/dc/elements/1.1/contributor"
       },
       {
-        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#contributor"
+        "@id": "https://w3id.org/semanticdesktop/nao#contributor"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
@@ -2845,7 +2845,7 @@
     ],
     "https://w3id.org/semanticdesktop/nco#domain_term": [
       {
-        "@value": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement"
+        "@value": "https://w3id.org/semanticdesktop/nie#InformationElement"
       }
     ],
     "https://w3id.org/semanticdesktop/nco#source_property_type": [
@@ -2927,7 +2927,7 @@
         "@id": "http://purl.org/dc/elements/1.1/creator"
       },
       {
-        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#creator"
+        "@id": "https://w3id.org/semanticdesktop/nao#creator"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
@@ -2947,7 +2947,7 @@
     ],
     "https://w3id.org/semanticdesktop/nco#domain_term": [
       {
-        "@value": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement"
+        "@value": "https://w3id.org/semanticdesktop/nie#InformationElement"
       }
     ],
     "https://w3id.org/semanticdesktop/nco#source_property_type": [
@@ -3026,7 +3026,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#broadMatch": [
       {
-        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#identifier"
+        "@id": "https://w3id.org/semanticdesktop/nao#identifier"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
@@ -3236,7 +3236,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#broadMatch": [
       {
-        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#title"
+        "@id": "https://w3id.org/semanticdesktop/nie#title"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
@@ -3866,7 +3866,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#broadMatch": [
       {
-        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#identifier"
+        "@id": "https://w3id.org/semanticdesktop/nao#identifier"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
@@ -4175,7 +4175,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#broadMatch": [
       {
-        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart"
+        "@id": "https://w3id.org/semanticdesktop/nie#hasPart"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
@@ -4195,7 +4195,7 @@
     ],
     "https://w3id.org/semanticdesktop/nco#range_term": [
       {
-        "@value": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject"
+        "@value": "https://w3id.org/semanticdesktop/nie#DataObject"
       }
     ]
   },
@@ -4269,7 +4269,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#broadMatch": [
       {
-        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart"
+        "@id": "https://w3id.org/semanticdesktop/nie#hasPart"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
@@ -4289,7 +4289,7 @@
     ],
     "https://w3id.org/semanticdesktop/nco#range_term": [
       {
-        "@value": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject"
+        "@value": "https://w3id.org/semanticdesktop/nie#DataObject"
       }
     ]
   },
@@ -4605,7 +4605,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#broadMatch": [
       {
-        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#description"
+        "@id": "https://w3id.org/semanticdesktop/nie#description"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
@@ -4741,7 +4741,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#broadMatch": [
       {
-        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart"
+        "@id": "https://w3id.org/semanticdesktop/nie#hasPart"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
@@ -4761,7 +4761,7 @@
     ],
     "https://w3id.org/semanticdesktop/nco#range_term": [
       {
-        "@value": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject"
+        "@value": "https://w3id.org/semanticdesktop/nie#DataObject"
       }
     ]
   },
@@ -4892,7 +4892,7 @@
     ],
     "https://w3id.org/semanticdesktop/nco#domain_term": [
       {
-        "@value": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement"
+        "@value": "https://w3id.org/semanticdesktop/nie#InformationElement"
       }
     ],
     "https://w3id.org/semanticdesktop/nco#source_property_type": [
@@ -5144,7 +5144,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#broadMatch": [
       {
-        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart"
+        "@id": "https://w3id.org/semanticdesktop/nie#hasPart"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
@@ -5164,7 +5164,7 @@
     ],
     "https://w3id.org/semanticdesktop/nco#range_term": [
       {
-        "@value": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject"
+        "@value": "https://w3id.org/semanticdesktop/nie#DataObject"
       }
     ]
   },

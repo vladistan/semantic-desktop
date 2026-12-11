@@ -272,7 +272,7 @@ classes:
     mixins:
     - Locatable
     broad_mappings:
-    - http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Party
+    - https://w3id.org/semanticdesktop/nao#Party
     slots:
     - attends
     - jabberId
@@ -309,7 +309,7 @@ classes:
     - legacy_pimo:PersonalInformationModel
     is_a: Resource
     broad_mappings:
-    - http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#KnowledgeBase
+    - https://w3id.org/semanticdesktop/nrl#KnowledgeBase
     slots:
     - creator
     - hasGlobalNamespace
@@ -378,7 +378,7 @@ classes:
     - legacy_pimo:Tag
     is_a: Thing
     broad_mappings:
-    - http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Tag
+    - https://w3id.org/semanticdesktop/nao#Tag
     annotations:
       role: abstract
       classRole: http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#AbstractClass
@@ -544,7 +544,7 @@ slots:
     multivalued: false
     required: true
     broad_mappings:
-    - http://www.semanticdesktop.org/ontologies/2007/08/15/nao#creator
+    - https://w3id.org/semanticdesktop/nao#creator
     inverse: createdPimo
   datatypeProperty:
     title: datatype property
@@ -627,7 +627,7 @@ slots:
     is_a: occurrence
     annotations:
       source_property_type: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty
-      range_term: http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement
+      range_term: https://w3id.org/semanticdesktop/nie#InformationElement
   hasDeprecatedRepresentation:
     title: has deprecated representation
     description: The subject Thing was represented previously using the object resource. This
@@ -806,7 +806,7 @@ slots:
     required: false
     is_a: objectProperty
     broad_mappings:
-    - http://www.semanticdesktop.org/ontologies/2007/08/15/nao#hasTag
+    - https://w3id.org/semanticdesktop/nao#hasTag
     inverse: isTagFor
   isDefinedBy:
     title: is defined by
@@ -857,7 +857,7 @@ slots:
     required: false
     is_a: objectProperty
     broad_mappings:
-    - http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isRelated
+    - https://w3id.org/semanticdesktop/nao#isRelated
     inverse: isRelated
   isTagFor:
     title: is tag for
@@ -872,7 +872,7 @@ slots:
     required: false
     is_a: objectProperty
     broad_mappings:
-    - http://www.semanticdesktop.org/ontologies/2007/08/15/nao#isTagFor
+    - https://w3id.org/semanticdesktop/nao#isTagFor
     inverse: hasTag
   isWriteable:
     title: is writeable
@@ -977,7 +977,7 @@ slots:
     multivalued: true
     required: false
     annotations:
-      range_term: http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement
+      range_term: https://w3id.org/semanticdesktop/nie#InformationElement
   roleContext:
     title: role context
     description: The context where the role-holder impersonates this role. For example, the
@@ -1047,8 +1047,8 @@ slots:
     multivalued: false
     required: true
     broad_mappings:
-    - http://www.semanticdesktop.org/ontologies/2007/08/15/nao#personalIdentifier
-    - http://www.semanticdesktop.org/ontologies/2007/08/15/nao#prefLabel
+    - https://w3id.org/semanticdesktop/nao#personalIdentifier
+    - https://w3id.org/semanticdesktop/nao#prefLabel
   taskDueTime:
     title: task due time
     description: 'when is this task due? Represented in ISO 8601, example: 2003-11-22T17:00:00'
@@ -1093,7 +1093,7 @@ enums:
   GraphViewEnum:
     description: Individuals of the class GraphView.
     annotations:
-      instances_of: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#GraphView
+      instances_of: https://w3id.org/semanticdesktop/nrl#GraphView
     permissible_values:
       FullPimoView:
         title: FullPimoView
@@ -1122,7 +1122,7 @@ enums:
   RuleViewSpecificationEnum:
     description: Individuals of the class RuleViewSpecification.
     annotations:
-      instances_of: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#RuleViewSpecification
+      instances_of: https://w3id.org/semanticdesktop/nrl#RuleViewSpecification
     permissible_values:
       RuleViewSpecificationGroundingClosure:
         title: RuleViewSpecificationGroundingClosure

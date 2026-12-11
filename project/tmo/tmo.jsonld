@@ -6661,7 +6661,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#broadMatch": [
       {
-        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#description"
+        "@id": "https://w3id.org/semanticdesktop/nao#description"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
@@ -8040,7 +8040,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#broadMatch": [
       {
-        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#description"
+        "@id": "https://w3id.org/semanticdesktop/nao#description"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
@@ -8176,7 +8176,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#broadMatch": [
       {
-        "@id": "http://www.semanticdesktop.org/ontologies/2007/08/15/nao#prefLabel"
+        "@id": "https://w3id.org/semanticdesktop/nao#prefLabel"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [

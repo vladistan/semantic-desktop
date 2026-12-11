@@ -9,7 +9,7 @@ import pytest
 import yaml
 
 ROOT = Path(__file__).parent.parent
-MODULES = ("nco", "pimo", "tmo")
+MODULES = ("nrl", "nao", "nie", "nco", "pimo", "tmo")
 
 
 def page(root, path):

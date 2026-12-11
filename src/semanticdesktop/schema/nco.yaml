@@ -81,8 +81,8 @@ classes:
     - legacy_nco:Contact
     is_a: Role
     broad_mappings:
-    - http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement
-    - http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Party
+    - https://w3id.org/semanticdesktop/nao#Party
+    - https://w3id.org/semanticdesktop/nie#InformationElement
     slots:
     - belongsToGroup
     - birthDate
@@ -104,7 +104,7 @@ classes:
     - legacy_nco:ContactGroup
     is_a: Resource
     broad_mappings:
-    - http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement
+    - https://w3id.org/semanticdesktop/nie#InformationElement
     slots:
     - contactGroupName
   ContactList:
@@ -116,7 +116,7 @@ classes:
     - legacy_nco:ContactList
     is_a: Resource
     broad_mappings:
-    - http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement
+    - https://w3id.org/semanticdesktop/nie#InformationElement
     slots:
     - containsContact
   ContactListDataObject:
@@ -127,7 +127,7 @@ classes:
     - legacy_nco:ContactListDataObject
     is_a: Resource
     broad_mappings:
-    - http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject
+    - https://w3id.org/semanticdesktop/nie#DataObject
   ContactMedium:
     title: ContactMedium
     description: A superclass for all contact media - ways to contact an entity represented
@@ -453,7 +453,7 @@ slots:
     multivalued: false
     required: false
     broad_mappings:
-    - http://www.semanticdesktop.org/ontologies/2007/01/19/nie#identifier
+    - https://w3id.org/semanticdesktop/nie#identifier
   containsContact:
     title: containsContact
     description: "A property used to group contacts into contact groups. This \n    property\
@@ -467,7 +467,7 @@ slots:
     multivalued: true
     required: false
     broad_mappings:
-    - http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart
+    - https://w3id.org/semanticdesktop/nie#hasPart
     annotations:
       source_property_type: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty
   contributor:
@@ -481,10 +481,10 @@ slots:
     required: false
     broad_mappings:
     - http://purl.org/dc/elements/1.1/contributor
-    - http://www.semanticdesktop.org/ontologies/2007/08/15/nao#contributor
+    - https://w3id.org/semanticdesktop/nao#contributor
     annotations:
       source_property_type: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty
-      domain_term: http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement
+      domain_term: https://w3id.org/semanticdesktop/nie#InformationElement
   country:
     title: country
     description: A part of an address specyfing the country. Inspired by the seventh part
@@ -509,10 +509,10 @@ slots:
     is_a: contributor
     broad_mappings:
     - http://purl.org/dc/elements/1.1/creator
-    - http://www.semanticdesktop.org/ontologies/2007/08/15/nao#creator
+    - https://w3id.org/semanticdesktop/nao#creator
     annotations:
       source_property_type: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty
-      domain_term: http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement
+      domain_term: https://w3id.org/semanticdesktop/nie#InformationElement
   department:
     title: department
     description: Department. The organizational unit within the organization.
@@ -534,7 +534,7 @@ slots:
     multivalued: false
     required: false
     broad_mappings:
-    - http://www.semanticdesktop.org/ontologies/2007/08/15/nao#identifier
+    - https://w3id.org/semanticdesktop/nao#identifier
   end:
     title: end
     description: 'End datetime for the role, such as: the datetime of leaving a project or
@@ -585,7 +585,7 @@ slots:
     multivalued: false
     required: false
     broad_mappings:
-    - http://www.semanticdesktop.org/ontologies/2007/01/19/nie#title
+    - https://w3id.org/semanticdesktop/nie#title
   gender:
     title: gender
     description: Gender of the given contact.
@@ -728,7 +728,7 @@ slots:
     multivalued: true
     required: false
     broad_mappings:
-    - http://www.semanticdesktop.org/ontologies/2007/08/15/nao#identifier
+    - https://w3id.org/semanticdesktop/nao#identifier
   imNickname:
     title: imNickname
     description: A nickname attached to a particular IM Account.
@@ -815,9 +815,9 @@ slots:
     multivalued: true
     required: false
     broad_mappings:
-    - http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart
+    - https://w3id.org/semanticdesktop/nie#hasPart
     annotations:
-      range_term: http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject
+      range_term: https://w3id.org/semanticdesktop/nie#DataObject
   locality:
     title: locality
     description: Locality or City. Inspired by the fourth part of the value of the 'ADR' property
@@ -841,9 +841,9 @@ slots:
     multivalued: true
     required: false
     broad_mappings:
-    - http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart
+    - https://w3id.org/semanticdesktop/nie#hasPart
     annotations:
-      range_term: http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject
+      range_term: https://w3id.org/semanticdesktop/nie#DataObject
   nameAdditional:
     title: nameAdditional
     description: Additional given name of an object represented by this contact. See documentation
@@ -929,7 +929,7 @@ slots:
     multivalued: true
     required: false
     broad_mappings:
-    - http://www.semanticdesktop.org/ontologies/2007/01/19/nie#description
+    - https://w3id.org/semanticdesktop/nie#description
   org:
     title: org
     description: Name of an organization or a unit within an organization the object represented
@@ -967,9 +967,9 @@ slots:
     multivalued: true
     required: false
     broad_mappings:
-    - http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart
+    - https://w3id.org/semanticdesktop/nie#hasPart
     annotations:
-      range_term: http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject
+      range_term: https://w3id.org/semanticdesktop/nie#DataObject
   pobox:
     title: pobox
     description: Post office box. This is the first part of the value of the 'ADR' property
@@ -1005,7 +1005,7 @@ slots:
     - http://purl.org/dc/elements/1.1/publisher
     annotations:
       source_property_type: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty
-      domain_term: http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement
+      domain_term: https://w3id.org/semanticdesktop/nie#InformationElement
   publishesPresenceTo:
     title: publishesPresenceTo
     description: Indicates that this IMAccount publishes its presence information to the other
@@ -1080,9 +1080,9 @@ slots:
     multivalued: true
     required: false
     broad_mappings:
-    - http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart
+    - https://w3id.org/semanticdesktop/nie#hasPart
     annotations:
-      range_term: http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject
+      range_term: https://w3id.org/semanticdesktop/nie#DataObject
   start:
     title: start
     description: 'Start datetime for the role, such as: the datetime of joining a project

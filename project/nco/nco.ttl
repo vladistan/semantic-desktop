@@ -59,7 +59,7 @@ nco:containsContact a owl:ObjectProperty,
     dcterms:title "containsContact" ;
     rdfs:domain nco:ContactList ;
     rdfs:range nco:ContactListDataObject ;
-    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart> ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#hasPart> ;
     skos:definition """A property used to group contacts into contact groups. This 
     property was NOT defined in the VCARD standard. See documentation for the 
     'ContactList' class for details""" ;
@@ -74,11 +74,11 @@ nco:creator a owl:ObjectProperty,
     rdfs:range nco:Contact ;
     rdfs:subPropertyOf nco:contributor ;
     skos:broadMatch dc:creator,
-        <http://www.semanticdesktop.org/ontologies/2007/08/15/nao#creator> ;
+        <https://w3id.org/semanticdesktop/nao#creator> ;
     skos:definition "Creator of an information element, an entity primarily responsible for the creation of the content of the data object." ;
     skos:exactMatch legacy_nco:creator ;
     skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
-    nco:domain_term "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement" ;
+    nco:domain_term "https://w3id.org/semanticdesktop/nie#InformationElement" ;
     nco:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
 
 nco:department a owl:ObjectProperty,
@@ -184,7 +184,7 @@ nco:imID a owl:ObjectProperty,
     dcterms:title "imID" ;
     rdfs:domain nco:IMAccount ;
     rdfs:range linkml:String ;
-    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/08/15/nao#identifier> ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nao#identifier> ;
     skos:definition "Identifier of the IM account. Examples of such identifier might include ICQ UINs, Jabber IDs, Skype names etc." ;
     skos:exactMatch legacy_nco:imID ;
     skos:inScheme <https://w3id.org/semanticdesktop/nco> .
@@ -215,11 +215,11 @@ nco:key a owl:ObjectProperty,
     dcterms:title "key" ;
     rdfs:domain nco:Contact ;
     rdfs:range rdfs:Resource ;
-    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart> ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#hasPart> ;
     skos:definition "An encryption key attached to a contact. Inspired by the KEY property defined in RFC 2426 sec. 3.7.2" ;
     skos:exactMatch legacy_nco:key ;
     skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
-    nco:range_term "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject" .
+    nco:range_term "https://w3id.org/semanticdesktop/nie#DataObject" .
 
 nco:logo a owl:ObjectProperty,
         linkml:SlotDefinition ;
@@ -227,11 +227,11 @@ nco:logo a owl:ObjectProperty,
     dcterms:title "logo" ;
     rdfs:domain nco:OrganizationContact ;
     rdfs:range rdfs:Resource ;
-    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart> ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#hasPart> ;
     skos:definition "Logo of a company. Inspired by the LOGO property defined in RFC 2426 sec. 3.5.3" ;
     skos:exactMatch legacy_nco:logo ;
     skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
-    nco:range_term "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject" .
+    nco:range_term "https://w3id.org/semanticdesktop/nie#DataObject" .
 
 nco:nameAdditional a owl:ObjectProperty,
         linkml:SlotDefinition ;
@@ -279,7 +279,7 @@ nco:note a owl:ObjectProperty,
     dcterms:title "note" ;
     rdfs:domain nco:Contact ;
     rdfs:range linkml:String ;
-    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#description> ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#description> ;
     skos:definition "A note about the object represented by this Contact. An equivalent for the 'NOTE' property defined in RFC 2426 Sec. 3.6.2" ;
     skos:exactMatch legacy_nco:note ;
     skos:inScheme <https://w3id.org/semanticdesktop/nco> .
@@ -290,11 +290,11 @@ nco:photo a owl:ObjectProperty,
     dcterms:title "photo" ;
     rdfs:domain nco:Contact ;
     rdfs:range rdfs:Resource ;
-    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart> ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#hasPart> ;
     skos:definition "Photograph attached to a Contact. The DataObject referred to by this property is usually interpreted as an nfo:Image. Inspired by the PHOTO property defined in RFC 2426 sec. 3.1.4" ;
     skos:exactMatch legacy_nco:photo ;
     skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
-    nco:range_term "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject" .
+    nco:range_term "https://w3id.org/semanticdesktop/nie#DataObject" .
 
 nco:publisher a owl:ObjectProperty,
         linkml:SlotDefinition ;
@@ -305,7 +305,7 @@ nco:publisher a owl:ObjectProperty,
     skos:definition "An entity responsible for making the InformationElement available." ;
     skos:exactMatch legacy_nco:publisher ;
     skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
-    nco:domain_term "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement" ;
+    nco:domain_term "https://w3id.org/semanticdesktop/nie#InformationElement" ;
     nco:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
 
 nco:publishesPresenceTo a owl:ObjectProperty,
@@ -355,11 +355,11 @@ nco:sound a owl:ObjectProperty,
     dcterms:title "sound" ;
     rdfs:domain nco:Contact ;
     rdfs:range rdfs:Resource ;
-    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart> ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#hasPart> ;
     skos:definition "Sound clip attached to a Contact. The DataObject referred to by this property is usually interpreted as an nfo:Audio. Inspired by the SOUND property defined in RFC 2425 sec. 3.6.6." ;
     skos:exactMatch legacy_nco:sound ;
     skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
-    nco:range_term "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject" .
+    nco:range_term "https://w3id.org/semanticdesktop/nie#DataObject" .
 
 nco:websiteUrl a owl:ObjectProperty,
         linkml:SlotDefinition ;
@@ -542,7 +542,7 @@ nco:contactUID a owl:ObjectProperty,
     dcterms:title "contactUID" ;
     rdfs:domain nco:Contact ;
     rdfs:range linkml:String ;
-    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#identifier> ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#identifier> ;
     skos:definition "A value that represents a globally unique  identifier corresponding to the individual or resource associated with the Contact. An equivalent of the 'UID' property defined in RFC 2426 Sec. 3.6.7" ;
     skos:exactMatch legacy_nco:contactUID ;
     skos:inScheme <https://w3id.org/semanticdesktop/nco> .
@@ -553,11 +553,11 @@ nco:contributor a owl:ObjectProperty,
     dcterms:title "contributor" ;
     rdfs:range nco:Contact ;
     skos:broadMatch dc:contributor,
-        <http://www.semanticdesktop.org/ontologies/2007/08/15/nao#contributor> ;
+        <https://w3id.org/semanticdesktop/nao#contributor> ;
     skos:definition "An entity responsible for making contributions to the content of the InformationElement." ;
     skos:exactMatch legacy_nco:contributor ;
     skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
-    nco:domain_term "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement" ;
+    nco:domain_term "https://w3id.org/semanticdesktop/nie#InformationElement" ;
     nco:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
 
 nco:country a owl:ObjectProperty,
@@ -576,7 +576,7 @@ nco:emailAddress a owl:ObjectProperty,
     dcterms:title "emailAddress" ;
     rdfs:domain nco:EmailAddress ;
     rdfs:range linkml:String ;
-    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/08/15/nao#identifier> ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nao#identifier> ;
     skos:definition "The source gives no description." ;
     skos:exactMatch legacy_nco:emailAddress ;
     skos:inScheme <https://w3id.org/semanticdesktop/nco> .
@@ -607,7 +607,7 @@ nco:fullname a owl:ObjectProperty,
     dcterms:title "fullname" ;
     rdfs:domain nco:Contact ;
     rdfs:range linkml:String ;
-    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#title> ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#title> ;
     skos:definition "To specify the formatted text corresponding to the name of the object the Contact represents. An equivalent of the FN property as defined in RFC 2426 Sec. 3.1.1." ;
     skos:exactMatch legacy_nco:fullname ;
     skos:inScheme <https://w3id.org/semanticdesktop/nco> .
@@ -821,7 +821,7 @@ nco:ContactList a owl:Class,
     rdfs:label "ContactList" ;
     dcterms:title "ContactList" ;
     rdfs:subClassOf rdfs:Resource ;
-    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement> ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#InformationElement> ;
     skos:definition "A contact list, this class represents an addressbook or a contact list of an IM application. Contacts inside a contact list can belong to contact groups." ;
     skos:exactMatch legacy_nco:ContactList,
         nco:ContactList ;
@@ -832,7 +832,7 @@ nco:ContactListDataObject a owl:Class,
     rdfs:label "ContactListDataObject" ;
     dcterms:title "ContactListDataObject" ;
     rdfs:subClassOf rdfs:Resource ;
-    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject> ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#DataObject> ;
     skos:definition "An entity occuring on a contact list (usually interpreted as an nco:Contact)" ;
     skos:exactMatch legacy_nco:ContactListDataObject,
         nco:ContactListDataObject ;
@@ -979,7 +979,7 @@ nco:ContactGroup a owl:Class,
             owl:maxCardinality 1 ;
             owl:onProperty nco:contactGroupName ],
         rdfs:Resource ;
-    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement> ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#InformationElement> ;
     skos:definition "A group of Contacts. Could be used to express a group in an addressbook or on a contact list of an IM application. One contact can belong to many groups." ;
     skos:exactMatch legacy_nco:ContactGroup,
         nco:ContactGroup ;
@@ -1249,8 +1249,8 @@ nco:Contact a owl:Class,
             owl:maxCardinality 1 ;
             owl:onProperty nco:birthDate ],
         nco:Role ;
-    skos:broadMatch <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement>,
-        <http://www.semanticdesktop.org/ontologies/2007/08/15/nao#Party> ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nao#Party>,
+        <https://w3id.org/semanticdesktop/nie#InformationElement> ;
     skos:definition "A Contact. A piece of data that can provide means to identify or communicate with an entity." ;
     skos:exactMatch legacy_nco:Contact,
         nco:Contact ;

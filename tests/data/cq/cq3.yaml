@@ -4,7 +4,7 @@ nco:addressLocation:
   multivalued: false
   required: false
 nco:creator:
-  domain: http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement
+  domain: https://w3id.org/semanticdesktop/nie#InformationElement
   range: Contact
   multivalued: true
   required: false
@@ -42,4 +42,34 @@ tmo:createdBy:
   domain: Attachment
   range: https://w3id.org/semanticdesktop/pimo#Person
   multivalued: false
+  required: false
+nie:dataSource:
+  domain: DataObject
+  range: DataSource
+  multivalued: true
+  required: true
+nie:coreGraph:
+  domain: DataObject
+  range: https://w3id.org/semanticdesktop/nrl#InstanceBase
+  multivalued: true
+  required: false
+nrl:graphMetadataFor:
+  domain: GraphMetadata
+  range: Graph
+  multivalued: true
+  required: true
+nrl:updatable:
+  domain: Graph
+  range: boolean
+  multivalued: false
+  required: false
+nao:iconName:
+  domain: FreeDesktopIcon
+  range: string
+  multivalued: true
+  required: true
+nao:engineeringTool:
+  domain: https://w3id.org/semanticdesktop/nrl#Data
+  range: string
+  multivalued: true
   required: false
