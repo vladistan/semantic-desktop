@@ -1,0 +1,62 @@
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix nrl:  <http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#> .
+@prefix nao:  <http://www.semanticdesktop.org/ontologies/2007/08/15/nao#> .
+@prefix ex:   <http://www.semanticdesktop.org/ontologies/test/ex#> .
+@prefix mod:  <http://www.semanticdesktop.org/ontologies/test/mod#> .
+@prefix far:  <http://www.semanticdesktop.org/ontologies/test/far#> .
+
+ex: {
+    ex:Base a rdfs:Class ;
+        rdfs:label "base" ;
+        rdfs:comment "A base class." ;
+        rdfs:subClassOf rdfs:Resource .
+    ex:Aside a rdfs:Class .
+    ex:Both a rdfs:Class ;
+        rdfs:subClassOf ex:Base, ex:Aside, mod:Thing, far:Thing, rdfs:Resource .
+    ex:Old a rdfs:Class ;
+        nao:deprecated "true"^^xsd:boolean .
+
+    ex:when a rdf:Property ;
+        rdfs:label "when" ;
+        rdfs:domain ex:Base ;
+        rdfs:range xsd:dateTime ;
+        nrl:maxCardinality 1 .
+    ex:name a rdf:Property ;
+        rdfs:domain ex:Base ;
+        rdfs:range rdfs:Literal ;
+        nrl:cardinality 1 .
+    ex:nick a rdf:Property ;
+        rdfs:subPropertyOf ex:name, mod:name, far:name ;
+        rdfs:domain mod:Thing ;
+        rdfs:range far:Thing ;
+        nrl:minCardinality 1 .
+    ex:items a rdf:Property ;
+        rdfs:range rdf:List ;
+        rdfs:domain far:Thing .
+    ex:any a rdf:Property ;
+        rdfs:domain ex:Base ;
+        rdfs:range rdfs:Resource .
+    ex:loose a rdf:Property .
+    ex:partOf a rdf:Property ;
+        rdfs:domain ex:Base ;
+        rdfs:range ex:Base ;
+        nrl:inverseProperty ex:hasPart .
+    ex:hasPart a rdf:Property ;
+        rdfs:domain ex:Base ;
+        rdfs:range ex:Base ;
+        nrl:inverseProperty ex:partOf .
+
+    ex:red a ex:Base, ex:Aside ;
+        rdfs:label "red" .
+    ex:one a mod:Thing ;
+        rdfs:comment "An instance of another vocabulary's class." ;
+        nao:deprecated "true"^^xsd:boolean .
+}
+
+<http://www.semanticdesktop.org/ontologies/test/ex_metadata#> {
+    <http://www.semanticdesktop.org/ontologies/test/ex_metadata#>
+        a nrl:GraphMetadata ;
+        nrl:coreGraphMetadataFor ex: .
+}

@@ -1,0 +1,182 @@
+id: https://w3id.org/semanticdesktop/ex
+name: ex
+title: EX vocabulary
+description: The EX vocabulary, adapted from its upstream source.
+version: 0.1.0
+license: 'BSD-style terms of the upstream LICENSE (upstream offers BSD-style or CC BY-SA 3.0):
+  https://semanticdesktop.link/licence/'
+source: https://example.org/ex/ex.trig.in
+annotations:
+  source_file: sources/ex.trig.in
+  upstream_package: shared-desktop-ontologies
+  upstream_version: 0.11.0-1
+see_also:
+- https://oscaf.sourceforge.net/ex.html
+- https://semanticdesktop.link/original/oscaf/ex.html
+prefixes:
+  linkml: https://w3id.org/linkml/
+  ex: https://w3id.org/semanticdesktop/ex#
+  legacy_ex: http://www.semanticdesktop.org/ontologies/test/ex#
+default_prefix: ex
+default_range: string
+imports:
+- linkml:types
+- base
+classes:
+  Aside:
+    description: The source gives no description.
+    class_uri: ex:Aside
+    exact_mappings:
+    - legacy_ex:Aside
+    is_a: Resource
+  Base:
+    title: base
+    description: A base class.
+    class_uri: ex:Base
+    exact_mappings:
+    - legacy_ex:Base
+    is_a: Resource
+    slots:
+    - any
+    - hasPart
+    - name
+    - partOf
+    - when
+  Both:
+    description: The source gives no description.
+    class_uri: ex:Both
+    exact_mappings:
+    - legacy_ex:Both
+    is_a: Aside
+    mixins:
+    - Base
+    broad_mappings:
+    - http://www.semanticdesktop.org/ontologies/test/far#Thing
+    - https://w3id.org/semanticdesktop/mod#Thing
+  Old:
+    description: The source gives no description.
+    deprecated: The source marks this term as deprecated.
+    class_uri: ex:Old
+    exact_mappings:
+    - legacy_ex:Old
+    is_a: Resource
+slots:
+  any:
+    description: The source gives no description.
+    slot_uri: ex:any
+    exact_mappings:
+    - legacy_ex:any
+    domain: Base
+    range: Resource
+    multivalued: true
+    required: false
+  hasPart:
+    description: The source gives no description.
+    slot_uri: ex:hasPart
+    exact_mappings:
+    - legacy_ex:hasPart
+    domain: Base
+    range: Base
+    multivalued: true
+    required: false
+    inverse: partOf
+  items:
+    description: The source gives no description.
+    slot_uri: ex:items
+    exact_mappings:
+    - legacy_ex:items
+    range: Resource
+    multivalued: true
+    required: false
+    annotations:
+      domain_term: http://www.semanticdesktop.org/ontologies/test/far#Thing
+      range_term: http://www.w3.org/1999/02/22-rdf-syntax-ns#List
+  loose:
+    description: The source gives no description.
+    slot_uri: ex:loose
+    exact_mappings:
+    - legacy_ex:loose
+    range: Resource
+    multivalued: true
+    required: false
+    annotations:
+      domain_declared: 'false'
+      range_declared: 'false'
+  name:
+    description: The source gives no description.
+    slot_uri: ex:name
+    exact_mappings:
+    - legacy_ex:name
+    domain: Base
+    range: string
+    multivalued: false
+    required: true
+  nick:
+    description: The source gives no description.
+    slot_uri: ex:nick
+    exact_mappings:
+    - legacy_ex:nick
+    range: Resource
+    multivalued: true
+    required: true
+    is_a: name
+    broad_mappings:
+    - http://www.semanticdesktop.org/ontologies/test/far#name
+    - https://w3id.org/semanticdesktop/mod#name
+    annotations:
+      domain_term: https://w3id.org/semanticdesktop/mod#Thing
+      range_term: http://www.semanticdesktop.org/ontologies/test/far#Thing
+  partOf:
+    description: The source gives no description.
+    slot_uri: ex:partOf
+    exact_mappings:
+    - legacy_ex:partOf
+    domain: Base
+    range: Base
+    multivalued: true
+    required: false
+    inverse: hasPart
+  when:
+    title: when
+    description: The source gives no description.
+    slot_uri: ex:when
+    exact_mappings:
+    - legacy_ex:when
+    domain: Base
+    range: datetime
+    multivalued: false
+    required: false
+enums:
+  AsideEnum:
+    description: Individuals of the class Aside.
+    annotations:
+      instances_of: https://w3id.org/semanticdesktop/ex#Aside
+    permissible_values:
+      red:
+        title: red
+        description: The source gives no description.
+        meaning: ex:red
+        exact_mappings:
+        - legacy_ex:red
+  BaseEnum:
+    description: Individuals of the class Base.
+    annotations:
+      instances_of: https://w3id.org/semanticdesktop/ex#Base
+    permissible_values:
+      red:
+        title: red
+        description: The source gives no description.
+        meaning: ex:red
+        exact_mappings:
+        - legacy_ex:red
+  ThingEnum:
+    description: Individuals of the class Thing.
+    annotations:
+      instances_of: https://w3id.org/semanticdesktop/mod#Thing
+    permissible_values:
+      one:
+        description: An instance of another vocabulary's class.
+        deprecated: The source marks this term as deprecated.
+        meaning: ex:one
+        exact_mappings:
+        - legacy_ex:one

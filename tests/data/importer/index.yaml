@@ -1,0 +1,9 @@
+- path: ex.trig.in
+  upstream_url: https://example.org/ex/ex.trig.in
+  package: shared-desktop-ontologies
+  version: 0.11.0-1
+  legacy_namespace: http://www.semanticdesktop.org/ontologies/test/ex#
+  source_kind: ontology
+- path: v011_mod.trig.in
+  legacy_namespace: http://www.semanticdesktop.org/ontologies/test/mod#
+  source_kind: ontology
