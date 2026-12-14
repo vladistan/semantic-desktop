@@ -9,7 +9,7 @@ import pytest
 import yaml
 
 ROOT = Path(__file__).parent.parent
-MODULES = ("nrl", "nao", "nie", "nco", "pimo", "tmo")
+MODULES = ("nrl", "nao", "nie", "nco", "pimo", "tmo", "nfo", "nuao", "nso")
 
 
 def page(root, path):
@@ -111,7 +111,7 @@ def test_listing_page_holds_the_notices(built_site, folder):
     "row",
     [
         "nco http://www.semanticdesktop.org/ontologies/2007/03/22/nco# https://w3id.org/semanticdesktop/nco#",
-        "nfo http://www.semanticdesktop.org/ontologies/2007/03/22/nfo# not yet modelled",
+        "ncal http://www.semanticdesktop.org/ontologies/2007/04/02/ncal# not yet modelled",
         "ndo not recorded not yet modelled",
     ],
 )

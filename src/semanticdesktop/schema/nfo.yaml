@@ -1,0 +1,1394 @@
+id: https://w3id.org/semanticdesktop/nfo
+name: nfo
+title: NFO vocabulary
+description: The NFO vocabulary, adapted from its upstream source.
+version: 0.1.0
+license: 'BSD-style terms of the upstream LICENSE (upstream offers BSD-style or CC BY-SA 3.0):
+  https://semanticdesktop.link/licence/'
+source: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nfo/nfo.trig.in
+annotations:
+  source_file: sources/v011_nfo.trig.in
+  upstream_package: shared-desktop-ontologies
+  upstream_version: 0.11.0-1
+see_also:
+- https://oscaf.sourceforge.net/nfo.html
+- https://semanticdesktop.link/original/oscaf/nfo.html
+prefixes:
+  linkml: https://w3id.org/linkml/
+  nfo: https://w3id.org/semanticdesktop/nfo#
+  legacy_nfo: http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#
+default_prefix: nfo
+default_range: string
+imports:
+- linkml:types
+- base
+classes:
+  Application:
+    title: Application
+    description: An application
+    class_uri: nfo:Application
+    exact_mappings:
+    - legacy_nfo:Application
+    is_a: Software
+  Archive:
+    title: Archive
+    description: 'A compressed file. May contain other files or folder inside. '
+    class_uri: nfo:Archive
+    exact_mappings:
+    - legacy_nfo:Archive
+    is_a: DataContainer
+    slots:
+    - uncompressedSize
+  ArchiveItem:
+    title: ArchiveItem
+    description: A file entity inside an archive.
+    class_uri: nfo:ArchiveItem
+    exact_mappings:
+    - legacy_nfo:ArchiveItem
+    is_a: EmbeddedFileDataObject
+    slots:
+    - isPasswordProtected
+  Attachment:
+    title: Attachment
+    description: 'A file attached to another data object. Many data formats allow for attachments:
+      emails, vcards, ical events, id3 and exif...'
+    class_uri: nfo:Attachment
+    exact_mappings:
+    - legacy_nfo:Attachment
+    is_a: EmbeddedFileDataObject
+  Audio:
+    title: Audio
+    description: A file containing audio content
+    class_uri: nfo:Audio
+    exact_mappings:
+    - legacy_nfo:Audio
+    is_a: Media
+    slots:
+    - bitsPerSample
+    - channels
+    - sampleCount
+    - sampleRate
+  Bookmark:
+    title: Bookmark
+    description: A bookmark of a webbrowser. Use nie:title for the name/label, nie:contentCreated
+      to represent the date when the user added the bookmark, and nie:contentLastModified
+      for modifications. nfo:bookmarks to store the link.
+    class_uri: nfo:Bookmark
+    exact_mappings:
+    - legacy_nfo:Bookmark
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#InformationElement
+    slots:
+    - bookmarks
+    - characterPosition
+    - pageNumber
+    - streamPosition
+  BookmarkFolder:
+    title: Bookmark Folder
+    description: A folder with bookmarks of a webbrowser. Use nfo:containsBookmark to relate
+      Bookmarks. Folders can contain subfolders, use containsBookmarkFolder to relate them.
+    class_uri: nfo:BookmarkFolder
+    exact_mappings:
+    - legacy_nfo:BookmarkFolder
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#InformationElement
+    slots:
+    - containsBookmark
+    - containsBookmarkFolder
+  CompressionType:
+    title: CompressionType
+    description: Type of compression. Instances of this class represent the limited set of
+      values allowed for the nfo:compressionType property.
+    class_uri: nfo:CompressionType
+    exact_mappings:
+    - legacy_nfo:CompressionType
+    is_a: Resource
+  Cursor:
+    title: Cursor
+    description: A Cursor.
+    class_uri: nfo:Cursor
+    exact_mappings:
+    - legacy_nfo:Cursor
+    is_a: RasterImage
+  DataContainer:
+    title: DataContainer
+    description: A superclass for all entities, whose primary purpose is to serve as containers
+      for other data object. They usually don't have any "meaning" by themselves. Examples
+      include folders, archives and optical disc images.
+    class_uri: nfo:DataContainer
+    exact_mappings:
+    - legacy_nfo:DataContainer
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#InformationElement
+  DeletedResource:
+    title: DeletedResource
+    description: A file entity that has been deleted from the original source. Usually such
+      entities are stored within various kinds of 'Trash' or 'Recycle Bin' folders.
+    class_uri: nfo:DeletedResource
+    exact_mappings:
+    - legacy_nfo:DeletedResource
+    is_a: FileDataObject
+    slots:
+    - deletionDate
+    - originalLocation
+  Document:
+    title: Document
+    description: A generic document. A common superclass for all documents on the desktop.
+    class_uri: nfo:Document
+    exact_mappings:
+    - legacy_nfo:Document
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#InformationElement
+  EmbeddedFileDataObject:
+    title: EmbeddedFileDataObject
+    description: A file embedded in another data object. There are many ways in which a file
+      may be embedded in another one. Use this class directly only in cases if none of the
+      subclasses gives a better description of your case.
+    class_uri: nfo:EmbeddedFileDataObject
+    exact_mappings:
+    - legacy_nfo:EmbeddedFileDataObject
+    is_a: FileDataObject
+    slots:
+    - encoding
+  EncryptionStatus:
+    title: EncryptionStatus
+    description: The status of the encryption of an InformationElement. nfo:encryptedStatus
+      means that the InformationElement has been encrypted and couldn't be decrypted by the
+      extraction software, thus no content is available. nfo:decryptedStatus means that decryption
+      was successfull and the content is available.
+    class_uri: nfo:EncryptionStatus
+    exact_mappings:
+    - legacy_nfo:EncryptionStatus
+    is_a: Resource
+  Executable:
+    title: Executable
+    description: An executable file.
+    class_uri: nfo:Executable
+    exact_mappings:
+    - legacy_nfo:Executable
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#InformationElement
+  FileDataObject:
+    title: file
+    description: A resource containing a finite sequence of bytes with arbitrary information,
+      that is available to a computer program and is usually based on some kind of durable
+      storage. A file is durable in the sense that it remains available for programs to use
+      after the current program has finished.
+    class_uri: nfo:FileDataObject
+    exact_mappings:
+    - legacy_nfo:FileDataObject
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#DataObject
+    slots:
+    - fileCreated
+    - fileLastAccessed
+    - fileLastModified
+    - fileName
+    - fileOwner
+    - fileSize
+    - fileUrl
+    - hasHash
+    - permissions
+  FileHash:
+    title: FileHash
+    description: A fingerprint of the file, generated by some hashing function.
+    class_uri: nfo:FileHash
+    exact_mappings:
+    - legacy_nfo:FileHash
+    is_a: Resource
+    slots:
+    - hashAlgorithm
+    - hashValue
+  Filesystem:
+    title: Filesystem
+    description: A filesystem. Examples of filesystems include hard disk partitions, removable
+      media, but also images thereof stored in files such as ISO.
+    class_uri: nfo:Filesystem
+    exact_mappings:
+    - legacy_nfo:Filesystem
+    is_a: DataContainer
+    slots:
+    - filesystemType
+    - freeSpace
+    - occupiedSpace
+    - totalSpace
+    - uuid
+  FilesystemImage:
+    title: FilesystemImage
+    description: An image of a filesystem. Instances of this class may include CD images,
+      DVD images or hard disk partition images created by various pieces of software (e.g.
+      Norton Ghost). Deprecated in favor of nfo:Filesystem.
+    deprecated: The source marks this term as deprecated.
+    class_uri: nfo:FilesystemImage
+    exact_mappings:
+    - legacy_nfo:FilesystemImage
+    is_a: Filesystem
+  Folder:
+    title: Folder
+    description: A folder/directory. Examples of folders include folders on a filesystem and
+      message folders in a mailbox.
+    class_uri: nfo:Folder
+    exact_mappings:
+    - legacy_nfo:Folder
+    is_a: DataContainer
+  Font:
+    title: Font
+    description: A font.
+    class_uri: nfo:Font
+    exact_mappings:
+    - legacy_nfo:Font
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#InformationElement
+    slots:
+    - fontFamily
+    - foundry
+  HardDiskPartition:
+    title: HardDiskPartition
+    description: A partition on a hard disk
+    class_uri: nfo:HardDiskPartition
+    exact_mappings:
+    - legacy_nfo:HardDiskPartition
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#DataObject
+  HtmlDocument:
+    title: HtmlDocument
+    description: A HTML document, may contain links to other files.
+    class_uri: nfo:HtmlDocument
+    exact_mappings:
+    - legacy_nfo:HtmlDocument
+    is_a: PlainTextDocument
+  Icon:
+    title: Icon
+    description: An Icon (regardless of whether it's a raster or a vector icon. A resource
+      representing an icon could have two types (Icon and Raster, or Icon and Vector) if required.
+    class_uri: nfo:Icon
+    exact_mappings:
+    - legacy_nfo:Icon
+    is_a: Image
+  Image:
+    title: Image
+    description: A file containing an image.
+    class_uri: nfo:Image
+    exact_mappings:
+    - legacy_nfo:Image
+    is_a: Visual
+    slots:
+    - depicts
+    - horizontalResolution
+    - verticalResolution
+  LocalFileDataObject:
+    title: local file
+    description: A local file data object which is stored on a local file system. Its nie:url
+      always uses the file:/ protocol. The main use of this class is to distinguish local
+      and non-local files.
+    class_uri: nfo:LocalFileDataObject
+    exact_mappings:
+    - legacy_nfo:LocalFileDataObject
+    is_a: FileDataObject
+  Media:
+    title: Media
+    description: A piece of media content. This class may be used to express complex media
+      containers with many streams of various media content (both aural and visual).
+    class_uri: nfo:Media
+    exact_mappings:
+    - legacy_nfo:Media
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#InformationElement
+    slots:
+    - averageBitrate
+    - bitDepth
+    - bitrateType
+    - codec
+    - compressionType
+    - count
+    - duration
+    - hasMediaStream
+    - rate
+  MediaFileListEntry:
+    title: MediaFileListEntry
+    description: A single node in the list of media files contained within an MediaList instance.
+      This class is intended to provide a type all those links have. In valid NRL untyped
+      resources cannot be linked. There are no properties defined for this class but the application
+      may expect rdf:first and rdf:last links. The former points to the DataObject instance,
+      interpreted as Media the latter points at another MediaFileListEntr. At the end of the
+      list there is a link to rdf:nil.
+    class_uri: nfo:MediaFileListEntry
+    exact_mappings:
+    - legacy_nfo:MediaFileListEntry
+    is_a: Resource
+  MediaList:
+    title: MediaList
+    description: A file containing a list of media files.e.g. a playlist
+    class_uri: nfo:MediaList
+    exact_mappings:
+    - legacy_nfo:MediaList
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#InformationElement
+    slots:
+    - hasMediaFileListEntry
+  MediaStream:
+    title: MediaStream
+    description: A stream of multimedia content, usually contained within a media container
+      such as a movie (containing both audio and video) or a DVD (possibly containing many
+      streams of audio and video). Most common interpretations for such a DataObject include
+      Audio and Video.
+    class_uri: nfo:MediaStream
+    exact_mappings:
+    - legacy_nfo:MediaStream
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#DataObject
+  MindMap:
+    title: MindMap
+    description: A MindMap, created by a mind-mapping utility. Examples might include FreeMind
+      or mind mapper.
+    class_uri: nfo:MindMap
+    exact_mappings:
+    - legacy_nfo:MindMap
+    is_a: Document
+  OperatingSystem:
+    title: OperatingSystem
+    description: An OperatingSystem
+    class_uri: nfo:OperatingSystem
+    exact_mappings:
+    - legacy_nfo:OperatingSystem
+    is_a: Software
+  PaginatedTextDocument:
+    title: PaginatedTextDocument
+    description: A file containing a text document, that is unambiguously divided into pages.
+      Examples might include PDF, DOC, PS, DVI etc.
+    class_uri: nfo:PaginatedTextDocument
+    exact_mappings:
+    - legacy_nfo:PaginatedTextDocument
+    is_a: TextDocument
+    slots:
+    - pageCount
+  PlainTextDocument:
+    title: PlainTextDocument
+    description: A file containing plain text (ASCII, Unicode or other encodings). Examples
+      may include TXT, HTML, XML, program source code etc.
+    class_uri: nfo:PlainTextDocument
+    exact_mappings:
+    - legacy_nfo:PlainTextDocument
+    is_a: TextDocument
+  Presentation:
+    title: Presentation
+    description: A Presentation made by some presentation software (Corel Presentations, OpenOffice
+      Impress, MS Powerpoint etc.)
+    class_uri: nfo:Presentation
+    exact_mappings:
+    - legacy_nfo:Presentation
+    is_a: Document
+  RasterImage:
+    title: RasterImage
+    description: A raster image.
+    class_uri: nfo:RasterImage
+    exact_mappings:
+    - legacy_nfo:RasterImage
+    is_a: Image
+    slots:
+    - colorCount
+    - paletteSize
+  RemoteDataObject:
+    title: RemoteDataObject
+    description: A file data object stored at a remote location. Don't confuse this class
+      with a RemotePortAddress. This one applies to a particular resource, RemotePortAddress
+      applies to an address, that can have various interpretations.
+    class_uri: nfo:RemoteDataObject
+    exact_mappings:
+    - legacy_nfo:RemoteDataObject
+    is_a: FileDataObject
+  RemotePortAddress:
+    title: RemotePortAddress
+    description: An address specifying a remote host and port. Such an address can be interpreted
+      in many ways (examples of such interpretations include mailboxes, websites, remote calendars
+      or filesystems), depending on an interpretation, various kinds of data may be extracted
+      from such an address.
+    class_uri: nfo:RemotePortAddress
+    exact_mappings:
+    - legacy_nfo:RemotePortAddress
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#DataObject
+  Software:
+    title: Software
+    description: A piece of software. Examples may include applications and the operating
+      system. This interpretation most commonly applies to SoftwareItems.
+    class_uri: nfo:Software
+    exact_mappings:
+    - legacy_nfo:Software
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nao#Agent
+    - https://w3id.org/semanticdesktop/nie#InformationElement
+    slots:
+    - conflicts
+    - supercedes
+  SoftwareItem:
+    title: SoftwareItem
+    description: A DataObject representing a piece of software. Examples of interpretations
+      of a SoftwareItem include an Application and an OperatingSystem.
+    class_uri: nfo:SoftwareItem
+    exact_mappings:
+    - legacy_nfo:SoftwareItem
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#DataObject
+  SoftwareService:
+    title: SoftwareService
+    description: A service published by a piece of software, either by an operating system
+      or an application. Examples of such services may include calendar, addressbook and mailbox
+      managed by a PIM application. This category is introduced to distinguish between data
+      available directly from the applications (Via some Interprocess Communication Mechanisms)
+      and data available from files on a disk. In either case both DataObjects would receive
+      a similar interpretation (e.g. a Mailbox) and wouldn't differ on the content level.
+    class_uri: nfo:SoftwareService
+    exact_mappings:
+    - legacy_nfo:SoftwareService
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#DataObject
+  SourceCode:
+    title: SourceCode
+    description: Code in a compilable or interpreted programming language.
+    class_uri: nfo:SourceCode
+    exact_mappings:
+    - legacy_nfo:SourceCode
+    is_a: PlainTextDocument
+    slots:
+    - commentCharacterCount
+    - definesClass
+    - definesFunction
+    - definesGlobalVariable
+    - programmingLanguage
+  Spreadsheet:
+    title: Spreadsheet
+    description: A spreadsheet, created by a spreadsheet application. Examples might include
+      Gnumeric, OpenOffice Calc or MS Excel.
+    class_uri: nfo:Spreadsheet
+    exact_mappings:
+    - legacy_nfo:Spreadsheet
+    is_a: Document
+  TextDocument:
+    title: TextDocument
+    description: A text document
+    class_uri: nfo:TextDocument
+    exact_mappings:
+    - legacy_nfo:TextDocument
+    is_a: Document
+    slots:
+    - characterCount
+    - lineCount
+    - wordCount
+  Trash:
+    title: Trash
+    description: Represents a container for deleted files, a feature common in modern operating
+      systems.
+    class_uri: nfo:Trash
+    exact_mappings:
+    - legacy_nfo:Trash
+    is_a: DataContainer
+  VectorImage:
+    title: VectorImage
+    description: The source gives no description.
+    class_uri: nfo:VectorImage
+    exact_mappings:
+    - legacy_nfo:VectorImage
+    is_a: Image
+  Video:
+    title: Video
+    description: A video file.
+    class_uri: nfo:Video
+    exact_mappings:
+    - legacy_nfo:Video
+    is_a: Visual
+    slots:
+    - frameCount
+    - frameRate
+  Visual:
+    title: Visual
+    description: File containing visual content.
+    class_uri: nfo:Visual
+    exact_mappings:
+    - legacy_nfo:Visual
+    is_a: Media
+    slots:
+    - aspectRatio
+    - colorDepth
+    - height
+    - interlaceMode
+    - width
+  WebDataObject:
+    title: web data object
+    description: An information resources of which representations (files, streams) can be
+      retrieved through a web server. They may be generated at retrieval time. Typical examples
+      are pages served by PHP or AJAX or mp3 streams.
+    class_uri: nfo:WebDataObject
+    exact_mappings:
+    - legacy_nfo:WebDataObject
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#DataObject
+  Website:
+    title: Website
+    description: A website, usually a container for remote resources, that may be interpreted
+      as HTMLDocuments, images or other types of content.
+    class_uri: nfo:Website
+    exact_mappings:
+    - legacy_nfo:Website
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#InformationElement
+slots:
+  aspectRatio:
+    title: aspectRatio
+    description: Visual content aspect ratio. (Width divided by Height)
+    slot_uri: nfo:aspectRatio
+    exact_mappings:
+    - legacy_nfo:aspectRatio
+    domain: Visual
+    range: float
+    multivalued: false
+    required: false
+  averageBitrate:
+    title: averageBitrate
+    description: The average overall bitrate of a media container. (i.e. the size of the piece
+      of media in bits, divided by it's duration expressed in seconds).
+    slot_uri: nfo:averageBitrate
+    exact_mappings:
+    - legacy_nfo:averageBitrate
+    domain: Media
+    range: float
+    multivalued: false
+    required: false
+    is_a: rate
+  belongsToContainer:
+    title: belongsToContainer
+    description: Models the containment relations between Files and Folders (or CompressedFiles).
+    slot_uri: nfo:belongsToContainer
+    exact_mappings:
+    - legacy_nfo:belongsToContainer
+    range: DataContainer
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#isPartOf
+    annotations:
+      domain_term: https://w3id.org/semanticdesktop/nie#DataObject
+  bitDepth:
+    title: bitDepth
+    description: A common superproperty for all properties signifying the amount of bits for
+      an atomic unit of data. Examples of subproperties may include bitsPerSample and bitsPerPixel
+    slot_uri: nfo:bitDepth
+    exact_mappings:
+    - legacy_nfo:bitDepth
+    domain: Media
+    range: string
+    multivalued: false
+    required: false
+  bitrateType:
+    title: bitrateType
+    description: The type of the bitrate. Examples may include CBR and VBR.
+    slot_uri: nfo:bitrateType
+    exact_mappings:
+    - legacy_nfo:bitrateType
+    domain: Media
+    range: string
+    multivalued: false
+    required: false
+  bitsPerSample:
+    title: bitsPerSample
+    description: Amount of bits in each audio sample.
+    slot_uri: nfo:bitsPerSample
+    exact_mappings:
+    - legacy_nfo:bitsPerSample
+    domain: Audio
+    range: integer
+    multivalued: false
+    required: false
+    is_a: bitDepth
+  bookmarks:
+    title: link
+    description: The address of the linked object. Usually a web URI.
+    slot_uri: nfo:bookmarks
+    exact_mappings:
+    - legacy_nfo:bookmarks
+    domain: Bookmark
+    range: Resource
+    multivalued: false
+    required: true
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#links
+    annotations:
+      range_term: https://w3id.org/semanticdesktop/nie#DataObject
+  channels:
+    title: channels
+    description: Number of channels. This property is to be used directly if no detailed information
+      is necessary. Otherwise use more detailed subproperties.
+    slot_uri: nfo:channels
+    exact_mappings:
+    - legacy_nfo:channels
+    domain: Audio
+    range: integer
+    multivalued: false
+    required: false
+  characterCount:
+    title: characterCount
+    description: The amount of characters in the document.
+    slot_uri: nfo:characterCount
+    exact_mappings:
+    - legacy_nfo:characterCount
+    domain: TextDocument
+    range: integer
+    multivalued: false
+    required: false
+  characterPosition:
+    title: characterPosition
+    description: Character position of the bookmark.
+    slot_uri: nfo:characterPosition
+    exact_mappings:
+    - legacy_nfo:characterPosition
+    domain: Bookmark
+    range: integer
+    multivalued: false
+    required: false
+  codec:
+    title: codec
+    description: The name of the codec necessary to decode a piece of media.
+    slot_uri: nfo:codec
+    exact_mappings:
+    - legacy_nfo:codec
+    domain: Media
+    range: string
+    multivalued: true
+    required: false
+  colorCount:
+    title: color count
+    description: The number of colors used/available in a raster image.
+    slot_uri: nfo:colorCount
+    exact_mappings:
+    - legacy_nfo:colorCount
+    domain: RasterImage
+    range: integer
+    multivalued: false
+    required: false
+  colorDepth:
+    title: colorDepth
+    description: Amount of bits used to express the color of each pixel.
+    slot_uri: nfo:colorDepth
+    exact_mappings:
+    - legacy_nfo:colorDepth
+    domain: Visual
+    range: integer
+    multivalued: false
+    required: false
+    is_a: bitDepth
+  commentCharacterCount:
+    title: commentCharacterCount
+    description: The amount of character in comments i.e. characters ignored by the compiler/interpreter.
+    slot_uri: nfo:commentCharacterCount
+    exact_mappings:
+    - legacy_nfo:commentCharacterCount
+    domain: SourceCode
+    range: integer
+    multivalued: false
+    required: false
+  compressionType:
+    title: compressionType
+    description: The type of the compression. Values include, 'lossy' and 'lossless'.
+    slot_uri: nfo:compressionType
+    exact_mappings:
+    - legacy_nfo:compressionType
+    domain: Media
+    range: CompressionType
+    multivalued: false
+    required: false
+  conflicts:
+    title: conflicts
+    description: States that a piece of software is in conflict with another piece of software.
+    slot_uri: nfo:conflicts
+    exact_mappings:
+    - legacy_nfo:conflicts
+    domain: Software
+    range: Software
+    multivalued: true
+    required: false
+  containsBookmark:
+    title: contains bookmark
+    description: The folder contains a bookmark.
+    slot_uri: nfo:containsBookmark
+    exact_mappings:
+    - legacy_nfo:containsBookmark
+    domain: BookmarkFolder
+    range: Bookmark
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#hasLogicalPart
+  containsBookmarkFolder:
+    title: contains folder
+    description: The folder contains a bookmark folder.
+    slot_uri: nfo:containsBookmarkFolder
+    exact_mappings:
+    - legacy_nfo:containsBookmarkFolder
+    domain: BookmarkFolder
+    range: BookmarkFolder
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#hasLogicalPart
+  count:
+    title: count
+    description: A common superproperty for all properties signifying the amount of atomic
+      media data units. Examples of subproperties may include sampleCount and frameCount.
+    slot_uri: nfo:count
+    exact_mappings:
+    - legacy_nfo:count
+    domain: Media
+    range: integer
+    multivalued: true
+    required: false
+  definesClass:
+    title: definesClass
+    description: Name of a class defined in the source code file.
+    slot_uri: nfo:definesClass
+    exact_mappings:
+    - legacy_nfo:definesClass
+    domain: SourceCode
+    range: string
+    multivalued: true
+    required: false
+  definesFunction:
+    title: definesFunction
+    description: A name of a function/method defined in the given source code file.
+    slot_uri: nfo:definesFunction
+    exact_mappings:
+    - legacy_nfo:definesFunction
+    domain: SourceCode
+    range: string
+    multivalued: true
+    required: false
+  definesGlobalVariable:
+    title: definesGlobalVariable
+    description: Name of a global variable defined within the source code file.
+    slot_uri: nfo:definesGlobalVariable
+    exact_mappings:
+    - legacy_nfo:definesGlobalVariable
+    domain: SourceCode
+    range: string
+    multivalued: true
+    required: false
+  deletionDate:
+    title: deletionDate
+    description: The date and time of the deletion.
+    slot_uri: nfo:deletionDate
+    exact_mappings:
+    - legacy_nfo:deletionDate
+    domain: DeletedResource
+    range: datetime
+    multivalued: false
+    required: false
+  depiction:
+    title: depiction
+    description: Relates an information element to an image which depicts said element.
+    slot_uri: nfo:depiction
+    exact_mappings:
+    - legacy_nfo:depiction
+    range: Image
+    multivalued: true
+    required: false
+    inverse: depicts
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  depicts:
+    title: depicts
+    description: Relates an image to the information elements it depicts.
+    slot_uri: nfo:depicts
+    exact_mappings:
+    - legacy_nfo:depicts
+    domain: Image
+    range: Resource
+    multivalued: true
+    required: false
+    inverse: depiction
+  duration:
+    title: duration
+    description: Duration of a media piece.
+    slot_uri: nfo:duration
+    exact_mappings:
+    - legacy_nfo:duration
+    domain: Media
+    range: xsdDuration
+    multivalued: false
+    required: false
+  encoding:
+    title: encoding
+    description: The encoding used for the Embedded File. Examples might include BASE64 or
+      UUEncode
+    slot_uri: nfo:encoding
+    exact_mappings:
+    - legacy_nfo:encoding
+    domain: EmbeddedFileDataObject
+    range: string
+    multivalued: false
+    required: false
+  encryptionStatus:
+    title: encryptionStatus
+    description: The status of the encryption of the InformationElement.
+    slot_uri: nfo:encryptionStatus
+    exact_mappings:
+    - legacy_nfo:encryptionStatus
+    range: EncryptionStatus
+    multivalued: false
+    required: false
+    annotations:
+      domain_term: https://w3id.org/semanticdesktop/nie#InformationElement
+  fileCreated:
+    title: fileCreated
+    description: File creation date
+    slot_uri: nfo:fileCreated
+    exact_mappings:
+    - legacy_nfo:fileCreated
+    domain: FileDataObject
+    range: datetime
+    multivalued: false
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#created
+  fileLastAccessed:
+    title: fileLastAccessed
+    description: Time when the file was last accessed.
+    slot_uri: nfo:fileLastAccessed
+    exact_mappings:
+    - legacy_nfo:fileLastAccessed
+    domain: FileDataObject
+    range: datetime
+    multivalued: false
+    required: false
+    broad_mappings:
+    - http://purl.org/dc/elements/1.1/date
+  fileLastModified:
+    title: fileLastModified
+    description: last modification date
+    deprecated: The source marks this term as deprecated.
+    slot_uri: nfo:fileLastModified
+    exact_mappings:
+    - legacy_nfo:fileLastModified
+    domain: FileDataObject
+    range: datetime
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#lastModified
+  fileName:
+    title: fileName
+    description: Name of the file, together with the extension
+    slot_uri: nfo:fileName
+    exact_mappings:
+    - legacy_nfo:fileName
+    domain: FileDataObject
+    range: string
+    multivalued: false
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nao#prefLabel
+  fileOwner:
+    title: fileOwner
+    description: The owner of the file as defined by the file system access rights feature.
+    slot_uri: nfo:fileOwner
+    exact_mappings:
+    - legacy_nfo:fileOwner
+    domain: FileDataObject
+    range: Resource
+    multivalued: false
+    required: false
+    annotations:
+      range_term: https://w3id.org/semanticdesktop/nco#Contact
+  fileSize:
+    title: fileSize
+    description: 'The size of the file in bytes. For compressed files it means the size of
+      the packed file, not of the contents. For folders it means the aggregated size of all
+      contained files and folders '
+    slot_uri: nfo:fileSize
+    exact_mappings:
+    - legacy_nfo:fileSize
+    domain: FileDataObject
+    range: integer
+    multivalued: false
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#byteSize
+  fileUrl:
+    title: fileUrl
+    description: URL of the file. It points at the location of the file. In cases where creating
+      a simple file:// or http:// URL for a file is difficult (e.g. for files inside compressed
+      archives) the applications are encouraged to use conventions defined by Apache Commons
+      VFS Project at http://jakarta.apache.org/  commons/ vfs/ filesystems.html.
+    deprecated: The source marks this term as deprecated.
+    slot_uri: nfo:fileUrl
+    exact_mappings:
+    - legacy_nfo:fileUrl
+    domain: FileDataObject
+    range: Resource
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#url
+  filesystemType:
+    title: filesystemType
+    description: Type of filesystem such as ext3 and ntfs.
+    slot_uri: nfo:filesystemType
+    exact_mappings:
+    - legacy_nfo:filesystemType
+    domain: Filesystem
+    range: string
+    multivalued: false
+    required: false
+  fontFamily:
+    title: fontFamily
+    description: The name of the font family.
+    slot_uri: nfo:fontFamily
+    exact_mappings:
+    - legacy_nfo:fontFamily
+    domain: Font
+    range: string
+    multivalued: false
+    required: false
+  foundry:
+    title: foundry
+    description: The foundry, the organization that created the font.
+    slot_uri: nfo:foundry
+    exact_mappings:
+    - legacy_nfo:foundry
+    domain: Font
+    range: Resource
+    multivalued: false
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nco#creator
+    annotations:
+      range_term: https://w3id.org/semanticdesktop/nco#Contact
+  frameCount:
+    title: frameCount
+    description: The amount of frames in a video sequence.
+    slot_uri: nfo:frameCount
+    exact_mappings:
+    - legacy_nfo:frameCount
+    domain: Video
+    range: integer
+    multivalued: false
+    required: false
+    is_a: count
+  frameRate:
+    title: frameRate
+    description: Amount of video frames per second.
+    slot_uri: nfo:frameRate
+    exact_mappings:
+    - legacy_nfo:frameRate
+    domain: Video
+    range: float
+    multivalued: false
+    required: false
+    is_a: rate
+  freeSpace:
+    title: freeSpace
+    description: Unoccupied storage space of the filesystem.
+    slot_uri: nfo:freeSpace
+    exact_mappings:
+    - legacy_nfo:freeSpace
+    domain: Filesystem
+    range: integer
+    multivalued: false
+    required: false
+  frontChannels:
+    title: frontChannels
+    description: Number of front channels.
+    slot_uri: nfo:frontChannels
+    exact_mappings:
+    - legacy_nfo:frontChannels
+    range: integer
+    multivalued: false
+    required: false
+    is_a: channels
+    annotations:
+      domain_declared: 'false'
+  hasHash:
+    title: hasHash
+    description: Links the file with it's hash value.
+    slot_uri: nfo:hasHash
+    exact_mappings:
+    - legacy_nfo:hasHash
+    domain: FileDataObject
+    range: FileHash
+    multivalued: true
+    required: false
+    annotations:
+      userVisible: 'false'
+      source_property_type: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty
+  hasMediaFileListEntry:
+    title: hasMediaFileListEntry
+    description: This property is intended to point to an RDF list of MediaFiles.
+    slot_uri: nfo:hasMediaFileListEntry
+    exact_mappings:
+    - legacy_nfo:hasMediaFileListEntry
+    domain: MediaList
+    range: MediaFileListEntry
+    multivalued: true
+    required: false
+  hasMediaStream:
+    title: hasMediaStream
+    description: Connects a media container with a single media stream contained within.
+    slot_uri: nfo:hasMediaStream
+    exact_mappings:
+    - legacy_nfo:hasMediaStream
+    domain: Media
+    range: Resource
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#hasPart
+    annotations:
+      range_term: https://w3id.org/semanticdesktop/nie#DataObject
+  hashAlgorithm:
+    title: hashAlgorithm
+    description: Name of the algorithm used to compute the hash value. Examples might include
+      CRC32, MD5, SHA, TTH etc.
+    slot_uri: nfo:hashAlgorithm
+    exact_mappings:
+    - legacy_nfo:hashAlgorithm
+    domain: FileHash
+    range: string
+    multivalued: false
+    required: false
+  hashValue:
+    title: hashValue
+    description: The actual value of the hash.
+    slot_uri: nfo:hashValue
+    exact_mappings:
+    - legacy_nfo:hashValue
+    domain: FileHash
+    range: string
+    multivalued: false
+    required: true
+  height:
+    title: height
+    description: Visual content height in pixels.
+    slot_uri: nfo:height
+    exact_mappings:
+    - legacy_nfo:height
+    domain: Visual
+    range: integer
+    multivalued: false
+    required: false
+  horizontalResolution:
+    title: horizontalResolution
+    description: Horizontal resolution of an image (if printed). Expressed in DPI.
+    slot_uri: nfo:horizontalResolution
+    exact_mappings:
+    - legacy_nfo:horizontalResolution
+    domain: Image
+    range: integer
+    multivalued: false
+    required: false
+  interlaceMode:
+    title: interlaceMode
+    description: True if the image is interlaced, false if not.
+    slot_uri: nfo:interlaceMode
+    exact_mappings:
+    - legacy_nfo:interlaceMode
+    domain: Visual
+    range: boolean
+    multivalued: false
+    required: false
+  isPasswordProtected:
+    title: isPasswordProtected
+    description: States if a given resource is password-protected.
+    slot_uri: nfo:isPasswordProtected
+    exact_mappings:
+    - legacy_nfo:isPasswordProtected
+    domain: ArchiveItem
+    range: boolean
+    multivalued: false
+    required: false
+  lfeChannels:
+    title: lfeChannels
+    description: Number of Low Frequency Expansion (subwoofer) channels.
+    slot_uri: nfo:lfeChannels
+    exact_mappings:
+    - legacy_nfo:lfeChannels
+    range: integer
+    multivalued: false
+    required: false
+    is_a: channels
+    annotations:
+      domain_declared: 'false'
+  lineCount:
+    title: lineCount
+    description: The amount of lines in a text document
+    slot_uri: nfo:lineCount
+    exact_mappings:
+    - legacy_nfo:lineCount
+    domain: TextDocument
+    range: integer
+    multivalued: false
+    required: false
+  occupiedSpace:
+    title: occupiedSpace
+    description: Occupied storage space of the filesystem.
+    slot_uri: nfo:occupiedSpace
+    exact_mappings:
+    - legacy_nfo:occupiedSpace
+    domain: Filesystem
+    range: integer
+    multivalued: false
+    required: false
+  originalLocation:
+    title: originalLocation
+    description: The original location of the deleted resource.
+    slot_uri: nfo:originalLocation
+    exact_mappings:
+    - legacy_nfo:originalLocation
+    domain: DeletedResource
+    range: string
+    multivalued: false
+    required: false
+  pageCount:
+    title: pageCount
+    description: Number of pages.
+    slot_uri: nfo:pageCount
+    exact_mappings:
+    - legacy_nfo:pageCount
+    domain: PaginatedTextDocument
+    range: integer
+    multivalued: false
+    required: false
+  pageNumber:
+    title: pageNumber
+    description: Page linked by the bookmark.
+    slot_uri: nfo:pageNumber
+    exact_mappings:
+    - legacy_nfo:pageNumber
+    domain: Bookmark
+    range: integer
+    multivalued: false
+    required: false
+  paletteSize:
+    title: palette size
+    description: The number of colors defined in palette of the raster image.
+    slot_uri: nfo:paletteSize
+    exact_mappings:
+    - legacy_nfo:paletteSize
+    domain: RasterImage
+    range: integer
+    multivalued: false
+    required: false
+  permissions:
+    title: permissions
+    description: A string containing the permissions of a file. A feature common in many UNIX-like
+      operating systems.
+    slot_uri: nfo:permissions
+    exact_mappings:
+    - legacy_nfo:permissions
+    domain: FileDataObject
+    range: string
+    multivalued: false
+    required: false
+  programmingLanguage:
+    title: programmingLanguage
+    description: Indicates the name of the programming language this source code file is written
+      in. Examples might include 'C', 'C++', 'Java' etc.
+    slot_uri: nfo:programmingLanguage
+    exact_mappings:
+    - legacy_nfo:programmingLanguage
+    domain: SourceCode
+    range: string
+    multivalued: true
+    required: false
+  rate:
+    title: rate
+    description: A common superproperty for all properties specifying the media rate. Examples
+      of subproperties may include frameRate for video and sampleRate for audio. This property
+      is expressed in units per second.
+    slot_uri: nfo:rate
+    exact_mappings:
+    - legacy_nfo:rate
+    domain: Media
+    range: float
+    multivalued: true
+    required: false
+  rearChannels:
+    title: rearChannels
+    description: Number of rear channels.
+    slot_uri: nfo:rearChannels
+    exact_mappings:
+    - legacy_nfo:rearChannels
+    range: integer
+    multivalued: false
+    required: false
+    is_a: channels
+    annotations:
+      domain_declared: 'false'
+  sampleCount:
+    title: sampleCount
+    description: The amount of samples in an audio clip.
+    slot_uri: nfo:sampleCount
+    exact_mappings:
+    - legacy_nfo:sampleCount
+    domain: Audio
+    range: integer
+    multivalued: false
+    required: false
+    is_a: count
+  sampleRate:
+    title: sampleRate
+    description: The amount of audio samples per second.
+    slot_uri: nfo:sampleRate
+    exact_mappings:
+    - legacy_nfo:sampleRate
+    domain: Audio
+    range: float
+    multivalued: false
+    required: false
+    is_a: rate
+  sideChannels:
+    title: sideChannels
+    description: Number of side channels
+    slot_uri: nfo:sideChannels
+    exact_mappings:
+    - legacy_nfo:sideChannels
+    range: integer
+    multivalued: false
+    required: false
+    is_a: channels
+    annotations:
+      domain_declared: 'false'
+  streamPosition:
+    title: streamPosition
+    description: Stream position of the bookmark, suitable for e.g. audio books. Expressed
+      in milliseconds
+    slot_uri: nfo:streamPosition
+    exact_mappings:
+    - legacy_nfo:streamPosition
+    domain: Bookmark
+    range: integer
+    multivalued: false
+    required: false
+  supercedes:
+    title: supercedes
+    description: States that a piece of software supercedes another piece of software.
+    slot_uri: nfo:supercedes
+    exact_mappings:
+    - legacy_nfo:supercedes
+    domain: Software
+    range: Software
+    multivalued: true
+    required: false
+  totalSpace:
+    title: totalSpace
+    description: Total storage space of the filesystem, which can be different from nie:contentSize
+      because the latter includes filesystem format overhead.
+    slot_uri: nfo:totalSpace
+    exact_mappings:
+    - legacy_nfo:totalSpace
+    domain: Filesystem
+    range: integer
+    multivalued: false
+    required: false
+  uncompressedSize:
+    title: uncompressedSize
+    description: Uncompressed size of the content of a compressed file.
+    slot_uri: nfo:uncompressedSize
+    exact_mappings:
+    - legacy_nfo:uncompressedSize
+    domain: Archive
+    range: integer
+    multivalued: false
+    required: false
+  uuid:
+    title: uuid
+    description: Universally unique identifier of the filesystem. In the future, this property
+      may have its parent changed to a more generic class.
+    slot_uri: nfo:uuid
+    exact_mappings:
+    - legacy_nfo:uuid
+    domain: Filesystem
+    range: string
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#identifier
+  verticalResolution:
+    title: verticalResolution
+    description: Vertical resolution of an Image (if printed). Expressed in DPI
+    slot_uri: nfo:verticalResolution
+    exact_mappings:
+    - legacy_nfo:verticalResolution
+    domain: Image
+    range: integer
+    multivalued: false
+    required: false
+  width:
+    title: width
+    description: Visual content width in pixels.
+    slot_uri: nfo:width
+    exact_mappings:
+    - legacy_nfo:width
+    domain: Visual
+    range: integer
+    multivalued: false
+    required: false
+  wordCount:
+    title: wordCount
+    description: The amount of words in a text document.
+    slot_uri: nfo:wordCount
+    exact_mappings:
+    - legacy_nfo:wordCount
+    domain: TextDocument
+    range: integer
+    multivalued: false
+    required: false
+enums:
+  CompressionTypeEnum:
+    description: Individuals of the class CompressionType.
+    annotations:
+      instances_of: https://w3id.org/semanticdesktop/nfo#CompressionType
+    permissible_values:
+      losslessCompressionType:
+        title: losslessCompressionType
+        description: The source gives no description.
+        meaning: nfo:losslessCompressionType
+        exact_mappings:
+        - legacy_nfo:losslessCompressionType
+      lossyCompressionType:
+        title: lossyCompressionType
+        description: The source gives no description.
+        meaning: nfo:lossyCompressionType
+        exact_mappings:
+        - legacy_nfo:lossyCompressionType
+  EncryptionStatusEnum:
+    description: Individuals of the class EncryptionStatus.
+    annotations:
+      instances_of: https://w3id.org/semanticdesktop/nfo#EncryptionStatus
+    permissible_values:
+      decryptedStatus:
+        title: DecryptedStatus
+        description: The source gives no description.
+        meaning: nfo:decryptedStatus
+        exact_mappings:
+        - legacy_nfo:decryptedStatus
+      encryptedStatus:
+        title: EncryptedStatus
+        description: The source gives no description.
+        meaning: nfo:encryptedStatus
+        exact_mappings:
+        - legacy_nfo:encryptedStatus

@@ -31,3 +31,18 @@ nie:
   package: shared-desktop-ontologies
   version: 0.11.0-1
   license: 'BSD-style terms of the upstream LICENSE (upstream offers BSD-style or CC BY-SA 3.0): https://semanticdesktop.link/licence/'
+nfo:
+  source_file: sources/v011_nfo.trig.in
+  package: shared-desktop-ontologies
+  version: 0.11.0-1
+  license: 'BSD-style terms of the upstream LICENSE (upstream offers BSD-style or CC BY-SA 3.0): https://semanticdesktop.link/licence/'
+nuao:
+  source_file: sources/v011_nuao.trig.in
+  package: shared-desktop-ontologies
+  version: 0.11.0-1
+  license: 'BSD-style terms of the upstream LICENSE (upstream offers BSD-style or CC BY-SA 3.0): https://semanticdesktop.link/licence/'
+nso:
+  source_file: sources/v011_nso.trig.in
+  package: shared-desktop-ontologies
+  version: 0.11.0-1
+  license: 'BSD-style terms of the upstream LICENSE (upstream offers BSD-style or CC BY-SA 3.0): https://semanticdesktop.link/licence/'

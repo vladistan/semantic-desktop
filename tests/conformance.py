@@ -20,6 +20,7 @@ XSD_TYPES = {
     "boolean": "boolean",
     "integer": "integer",
     "int": "integer",
+    "long": "integer",
     "nonNegativeInteger": "integer",
     "float": "float",
     "double": "double",

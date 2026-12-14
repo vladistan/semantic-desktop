@@ -280,6 +280,11 @@ def test_duration_range(imported, project):
     assert base["types"]["xsdDuration"]["typeof"] == "string"
 
 
+def test_long_range_is_integer(imported):
+    draft = imported("ex:loose rdfs:range xsd:long .")
+    assert draft["slots"]["loose"]["range"] == "integer"
+
+
 def test_two_ranges_warn_and_keep_both(imported, capsys):
     slot = imported("ex:loose rdfs:range xsd:string, mod:Thing .")["slots"]["loose"]
     assert slot["range"] == "Resource"
@@ -314,7 +319,9 @@ def test_no_label_no_title(imported):
     assert "title" not in imported("")["classes"]["Aside"]
 
 
-@pytest.mark.parametrize("vocab", ["nco", "pimo", "tmo", "ncal", "nie", "nao", "nrl"])
+@pytest.mark.parametrize(
+    "vocab", ["nco", "pimo", "tmo", "ncal", "nie", "nao", "nrl", "nfo", "nuao", "nso"]
+)
 def test_every_archived_source_imports(tmp_path, monkeypatch, capsys, vocab):
     monkeypatch.setattr(import_vocab, "SCHEMA_DIR", tmp_path)
     shutil.copy(ROOT / "src/semanticdesktop/schema/base.yaml", tmp_path)

@@ -772,7 +772,7 @@ There can be multiple effectual periods.</skos:definition>
     <skos:definition>Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#hasFolder"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/pimo"/>
-    <pimo:range_term>http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder</pimo:range_term>
+    <pimo:range_term>https://w3id.org/semanticdesktop/nfo#Folder</pimo:range_term>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/pimo#hasGlobalNamespace">
     <dcterms:title>global namespace</dcterms:title>

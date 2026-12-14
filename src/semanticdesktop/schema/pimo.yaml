@@ -657,7 +657,7 @@ slots:
     multivalued: true
     required: false
     annotations:
-      range_term: http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder
+      range_term: https://w3id.org/semanticdesktop/nfo#Folder
   hasGlobalNamespace:
     title: global namespace
     description: The global namespace of this user using the semdesk uri scheme, based on

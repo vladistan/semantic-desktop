@@ -38,6 +38,7 @@ TYPES = {
     XSD.boolean: "boolean",
     XSD.integer: "integer",
     XSD.int: "integer",
+    XSD.long: "integer",
     XSD.nonNegativeInteger: "integer",
     XSD.float: "float",
     XSD.double: "double",

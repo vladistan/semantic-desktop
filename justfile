@@ -4,7 +4,7 @@
 kroki_server := env('KROKI_SERVER', '')
 
 # Vocabulary modules; a module is added with its schema file.
-modules := "nrl nao nie nco pimo tmo"
+modules := "nrl nao nie nco pimo tmo nfo nuao nso"
 
 pkg := "src/semanticdesktop"
 source_schema_dir := pkg / "schema"
@@ -120,7 +120,7 @@ gen-datadict: _require-kroki _clean-datadict
         tmp/erd-schema/$m.yaml > $dir/index.md 2> $log || { cat $log >&2; exit 1; }
       cat $log >&2
       uv run --group dev python scripts/anchor_deprecated.py $dir/index.md
-      if grep -q "Failed to render" $log; then
+      if grep -q '```mermaid' $dir/index.md; then
         echo "error: the diagram server refused a render; the page holds inline Mermaid" >&2; exit 1; fi
       test -s $dir/images/erd_diagram.svg \
         || { echo "error: $dir/images/erd_diagram.svg is missing or empty" >&2; exit 1; }

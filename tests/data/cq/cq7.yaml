@@ -26,3 +26,19 @@ nie:
   - coreGraph
   not_deprecated:
   - DataObject
+nfo:
+  deprecated:
+  - FilesystemImage
+  - fileLastModified
+  - fileUrl
+  not_deprecated:
+  - Application
+nuao:
+  deprecated:
+  - duration
+  not_deprecated:
+  - DesktopEvent
+nso:
+  deprecated: []
+  not_deprecated:
+  - sharedWithContact

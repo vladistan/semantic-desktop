@@ -18,3 +18,9 @@ http://www.semanticdesktop.org/ontologies/2007/08/15/nao#creator:
 - https://w3id.org/semanticdesktop/nao#creator
 http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#Graph:
 - https://w3id.org/semanticdesktop/nrl#Graph
+http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Application:
+- https://w3id.org/semanticdesktop/nfo#Application
+http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#DesktopEvent:
+- https://w3id.org/semanticdesktop/nuao#DesktopEvent
+http://www.semanticdesktop.org/ontologies/2009/11/08/nso#sharedWithContact:
+- https://w3id.org/semanticdesktop/nso#sharedWithContact

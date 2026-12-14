@@ -1,0 +1,321 @@
+# Copyright 2007, NEPOMUK Consortium
+# Copyright 2007-2009, DFKI
+# Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+# Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+# Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+# Copyright 2010, Andrew Lake <jamboarder@yahoo.com>
+# Licence: https://semanticdesktop.link/licence/
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix legacy_nuao: <http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#> .
+@prefix linkml: <https://w3id.org/linkml/> .
+@prefix nuao: <https://w3id.org/semanticdesktop/nuao#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+nuao:firstModification a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "firstModification" ;
+    dcterms:title "first modification event" ;
+    rdfs:range linkml:Datetime ;
+    skos:definition "The start time of the first modification" ;
+    skos:exactMatch legacy_nuao:firstModification ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nuao> ;
+    nuao:domain_term "http://www.w3.org/2000/01/rdf-schema#Resource" .
+
+nuao:firstUsage a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "firstUsage" ;
+    dcterms:title "first usage" ;
+    rdfs:range linkml:Datetime ;
+    rdfs:subPropertyOf nuao:firstEvent ;
+    skos:definition "The start time of the first usage" ;
+    skos:exactMatch legacy_nuao:firstUsage ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nuao> ;
+    nuao:domain_term "http://www.w3.org/2000/01/rdf-schema#Resource" .
+
+nuao:lastModification a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "lastModification" ;
+    dcterms:title "last modification" ;
+    rdfs:range linkml:Datetime ;
+    skos:definition "The start time of the last modification" ;
+    skos:exactMatch legacy_nuao:lastModification ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nuao> ;
+    nuao:domain_term "http://www.w3.org/2000/01/rdf-schema#Resource" .
+
+nuao:lastUsage a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "lastUsage" ;
+    dcterms:title "last usage" ;
+    rdfs:range linkml:Datetime ;
+    rdfs:subPropertyOf nuao:lastEvent ;
+    skos:definition "The start time of the last usage" ;
+    skos:exactMatch legacy_nuao:lastUsage ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nuao> ;
+    nuao:domain_term "http://www.w3.org/2000/01/rdf-schema#Resource" .
+
+nuao:modificationCount a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "modificationCount" ;
+    dcterms:title "modification count" ;
+    rdfs:range linkml:Integer ;
+    skos:definition "The total number of modifications" ;
+    skos:exactMatch legacy_nuao:modificationCount ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nuao> ;
+    nuao:domain_term "http://www.w3.org/2000/01/rdf-schema#Resource" .
+
+nuao:totalFocusDuration a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "totalFocusDuration" ;
+    dcterms:title "total focus duration" ;
+    rdfs:range <https://w3id.org/semanticdesktop/base#XsdDuration> ;
+    skos:definition "The total amount of time a resource was in focus during a UsageEvent. This property should be used to 'compress' several FocusEvent instances into the essential information." ;
+    skos:exactMatch legacy_nuao:totalFocusDuration ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nuao> ;
+    nuao:domain_term "http://www.w3.org/2000/01/rdf-schema#UsageEvent" .
+
+nuao:totalModificationDuration a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "totalModificationDuration" ;
+    dcterms:title "modification count" ;
+    rdfs:range <https://w3id.org/semanticdesktop/base#XsdDuration> ;
+    skos:definition "The total duration of all modifications" ;
+    skos:exactMatch legacy_nuao:totalModificationDuration ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nuao> ;
+    nuao:domain_term "http://www.w3.org/2000/01/rdf-schema#Resource" .
+
+nuao:totalUsageDuration a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "totalUsageDuration" ;
+    dcterms:title "usage count" ;
+    rdfs:range <https://w3id.org/semanticdesktop/base#XsdDuration> ;
+    rdfs:subPropertyOf nuao:totalEventDuration ;
+    skos:definition "The total duration of all usages" ;
+    skos:exactMatch legacy_nuao:totalUsageDuration ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nuao> ;
+    nuao:domain_term "http://www.w3.org/2000/01/rdf-schema#Resource" .
+
+nuao:usageCount a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "usageCount" ;
+    dcterms:title "usage count" ;
+    rdfs:range linkml:Integer ;
+    rdfs:subPropertyOf nuao:eventCount ;
+    skos:definition "The total number of usages" ;
+    skos:exactMatch legacy_nuao:usageCount ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nuao> ;
+    nuao:domain_term "http://www.w3.org/2000/01/rdf-schema#Resource" .
+
+<https://w3id.org/semanticdesktop/base#id> a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "id" ;
+    rdfs:range linkml:Uriorcurie ;
+    skos:definition "Identifier of a resource." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/base> .
+
+nuao:FocusEvent a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "FocusEvent" ;
+    dcterms:title "focus event" ;
+    rdfs:subClassOf nuao:DesktopEvent ;
+    skos:definition "An event which refers to the timespan in which a resource was in the focus of the user." ;
+    skos:exactMatch legacy_nuao:FocusEvent,
+        nuao:FocusEvent ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nuao> .
+
+nuao:ModificationEvent a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "ModificationEvent" ;
+    dcterms:title "desktop event" ;
+    rdfs:subClassOf nuao:DesktopEvent ;
+    skos:definition "An event that lead to changes of the resource that are meaningful to the user" ;
+    skos:exactMatch legacy_nuao:ModificationEvent,
+        nuao:ModificationEvent ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nuao> .
+
+nuao:UsageEvent a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "UsageEvent" ;
+    dcterms:title "desktop event" ;
+    rdfs:subClassOf nuao:DesktopEvent ;
+    skos:definition "An event of primary or intended use of the resource by the user. Primary or intended use is defined as the use by the consumer of the resource, such as watching a movie or listening to a song. Not to be confused with a low-level read on a file." ;
+    skos:exactMatch legacy_nuao:UsageEvent,
+        nuao:UsageEvent ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nuao> .
+
+nuao:duration a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "duration" ;
+    dcterms:title "duration" ;
+    rdfs:domain nuao:Event ;
+    rdfs:range <https://w3id.org/semanticdesktop/base#XsdDuration> ;
+    skos:definition "Duration of the event. Deprecated in favor of nuao:end." ;
+    skos:exactMatch legacy_nuao:duration ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nuao> .
+
+nuao:end a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "end" ;
+    dcterms:title "end time" ;
+    rdfs:domain nuao:Event ;
+    rdfs:range linkml:Datetime ;
+    skos:definition "The time the event finished" ;
+    skos:exactMatch legacy_nuao:end ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nuao> .
+
+nuao:eventCount a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "eventCount" ;
+    dcterms:title "event count" ;
+    rdfs:range linkml:Integer ;
+    skos:definition "The total number of events" ;
+    skos:exactMatch legacy_nuao:eventCount ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nuao> ;
+    nuao:domain_term "http://www.w3.org/2000/01/rdf-schema#Resource" .
+
+nuao:firstEvent a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "firstEvent" ;
+    dcterms:title "first event" ;
+    rdfs:range linkml:Datetime ;
+    skos:definition "The start time of the first event" ;
+    skos:exactMatch legacy_nuao:firstEvent ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nuao> ;
+    nuao:domain_term "http://www.w3.org/2000/01/rdf-schema#Resource" .
+
+nuao:initiatingAgent a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "initiatingAgent" ;
+    dcterms:title "initiating agent" ;
+    rdfs:domain nuao:Event ;
+    rdfs:range rdfs:Resource ;
+    rdfs:subPropertyOf nuao:involves ;
+    skos:definition "Relates an event to the agent initiating the event." ;
+    skos:exactMatch legacy_nuao:initiatingAgent ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nuao> ;
+    nuao:range_term "https://w3id.org/semanticdesktop/nao#Agent" .
+
+nuao:lastEvent a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "lastEvent" ;
+    dcterms:title "last event" ;
+    rdfs:range linkml:Datetime ;
+    skos:definition "The start time of the last event" ;
+    skos:exactMatch legacy_nuao:lastEvent ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nuao> ;
+    nuao:domain_term "http://www.w3.org/2000/01/rdf-schema#Resource" .
+
+nuao:start a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "start" ;
+    dcterms:title "start time" ;
+    rdfs:domain nuao:Event ;
+    rdfs:range linkml:Datetime ;
+    skos:definition "The time of the start of the event" ;
+    skos:exactMatch legacy_nuao:start ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nuao> .
+
+nuao:targettedResource a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "targettedResource" ;
+    dcterms:title "targetted resource" ;
+    rdfs:domain nuao:Event ;
+    rdfs:range rdfs:Resource ;
+    rdfs:subPropertyOf nuao:involves ;
+    skos:definition "Relates an event to the resource that was targetted in the event." ;
+    skos:exactMatch legacy_nuao:targettedResource ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nuao> ;
+    nuao:range_term "https://w3id.org/semanticdesktop/nie#InformationElement" .
+
+nuao:totalEventDuration a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "totalEventDuration" ;
+    dcterms:title "event count" ;
+    rdfs:range <https://w3id.org/semanticdesktop/base#XsdDuration> ;
+    skos:definition "The total duration of all events" ;
+    skos:exactMatch legacy_nuao:totalEventDuration ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nuao> ;
+    nuao:domain_term "http://www.w3.org/2000/01/rdf-schema#Resource" .
+
+nuao:involves a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "involves" ;
+    dcterms:title "involves" ;
+    rdfs:domain nuao:Event ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "Relates an event to the resources that are involved in the event." ;
+    skos:exactMatch legacy_nuao:involves ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nuao> .
+
+rdfs:Resource a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Resource" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty <https://w3id.org/semanticdesktop/base#id> ] ;
+    skos:definition "Anything that has an identifier; the root of every module." ;
+    skos:exactMatch <https://w3id.org/semanticdesktop/base#Resource> ;
+    skos:inScheme <https://w3id.org/semanticdesktop/base> .
+
+nuao:DesktopEvent a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "DesktopEvent" ;
+    dcterms:title "desktop event" ;
+    rdfs:subClassOf nuao:Event ;
+    skos:definition "A desktop event: activity performed by an user. A \"hook\" class that should be extended by other ontologies such as desktop service ontology to specify which application or service was involved in the desktop event." ;
+    skos:exactMatch legacy_nuao:DesktopEvent,
+        nuao:DesktopEvent ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nuao> .
+
+<https://w3id.org/semanticdesktop/base#XsdDuration> a owl:Class,
+        linkml:TypeDefinition ;
+    rdfs:subClassOf linkml:String .
+
+nuao:Event a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Event" ;
+    dcterms:title "event" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nuao:start ],
+        [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty nuao:initiatingAgent ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty nuao:targettedResource ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nuao:duration ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nuao:end ],
+        rdfs:Resource ;
+    skos:definition "An event: activity that have a specific start datetime and possibly a duration" ;
+    skos:exactMatch legacy_nuao:Event,
+        nuao:Event ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nuao> ;
+    nuao:userVisible "false" .
+
+<https://w3id.org/semanticdesktop/nuao> a owl:Ontology ;
+    rdfs:label "nuao" ;
+    dcterms:license <https://semanticdesktop.link/licence/> ;
+    dcterms:rights """Copyright 2007, NEPOMUK Consortium
+Copyright 2007-2009, DFKI
+Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+Copyright 2010, Andrew Lake <jamboarder@yahoo.com>""" ;
+    dcterms:source <https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nuao/nuao.trig.in> ;
+    dcterms:title "NUAO vocabulary" ;
+    pav:version "0.1.0" ;
+    rdfs:seeAlso <https://oscaf.sourceforge.net/nuao.html>,
+        <https://semanticdesktop.link/original/oscaf/nuao.html> ;
+    skos:definition "The NUAO vocabulary, adapted from its upstream source." ;
+    nuao:source_file "sources/v011_nuao.trig.in" ;
+    nuao:upstream_package "shared-desktop-ontologies" ;
+    nuao:upstream_version "0.11.0-1" .
+

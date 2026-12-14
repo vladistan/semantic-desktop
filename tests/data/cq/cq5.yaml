@@ -36,3 +36,19 @@ nie:
   - DataSource
   - dataSource
   - coreGraph
+nfo:
+  missing: []
+  present:
+  - Application
+  - Archive
+  - aspectRatio
+nuao:
+  missing: []
+  present:
+  - DesktopEvent
+  - Event
+  - duration
+nso:
+  missing: []
+  present:
+  - sharedWithContact
