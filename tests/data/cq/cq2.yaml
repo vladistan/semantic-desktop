@@ -578,3 +578,103 @@ nso:
   properties:
   - sharedWithContact
   - sharedWithGroup
+ndo:
+  classes:
+  - DownloadEvent
+  - P2PFile
+  - Torrent
+  - TorrentedFile
+  properties:
+  - copiedFrom
+  - referrer
+nmm:
+  classes:
+  - Movie
+  - MusicAlbum
+  - MusicPiece
+  - TVSeason
+  - TVSeries
+  - TVShow
+  properties:
+  - actor
+  - albumArtist
+  - albumConductor
+  - albumGain
+  - albumPeakGain
+  - albumProducer
+  - albumTrackCount
+  - artwork
+  - assistantDirector
+  - audienceRating
+  - beatsPerMinute
+  - cinematographer
+  - composer
+  - director
+  - episodeNumber
+  - genre
+  - hasEpisode
+  - hasSeason
+  - hasSeasonEpisode
+  - internationalStandardRecordingCode
+  - isPartOfSeason
+  - lyricist
+  - musicAlbum
+  - musicBrainzAlbumID
+  - musicBrainzTrackID
+  - musicCDIdentifier
+  - performer
+  - producer
+  - releaseDate
+  - season
+  - seasonNumber
+  - seasonOf
+  - series
+  - setNumber
+  - setSize
+  - synopsis
+  - trackGain
+  - trackNumber
+  - trackPeakGain
+  - writer
+nmo:
+  classes:
+  - Email
+  - IMMessage
+  - Mailbox
+  - MailboxDataObject
+  - Message
+  - MessageHeader
+  - MimeEntity
+  properties:
+  - bcc
+  - cc
+  - contentMimeType
+  - emailBcc
+  - emailCc
+  - emailTo
+  - from
+  - hasAttachment
+  - headerName
+  - headerValue
+  - htmlMessageContent
+  - inReplyTo
+  - isRead
+  - messageFrom
+  - messageHeader
+  - messageId
+  - messageRecipient
+  - messageReplyTo
+  - messageSender
+  - messageSubject
+  - plainTextMessageContent
+  - primaryMessageRecipient
+  - primaryRecipient
+  - receivedDate
+  - recipient
+  - references
+  - replyTo
+  - secondaryMessageRecipient
+  - secondaryRecipient
+  - sender
+  - sentDate
+  - to

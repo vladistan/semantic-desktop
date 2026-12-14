@@ -320,7 +320,22 @@ def test_no_label_no_title(imported):
 
 
 @pytest.mark.parametrize(
-    "vocab", ["nco", "pimo", "tmo", "ncal", "nie", "nao", "nrl", "nfo", "nuao", "nso"]
+    "vocab",
+    [
+        "nco",
+        "pimo",
+        "tmo",
+        "ncal",
+        "nie",
+        "nao",
+        "nrl",
+        "nfo",
+        "nuao",
+        "nso",
+        "ndo",
+        "nmm",
+        "nmo",
+    ],
 )
 def test_every_archived_source_imports(tmp_path, monkeypatch, capsys, vocab):
     monkeypatch.setattr(import_vocab, "SCHEMA_DIR", tmp_path)

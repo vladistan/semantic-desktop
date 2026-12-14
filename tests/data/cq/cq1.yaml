@@ -24,3 +24,9 @@ http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#DesktopEvent:
 - https://w3id.org/semanticdesktop/nuao#DesktopEvent
 http://www.semanticdesktop.org/ontologies/2009/11/08/nso#sharedWithContact:
 - https://w3id.org/semanticdesktop/nso#sharedWithContact
+http://www.semanticdesktop.org/ontologies/2010/04/30/ndo#DownloadEvent:
+- https://w3id.org/semanticdesktop/ndo#DownloadEvent
+http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#Movie:
+- https://w3id.org/semanticdesktop/nmm#Movie
+http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#Email:
+- https://w3id.org/semanticdesktop/nmo#Email

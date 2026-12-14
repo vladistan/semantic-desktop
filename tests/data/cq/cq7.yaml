@@ -42,3 +42,25 @@ nso:
   deprecated: []
   not_deprecated:
   - sharedWithContact
+ndo:
+  deprecated: []
+  not_deprecated:
+  - DownloadEvent
+nmm:
+  deprecated:
+  - season
+  not_deprecated:
+  - Movie
+nmo:
+  deprecated:
+  - bcc
+  - cc
+  - from
+  - primaryRecipient
+  - recipient
+  - replyTo
+  - secondaryRecipient
+  - sender
+  - to
+  not_deprecated:
+  - Email

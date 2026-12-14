@@ -1,0 +1,91 @@
+id: https://w3id.org/semanticdesktop/ndo
+name: ndo
+title: NDO vocabulary
+description: The NDO vocabulary, adapted from its upstream source.
+version: 0.1.0
+license: 'BSD-style terms of the upstream LICENSE (upstream offers BSD-style or CC BY-SA 3.0):
+  https://semanticdesktop.link/licence/'
+source: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/ndo/ndo.trig.in
+annotations:
+  source_file: sources/v011_ndo.trig.in
+  upstream_package: shared-desktop-ontologies
+  upstream_version: 0.11.0-1
+see_also:
+- https://oscaf.sourceforge.net/ndo.html
+- https://semanticdesktop.link/original/oscaf/ndo.html
+prefixes:
+  linkml: https://w3id.org/linkml/
+  ndo: https://w3id.org/semanticdesktop/ndo#
+  legacy_ndo: http://www.semanticdesktop.org/ontologies/2010/04/30/ndo#
+default_prefix: ndo
+default_range: string
+imports:
+- linkml:types
+- base
+classes:
+  DownloadEvent:
+    title: download event
+    description: A single event (from the point of view of the user) of downloading of a file
+      or a set of files. Use nuao:involves to indicate the files involved. The event is assigned
+      to downloaded copies of files. Can be assigned to multiple files.
+    class_uri: ndo:DownloadEvent
+    exact_mappings:
+    - legacy_ndo:DownloadEvent
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nuao#DesktopEvent
+    slots:
+    - referrer
+  P2PFile:
+    title: P2P file
+    description: A file available via a peer-to-peer network
+    class_uri: ndo:P2PFile
+    exact_mappings:
+    - legacy_ndo:P2PFile
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nfo#RemoteDataObject
+  Torrent:
+    title: torrent
+    description: A .torrent file which contains references(ndo:TorrentedFile) to files available
+      via BitTorrent. The references are pointed to via nie:hasLogicalPart
+    class_uri: ndo:Torrent
+    exact_mappings:
+    - legacy_ndo:Torrent
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#InformationElement
+  TorrentedFile:
+    title: torrented file
+    description: A file available via a BitTorrent peer-to-peer network
+    class_uri: ndo:TorrentedFile
+    exact_mappings:
+    - legacy_ndo:TorrentedFile
+    is_a: P2PFile
+slots:
+  copiedFrom:
+    title: copied from
+    description: Links a DataObject with its copy. This relation means that originally the
+      Data Objects were copies but might have changed subsequentially.
+    slot_uri: ndo:copiedFrom
+    exact_mappings:
+    - legacy_ndo:copiedFrom
+    range: Resource
+    multivalued: true
+    required: false
+    annotations:
+      domain_term: https://w3id.org/semanticdesktop/nie#DataObject
+      range_term: https://w3id.org/semanticdesktop/nie#DataObject
+  referrer:
+    title: referrer
+    description: Points to the Information Element that contained the link to the download
+      source which was used in the download event.
+    slot_uri: ndo:referrer
+    exact_mappings:
+    - legacy_ndo:referrer
+    domain: DownloadEvent
+    range: Resource
+    multivalued: true
+    required: false
+    annotations:
+      range_term: https://w3id.org/semanticdesktop/nie#InformationElement

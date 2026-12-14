@@ -22,6 +22,9 @@ each vocabulary module is added with its schema file.
 | NFO, files | `src/semanticdesktop/schema/nfo.yaml` | `sources/v011_nfo.trig.in` |
 | NUAO, user actions | `src/semanticdesktop/schema/nuao.yaml` | `sources/v011_nuao.trig.in` |
 | NSO, sharing | `src/semanticdesktop/schema/nso.yaml` | `sources/v011_nso.trig.in` |
+| NDO, downloads | `src/semanticdesktop/schema/ndo.yaml` | `sources/v011_ndo.trig.in` |
+| NMM, multimedia | `src/semanticdesktop/schema/nmm.yaml` | `sources/v011_nmm.trig.in` |
+| NMO, messages | `src/semanticdesktop/schema/nmo.yaml` | `sources/v011_nmo.trig.in` |
 | NCAL, calendar | none yet | `sources/v011_ncal.trig.in` |
 
 `sources/index.yaml` records the origin of every file in `sources/`.

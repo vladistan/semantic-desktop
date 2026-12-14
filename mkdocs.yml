@@ -79,6 +79,9 @@ nav:
     - NFO: nfo/index.md
     - NUAO: nuao/index.md
     - NSO: nso/index.md
+    - NDO: ndo/index.md
+    - NMM: nmm/index.md
+    - NMO: nmo/index.md
   - Data dictionary:
     - NRL: nrl/datadict/index.md
     - NAO: nao/datadict/index.md
@@ -89,6 +92,9 @@ nav:
     - NFO: nfo/datadict/index.md
     - NUAO: nuao/datadict/index.md
     - NSO: nso/datadict/index.md
+    - NDO: ndo/datadict/index.md
+    - NMM: nmm/datadict/index.md
+    - NMO: nmo/datadict/index.md
   - Original files: original/index.md
   - Licence: licence.md
   - Changelog: changelog.md

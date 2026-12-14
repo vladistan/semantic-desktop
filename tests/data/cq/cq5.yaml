@@ -52,3 +52,21 @@ nso:
   missing: []
   present:
   - sharedWithContact
+ndo:
+  missing: []
+  present:
+  - DownloadEvent
+  - P2PFile
+  - copiedFrom
+nmm:
+  missing: []
+  present:
+  - Movie
+  - MusicAlbum
+  - actor
+nmo:
+  missing: []
+  present:
+  - Email
+  - IMMessage
+  - bcc

@@ -9,7 +9,20 @@ import pytest
 import yaml
 
 ROOT = Path(__file__).parent.parent
-MODULES = ("nrl", "nao", "nie", "nco", "pimo", "tmo", "nfo", "nuao", "nso")
+MODULES = (
+    "nrl",
+    "nao",
+    "nie",
+    "nco",
+    "pimo",
+    "tmo",
+    "nfo",
+    "nuao",
+    "nso",
+    "ndo",
+    "nmm",
+    "nmo",
+)
 
 
 def page(root, path):
@@ -112,11 +125,22 @@ def test_listing_page_holds_the_notices(built_site, folder):
     [
         "nco http://www.semanticdesktop.org/ontologies/2007/03/22/nco# https://w3id.org/semanticdesktop/nco#",
         "ncal http://www.semanticdesktop.org/ontologies/2007/04/02/ncal# not yet modelled",
-        "ndo not recorded not yet modelled",
+        "nexif http://www.semanticdesktop.org/ontologies/2007/05/10/nexif# not yet modelled",
     ],
 )
 def test_vocabularies_page_names_each_upstream_vocabulary(built_site, row):
     assert row in text_of(page(built_site, "vocabularies/index.html"))
+
+
+def test_vocabulary_without_a_known_namespace_is_not_recorded(tmp_path):
+    listing = tmp_path / gen_pages.LISTING
+    listing.parent.mkdir(parents=True)
+    listing.write_text(
+        'href="/src/shared-desktop-ontologies/0.11.0-1/xyz"', encoding="utf-8"
+    )
+    assert "xyz not recorded not yet modelled" in text_of(
+        gen_pages.vocabulary_page(tmp_path)
+    )
 
 
 def test_missing_page_lists_the_modules(built_site):
