@@ -1,6 +1,6 @@
 """Add the vocabulary switcher and the page links to every page of the site.
 
-The vocabularies come from `extra.vocabularies` in mkdocs.yml.
+The vocabularies come from `extra` in mkdocs.yml.
 """
 
 from typing import NamedTuple
@@ -34,8 +34,15 @@ def locate(url, codes):
     return code, folder
 
 
-def navigation(url, groups):
+def unmodelled(groups, upstream):
+    """Return the upstream vocabularies that no switcher group lists."""
+    listed = names(groups)
+    return {code.upper(): name for code, name in upstream.items() if code not in listed}
+
+
+def navigation(url, extra):
     """Return the template values for a page; the switcher keeps the page type."""
+    groups = extra["vocabularies"]
     found = names(groups)
     code, folder = locate(url, found)
     switcher = {
@@ -49,7 +56,12 @@ def navigation(url, groups):
         Link(f"{code}/{f}", label, label, f == folder) for f, label in PAGES if code
     ]
     heading = f"{code.upper()} · {found[code]}" if code else ""
-    return {"switcher": switcher, "page_links": pages, "vocabulary": heading}
+    return {
+        "switcher": switcher,
+        "unmodelled": unmodelled(groups, extra["upstream_vocabularies"]),
+        "page_links": pages,
+        "vocabulary": heading,
+    }
 
 
 def page_title(values, url, title):
@@ -61,7 +73,7 @@ def page_title(values, url, title):
 
 
 def on_page_context(context, page, config, nav):
-    values = navigation(page.url, config["extra"]["vocabularies"])
+    values = navigation(page.url, config["extra"])
     if values["vocabulary"]:
         page.meta["title"] = page_title(values, page.url, page.title)
     context.update(values)
@@ -70,5 +82,5 @@ def on_page_context(context, page, config, nav):
 
 def on_template_context(context, template_name, config):
     # The 404 page is a template with no page of its own.
-    context.update(navigation("", config["extra"]["vocabularies"]))
+    context.update(navigation("", config["extra"]))
     return context

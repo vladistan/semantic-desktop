@@ -8,7 +8,13 @@ import pytest
 import yaml
 
 ROOT = Path(__file__).parent.parent
-GROUPS = {"Core": {"nrl": "Representation"}, "Personal": {"nco": "Contacts"}}
+EXTRA = {
+    "vocabularies": {
+        "Core": {"nrl": "Representation"},
+        "Personal": {"nco": "Contacts"},
+    },
+    "upstream_vocabularies": {"nco": "Contacts", "nfo": "File"},
+}
 
 
 @pytest.mark.parametrize(
@@ -26,7 +32,7 @@ def test_locate(url, found):
 
 
 def test_switcher_keeps_the_page_type():
-    values = nav_hook.navigation("nco/datadict/", GROUPS)
+    values = nav_hook.navigation("nco/datadict/", EXTRA)
 
     links = [link for group in values["switcher"].values() for link in group]
     assert [(link.url, link.current) for link in links] == [
@@ -39,7 +45,7 @@ def test_switcher_keeps_the_page_type():
 
 
 def test_other_pages_have_no_page_links():
-    values = nav_hook.navigation("licence/", GROUPS)
+    values = nav_hook.navigation("licence/", EXTRA)
 
     assert values["page_links"] == []
     assert values["vocabulary"] == ""
@@ -52,6 +58,20 @@ def test_switcher_lists_every_module_once():
     listed = sorted(code for group in groups for code in group)
 
     assert listed == gen_pages.module_names(ROOT)
+
+
+def test_a_listed_vocabulary_leaves_the_unmodelled_group():
+    assert nav_hook.navigation("", EXTRA)["unmodelled"] == {"NFO": "File"}
+
+
+def test_switcher_covers_every_upstream_vocabulary():
+    config = yaml.safe_load((ROOT / "mkdocs.yml").read_text(encoding="utf-8"))
+    extra = config["extra"]
+
+    shown = set(nav_hook.names(extra["vocabularies"]))
+    shown |= set(extra["upstream_vocabularies"])
+
+    assert shown == set(gen_pages.vocabularies(ROOT))
 
 
 @pytest.mark.parametrize(
@@ -73,3 +93,21 @@ def test_not_found_page_has_the_switcher(built_site):
     content = (built_site / "site/404.html").read_text(encoding="utf-8")
 
     assert 'href="/nco/"' in content
+
+
+def test_built_rail_shows_unmodelled_vocabularies_without_links(built_site):
+    content = (built_site / "site/nco/index.html").read_text(encoding="utf-8")
+    rail = content.split('class="sd-rail"')[1].split("</nav>")[0]
+
+    assert "<strong>NFO</strong> File</span>" in rail
+    assert "nfo/" not in rail
+    assert "vocabularies/" not in rail
+
+
+def test_built_rail_puts_home_above_the_groups(built_site):
+    content = (built_site / "site/nco/index.html").read_text(encoding="utf-8")
+    rail = content.split('class="sd-rail"')[1].split("</nav>")[0]
+    links = rail.split('class="sd-rail__site"')[1]
+
+    assert rail.index(">Home</a>") < rail.index("Foundation")
+    assert ">Home</a>" not in links

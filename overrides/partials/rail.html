@@ -4,6 +4,11 @@
     <span>{{ config.site_name }}</span>
   </a>
   <div class="sd-rail__body">
+    <ul>
+      <li>
+        <a href="{{ nav.homepage.url | url }}"{% if nav.homepage.active %} aria-current="page"{% endif %}>Home</a>
+      </li>
+    </ul>
     {% for group, links in switcher.items() %}
       <p class="sd-rail__group">{{ group }}</p>
       <ul>
@@ -16,6 +21,14 @@
         {% endfor %}
       </ul>
     {% endfor %}
+    {% if unmodelled %}
+      <p class="sd-rail__group">Not yet modelled</p>
+      <ul>
+        {% for code, name in unmodelled.items() %}
+          <li><span aria-disabled="true"><strong>{{ code }}</strong> {{ name }}</span></li>
+        {% endfor %}
+      </ul>
+    {% endif %}
     {# Narrow screens have no right column, so the drawer lists the sections. #}
     {% if page and page.toc %}
       <div class="sd-rail__toc">
@@ -31,7 +44,7 @@
     {% endif %}
   </div>
   <ul class="sd-rail__site">
-    {% for item in nav %}
+    {% for item in nav if item != nav.homepage %}
       <li>
         <a href="{{ item.url | url }}"{% if item.active %} aria-current="page"{% endif %}>{{ item.title }}</a>
       </li>
