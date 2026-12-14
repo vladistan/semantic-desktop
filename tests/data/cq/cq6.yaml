@@ -61,3 +61,18 @@ nmo:
   package: shared-desktop-ontologies
   version: 0.11.0-1
   license: 'BSD-style terms of the upstream LICENSE (upstream offers BSD-style or CC BY-SA 3.0): https://semanticdesktop.link/licence/'
+ncal:
+  source_file: sources/v011_ncal.trig.in
+  package: shared-desktop-ontologies
+  version: 0.11.0-1
+  license: 'BSD-style terms of the upstream LICENSE (upstream offers BSD-style or CC BY-SA 3.0): https://semanticdesktop.link/licence/'
+nexif:
+  source_file: sources/v011_nexif.trig.in
+  package: shared-desktop-ontologies
+  version: 0.11.0-1
+  license: 'BSD-style terms of the upstream LICENSE (upstream offers BSD-style or CC BY-SA 3.0): https://semanticdesktop.link/licence/'
+nid3:
+  source_file: sources/v011_nid3.trig.in
+  package: shared-desktop-ontologies
+  version: 0.11.0-1
+  license: 'BSD-style terms of the upstream LICENSE (upstream offers BSD-style or CC BY-SA 3.0): https://semanticdesktop.link/licence/'

@@ -24,6 +24,8 @@ NRL = Namespace("http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#")
 NAO = Namespace("http://www.semanticdesktop.org/ontologies/2007/08/15/nao#")
 PIMO = Namespace("http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#")
 PROTEGE = Namespace("http://protege.stanford.edu/system#")
+# Upstream published no SourceForge page for these.
+UNDOCUMENTED = {"nid3"}
 RESERVED = {"base", "latest", "original", "licence", "changelog", "vocabularies", "404"}
 LICENSE = (
     "BSD-style terms of the upstream LICENSE (upstream offers BSD-style or "
@@ -424,6 +426,8 @@ def draft(source, module):
     built = Draft(graph, module, modelled)
     built.build()
     schema = header(module, record)
+    if module in UNDOCUMENTED:
+        del schema["see_also"]
     if built.skipped:
         schema["annotations"]["skipped_subjects"] = joined(built.skipped)
         for subject in built.skipped:

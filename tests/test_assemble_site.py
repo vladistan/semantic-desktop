@@ -24,6 +24,9 @@ MODULES = (
     "ndo",
     "nmm",
     "nmo",
+    "ncal",
+    "nexif",
+    "nid3",
 )
 RECORDS = yaml.safe_load((ROOT / "sources/index.yaml").read_text(encoding="utf-8"))
 

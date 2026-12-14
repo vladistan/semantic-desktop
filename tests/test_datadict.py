@@ -28,6 +28,9 @@ MODULES = (
     "ndo",
     "nmm",
     "nmo",
+    "ncal",
+    "nexif",
+    "nid3",
 )
 NO_SERVER = "http://127.0.0.1:1"
 

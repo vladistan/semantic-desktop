@@ -22,6 +22,9 @@ MODULES = (
     "ndo",
     "nmm",
     "nmo",
+    "ncal",
+    "nexif",
+    "nid3",
 )
 VIEWS = {
     m: SchemaView(str(ROOT / f"src/semanticdesktop/schema/{m}.yaml")) for m in MODULES

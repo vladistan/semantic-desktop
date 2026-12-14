@@ -64,3 +64,19 @@ nmo:
   - to
   not_deprecated:
   - Email
+ncal:
+  deprecated: []
+  not_deprecated:
+  - AccessClassification
+nexif:
+  deprecated:
+  - copyright
+  not_deprecated:
+  - Photo
+nid3:
+  deprecated:
+  - comments
+  - language
+  - title
+  not_deprecated:
+  - ID3Audio

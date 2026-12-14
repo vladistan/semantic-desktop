@@ -82,6 +82,9 @@ nav:
     - NDO: ndo/index.md
     - NMM: nmm/index.md
     - NMO: nmo/index.md
+    - NCAL: ncal/index.md
+    - NEXIF: nexif/index.md
+    - NID3: nid3/index.md
   - Data dictionary:
     - NRL: nrl/datadict/index.md
     - NAO: nao/datadict/index.md
@@ -95,6 +98,9 @@ nav:
     - NDO: ndo/datadict/index.md
     - NMM: nmm/datadict/index.md
     - NMO: nmo/datadict/index.md
+    - NCAL: ncal/datadict/index.md
+    - NEXIF: nexif/datadict/index.md
+    - NID3: nid3/datadict/index.md
   - Original files: original/index.md
   - Licence: licence.md
   - Changelog: changelog.md

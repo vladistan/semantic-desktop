@@ -70,3 +70,20 @@ nmo:
   - Email
   - IMMessage
   - bcc
+ncal:
+  missing: []
+  present:
+  - AccessClassification
+  - Alarm
+  - action
+nexif:
+  missing: []
+  present:
+  - Photo
+  - apertureValue
+nid3:
+  missing: []
+  present:
+  - ID3Audio
+  - InvolvedPerson
+  - albumTitle

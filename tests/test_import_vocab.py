@@ -335,6 +335,8 @@ def test_no_label_no_title(imported):
         "ndo",
         "nmm",
         "nmo",
+        "nexif",
+        "nid3",
     ],
 )
 def test_every_archived_source_imports(tmp_path, monkeypatch, capsys, vocab):
@@ -343,11 +345,8 @@ def test_every_archived_source_imports(tmp_path, monkeypatch, capsys, vocab):
     assert run(ROOT / f"sources/v011_{vocab}.trig.in", vocab) == 0
     module = tmp_path / f"{vocab}.yaml"
     capsys.readouterr()
-    # The ncal slot `date` has the name of a LinkML type.
-    clashes = ["date"] if vocab == "ncal" else []
-    assert check_closure.main([str(module)]) == len(clashes)
-    report = capsys.readouterr().err.splitlines()
-    assert [line.split(":")[0] for line in report] == clashes
+    assert check_closure.main([str(module)]) == 0
+    assert capsys.readouterr().err == ""
     assert OwlSchemaGenerator(str(module)).serialize()
     linter = Path(sys.executable).parent / "linkml-lint"
     result = subprocess.run(

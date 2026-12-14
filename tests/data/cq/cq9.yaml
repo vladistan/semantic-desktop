@@ -34,3 +34,10 @@ nmm:
 nmo:
 - https://oscaf.sourceforge.net/nmo.html
 - https://semanticdesktop.link/original/oscaf/nmo.html
+ncal:
+- https://oscaf.sourceforge.net/ncal.html
+- https://semanticdesktop.link/original/oscaf/ncal.html
+nexif:
+- https://oscaf.sourceforge.net/nexif.html
+- https://semanticdesktop.link/original/oscaf/nexif.html
+nid3: []

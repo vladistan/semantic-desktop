@@ -22,6 +22,9 @@ MODULES = (
     "ndo",
     "nmm",
     "nmo",
+    "ncal",
+    "nexif",
+    "nid3",
 )
 
 
@@ -72,8 +75,11 @@ def test_changelog_page_holds_each_entry(built_site):
 @pytest.mark.parametrize("module", MODULES)
 def test_module_page_links_to_the_live_page_and_the_site_copy(built_site, module):
     content = page(built_site, f"{module}/index.html")
-    assert f'href="https://oscaf.sourceforge.net/{module}.html"' in content
-    assert f'href="../original/oscaf/{module}.html"' in content
+    documented = module != "nid3"  # upstream published no NID3 page
+    assert (
+        f'href="https://oscaf.sourceforge.net/{module}.html"' in content
+    ) == documented
+    assert (f'href="../original/oscaf/{module}.html"' in content) == documented
     assert f'href="{module}.yaml"' in content
 
 
@@ -124,8 +130,6 @@ def test_listing_page_holds_the_notices(built_site, folder):
     "row",
     [
         "nco http://www.semanticdesktop.org/ontologies/2007/03/22/nco# https://w3id.org/semanticdesktop/nco#",
-        "ncal http://www.semanticdesktop.org/ontologies/2007/04/02/ncal# not yet modelled",
-        "nexif http://www.semanticdesktop.org/ontologies/2007/05/10/nexif# not yet modelled",
     ],
 )
 def test_vocabularies_page_names_each_upstream_vocabulary(built_site, row):

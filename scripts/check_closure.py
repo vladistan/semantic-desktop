@@ -120,21 +120,26 @@ def crossings(files, edges):
 
 
 def duplicates(files, type_names):
-    """Return one line per name that a closure defines twice."""
+    """Return one line per name that a closure defines twice.
+
+    A slot may carry the name of a LinkML type: LinkML keeps them apart.
+    """
     owners = {name: ["linkml:types"] for name in type_names}
-    counted = set()
+    counted, slots = set(), set()
     for source, (schema, names) in files.items():
         # One schema reached by path and by URL counts once.
         identity = (str(schema.get("id", source)), tuple(names))
         if identity in counted:
             continue
         counted.add(identity)
+        slots.update(schema.get("slots") or {})
         for name in names:
             owners.setdefault(name, []).append(source)
     return [
         f"{name}: defined in {' and '.join(found)}"
         for name, found in sorted(owners.items())
         if len(found) > 1
+        and not (len(found) == 2 and found[0] == "linkml:types" and name in slots)
     ]
 
 

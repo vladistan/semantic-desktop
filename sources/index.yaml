@@ -16,7 +16,7 @@
   source_kind: saved page
   notice: 'Origin: https://oscaf.sourceforge.net/ncal.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
   site_path: original/oscaf/ncal.html
-  module: ''
+  module: ncal
 - path: https___oscaf.sourceforge.net_nco.html
   upstream_url: https://oscaf.sourceforge.net/nco.html
   package: oscaf
@@ -88,7 +88,7 @@
   source_kind: ontology
   notice: ''
   site_path: original/shared-desktop-ontologies/0.11.0-1/ncal/ncal.trig.in
-  module: ''
+  module: ncal
 - path: v011_nco.trig.in
   upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nco/nco.trig.in
   package: shared-desktop-ontologies
@@ -278,3 +278,30 @@
   notice: ''
   site_path: original/shared-desktop-ontologies/0.11.0-1/nmo/nmo.trig.in
   module: nmo
+- path: https___oscaf.sourceforge.net_nexif.html
+  upstream_url: https://oscaf.sourceforge.net/nexif.html
+  package: oscaf
+  version: ''
+  legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/05/10/nexif#
+  source_kind: saved page
+  notice: 'Origin: https://oscaf.sourceforge.net/nexif.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
+  site_path: original/oscaf/nexif.html
+  module: nexif
+- path: v011_nexif.trig.in
+  upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nexif/nexif.trig.in
+  package: shared-desktop-ontologies
+  version: 0.11.0-1
+  legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/05/10/nexif#
+  source_kind: ontology
+  notice: ''
+  site_path: original/shared-desktop-ontologies/0.11.0-1/nexif/nexif.trig.in
+  module: nexif
+- path: v011_nid3.trig.in
+  upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nid3/nid3.trig.in
+  package: shared-desktop-ontologies
+  version: 0.11.0-1
+  legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#
+  source_kind: ontology
+  notice: ''
+  site_path: original/shared-desktop-ontologies/0.11.0-1/nid3/nid3.trig.in
+  module: nid3

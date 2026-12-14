@@ -4,7 +4,7 @@
 kroki_server := env('KROKI_SERVER', '')
 
 # Vocabulary modules; a module is added with its schema file.
-modules := "nrl nao nie nco pimo tmo nfo nuao nso ndo nmm nmo"
+modules := "nrl nao nie nco pimo tmo nfo nuao nso ndo nmm nmo ncal nexif nid3"
 
 pkg := "src/semanticdesktop"
 source_schema_dir := pkg / "schema"
@@ -73,6 +73,7 @@ gen-python:
       mkdir -p $out
       uv run --group dev gen-python --no-metadata {{source_schema_dir}}/$m.yaml > $out/dataclass.py
       uv run --group dev gen-pydantic {{source_schema_dir}}/$m.yaml --meta full --extra-fields forbid > $out/model.py
+      uv run --group dev python scripts/unshadow_types.py $out/model.py
       {{ruff}} check --fix --quiet $out/dataclass.py $out/model.py || true
       {{ruff}} format --quiet $out/dataclass.py $out/model.py
       uv run --group dev python scripts/stamp_licence.py $out/dataclass.py $out/model.py

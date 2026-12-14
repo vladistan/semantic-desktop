@@ -359,6 +359,8 @@ def check_header(schema, source, record):
         f"https://oscaf.sourceforge.net/{module}.html",
         f"{SITE}original/oscaf/{module}.html",
     ]
+    if module == "nid3":  # upstream published no page
+        links = None
     expect(found, "header", "see_also", schema.get("see_also"), links)
     expect(found, "header", "id", schema.get("id"), f"{W3ID}{module}")
     imports = schema.get("imports")

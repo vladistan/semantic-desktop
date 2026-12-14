@@ -54,8 +54,23 @@ def test_one_name_in_two_categories_exits_1(tmp_path, capsys):
     assert capsys.readouterr().err.startswith("role:")
 
 
-def test_name_of_a_linkml_type_exits_1(tmp_path, capsys):
-    path = write(tmp_path, "ncal", "slots: {date: {}}\n")
+def test_slot_with_the_name_of_a_linkml_type_exits_0(tmp_path, capsys):
+    path = write(tmp_path, "ncal", "slots: {date: {}, time: {}}\n")
+    assert run(path) == 0
+    assert capsys.readouterr().err == ""
+
+
+@pytest.mark.parametrize(
+    "body",
+    [
+        "classes: {date: {}}\n",
+        "enums: {date: {}}\n",
+        "types: {date: {typeof: string}}\n",
+        "slots: {date: {}}\nclasses: {date: {}}\n",
+    ],
+)
+def test_other_element_with_the_name_of_a_linkml_type_exits_1(tmp_path, body, capsys):
+    path = write(tmp_path, "ncal", body)
     assert run(path) == 1
     err = capsys.readouterr().err
     assert err.startswith("date:")
