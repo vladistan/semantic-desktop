@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{# The rail is a sibling of the drawer checkbox, so CSS can open it. #}
+{% block header %}
+  {% include "partials/rail.html" %}
+  {% include "partials/header.html" %}
+{% endblock %}
+
+{# The rail replaces the left sidebar; only the page contents stay. #}
+{% block site_nav %}
+  <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
+    <div class="md-sidebar__scrollwrap">
+      <div class="md-sidebar__inner">
+        {% include "partials/toc.html" %}
+      </div>
+    </div>
+  </div>
+{% endblock %}

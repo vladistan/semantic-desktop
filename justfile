@@ -50,7 +50,7 @@ install:
 # Remove generated files; the committed Kroki cache stays
 [group('project management')]
 clean:
-    rm -rf {{proj}} tmp reference site overrides {{docdir}}/original
+    rm -rf {{proj}} tmp reference site overrides/404.html {{docdir}}/original
     rm -f {{docdir}}/index.md {{docdir}}/licence.md {{docdir}}/changelog.md {{docdir}}/vocabularies.md
     for m in {{modules}}; do rm -rf {{docdir}}/$m/index.md {{docdir}}/$m/$m.yaml {{docdir}}/$m/reference; done
     for m in {{modules}}; do rm -rf {{docdir}}/$m/datadict/index.md {{docdir}}/$m/datadict/images/*.svg {{gendir}}/$m {{pkg}}/$m; done

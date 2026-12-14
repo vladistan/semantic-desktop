@@ -1,0 +1,75 @@
+"""Tests for the vocabulary switcher, the page links and the page titles."""
+
+from pathlib import Path
+
+import gen_pages
+import nav_hook
+import pytest
+import yaml
+
+ROOT = Path(__file__).parent.parent
+GROUPS = {"Core": {"nrl": "Representation"}, "Personal": {"nco": "Contacts"}}
+
+
+@pytest.mark.parametrize(
+    ("url", "found"),
+    [
+        ("nco/", ("nco", "")),
+        ("nco/datadict/", ("nco", "datadict/")),
+        ("nco/reference/classes/Contact/", ("nco", "reference/")),
+        ("original/nco/", (None, "")),
+        ("", (None, "")),
+    ],
+)
+def test_locate(url, found):
+    assert nav_hook.locate(url, {"nco"}) == found
+
+
+def test_switcher_keeps_the_page_type():
+    values = nav_hook.navigation("nco/datadict/", GROUPS)
+
+    links = [link for group in values["switcher"].values() for link in group]
+    assert [(link.url, link.current) for link in links] == [
+        ("nrl/datadict/", False),
+        ("nco/datadict/", True),
+    ]
+    assert [link.label for link in values["page_links"] if link.current] == [
+        "Data dictionary"
+    ]
+
+
+def test_other_pages_have_no_page_links():
+    values = nav_hook.navigation("licence/", GROUPS)
+
+    assert values["page_links"] == []
+    assert values["vocabulary"] == ""
+
+
+def test_switcher_lists_every_module_once():
+    config = yaml.safe_load((ROOT / "mkdocs.yml").read_text(encoding="utf-8"))
+    groups = config["extra"]["vocabularies"].values()
+
+    listed = sorted(code for group in groups for code in group)
+
+    assert listed == gen_pages.module_names(ROOT)
+
+
+@pytest.mark.parametrize(
+    ("page", "title"),
+    [
+        ("nco/index.html", "NCO · Contacts: Overview"),
+        ("nco/datadict/index.html", "NCO · Contacts: Data dictionary"),
+        ("nco/reference/index.html", "NCO · Contacts: Reference"),
+        ("licence/index.html", "Licence"),
+    ],
+)
+def test_built_page_title(built_site, page, title):
+    content = (built_site / "site" / page).read_text(encoding="utf-8")
+
+    assert f"<title>{title} - Semantic Desktop</title>" in content
+
+
+def test_not_found_page_has_the_switcher(built_site):
+    content = (built_site / "site/404.html").read_text(encoding="utf-8")
+
+    assert 'href="/nco/"' in content

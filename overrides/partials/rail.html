@@ -1,0 +1,40 @@
+<nav class="sd-rail" aria-label="Site">
+  <a class="sd-rail__home md-logo" href="{{ nav.homepage.url | url }}">
+    {% include "partials/logo.html" %}
+    <span>{{ config.site_name }}</span>
+  </a>
+  <div class="sd-rail__body">
+    {% for group, links in switcher.items() %}
+      <p class="sd-rail__group">{{ group }}</p>
+      <ul>
+        {% for link in links %}
+          <li>
+            <a href="{{ link.url | url }}"{% if link.current %} aria-current="true"{% endif %}>
+              <strong>{{ link.label }}</strong> {{ link.text }}
+            </a>
+          </li>
+        {% endfor %}
+      </ul>
+    {% endfor %}
+    {# Narrow screens have no right column, so the drawer lists the sections. #}
+    {% if page and page.toc %}
+      <div class="sd-rail__toc">
+        <p class="sd-rail__group">On this page</p>
+        <ul>
+          {% for top in page.toc %}
+            {% for item in top.children %}
+              <li><a href="{{ item.url }}">{{ item.title }}</a></li>
+            {% endfor %}
+          {% endfor %}
+        </ul>
+      </div>
+    {% endif %}
+  </div>
+  <ul class="sd-rail__site">
+    {% for item in nav %}
+      <li>
+        <a href="{{ item.url | url }}"{% if item.active %} aria-current="page"{% endif %}>{{ item.title }}</a>
+      </li>
+    {% endfor %}
+  </ul>
+</nav>

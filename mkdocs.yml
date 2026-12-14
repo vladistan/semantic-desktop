@@ -7,7 +7,7 @@ repo_name: vladistan/semantic-desktop
 theme:
   name: material
   font: false
-  # gen_pages writes the 404 page here.
+  # Holds the page layout; gen_pages writes the 404 page here.
   custom_dir: overrides
   # The symbol mark; extra.css swaps in the dark-ground variant.
   logo: assets/mark-light.svg
@@ -27,8 +27,6 @@ theme:
         icon: material/brightness-4
         name: Switch to light mode
   features:
-    - navigation.tabs
-    - navigation.tabs.sticky
     - navigation.top
     - navigation.tracking
     - search.suggest
@@ -38,6 +36,22 @@ theme:
 
 plugins:
   - search
+
+# Builds the vocabulary switcher, the page links and the page titles.
+hooks:
+  - scripts/nav_hook.py
+
+# The switcher groups; one line adds a vocabulary.
+extra:
+  vocabularies:
+    Foundation:
+      nrl: Representation
+      nao: Annotation
+      nie: Information Element
+    Personal information:
+      nco: Contacts
+      pimo: Personal Information Model
+      tmo: Tasks
 
 # A link to a missing anchor becomes a warning, so build --strict fails on it.
 validation:
@@ -69,20 +83,6 @@ extra_javascript:
 nav:
   - Home: index.md
   - Vocabularies: vocabularies.md
-  - Modules:
-    - NRL: nrl/index.md
-    - NAO: nao/index.md
-    - NIE: nie/index.md
-    - NCO: nco/index.md
-    - PIMO: pimo/index.md
-    - TMO: tmo/index.md
-  - Data dictionary:
-    - NRL: nrl/datadict/index.md
-    - NAO: nao/datadict/index.md
-    - NIE: nie/datadict/index.md
-    - NCO: nco/datadict/index.md
-    - PIMO: pimo/datadict/index.md
-    - TMO: tmo/datadict/index.md
   - Original files: original/index.md
   - Licence: licence.md
   - Changelog: changelog.md

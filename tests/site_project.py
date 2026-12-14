@@ -9,12 +9,13 @@ import assemble_site
 import gen_pages
 
 ROOT = Path(__file__).parent.parent
-FILES = ("mkdocs.yml", "CHANGELOG.md", "LICENSE")
-FOLDERS = ("docs", "sources", "src/semanticdesktop/schema")
+FILES = ("mkdocs.yml", "CHANGELOG.md", "LICENSE", "scripts/nav_hook.py")
+FOLDERS = ("docs", "overrides", "sources", "src/semanticdesktop/schema")
 
 
 def copy_project(target):
     for name in FILES:
+        (target / name).parent.mkdir(parents=True, exist_ok=True)
         shutil.copy(ROOT / name, target / name)
     for name in FOLDERS:
         shutil.copytree(ROOT / name, target / name)

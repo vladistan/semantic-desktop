@@ -59,8 +59,7 @@
     --md-code-font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
-.md-header,
-.md-tabs {
+.md-header {
     border-bottom: 1px solid var(--brand-border);
 }
 
@@ -88,21 +87,6 @@
 [data-md-color-scheme="slate"] .md-content img[src$=".svg"] {
     background-color: white;
 }
-/* The tabs at the top replace the left navigation sidebar. */
-.md-sidebar--primary {
-    display: none;
-}
-
-/* Do not reserve space for the hidden sidebar. */
-@media screen and (min-width: 76.25em) {
-    .md-sidebar--primary {
-        display: none;
-    }
-    .md-grid {
-        grid-template-columns: 0 1fr;
-    }
-}
-
 /* Use more of the screen for tables and diagrams. */
 .md-grid {
     max-width: 90%;
@@ -147,21 +131,154 @@
     background-color: var(--md-code-bg-color);
 }
 
-/* Header logo about 45 px high. */
-.md-header__button.md-logo img,
-.md-header__button.md-logo svg {
-    height: 2.8rem;
+/* The left rail: logo, vocabulary switcher and site links, full page height. */
+.sd-rail {
+    position: fixed;
+    z-index: 6;
+    inset: 0 auto 0 0;
+    display: flex;
+    flex-direction: column;
+    width: 12rem;
+    background-color: var(--brand-surface);
+    border-right: 1px solid var(--brand-border);
+    font-size: 0.7rem;
+}
+
+.sd-rail ul,
+.sd-pages {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.sd-rail a {
+    display: block;
+    padding: 0.25rem 0.8rem;
+    color: var(--brand-text);
+}
+
+.sd-rail a:hover,
+.sd-rail a[aria-current] {
+    background-color: var(--brand-surface-raised);
+    color: var(--brand-heading);
+}
+
+.sd-rail a[aria-current] {
+    box-shadow: inset 3px 0 0 var(--brand-heading);
+    font-weight: 700;
+}
+
+.sd-rail .sd-rail__home {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.6rem 0.8rem;
+    color: var(--brand-heading);
+    font-weight: 700;
+    font-size: 0.8rem;
+}
+
+.sd-rail__home img,
+.sd-rail__home svg {
+    height: 2.2rem;
     width: auto;
 }
 
-/* The theme fades inactive tabs below the 4.5:1 contrast limit. */
-.md-tabs__link {
-    opacity: 1;
+.sd-rail__body {
+    flex: 1;
+    overflow-y: auto;
+}
+
+.sd-rail__group {
+    margin: 0.8rem 0 0.2rem;
+    padding: 0 0.8rem;
+    color: var(--brand-text-muted);
+    font-size: 0.6rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.sd-rail__site {
+    border-top: 1px solid var(--brand-border);
+    padding: 0.4rem 0 !important;
+}
+
+@media screen and (min-width: 76.25em) {
+    .md-header,
+    .md-container {
+        margin-left: 12rem;
+    }
+}
+
+/* Narrow screens: the rail is the drawer. */
+@media screen and (max-width: 76.2344em) {
+    .sd-rail {
+        transform: translateX(-100%);
+        visibility: hidden;
+        transition: transform 0.25s, visibility 0.25s;
+    }
+
+    [data-md-toggle="drawer"]:checked ~ .sd-rail {
+        transform: none;
+        visibility: visible;
+    }
+}
+
+@media screen and (min-width: 60em) {
+    .sd-rail__toc {
+        display: none;
+    }
+}
+
+/* The top bar: vocabulary name, its pages, then the controls. */
+.sd-bar__title {
+    padding: 0 0.6rem;
+    color: var(--brand-heading);
+    font-size: 0.8rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.sd-pages {
+    display: flex;
+    gap: 1.2rem;
+    margin: 0 1rem;
+    font-size: 0.75rem;
+    white-space: nowrap;
+}
+
+.sd-pages a {
+    display: block;
+    padding: 0.3rem 0;
     color: var(--brand-text-muted);
 }
 
-.md-tabs__link--active,
-.md-tabs__link:hover {
+.sd-pages a:hover,
+.sd-pages a[aria-current] {
     color: var(--brand-heading);
+}
+
+.sd-pages a[aria-current] {
+    border-bottom: 2px solid var(--brand-heading);
     font-weight: 700;
+}
+
+/* Pushes the controls to the right end. */
+.sd-bar > .md-header__option {
+    margin-left: auto;
+}
+
+@media screen and (max-width: 59.9844em) {
+    .sd-bar {
+        flex-wrap: wrap;
+    }
+
+    .sd-bar__title {
+        flex: 1;
+    }
+
+    .sd-pages {
+        order: 1;
+        width: 100%;
+    }
 }

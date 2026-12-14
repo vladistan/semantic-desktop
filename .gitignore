@@ -8,7 +8,7 @@ __pycache__/
 .envrc
 reference/
 # Written by scripts/gen_pages.py.
-/overrides/
+/overrides/404.html
 /docs/index.md
 /docs/licence.md
 /docs/changelog.md

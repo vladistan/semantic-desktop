@@ -1,0 +1,32 @@
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid sd-bar" aria-label="{{ lang.t('header') }}">
+    <label class="md-header__button md-icon" for="__drawer">
+      {% include ".icons/material/menu.svg" %}
+    </label>
+    <div class="sd-bar__title">
+      {% if vocabulary %}
+        {{ vocabulary }}
+      {% elif page %}
+        {{ page.meta.title if page.meta and page.meta.title else page.title }}
+      {% endif %}
+    </div>
+    {% if page_links %}
+      <ul class="sd-pages">
+        {% for link in page_links %}
+          <li>
+            <a href="{{ link.url | url }}"{% if link.current %} aria-current="page"{% endif %}>{{ link.label }}</a>
+          </li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+    {% include "partials/palette.html" %}
+    {% include "partials/javascripts/palette.html" %}
+    <label class="md-header__button md-icon" for="__search">
+      {% include ".icons/material/magnify.svg" %}
+    </label>
+    {% include "partials/search.html" %}
+    <div class="md-header__source">
+      {% include "partials/source.html" %}
+    </div>
+  </nav>
+</header>
