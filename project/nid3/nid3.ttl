@@ -16,6 +16,22 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+dcterms:license a owl:AnnotationProperty .
+
+dcterms:source a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty .
+
+pav:version a owl:AnnotationProperty .
+
+skos:broadMatch a owl:AnnotationProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:exactMatch a owl:AnnotationProperty .
+
+skos:inScheme a owl:AnnotationProperty .
+
 <https://w3id.org/semanticdesktop/base#XsdDuration> a owl:Class,
         linkml:TypeDefinition ;
     rdfs:subClassOf linkml:String .
@@ -188,6 +204,8 @@ nid3:date a owl:ObjectProperty,
 The 'Date' frame is a numeric string in the DDMM format containing the date for the recording. This field is always four characters long.""" ;
     skos:exactMatch legacy_nid3:date ;
     skos:inScheme <https://w3id.org/semanticdesktop/nid3> .
+
+nid3:domain_declared a owl:AnnotationProperty .
 
 nid3:encodedBy a owl:ObjectProperty,
         linkml:SlotDefinition ;
@@ -599,6 +617,8 @@ The 'Publishers official webpage' frame is a URL pointing at the official wepage
     skos:exactMatch legacy_nid3:publishersWebpage ;
     skos:inScheme <https://w3id.org/semanticdesktop/nid3> .
 
+nid3:range_term a owl:AnnotationProperty .
+
 nid3:recordingDate a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "recordingDate" ;
@@ -620,6 +640,8 @@ nid3:recordingYear a owl:ObjectProperty,
 The 'Year' frame is a numeric string with a year of the recording. This frames is always four characters long (until the year 10000).""" ;
     skos:exactMatch legacy_nid3:recordingYear ;
     skos:inScheme <https://w3id.org/semanticdesktop/nid3> .
+
+nid3:source_file a owl:AnnotationProperty .
 
 nid3:subtitle a owl:ObjectProperty,
         linkml:SlotDefinition ;
@@ -770,6 +792,10 @@ nid3:unsynchronizedTextContentDescriptor a owl:ObjectProperty,
     skos:definition "The content descriptor of the unsynchronized text. Inspired by the Content Descriptor field of the USLT frame, defined in ID3 2.3.0 Spec sec. 4.9" ;
     skos:exactMatch legacy_nid3:unsynchronizedTextContentDescriptor ;
     skos:inScheme <https://w3id.org/semanticdesktop/nid3> .
+
+nid3:upstream_package a owl:AnnotationProperty .
+
+nid3:upstream_version a owl:AnnotationProperty .
 
 nid3:userDefinedFrame a owl:ObjectProperty,
         linkml:SlotDefinition ;

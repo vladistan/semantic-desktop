@@ -16,6 +16,24 @@
 @prefix tmo: <https://w3id.org/semanticdesktop/tmo#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+dcterms:license a owl:AnnotationProperty .
+
+dcterms:source a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty .
+
+pav:version a owl:AnnotationProperty .
+
+skos:broadMatch a owl:AnnotationProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:exactMatch a owl:AnnotationProperty .
+
+skos:inScheme a owl:AnnotationProperty .
+
+linkml:permissible_values a owl:AnnotationProperty .
+
 <https://w3id.org/semanticdesktop/base#XsdDuration> a owl:Class,
         linkml:TypeDefinition ;
     rdfs:subClassOf linkml:String .
@@ -51,6 +69,10 @@ tmo:dependencyType a owl:ObjectProperty,
     skos:inScheme <https://w3id.org/semanticdesktop/tmo> ;
     tmo:domain_declared "false" .
 
+tmo:domain_declared a owl:AnnotationProperty .
+
+tmo:instances_of a owl:AnnotationProperty .
+
 tmo:logEntry a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "logEntry" ;
@@ -61,6 +83,14 @@ tmo:logEntry a owl:ObjectProperty,
     skos:exactMatch legacy_tmo:logEntry ;
     skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
 
+tmo:range_declared a owl:AnnotationProperty .
+
+tmo:range_term a owl:AnnotationProperty .
+
+tmo:role a owl:AnnotationProperty .
+
+tmo:source_file a owl:AnnotationProperty .
+
 tmo:taskGoal a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "taskGoal" ;
@@ -70,6 +100,10 @@ tmo:taskGoal a owl:ObjectProperty,
     skos:definition "The source gives no description." ;
     skos:exactMatch legacy_tmo:taskGoal ;
     skos:inScheme <https://w3id.org/semanticdesktop/tmo> .
+
+tmo:upstream_package a owl:AnnotationProperty .
+
+tmo:upstream_version a owl:AnnotationProperty .
 
 <https://w3id.org/semanticdesktop/base#id> a owl:ObjectProperty,
         linkml:SlotDefinition ;

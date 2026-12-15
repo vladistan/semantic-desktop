@@ -83,10 +83,6 @@
     content: url("../assets/mark.svg");
 }
 
-/* Diagrams are drawn for a light ground. */
-[data-md-color-scheme="slate"] .md-content img[src$=".svg"] {
-    background-color: white;
-}
 /* Use more of the screen for tables and diagrams. */
 .md-grid {
     max-width: 90%;

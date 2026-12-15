@@ -16,6 +16,22 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+dcterms:license a owl:AnnotationProperty .
+
+dcterms:source a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty .
+
+pav:version a owl:AnnotationProperty .
+
+skos:broadMatch a owl:AnnotationProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:exactMatch a owl:AnnotationProperty .
+
+skos:inScheme a owl:AnnotationProperty .
+
 <https://w3id.org/semanticdesktop/base#XsdDuration> a owl:Class,
         linkml:TypeDefinition ;
     rdfs:subClassOf linkml:String .
@@ -261,6 +277,8 @@ nexif:digitalZoomRatio a owl:ObjectProperty,
 The digital zoom ratio when the image was shot. If the numerator of the recorded value is 0, this indicates that digital zoom was not used.""" ;
     skos:exactMatch legacy_nexif:digitalZoomRatio ;
     skos:inScheme <https://w3id.org/semanticdesktop/nexif> .
+
+nexif:domain_declared a owl:AnnotationProperty .
 
 nexif:exifIFDPointer a owl:ObjectProperty,
         linkml:SlotDefinition ;
@@ -1273,6 +1291,10 @@ A pointer to the print image matching IFD""" ;
     skos:exactMatch legacy_nexif:printImageMatchingIFDPointer ;
     skos:inScheme <https://w3id.org/semanticdesktop/nexif> .
 
+nexif:range_declared a owl:AnnotationProperty .
+
+nexif:range_term a owl:AnnotationProperty .
+
 nexif:referenceBlackWhite a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "referenceBlackWhite" ;
@@ -1470,6 +1492,8 @@ The name and version of the software or firmware of the camera or image input de
     skos:exactMatch legacy_nexif:software ;
     skos:inScheme <https://w3id.org/semanticdesktop/nexif> .
 
+nexif:source_file a owl:AnnotationProperty .
+
 nexif:spatialFrequencyResponse a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "spatialFrequencyResponse" ;
@@ -1663,6 +1687,10 @@ nexif:unknown a owl:ObjectProperty,
     skos:definition "An Exif tag whose meaning is not known" ;
     skos:exactMatch legacy_nexif:unknown ;
     skos:inScheme <https://w3id.org/semanticdesktop/nexif> .
+
+nexif:upstream_package a owl:AnnotationProperty .
+
+nexif:upstream_version a owl:AnnotationProperty .
 
 nexif:userComment a owl:ObjectProperty,
         linkml:SlotDefinition ;

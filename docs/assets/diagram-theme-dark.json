@@ -1,0 +1,12 @@
+{
+  "darkMode": true,
+  "primaryColor": "#152836",
+  "primaryBorderColor": "#7cc8f5",
+  "primaryTextColor": "#e8e8e8",
+  "lineColor": "#b0bac2",
+  "secondaryColor": "#1a2027",
+  "tertiaryColor": "#1a2027",
+  "background": "#101418",
+  "attributeBackgroundColorOdd": "#101418",
+  "attributeBackgroundColorEven": "#1a2027"
+}

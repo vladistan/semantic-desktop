@@ -1,6 +1,7 @@
 """A deprecated class keeps the anchor of its name."""
 
 import anchor_deprecated
+import pytest
 
 
 def test_struck_heading_gets_the_name_anchor_once(tmp_path):
@@ -13,9 +14,10 @@ def test_struck_heading_gets_the_name_anchor_once(tmp_path):
     )
 
 
-def test_empty_class_diagram_section_is_dropped(tmp_path):
+@pytest.mark.parametrize("theme", ["", '%%{init: {"theme": "base"}}%%\n'])
+def test_empty_class_diagram_section_is_dropped(tmp_path, theme):
     page = tmp_path / "index.md"
-    empty = "## Class Diagram\n\n```mermaid\nclassDiagram\n```\n\n"
+    empty = f"## Class Diagram\n\n```mermaid\n{theme}classDiagram\n```\n\n"
     drawn = "```mermaid\nclassDiagram\n    A <|-- B\n```\n"
     page.write_text(f"# NSO\n\n{empty}## ERD Diagram\n\n{drawn}", encoding="utf-8")
     assert anchor_deprecated.main([str(page)]) == 0

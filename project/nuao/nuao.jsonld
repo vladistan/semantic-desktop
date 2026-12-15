@@ -102,6 +102,30 @@
     ]
   },
   {
+    "@id": "http://purl.org/dc/terms/license",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/dc/terms/source",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/dc/terms/title",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/pav/version",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
     "@id": "http://www.w3.org/2000/01/rdf-schema#Resource",
     "@type": [
       "http://www.w3.org/2002/07/owl#Class",
@@ -131,6 +155,24 @@
       {
         "@id": "https://w3id.org/semanticdesktop/base"
       }
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2004/02/skos/core#definition",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2004/02/skos/core#exactMatch",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2004/02/skos/core#inScheme",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
     ]
   },
   {
@@ -454,6 +496,12 @@
       {
         "@id": "https://w3id.org/semanticdesktop/nuao"
       }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nuao#domain_term",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
     ]
   },
   {
@@ -981,6 +1029,18 @@
     ]
   },
   {
+    "@id": "https://w3id.org/semanticdesktop/nuao#range_term",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nuao#source_file",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
     "@id": "https://w3id.org/semanticdesktop/nuao#start",
     "@type": [
       "http://www.w3.org/2002/07/owl#ObjectProperty",
@@ -1248,6 +1308,18 @@
     ]
   },
   {
+    "@id": "https://w3id.org/semanticdesktop/nuao#upstream_package",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nuao#upstream_version",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
     "@id": "https://w3id.org/semanticdesktop/nuao#usageCount",
     "@type": [
       "http://www.w3.org/2002/07/owl#ObjectProperty",
@@ -1292,6 +1364,12 @@
       {
         "@value": "http://www.w3.org/2000/01/rdf-schema#Resource"
       }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nuao#userVisible",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
     ]
   }
 ]

@@ -17,6 +17,24 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+dcterms:license a owl:AnnotationProperty .
+
+dcterms:source a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty .
+
+pav:version a owl:AnnotationProperty .
+
+skos:broadMatch a owl:AnnotationProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:exactMatch a owl:AnnotationProperty .
+
+skos:inScheme a owl:AnnotationProperty .
+
+linkml:permissible_values a owl:AnnotationProperty .
+
 <https://w3id.org/semanticdesktop/base#XsdDuration> a owl:Class,
         linkml:TypeDefinition ;
     rdfs:subClassOf linkml:String .
@@ -90,6 +108,8 @@ nco:department a owl:ObjectProperty,
     skos:definition "Department. The organizational unit within the organization." ;
     skos:exactMatch legacy_nco:department ;
     skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:domain_term a owl:AnnotationProperty .
 
 nco:foafUrl a owl:ObjectProperty,
         linkml:SlotDefinition ;
@@ -198,6 +218,8 @@ nco:imNickname a owl:ObjectProperty,
     skos:definition "A nickname attached to a particular IM Account." ;
     skos:exactMatch legacy_nco:imNickname ;
     skos:inScheme <https://w3id.org/semanticdesktop/nco> .
+
+nco:instances_of a owl:AnnotationProperty .
 
 nco:isAccessedBy a owl:ObjectProperty,
         linkml:SlotDefinition ;
@@ -318,6 +340,8 @@ nco:publishesPresenceTo a owl:ObjectProperty,
     skos:exactMatch legacy_nco:publishesPresenceTo ;
     skos:inScheme <https://w3id.org/semanticdesktop/nco> .
 
+nco:range_term a owl:AnnotationProperty .
+
 nco:representative a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "representative" ;
@@ -360,6 +384,14 @@ nco:sound a owl:ObjectProperty,
     skos:exactMatch legacy_nco:sound ;
     skos:inScheme <https://w3id.org/semanticdesktop/nco> ;
     nco:range_term "https://w3id.org/semanticdesktop/nie#DataObject" .
+
+nco:source_file a owl:AnnotationProperty .
+
+nco:source_property_type a owl:AnnotationProperty .
+
+nco:upstream_package a owl:AnnotationProperty .
+
+nco:upstream_version a owl:AnnotationProperty .
 
 nco:websiteUrl a owl:ObjectProperty,
         linkml:SlotDefinition ;

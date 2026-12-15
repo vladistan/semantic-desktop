@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 # Dev: generators, documentation and tests.
 [dependency-groups]
 dev = [
-  "linkml==1.12.1",
+  "linkml",
   "mkdocs>=1.6.0",
   "mkdocs-material>=9.0",
   "pytest>=8.0.0",
@@ -23,8 +23,14 @@ authors = [
   {name = "Vlad Korolev"}
 ]
 dependencies = [
-  "linkml-runtime==1.12.1"
+  "linkml-runtime>=1.12"
 ]
+
+# A linkml build with the data dictionary flags (URIs, legend, per-section ERD,
+# diagram themes). Remove once a release has them.
+[tool.uv.sources]
+linkml = { git = "https://github.com/vladistan/linkml", rev = "52dbcbc752a4c350857e82990a5317e0f4006f69", subdirectory = "packages/linkml" }
+linkml-runtime = { git = "https://github.com/vladistan/linkml", rev = "52dbcbc752a4c350857e82990a5317e0f4006f69", subdirectory = "packages/linkml_runtime" }
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/semanticdesktop"]

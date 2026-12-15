@@ -204,6 +204,30 @@
     ]
   },
   {
+    "@id": "http://purl.org/dc/terms/license",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/dc/terms/source",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/dc/terms/title",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/pav/version",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
     "@id": "http://www.w3.org/2000/01/rdf-schema#Resource",
     "@type": [
       "http://www.w3.org/2002/07/owl#Class",
@@ -233,6 +257,30 @@
       {
         "@id": "https://w3id.org/semanticdesktop/base"
       }
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2004/02/skos/core#broadMatch",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2004/02/skos/core#definition",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2004/02/skos/core#exactMatch",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2004/02/skos/core#inScheme",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
     ]
   },
   {
@@ -1778,6 +1826,12 @@
     ]
   },
   {
+    "@id": "https://w3id.org/semanticdesktop/nmo#range_term",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
     "@id": "https://w3id.org/semanticdesktop/nmo#receivedDate",
     "@type": [
       "http://www.w3.org/2002/07/owl#ObjectProperty",
@@ -2167,6 +2221,12 @@
     ]
   },
   {
+    "@id": "https://w3id.org/semanticdesktop/nmo#source_file",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
     "@id": "https://w3id.org/semanticdesktop/nmo#to",
     "@type": [
       "http://www.w3.org/2002/07/owl#ObjectProperty",
@@ -2216,6 +2276,18 @@
       {
         "@value": "https://w3id.org/semanticdesktop/nco#Contact"
       }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmo#upstream_package",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmo#upstream_version",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
     ]
   }
 ]

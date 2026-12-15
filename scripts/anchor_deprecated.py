@@ -13,7 +13,10 @@ from pathlib import Path
 
 HEADING = re.compile(r"^(#+ ~~(\w+)~~ _\(deprecated\)_)$", re.MULTILINE)
 
-EMPTY_DIAGRAM = "## Class Diagram\n\n```mermaid\nclassDiagram\n```\n\n"
+# The line before `classDiagram` sets the diagram theme.
+EMPTY_DIAGRAM = re.compile(
+    r"## Class Diagram\n\n```mermaid\n(?:%%\{init:.*\n)?classDiagram\n```\n\n"
+)
 
 
 def anchored(text):
@@ -24,8 +27,8 @@ def main(argv):
     # A build step with a plain file list, so no CLI framework dependency.
     for name in argv:
         page = Path(name)
-        text = page.read_text(encoding="utf-8").replace(EMPTY_DIAGRAM, "")
-        page.write_text(anchored(text), encoding="utf-8")
+        text = page.read_text(encoding="utf-8")
+        page.write_text(anchored(EMPTY_DIAGRAM.sub("", text)), encoding="utf-8")
     return 0
 
 

@@ -187,6 +187,30 @@
     ]
   },
   {
+    "@id": "http://purl.org/dc/terms/license",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/dc/terms/source",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/dc/terms/title",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/pav/version",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
     "@id": "http://www.w3.org/2000/01/rdf-schema#Resource",
     "@type": [
       "http://www.w3.org/2002/07/owl#Class",
@@ -216,6 +240,36 @@
       {
         "@id": "https://w3id.org/semanticdesktop/base"
       }
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2004/02/skos/core#broadMatch",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2004/02/skos/core#definition",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2004/02/skos/core#exactMatch",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2004/02/skos/core#inScheme",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/linkml/permissible_values",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
     ]
   },
   {
@@ -2744,6 +2798,18 @@
     ]
   },
   {
+    "@id": "https://w3id.org/semanticdesktop/pimo#domain_declared",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/pimo#domain_term",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
     "@id": "https://w3id.org/semanticdesktop/pimo#dtend",
     "@type": [
       "http://www.w3.org/2002/07/owl#ObjectProperty",
@@ -3571,6 +3637,12 @@
     ]
   },
   {
+    "@id": "https://w3id.org/semanticdesktop/pimo#instances_of",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
     "@id": "https://w3id.org/semanticdesktop/pimo#isDefinedBy",
     "@type": [
       "http://www.w3.org/2002/07/owl#ObjectProperty",
@@ -4150,6 +4222,18 @@
     ]
   },
   {
+    "@id": "https://w3id.org/semanticdesktop/pimo#range_declared",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/pimo#range_term",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
     "@id": "https://w3id.org/semanticdesktop/pimo#referencingOccurrence",
     "@type": [
       "http://www.w3.org/2002/07/owl#ObjectProperty",
@@ -4194,6 +4278,12 @@
       {
         "@value": "https://w3id.org/semanticdesktop/nie#InformationElement"
       }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/pimo#role",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
     ]
   },
   {
@@ -4288,6 +4378,24 @@
       {
         "@id": "https://w3id.org/semanticdesktop/pimo"
       }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/pimo#skipped_subjects",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/pimo#source_file",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/pimo#source_property_type",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
     ]
   },
   {
@@ -4497,6 +4605,18 @@
       {
         "@id": "https://w3id.org/semanticdesktop/pimo"
       }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/pimo#upstream_package",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/pimo#upstream_version",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
     ]
   },
   {

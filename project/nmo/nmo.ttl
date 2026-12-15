@@ -16,6 +16,22 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+dcterms:license a owl:AnnotationProperty .
+
+dcterms:source a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty .
+
+pav:version a owl:AnnotationProperty .
+
+skos:broadMatch a owl:AnnotationProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:exactMatch a owl:AnnotationProperty .
+
+skos:inScheme a owl:AnnotationProperty .
+
 <https://w3id.org/semanticdesktop/base#XsdDuration> a owl:Class,
         linkml:TypeDefinition ;
     rdfs:subClassOf linkml:String .
@@ -146,6 +162,8 @@ nmo:plainTextMessageContent a owl:ObjectProperty,
     skos:exactMatch legacy_nmo:plainTextMessageContent ;
     skos:inScheme <https://w3id.org/semanticdesktop/nmo> .
 
+nmo:range_term a owl:AnnotationProperty .
+
 nmo:replyTo a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "replyTo" ;
@@ -169,6 +187,8 @@ nmo:sender a owl:ObjectProperty,
     skos:inScheme <https://w3id.org/semanticdesktop/nmo> ;
     nmo:range_term "https://w3id.org/semanticdesktop/nco#Contact" .
 
+nmo:source_file a owl:AnnotationProperty .
+
 nmo:to a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "to" ;
@@ -180,6 +200,10 @@ nmo:to a owl:ObjectProperty,
     skos:exactMatch legacy_nmo:to ;
     skos:inScheme <https://w3id.org/semanticdesktop/nmo> ;
     nmo:range_term "https://w3id.org/semanticdesktop/nco#Contact" .
+
+nmo:upstream_package a owl:AnnotationProperty .
+
+nmo:upstream_version a owl:AnnotationProperty .
 
 <https://w3id.org/semanticdesktop/base#id> a owl:ObjectProperty,
         linkml:SlotDefinition ;

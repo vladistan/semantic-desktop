@@ -17,6 +17,24 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+dcterms:license a owl:AnnotationProperty .
+
+dcterms:source a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty .
+
+pav:version a owl:AnnotationProperty .
+
+skos:broadMatch a owl:AnnotationProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:exactMatch a owl:AnnotationProperty .
+
+skos:inScheme a owl:AnnotationProperty .
+
+linkml:permissible_values a owl:AnnotationProperty .
+
 nfo:belongsToContainer a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "belongsToContainer" ;
@@ -100,6 +118,10 @@ nfo:definesGlobalVariable a owl:ObjectProperty,
     skos:exactMatch legacy_nfo:definesGlobalVariable ;
     skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
 
+nfo:domain_declared a owl:AnnotationProperty .
+
+nfo:domain_term a owl:AnnotationProperty .
+
 nfo:encryptionStatus a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "encryptionStatus" ;
@@ -177,6 +199,8 @@ nfo:hasMediaStream a owl:ObjectProperty,
     skos:inScheme <https://w3id.org/semanticdesktop/nfo> ;
     nfo:range_term "https://w3id.org/semanticdesktop/nie#DataObject" .
 
+nfo:instances_of a owl:AnnotationProperty .
+
 nfo:lfeChannels a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "lfeChannels" ;
@@ -197,6 +221,8 @@ nfo:programmingLanguage a owl:ObjectProperty,
     skos:definition "Indicates the name of the programming language this source code file is written in. Examples might include 'C', 'C++', 'Java' etc." ;
     skos:exactMatch legacy_nfo:programmingLanguage ;
     skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:range_term a owl:AnnotationProperty .
 
 nfo:rearChannels a owl:ObjectProperty,
         linkml:SlotDefinition ;
@@ -220,6 +246,10 @@ nfo:sideChannels a owl:ObjectProperty,
     skos:inScheme <https://w3id.org/semanticdesktop/nfo> ;
     nfo:domain_declared "false" .
 
+nfo:source_file a owl:AnnotationProperty .
+
+nfo:source_property_type a owl:AnnotationProperty .
+
 nfo:supercedes a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "supercedes" ;
@@ -229,6 +259,12 @@ nfo:supercedes a owl:ObjectProperty,
     skos:definition "States that a piece of software supercedes another piece of software." ;
     skos:exactMatch legacy_nfo:supercedes ;
     skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:upstream_package a owl:AnnotationProperty .
+
+nfo:upstream_version a owl:AnnotationProperty .
+
+nfo:userVisible a owl:AnnotationProperty .
 
 nfo:uuid a owl:ObjectProperty,
         linkml:SlotDefinition ;

@@ -850,6 +850,30 @@
     ]
   },
   {
+    "@id": "http://purl.org/dc/terms/license",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/dc/terms/source",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/dc/terms/title",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/pav/version",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
     "@id": "http://www.w3.org/2000/01/rdf-schema#Resource",
     "@type": [
       "http://www.w3.org/2002/07/owl#Class",
@@ -879,6 +903,36 @@
       {
         "@id": "https://w3id.org/semanticdesktop/base"
       }
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2004/02/skos/core#broadMatch",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2004/02/skos/core#definition",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2004/02/skos/core#exactMatch",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2004/02/skos/core#inScheme",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/linkml/permissible_values",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
     ]
   },
   {
@@ -6874,6 +6928,12 @@
     ]
   },
   {
+    "@id": "https://w3id.org/semanticdesktop/tmo#domain_declared",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
     "@id": "https://w3id.org/semanticdesktop/tmo#dueDate",
     "@type": [
       "http://www.w3.org/2002/07/owl#ObjectProperty",
@@ -7059,6 +7119,12 @@
       {
         "@id": "https://w3id.org/semanticdesktop/tmo"
       }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/tmo#instances_of",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
     ]
   },
   {
@@ -7480,6 +7546,18 @@
     ]
   },
   {
+    "@id": "https://w3id.org/semanticdesktop/tmo#range_declared",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/tmo#range_term",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
     "@id": "https://w3id.org/semanticdesktop/tmo#receiveDateTime",
     "@type": [
       "http://www.w3.org/2002/07/owl#ObjectProperty",
@@ -7527,6 +7605,12 @@
     ]
   },
   {
+    "@id": "https://w3id.org/semanticdesktop/tmo#role",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
     "@id": "https://w3id.org/semanticdesktop/tmo#sendDateTime",
     "@type": [
       "http://www.w3.org/2002/07/owl#ObjectProperty",
@@ -7571,6 +7655,12 @@
       {
         "@id": "https://w3id.org/semanticdesktop/tmo"
       }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/tmo#source_file",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
     ]
   },
   {
@@ -8893,6 +8983,18 @@
       {
         "@id": "https://w3id.org/semanticdesktop/tmo"
       }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/tmo#upstream_package",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/tmo#upstream_version",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
     ]
   },
   {

@@ -15,6 +15,22 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+dcterms:license a owl:AnnotationProperty .
+
+dcterms:source a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty .
+
+pav:version a owl:AnnotationProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:exactMatch a owl:AnnotationProperty .
+
+skos:inScheme a owl:AnnotationProperty .
+
+nuao:domain_term a owl:AnnotationProperty .
+
 nuao:firstModification a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "firstModification" ;
@@ -67,6 +83,10 @@ nuao:modificationCount a owl:ObjectProperty,
     skos:inScheme <https://w3id.org/semanticdesktop/nuao> ;
     nuao:domain_term "http://www.w3.org/2000/01/rdf-schema#Resource" .
 
+nuao:range_term a owl:AnnotationProperty .
+
+nuao:source_file a owl:AnnotationProperty .
+
 nuao:totalFocusDuration a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "totalFocusDuration" ;
@@ -98,6 +118,10 @@ nuao:totalUsageDuration a owl:ObjectProperty,
     skos:inScheme <https://w3id.org/semanticdesktop/nuao> ;
     nuao:domain_term "http://www.w3.org/2000/01/rdf-schema#Resource" .
 
+nuao:upstream_package a owl:AnnotationProperty .
+
+nuao:upstream_version a owl:AnnotationProperty .
+
 nuao:usageCount a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "usageCount" ;
@@ -108,6 +132,8 @@ nuao:usageCount a owl:ObjectProperty,
     skos:exactMatch legacy_nuao:usageCount ;
     skos:inScheme <https://w3id.org/semanticdesktop/nuao> ;
     nuao:domain_term "http://www.w3.org/2000/01/rdf-schema#Resource" .
+
+nuao:userVisible a owl:AnnotationProperty .
 
 <https://w3id.org/semanticdesktop/base#id> a owl:ObjectProperty,
         linkml:SlotDefinition ;

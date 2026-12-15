@@ -17,6 +17,18 @@ Licence: https://semanticdesktop.link/licence/
    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
 >
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/title">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/pav/version">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#Resource">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
@@ -25,6 +37,18 @@ Licence: https://semanticdesktop.link/licence/
     <skos:definition>Anything that has an identifier; the root of every module.</skos:definition>
     <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/base#Resource"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/base"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#broadMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#exactMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#inScheme">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/base#XsdDuration">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -337,6 +361,9 @@ Information on the picture-taking conditions of a particular camera model. The t
 The digital zoom ratio when the image was shot. If the numerator of the recorded value is 0, this indicates that digital zoom was not used.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nexif#digitalZoomRatio"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nexif"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nexif#domain_declared">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nexif#exifAttribute">
     <dcterms:title>exifAttribute</dcterms:title>
@@ -1607,6 +1634,12 @@ A pointer to the print image matching IFD</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nexif#printImageMatchingIFDPointer"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nexif"/>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nexif#range_declared">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nexif#range_term">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nexif#recOffset">
     <dcterms:title>recOffset</dcterms:title>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
@@ -1869,6 +1902,9 @@ The name and version of the software or firmware of the camera or image input de
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nexif#software"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nexif"/>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nexif#source_file">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nexif#spatialFrequencyResponse">
     <dcterms:title>spatialFrequencyResponse</dcterms:title>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
@@ -2102,6 +2138,12 @@ A transfer function for the image, described in tabular style. Normally this tag
     <skos:definition>An Exif tag whose meaning is not known</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nexif#unknown"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nexif"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nexif#upstream_package">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nexif#upstream_version">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nexif#userComment">
     <dcterms:title>userComment</dcterms:title>

@@ -17,6 +17,24 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+dcterms:license a owl:AnnotationProperty .
+
+dcterms:source a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty .
+
+pav:version a owl:AnnotationProperty .
+
+skos:broadMatch a owl:AnnotationProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:exactMatch a owl:AnnotationProperty .
+
+skos:inScheme a owl:AnnotationProperty .
+
+linkml:permissible_values a owl:AnnotationProperty .
+
 ncal:action a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "action" ;
@@ -330,6 +348,8 @@ ncal:hasAlarm a owl:ObjectProperty,
     skos:exactMatch legacy_ncal:hasAlarm ;
     skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
 
+ncal:instances_of a owl:AnnotationProperty .
+
 ncal:involvedContact a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "involvedContact" ;
@@ -404,6 +424,8 @@ ncal:prodid a owl:ObjectProperty,
     skos:definition "This property specifies the identifier for the product that created the iCalendar object. Defined in RFC 2445 sec. 4.7.2" ;
     skos:exactMatch legacy_ncal:prodid ;
     skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:range_term a owl:AnnotationProperty .
 
 ncal:rdate a owl:ObjectProperty,
         linkml:SlotDefinition ;
@@ -519,6 +541,8 @@ ncal:sentBy a owl:ObjectProperty,
     skos:inScheme <https://w3id.org/semanticdesktop/ncal> ;
     ncal:range_term "https://w3id.org/semanticdesktop/nco#Contact" .
 
+ncal:source_file a owl:AnnotationProperty .
+
 ncal:summary a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "summary" ;
@@ -580,6 +604,10 @@ ncal:until a owl:ObjectProperty,
     skos:definition "The UNTIL rule part defines a date-time value which bounds the recurrence rule in an inclusive manner. If the value specified by UNTIL is synchronized with the specified recurrence, this date or date-time becomes the last instance of the recurrence. If specified as a date-time value, then it MUST be specified in an UTC time format. If not present, and the COUNT rule part is also not present, the RRULE is considered to repeat forever." ;
     skos:exactMatch legacy_ncal:until ;
     skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:upstream_package a owl:AnnotationProperty .
+
+ncal:upstream_version a owl:AnnotationProperty .
 
 ncal:version a owl:ObjectProperty,
         linkml:SlotDefinition ;

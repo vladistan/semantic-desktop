@@ -16,6 +16,24 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+dcterms:license a owl:AnnotationProperty .
+
+dcterms:source a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty .
+
+pav:version a owl:AnnotationProperty .
+
+skos:broadMatch a owl:AnnotationProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:exactMatch a owl:AnnotationProperty .
+
+skos:inScheme a owl:AnnotationProperty .
+
+linkml:permissible_values a owl:AnnotationProperty .
+
 <https://w3id.org/semanticdesktop/base#XsdDuration> a owl:Class,
         linkml:TypeDefinition ;
     rdfs:subClassOf linkml:String .
@@ -41,6 +59,8 @@ nrl:coreGraphMetadataFor a owl:ObjectProperty,
     skos:exactMatch legacy_nrl:coreGraphMetadataFor ;
     skos:inScheme <https://w3id.org/semanticdesktop/nrl> ;
     nrl:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty" .
+
+nrl:domain_term a owl:AnnotationProperty .
 
 nrl:equivalentGraph a owl:ObjectProperty,
         owl:SymmetricProperty,
@@ -94,6 +114,8 @@ nrl:imports a owl:ObjectProperty,
     skos:exactMatch legacy_nrl:imports ;
     skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
 
+nrl:instances_of a owl:AnnotationProperty .
+
 nrl:inverseProperty a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "inverseProperty" ;
@@ -124,6 +146,8 @@ nrl:minCardinality a owl:ObjectProperty,
     skos:exactMatch legacy_nrl:minCardinality ;
     skos:inScheme <https://w3id.org/semanticdesktop/nrl> ;
     nrl:domain_term "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property" .
+
+nrl:range_term a owl:AnnotationProperty .
 
 nrl:realizes a owl:ObjectProperty,
         linkml:SlotDefinition ;
@@ -164,6 +188,14 @@ nrl:semanticsDefinedBy a owl:ObjectProperty,
     skos:definition "Points to the human readable specifications for a representation of some declarative semantics" ;
     skos:exactMatch legacy_nrl:semanticsDefinedBy ;
     skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:source_file a owl:AnnotationProperty .
+
+nrl:source_property_type a owl:AnnotationProperty .
+
+nrl:upstream_package a owl:AnnotationProperty .
+
+nrl:upstream_version a owl:AnnotationProperty .
 
 nrl:viewOn a owl:ObjectProperty,
         linkml:SlotDefinition ;

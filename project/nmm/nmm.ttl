@@ -15,6 +15,22 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+dcterms:license a owl:AnnotationProperty .
+
+dcterms:source a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty .
+
+pav:version a owl:AnnotationProperty .
+
+skos:broadMatch a owl:AnnotationProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:exactMatch a owl:AnnotationProperty .
+
+skos:inScheme a owl:AnnotationProperty .
+
 <https://w3id.org/semanticdesktop/base#XsdDuration> a owl:Class,
         linkml:TypeDefinition ;
     rdfs:subClassOf linkml:String .
@@ -156,6 +172,8 @@ nmm:director a owl:ObjectProperty,
     nmm:range_term "https://w3id.org/semanticdesktop/nco#Contact" ;
     nmm:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
 
+nmm:domain_term a owl:AnnotationProperty .
+
 nmm:genre a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "genre" ;
@@ -216,6 +234,8 @@ nmm:producer a owl:ObjectProperty,
     nmm:range_term "https://w3id.org/semanticdesktop/nco#Contact" ;
     nmm:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
 
+nmm:range_term a owl:AnnotationProperty .
+
 nmm:releaseDate a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "releaseDate" ;
@@ -227,6 +247,10 @@ nmm:releaseDate a owl:ObjectProperty,
     skos:inScheme <https://w3id.org/semanticdesktop/nmm> ;
     nmm:domain_term "https://w3id.org/semanticdesktop/nfo#Media" .
 
+nmm:source_file a owl:AnnotationProperty .
+
+nmm:source_property_type a owl:AnnotationProperty .
+
 nmm:synopsis a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "synopsis" ;
@@ -237,6 +261,10 @@ nmm:synopsis a owl:ObjectProperty,
     skos:exactMatch legacy_nmm:synopsis ;
     skos:inScheme <https://w3id.org/semanticdesktop/nmm> ;
     nmm:domain_term "https://w3id.org/semanticdesktop/nfo#Video" .
+
+nmm:upstream_package a owl:AnnotationProperty .
+
+nmm:upstream_version a owl:AnnotationProperty .
 
 nmm:writer a owl:ObjectProperty,
         linkml:SlotDefinition ;

@@ -16,6 +16,20 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+dcterms:source a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty .
+
+pav:version a owl:AnnotationProperty .
+
+skos:broadMatch a owl:AnnotationProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:exactMatch a owl:AnnotationProperty .
+
+skos:inScheme a owl:AnnotationProperty .
+
 <https://w3id.org/semanticdesktop/base#XsdDuration> a owl:Class,
         linkml:TypeDefinition ;
     rdfs:subClassOf linkml:String .
@@ -86,6 +100,8 @@ nie:disclaimer a owl:ObjectProperty,
     skos:exactMatch legacy_nie:disclaimer ;
     skos:inScheme <https://w3id.org/semanticdesktop/nie> ;
     nie:domain_declared "false" .
+
+nie:domain_declared a owl:AnnotationProperty .
 
 nie:generator a owl:ObjectProperty,
         linkml:SlotDefinition ;
@@ -164,6 +180,10 @@ nie:links a owl:ObjectProperty,
     skos:exactMatch legacy_nie:links ;
     skos:inScheme <https://w3id.org/semanticdesktop/nie> .
 
+nie:range_declared a owl:AnnotationProperty .
+
+nie:range_term a owl:AnnotationProperty .
+
 nie:rootElementOf a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "rootElementOf" ;
@@ -173,6 +193,10 @@ nie:rootElementOf a owl:ObjectProperty,
     skos:definition "DataObjects extracted from a single data source are organized into a containment tree. This property links the root of that tree with the datasource it has been extracted from" ;
     skos:exactMatch legacy_nie:rootElementOf ;
     skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:source_file a owl:AnnotationProperty .
+
+nie:source_property_type a owl:AnnotationProperty .
 
 nie:subject a owl:ObjectProperty,
         linkml:SlotDefinition ;
@@ -185,6 +209,12 @@ nie:subject a owl:ObjectProperty,
     skos:exactMatch legacy_nie:subject ;
     skos:inScheme <https://w3id.org/semanticdesktop/nie> .
 
+nie:upstream_package a owl:AnnotationProperty .
+
+nie:upstream_version a owl:AnnotationProperty .
+
+nie:userVisible a owl:AnnotationProperty .
+
 nie:version a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "version" ;
@@ -195,6 +225,8 @@ nie:version a owl:ObjectProperty,
     skos:definition "The current version of the given data object. Exact semantics is unspecified at this level. Use more specific subproperties if needed." ;
     skos:exactMatch legacy_nie:version ;
     skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+dcterms:license a owl:AnnotationProperty .
 
 <https://w3id.org/semanticdesktop/base#id> a owl:ObjectProperty,
         linkml:SlotDefinition ;

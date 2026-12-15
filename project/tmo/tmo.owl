@@ -18,6 +18,18 @@ Licence: https://semanticdesktop.link/licence/
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:tmo="https://w3id.org/semanticdesktop/tmo#"
 >
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/title">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/pav/version">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#Resource">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
@@ -26,6 +38,21 @@ Licence: https://semanticdesktop.link/licence/
     <skos:definition>Anything that has an identifier; the root of every module.</skos:definition>
     <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/base#Resource"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/base"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#broadMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#exactMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#inScheme">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/linkml/permissible_values">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/base#XsdDuration">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -1640,6 +1667,9 @@ information is transferred in the "task space" of the participating persons.</sk
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/tmo"/>
     <tmo:domain_declared>false</tmo:domain_declared>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/tmo#domain_declared">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/tmo#dueDate">
     <dcterms:title>dueDate</dcterms:title>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
@@ -1687,6 +1717,9 @@ information is transferred in the "task space" of the participating persons.</sk
     <skos:definition>The source gives no description.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2008/05/20/tmo#indexPosition"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/tmo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/tmo#instances_of">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/tmo#involvedPerson">
     <dcterms:title>involvedPerson</dcterms:title>
@@ -1795,6 +1828,12 @@ information is transferred in the "task space" of the participating persons.</sk
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/tmo"/>
     <tmo:domain_declared>false</tmo:domain_declared>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/tmo#range_declared">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/tmo#range_term">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/tmo#receiveDateTime">
     <dcterms:title>receiveDateTime</dcterms:title>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
@@ -1807,6 +1846,9 @@ information is transferred in the "task space" of the participating persons.</sk
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2008/05/20/tmo#receiveDateTime"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/tmo"/>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/tmo#role">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/tmo#sendDateTime">
     <dcterms:title>sendDateTime</dcterms:title>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
@@ -1818,6 +1860,9 @@ information is transferred in the "task space" of the participating persons.</sk
     <skos:definition>The source gives no description.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2008/05/20/tmo#sendDateTime"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/tmo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/tmo#source_file">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/tmo#startTime">
     <dcterms:title>startTime</dcterms:title>
@@ -2160,6 +2205,12 @@ This separation may arise as a general Nepomuk issue and may therefore be handle
     <skos:definition>The source gives no description.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2008/05/20/tmo#transmissionType"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/tmo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/tmo#upstream_package">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/tmo#upstream_version">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/tmo#urgency">
     <dcterms:title>urgency</dcterms:title>

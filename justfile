@@ -19,15 +19,9 @@ gendir := "project"
 docdir := "docs"
 config_yaml := "--config-file config.yaml"
 
-# Extra gen-markdown-datadict flags; each needs a linkml build that has the option.
-#   --uris                        class and slot URIs, and mappings
-#   --erd-legend                  legend of the connectors
-#   --erd-exclude-slots NAME      repeatable; hide a slot every class inherits
-#   --diagram-theme-vars FILE     flat JSON or YAML of Mermaid themeVariables
-#   --diagram-focus-style STR     Mermaid style of the focused class
-# Example:
-# datadict_flags := "--uris --erd-legend --erd-exclude-slots id --erd-exclude-slots label --diagram-theme-vars docs/assets/diagram-theme.json"
-datadict_flags := "--single-erd"
+# Extra gen-markdown-datadict flags; the linkml build pinned in pyproject.toml has them.
+# The diagram themes hold the brand colours of docs/stylesheets/extra.css.
+datadict_flags := '--uris --single-erd --group-by-source --erd-per-section --erd-legend --diagram-theme-vars docs/assets/diagram-theme.json --diagram-dark-theme-vars docs/assets/diagram-theme-dark.json --diagram-focus-style "fill:#b1e5ff,stroke:#005a9c,stroke-width:3px,color:#000000"'
 
 # Netlify site that serves the docs.
 netlify_site_id := env('NETLIFY_SITE_ID', '')

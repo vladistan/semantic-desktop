@@ -16,6 +16,24 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+dcterms:license a owl:AnnotationProperty .
+
+dcterms:source a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty .
+
+pav:version a owl:AnnotationProperty .
+
+skos:broadMatch a owl:AnnotationProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:exactMatch a owl:AnnotationProperty .
+
+skos:inScheme a owl:AnnotationProperty .
+
+linkml:permissible_values a owl:AnnotationProperty .
+
 pimo:associationEffectual a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "associationEffectual" ;
@@ -47,6 +65,10 @@ pimo:classRole a owl:ObjectProperty,
     skos:exactMatch legacy_pimo:classRole ;
     skos:inScheme <https://w3id.org/semanticdesktop/pimo> ;
     pimo:domain_declared "false" .
+
+pimo:domain_declared a owl:AnnotationProperty .
+
+pimo:domain_term a owl:AnnotationProperty .
 
 pimo:groundingForDeletedThing a owl:ObjectProperty,
         linkml:SlotDefinition ;
@@ -170,6 +192,8 @@ pimo:hasRootTopic a owl:ObjectProperty,
     skos:exactMatch legacy_pimo:hasRootTopic ;
     skos:inScheme <https://w3id.org/semanticdesktop/pimo> .
 
+pimo:instances_of a owl:AnnotationProperty .
+
 pimo:isWriteable a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "isWriteable" ;
@@ -191,6 +215,10 @@ pimo:organization a owl:ObjectProperty,
     skos:exactMatch legacy_pimo:organization ;
     skos:inScheme <https://w3id.org/semanticdesktop/pimo> .
 
+pimo:range_declared a owl:AnnotationProperty .
+
+pimo:range_term a owl:AnnotationProperty .
+
 pimo:referencingOccurrence a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "referencingOccurrence" ;
@@ -202,6 +230,8 @@ pimo:referencingOccurrence a owl:ObjectProperty,
     skos:inScheme <https://w3id.org/semanticdesktop/pimo> ;
     pimo:range_term "https://w3id.org/semanticdesktop/nie#InformationElement" .
 
+pimo:role a owl:AnnotationProperty .
+
 pimo:roleHolder a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "roleHolder" ;
@@ -212,6 +242,16 @@ pimo:roleHolder a owl:ObjectProperty,
     skos:definition "the person taking the role" ;
     skos:exactMatch legacy_pimo:roleHolder ;
     skos:inScheme <https://w3id.org/semanticdesktop/pimo> .
+
+pimo:skipped_subjects a owl:AnnotationProperty .
+
+pimo:source_file a owl:AnnotationProperty .
+
+pimo:source_property_type a owl:AnnotationProperty .
+
+pimo:upstream_package a owl:AnnotationProperty .
+
+pimo:upstream_version a owl:AnnotationProperty .
 
 <https://w3id.org/semanticdesktop/base#XsdDuration> a owl:Class,
         linkml:TypeDefinition ;

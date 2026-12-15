@@ -17,6 +17,18 @@ Licence: https://semanticdesktop.link/licence/
    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
 >
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/title">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/pav/version">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#Resource">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
@@ -25,6 +37,18 @@ Licence: https://semanticdesktop.link/licence/
     <skos:definition>Anything that has an identifier; the root of every module.</skos:definition>
     <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/base#Resource"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/base"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#broadMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#exactMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#inScheme">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/base#XsdDuration">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -413,6 +437,9 @@ content defaults to the value specified by the 'mimeType' property.</skos:defini
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
     <nmo:range_term>https://w3id.org/semanticdesktop/nco#Contact</nmo:range_term>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#range_term">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#receivedDate">
     <dcterms:title>receivedDate</dcterms:title>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
@@ -512,6 +539,9 @@ content defaults to the value specified by the 'mimeType' property.</skos:defini
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#sentDate"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#source_file">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#to">
     <dcterms:title>to</dcterms:title>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
@@ -524,6 +554,12 @@ content defaults to the value specified by the 'mimeType' property.</skos:defini
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#to"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
     <nmo:range_term>https://w3id.org/semanticdesktop/nco#Contact</nmo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#upstream_package">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#upstream_version">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo">
     <dcterms:license rdf:resource="https://semanticdesktop.link/licence/"/>

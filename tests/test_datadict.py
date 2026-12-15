@@ -2,6 +2,7 @@
 
 import os
 import re
+import shlex
 import shutil
 import subprocess
 import sys
@@ -37,7 +38,8 @@ NO_SERVER = "http://127.0.0.1:1"
 
 def flags():
     text = (ROOT / "justfile").read_text(encoding="utf-8")
-    return re.search(r'^datadict_flags := "(.*)"$', text, re.MULTILINE)[1].split()
+    found = re.search(r"^datadict_flags := '(.*)'$", text, re.MULTILINE)
+    return shlex.split(found[1])
 
 
 def pages(folder):
@@ -62,6 +64,7 @@ def render(schema, module, target):
             target / "images",
             schema,
         ],
+        cwd=ROOT,
         env={**os.environ, "PYTHONHASHSEED": "0"},
         capture_output=True,
         text=True,
