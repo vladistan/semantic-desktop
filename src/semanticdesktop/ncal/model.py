@@ -39,7 +39,7 @@ from pydantic import (
 
 
 metamodel_version = "1.12.0"
-version = "0.1.0"
+version = "0.2.0"
 
 
 class ConfiguredBaseModel(BaseModel):
@@ -3403,7 +3403,7 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
      'source': 'https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/ncal/ncal.trig.in',
      'source_file': 'src/semanticdesktop/schema/ncal.yaml',
      'title': 'NCAL vocabulary',
-     'version': '0.1.0'} )
+     'version': '0.2.0'} )
 
 class AccessClassificationEnum(str, Enum):
     """

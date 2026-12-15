@@ -1299,7 +1299,7 @@ Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
 Copyright 2010, Andrew Lake <jamboarder@yahoo.com>""" ;
     dcterms:source <https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nco/nco.trig.in> ;
     dcterms:title "NCO vocabulary" ;
-    pav:version "0.1.0" ;
+    pav:version "0.2.0" ;
     rdfs:seeAlso <https://oscaf.sourceforge.net/nco.html> ;
     skos:definition "The NCO vocabulary, adapted from its upstream source." ;
     nco:source_file "sources/v011_nco.trig.in" ;

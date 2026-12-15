@@ -38,7 +38,7 @@ from pydantic import (
 
 
 metamodel_version = "1.12.0"
-version = "0.1.0"
+version = "0.2.0"
 
 
 class ConfiguredBaseModel(BaseModel):
@@ -1650,7 +1650,7 @@ linkml_meta = LinkMLMeta({'annotations': {'skipped_subjects': {'tag': 'skipped_s
      'source': 'https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/pimo/pimo.trig.in',
      'source_file': 'src/semanticdesktop/schema/pimo.yaml',
      'title': 'PIMO vocabulary',
-     'version': '0.1.0'} )
+     'version': '0.2.0'} )
 
 class ClassRoleEnum(str, Enum):
     """

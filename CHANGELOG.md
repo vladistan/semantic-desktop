@@ -1,6 +1,6 @@
 # Changes
 
-## Unreleased
+## 0.2.0 — 2026-12-15
 
 - Twelve more modules, so every vocabulary of shared-desktop-ontologies 0.11.0-1
   is modelled: NIE, NAO and NRL, and NFO, NUAO, NSO, NDO, NMM, NMO, NCAL, NEXIF

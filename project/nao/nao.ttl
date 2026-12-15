@@ -554,7 +554,7 @@ Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
 Copyright 2010, Andrew Lake <jamboarder@yahoo.com>""" ;
     dcterms:source <https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nao/nao.trig.in> ;
     dcterms:title "NAO vocabulary" ;
-    pav:version "0.1.0" ;
+    pav:version "0.2.0" ;
     rdfs:seeAlso <https://oscaf.sourceforge.net/nao.html> ;
     skos:definition "The NAO vocabulary, adapted from its upstream source." ;
     nao:skipped_subjects "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#Graph http://www.w3.org/1999/02/22-rdf-syntax-ns#Property http://www.w3.org/2000/01/rdf-schema#Class http://www.w3.org/2000/01/rdf-schema#Resource" ;
