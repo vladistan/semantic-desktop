@@ -42,3 +42,5 @@ def test_vocabulary_label_is_the_inverse_of_the_page_links():
     label = CSS[CSS.index(".sd-bar__title {") :].split("}")[0]
     assert "background-color: var(--brand-button-bg)" in label
     assert "color: var(--brand-button-text)" in label
+    assert "align-self: stretch" in label
+    assert "padding: 0.3rem 0" not in label

@@ -50,7 +50,7 @@ extra:
       nie: Information Element
     Personal information:
       nco: Contacts
-      pimo: Personal Information Model
+      pimo: Personal Info
       tmo: Tasks
     Files, media and activity:
       nfo: File
