@@ -79,7 +79,7 @@ def test_module_page_links_to_the_live_page_and_the_original_files(built_site, m
     assert (
         f'href="https://oscaf.sourceforge.net/{module}.html"' in content
     ) == documented
-    assert ('>all original files</a>' in content) == documented
+    assert (">all original files</a>" in content) == documented
     assert "original/oscaf" not in content
     assert f'href="{module}.yaml"' in content
 
