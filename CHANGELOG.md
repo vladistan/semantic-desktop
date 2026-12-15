@@ -3,8 +3,8 @@
 ## Unreleased
 
 - Twelve more modules, so every vocabulary of shared-desktop-ontologies 0.11.0-1
-  is modelled: NIE, NAO and NRL, and the Phase 9 modules NFO, NUAO, NSO, NDO,
-  NMM, NMO, NCAL, NEXIF and NID3.
+  is modelled: NIE, NAO and NRL, and NFO, NUAO, NSO, NDO, NMM, NMO, NCAL, NEXIF
+  and NID3.
 - A new site layout: a left rail that groups the vocabularies, and a top bar with
   the vocabulary name and its pages, in a light and a dark scheme.
 - The site no longer serves copies of the original files. The original-files page
