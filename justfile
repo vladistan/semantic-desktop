@@ -23,7 +23,7 @@ config_yaml := "--config-file config.yaml"
 # The diagram themes hold the brand colours of docs/stylesheets/extra.css.
 datadict_flags := '--uris --single-erd --group-by-source --erd-per-section --erd-legend --diagram-theme-vars docs/assets/diagram-theme.json --diagram-dark-theme-vars docs/assets/diagram-theme-dark.json --diagram-focus-style "fill:#b1e5ff,stroke:#005a9c,stroke-width:3px,color:#000000"'
 
-# Netlify site that serves the docs.
+# Netlify site that serves the docs; a deploy without it stops, as the CLI would create a site.
 netlify_site_id := env('NETLIFY_SITE_ID', '')
 
 # Formatter for generated Python.
@@ -242,4 +242,5 @@ smoke *flags:
 # Upload the site as a draft and print its preview URL; production stays as it is
 [group('deployment')]
 deploy-preview: build-site
+    @test -n "{{netlify_site_id}}" || { echo "error: set NETLIFY_SITE_ID; an empty id makes the Netlify CLI create a new site" >&2; exit 1; }
     NETLIFY_SITE_ID={{netlify_site_id}} netlify deploy --no-build --dir site --message "preview $(git describe --tags --always --dirty)"

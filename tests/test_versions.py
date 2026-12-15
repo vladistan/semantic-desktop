@@ -21,7 +21,7 @@ def schema_version():
 
 def changelog_version():
     text = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
-    return re.search(r"^## (\S+)", text, re.MULTILINE).group(1)
+    return re.search(r"^## (?!Unreleased)(\S+)", text, re.MULTILINE).group(1)
 
 
 def test_versions_agree():
