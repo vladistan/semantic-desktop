@@ -17,6 +17,8 @@
     --brand-footer-text: #4c4c4c;
     --brand-footer-link: #0000cc;
     --brand-focus-ring: #005a9c;
+    --brand-button-bg: #005a9c;
+    --brand-button-text: #ffffff;
 }
 
 [data-md-color-scheme="slate"] {
@@ -35,6 +37,8 @@
     --brand-footer-text: #b0bac2;
     --brand-footer-link: #8fb4ff;
     --brand-focus-ring: #7cc8f5;
+    --brand-button-bg: #35a8e0;
+    --brand-button-text: #101418;
 }
 
 /* Both schemes read the brand roles through the theme's own properties. */
@@ -233,14 +237,21 @@
 }
 
 /*
- * The name starts 8px from the bar edge. The title is as wide as the longest
- * heading: a hidden copy of it, 5% larger, sets the width, so the page links
- * keep their place from one vocabulary to the next.
+ * The title is as wide as the longest heading: a hidden copy of it, 5% larger,
+ * sets the width, so the page links keep their place from one vocabulary to the
+ * next. The name is the inverse of the page links: the button colours of the kit.
+ * A percentage padding resolves against the grid area, which is the title width.
+ * The hidden copy has a right padding of 1em, so the longest heading keeps a
+ * gap on the right that matches the 5% on the left.
  */
 .sd-bar__title {
     display: grid;
-    padding: 0 0 0 8px;
-    color: var(--brand-heading);
+    align-items: center;
+    align-self: center;
+    padding: 0.3rem 0;
+    border-radius: 4px;
+    background-color: var(--brand-button-bg);
+    color: var(--brand-button-text);
     font-size: 0.8rem;
     font-weight: 700;
     white-space: nowrap;
@@ -251,9 +262,14 @@
     grid-area: 1 / 1;
 }
 
+.sd-bar__name {
+    padding-left: 5%;
+}
+
 .sd-bar__sizer {
     height: 0;
     visibility: hidden;
+    padding-right: 1em;
     font-size: 1.05em;
 }
 
@@ -289,10 +305,6 @@
 @media screen and (max-width: 59.9844em) {
     .sd-bar {
         flex-wrap: wrap;
-    }
-
-    .sd-bar__title {
-        flex: 1;
     }
 
     .sd-pages {
