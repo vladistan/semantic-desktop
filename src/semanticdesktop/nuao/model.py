@@ -157,8 +157,7 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
                              'prefix_reference': 'https://w3id.org/linkml/'},
                   'nuao': {'prefix_prefix': 'nuao',
                            'prefix_reference': 'https://w3id.org/semanticdesktop/nuao#'}},
-     'see_also': ['https://oscaf.sourceforge.net/nuao.html',
-                  'https://semanticdesktop.link/original/oscaf/nuao.html'],
+     'see_also': ['https://oscaf.sourceforge.net/nuao.html'],
      'slots': {'duration': {'deprecated': 'The source marks this term as '
                                           'deprecated.',
                             'description': 'Duration of the event. Deprecated in '

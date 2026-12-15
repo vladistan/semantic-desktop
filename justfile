@@ -159,6 +159,11 @@ slots-check:
 check-docs:
     uv run --group dev python scripts/check_site.py
 
+# Ask each upstream host whether the original files the site links to still answer (needs the network; not in the tests)
+[group('refactor safety')]
+check-originals:
+    uv run --group dev python scripts/check_originals.py
+
 # Fail when code differs from git HEAD once comments and docstrings are removed (SQL, Python, shell)
 [group('refactor safety')]
 check-comments:

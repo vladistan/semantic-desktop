@@ -655,8 +655,7 @@ Copyright 2010, Andrew Lake <jamboarder@yahoo.com>""" ;
     dcterms:source <https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nmm/nmm.trig.in> ;
     dcterms:title "NMM vocabulary" ;
     pav:version "0.1.0" ;
-    rdfs:seeAlso <https://oscaf.sourceforge.net/nmm.html>,
-        <https://semanticdesktop.link/original/oscaf/nmm.html> ;
+    rdfs:seeAlso <https://oscaf.sourceforge.net/nmm.html> ;
     skos:definition "The NMM vocabulary, adapted from its upstream source." ;
     nmm:source_file "sources/v011_nmm.trig.in" ;
     nmm:upstream_package "shared-desktop-ontologies" ;

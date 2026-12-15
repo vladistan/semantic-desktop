@@ -1617,7 +1617,6 @@ Copyright 2010, Andrew Lake &lt;jamboarder@yahoo.com&gt;</dcterms:rights>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
     <rdfs:label>nfo</rdfs:label>
     <rdfs:seeAlso rdf:resource="https://oscaf.sourceforge.net/nfo.html"/>
-    <rdfs:seeAlso rdf:resource="https://semanticdesktop.link/original/oscaf/nfo.html"/>
     <skos:definition>The NFO vocabulary, adapted from its upstream source.</skos:definition>
     <nfo:source_file>sources/v011_nfo.trig.in</nfo:source_file>
     <nfo:upstream_package>shared-desktop-ontologies</nfo:upstream_package>

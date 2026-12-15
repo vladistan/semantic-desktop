@@ -14,7 +14,6 @@ annotations:
     http://www.w3.org/2003/01/geo/wgs84_pos#long
 see_also:
 - https://oscaf.sourceforge.net/pimo.html
-- https://semanticdesktop.link/original/oscaf/pimo.html
 prefixes:
   linkml: https://w3id.org/linkml/
   pimo: https://w3id.org/semanticdesktop/pimo#

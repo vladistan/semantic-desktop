@@ -12,7 +12,6 @@ annotations:
   upstream_version: 0.11.0-1
 see_also:
 - https://oscaf.sourceforge.net/nuao.html
-- https://semanticdesktop.link/original/oscaf/nuao.html
 prefixes:
   linkml: https://w3id.org/linkml/
   nuao: https://w3id.org/semanticdesktop/nuao#

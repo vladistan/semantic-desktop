@@ -1374,7 +1374,6 @@ Copyright 2010, Andrew Lake &lt;jamboarder@yahoo.com&gt;</dcterms:rights>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
     <rdfs:label>nco</rdfs:label>
     <rdfs:seeAlso rdf:resource="https://oscaf.sourceforge.net/nco.html"/>
-    <rdfs:seeAlso rdf:resource="https://semanticdesktop.link/original/oscaf/nco.html"/>
     <skos:definition>The NCO vocabulary, adapted from its upstream source.</skos:definition>
     <nco:source_file>sources/v011_nco.trig.in</nco:source_file>
     <nco:upstream_package>shared-desktop-ontologies</nco:upstream_package>

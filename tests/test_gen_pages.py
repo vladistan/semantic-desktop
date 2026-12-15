@@ -1,4 +1,4 @@
-"""The generated pages: front, licence, changelog, vocabularies, modules, originals."""
+"""The generated pages: front, licence, changelog, vocabularies, modules, original-files links."""
 
 import html
 import re
@@ -73,13 +73,14 @@ def test_changelog_page_holds_each_entry(built_site):
 
 
 @pytest.mark.parametrize("module", MODULES)
-def test_module_page_links_to_the_live_page_and_the_site_copy(built_site, module):
+def test_module_page_links_to_the_live_page_and_the_original_files(built_site, module):
     content = page(built_site, f"{module}/index.html")
     documented = module != "nid3"  # upstream published no NID3 page
     assert (
         f'href="https://oscaf.sourceforge.net/{module}.html"' in content
     ) == documented
-    assert (f'href="../original/oscaf/{module}.html"' in content) == documented
+    assert ('>all original files</a>' in content) == documented
+    assert "original/oscaf" not in content
     assert f'href="{module}.yaml"' in content
 
 
@@ -117,22 +118,27 @@ def test_term_rows_cover_classes_properties_and_individuals():
     )
 
 
-@pytest.mark.parametrize(
-    "folder", ["oscaf", "wayback", "debsources", "shared-desktop-ontologies/0.11.0-1"]
-)
-def test_listing_page_holds_the_notices(built_site, folder):
-    records = [
-        r
-        for r in yaml.safe_load((ROOT / "sources/index.yaml").read_text())
-        if r["site_path"].startswith(f"original/{folder}/")
-    ]
-    shown = text_of(page(built_site, f"original/{folder}/index.html"))
-    assert records
-    for record in records:
-        assert Path(record["site_path"]).name in shown
-        assert " ".join(record["notice"].split()) in shown
-        assert record["legacy_namespace"] in shown
-        assert record["version"] in shown
+def test_original_page_links_every_upstream_address(built_site):
+    content = page(built_site, "original/index.html")
+    records = yaml.safe_load((ROOT / "sources/index.yaml").read_text())
+    hrefs = set(re.findall(r'href="([^"]+)"', content))
+    assert {r["upstream_url"] for r in records} <= hrefs
+    assert "https://snapshot.debian.org/package/shared-desktop-ontologies/" in hrefs
+    assert [h for h in hrefs if h.startswith(("original/", "../original/"))] == []
+
+
+@pytest.mark.parametrize("module", MODULES)
+def test_original_page_has_a_row_for_each_module(built_site, module):
+    content = page(built_site, "original/index.html")
+    legacy = "/ontologies/"
+    row = re.search(rf'<tr id="{module}">(.*?)</tr>', content, re.S)
+    assert row and legacy in row[1] and "href=" in row[1]
+
+
+def test_original_page_says_it_serves_no_copy(built_site):
+    shown = text_of(page(built_site, "original/index.html"))
+    assert "does not serve the original files" in shown
+    assert "BSD-style or CC BY-SA 3.0" in shown
 
 
 @pytest.mark.parametrize(

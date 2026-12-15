@@ -13,9 +13,7 @@ FILES = {
     "0.1.0/m.ttl": b"ttl",
     "0.1.0/m.owl": b"owl",
     "0.1.0/m.jsonld": b"jsonld",
-    "original/p/a.trig": b"trig",
-    "original/p/a.trig.in": b"template",
-    "original/p/a.html": b'<a href="b.html">b</a>',
+    "original/index.html": b'<a href="https://example.org/a">a</a>',
     "m/index.html": b"<html>",
     "index.html": b"<html>",
 }
@@ -24,8 +22,6 @@ TYPES = {
     "ttl": "text/turtle",
     "owl": "application/rdf+xml",
     "jsonld": "application/ld+json",
-    "trig": "application/trig",
-    "in": "application/trig",
     "html": "text/html",
 }
 NEGOTIATED = {
@@ -39,20 +35,11 @@ NEGOTIATED = {
 def root(tmp_path):
     for name, source in (
         ("src/semanticdesktop/schema/m.yaml", "m/m.yaml"),
-        ("sources/a.trig", "original/p/a.trig"),
-        ("sources/a.trig.in", "original/p/a.trig.in"),
-        ("sources/a.html", "original/p/a.html"),
         *((f"releases/{n}", n) for n in FILES if n.startswith("0.1.0/")),
     ):
         path = tmp_path / name
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(FILES[source])
-    (tmp_path / "sources/index.yaml").write_text(
-        "- {path: a.trig, site_path: original/p/a.trig}\n"
-        "- {path: a.trig.in, site_path: original/p/a.trig.in}\n"
-        "- {path: a.html, site_path: original/p/a.html}\n",
-        encoding="utf-8",
-    )
     return tmp_path
 
 
@@ -126,11 +113,6 @@ def test_a_correct_host_passes(root, host):
     [
         ("/", (200, {"Server": "other"}, b""), "host server"),
         ("/m/m.yaml", (200, {"Content-Type": TYPES["yaml"]}, b"old"), "bytes m/m.yaml"),
-        (
-            "/original/p/a.trig",
-            (200, {"Content-Type": "application/trig"}, b"x"),
-            "bytes original/p/a.trig",
-        ),
         ("/0.1.0/m.ttl", (200, {"Content-Type": "text/plain"}, b"ttl"), "type .ttl"),
     ],
 )
@@ -183,24 +165,16 @@ def test_command_line_exits_0_when_every_row_passes(root, host, monkeypatch):
     assert smoke.main(["--site-url", host.url]) == 0
 
 
-REWRITTEN = (200, {"Content-Type": "text/html"}, b'<a href="b">b</a>')
-
-
-def test_a_saved_page_may_differ_by_the_hosts_link_rewriting(root, host):
-    host.wrong["/original/p/a.html"] = REWRITTEN
-    assert failures(root, host) == []
-
-
 @pytest.mark.parametrize(
     "answer",
     [
         (404, {}, b""),
         (200, {"Content-Type": "text/plain"}, b"x"),
-        REWRITTEN[:2] + (b"",),
+        (200, {"Content-Type": "text/html"}, b""),
     ],
     ids=["missing", "not html", "empty"],
 )
-def test_a_saved_page_that_is_missing_or_not_a_page_fails(root, host, answer):
-    host.wrong["/original/p/a.html"] = answer
+def test_a_link_index_that_is_missing_or_not_a_page_fails(root, host, answer):
+    host.wrong["/original/"] = answer
     [failure] = failures(root, host)
-    assert failure.startswith("page original/p/a.html:")
+    assert failure.startswith("page original/:")

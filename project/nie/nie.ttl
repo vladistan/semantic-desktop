@@ -629,8 +629,7 @@ Copyright 2010, Andrew Lake <jamboarder@yahoo.com>""" ;
     dcterms:source <https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nie/nie.trig.in> ;
     dcterms:title "NIE vocabulary" ;
     pav:version "0.1.0" ;
-    rdfs:seeAlso <https://oscaf.sourceforge.net/nie.html>,
-        <https://semanticdesktop.link/original/oscaf/nie.html> ;
+    rdfs:seeAlso <https://oscaf.sourceforge.net/nie.html> ;
     skos:definition "The NIE vocabulary, adapted from its upstream source." ;
     nie:source_file "sources/v011_nie.trig.in" ;
     nie:upstream_package "shared-desktop-ontologies" ;

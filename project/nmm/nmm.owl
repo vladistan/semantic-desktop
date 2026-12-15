@@ -684,7 +684,6 @@ Copyright 2010, Andrew Lake &lt;jamboarder@yahoo.com&gt;</dcterms:rights>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
     <rdfs:label>nmm</rdfs:label>
     <rdfs:seeAlso rdf:resource="https://oscaf.sourceforge.net/nmm.html"/>
-    <rdfs:seeAlso rdf:resource="https://semanticdesktop.link/original/oscaf/nmm.html"/>
     <skos:definition>The NMM vocabulary, adapted from its upstream source.</skos:definition>
     <nmm:source_file>sources/v011_nmm.trig.in</nmm:source_file>
     <nmm:upstream_package>shared-desktop-ontologies</nmm:upstream_package>

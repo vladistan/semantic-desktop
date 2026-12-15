@@ -542,8 +542,7 @@ Copyright 2010, Andrew Lake <jamboarder@yahoo.com>""" ;
     dcterms:source <https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nmo/nmo.trig.in> ;
     dcterms:title "NMO vocabulary" ;
     pav:version "0.1.0" ;
-    rdfs:seeAlso <https://oscaf.sourceforge.net/nmo.html>,
-        <https://semanticdesktop.link/original/oscaf/nmo.html> ;
+    rdfs:seeAlso <https://oscaf.sourceforge.net/nmo.html> ;
     skos:definition "The NMO vocabulary, adapted from its upstream source." ;
     nmo:source_file "sources/v011_nmo.trig.in" ;
     nmo:upstream_package "shared-desktop-ontologies" ;

@@ -394,10 +394,7 @@ def header(module, record):
             "upstream_package": record["package"],
             "upstream_version": record["version"],
         },
-        "see_also": [
-            f"{SOURCEFORGE}{module}.html",
-            f"{SITE}original/oscaf/{module}.html",
-        ],
+        "see_also": [f"{SOURCEFORGE}{module}.html"],
         "prefixes": {
             "linkml": "https://w3id.org/linkml/",
             module: f"{W3ID}{module}#",

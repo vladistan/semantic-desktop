@@ -717,8 +717,7 @@ linkml_meta = LinkMLMeta({'annotations': {'skipped_subjects': {'tag': 'skipped_s
                              'prefix_reference': 'https://w3id.org/linkml/'},
                   'pimo': {'prefix_prefix': 'pimo',
                            'prefix_reference': 'https://w3id.org/semanticdesktop/pimo#'}},
-     'see_also': ['https://oscaf.sourceforge.net/pimo.html',
-                  'https://semanticdesktop.link/original/oscaf/pimo.html'],
+     'see_also': ['https://oscaf.sourceforge.net/pimo.html'],
      'slots': {'associationEffectual': {'description': 'During which time is this '
                                                        'association effective? If '
                                                        'omitted, the association '

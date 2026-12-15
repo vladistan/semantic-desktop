@@ -664,7 +664,6 @@ Copyright 2010, Andrew Lake &lt;jamboarder@yahoo.com&gt;</dcterms:rights>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
     <rdfs:label>nie</rdfs:label>
     <rdfs:seeAlso rdf:resource="https://oscaf.sourceforge.net/nie.html"/>
-    <rdfs:seeAlso rdf:resource="https://semanticdesktop.link/original/oscaf/nie.html"/>
     <skos:definition>The NIE vocabulary, adapted from its upstream source.</skos:definition>
     <nie:source_file>sources/v011_nie.trig.in</nie:source_file>
     <nie:upstream_package>shared-desktop-ontologies</nie:upstream_package>

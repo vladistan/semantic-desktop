@@ -15,7 +15,6 @@ FIELDS = {
     "legacy_namespace",
     "source_kind",
     "notice",
-    "site_path",
     "module",
 }
 KINDS = {"ontology", "saved page", "listing"}
@@ -51,18 +50,12 @@ def test_record_is_complete(record):
     assert set(record) == FIELDS
     assert record["source_kind"] in KINDS
     assert record["upstream_url"].startswith("https://")
-    assert record["site_path"].startswith("original/")
     if record["source_kind"] == "ontology":
         namespace = record["legacy_namespace"]
         assert f"<{namespace}>" in (SOURCES / record["path"]).read_text("utf-8")
     else:
         for text in (*NOTICE, record["upstream_url"]):
             assert text in record["notice"]
-
-
-def test_site_paths_are_unique():
-    paths = [record["site_path"] for record in records()]
-    assert len(paths) == len(set(paths))
 
 
 @pytest.mark.parametrize(

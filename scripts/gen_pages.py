@@ -11,10 +11,12 @@ import subprocess
 import sys
 from pathlib import Path
 from typing import NamedTuple
+from urllib.parse import urlsplit
 
 import yaml
 
 SITE_URL = "https://semanticdesktop.link/"
+SNAPSHOT = "https://snapshot.debian.org/package/shared-desktop-ontologies/"
 SCHEMAS = "src/semanticdesktop/schema"
 LISTING = "sources/https___sources.debian.org_src_shared-desktop-ontologies_0.11.0-1_"
 # Folders of the upstream package that hold no vocabulary.
@@ -32,7 +34,7 @@ FRONT = """# Semantic Desktop
 
 The Semantic Desktop (NEPOMUK / OSCAF) vocabularies describe contacts, tasks and
 personal information. Their `semanticdesktop.org` addresses no longer resolve.
-This site gives each term a new address and keeps the original files.
+This site gives each term a new address and links to the original files.
 
 The LinkML modules are an attributed adaptation, taken under the BSD-style terms,
 with no endorsement by the original authors.
@@ -40,7 +42,7 @@ with no endorsement by the original authors.
 ## Contents
 
 - Modules: {modules}
-- [Original files](original/index.md), byte for byte
+- [Original files](original/index.md): links to the upstream hosts
 - [Legacy tables](vocabularies.md): the new term for each legacy URI
 - [Licence](licence.md)
 """
@@ -152,10 +154,9 @@ def documentation(schema):
     """Return the paragraph that links the upstream page, when there is one."""
     if "see_also" not in schema:
         return []
-    live, copy = schema["see_also"]
     return [
-        f"Original documentation: {link(live, 'SourceForge page')}, "
-        f"{link('../' + copy.removeprefix(SITE_URL), 'copy on this site')}."
+        f"Original documentation: {link(schema['see_also'][0], 'SourceForge page')}, "
+        f"{link('../original/', 'all original files')}."
     ]
 
 
@@ -204,52 +205,53 @@ def reference_pages(root, module):
         )
 
 
-def listing_folder(record):
-    """Return the listing folder: saved pages by origin, sources by version."""
-    parts = record["site_path"].split("/")
-    return "/".join(parts[: 3 if record["source_kind"] == "ontology" else 2])
+def original_label(record):
+    """Return the link text of one original file."""
+    host = urlsplit(record["upstream_url"]).hostname
+    if record["source_kind"] == "ontology":
+        return f"Debsources {record['version']}"
+    return {"web.archive.org": "Wayback copy"}.get(host, "SourceForge page")
 
 
-def listing_page(folder, records):
-    rows = []
-    for record in records:
-        name = record["site_path"].removeprefix(f"{folder}/")
-        cells = [
-            link(name, name),
-            record["source_kind"],
-            record["package"],
-            record["version"],
-            code(record["legacy_namespace"]),
-            link(record["upstream_url"], "upstream"),
-            html.escape(record["notice"]),
-        ]
-        rows.append(row(cells))
-    heads = (
-        "File",
-        "Kind",
-        "Package",
-        "Version",
-        "Legacy namespace",
-        "Origin",
-        "Notice",
-    )
-    note = ""
-    if any(r["path"].endswith(".trig.in") for r in records):
-        note = "A `.trig.in` file is the upstream build input, unchanged.\n\n"
-    return f"# {folder}\n\n{note}{table(heads, rows)}"
+def original_links(root):
+    """Return the modules with their links, then the package listings."""
+    modules, listings = {}, []
+    for record in load(root / "sources/index.yaml"):
+        entry = (original_label(record), record["upstream_url"])
+        if record["module"]:
+            modules.setdefault(record["module"], []).append((record, entry))
+        else:
+            listings.append((f"Debsources {record['version']}", record["upstream_url"]))
+    listings.append(("snapshot.debian.org", SNAPSHOT))
+    return modules, listings
+
+
+def original_urls(root):
+    """Return every address the original-files page links."""
+    modules, listings = original_links(root)
+    urls = [e[1] for entries in modules.values() for _, e in entries]
+    return sorted({*urls, *(url for _, url in listings)})
 
 
 def original_pages(root):
-    folders = {}
-    for record in load(root / "sources/index.yaml"):
-        folders.setdefault(listing_folder(record), []).append(record)
-    for folder, records in folders.items():
-        write(root / "docs" / folder / "index.md", listing_page(folder, records))
-    items = "\n".join(
-        f"- [{f.removeprefix('original/')}]({f.removeprefix('original/')}/index.md)"
-        for f in sorted(folders)
+    modules, listings = original_links(root)
+    rows = []
+    for module in sorted(modules):
+        entries = sorted(modules[module], key=lambda item: item[1][0])
+        links = " · ".join(link(url, label) for _, (label, url) in entries)
+        namespace = next(r["legacy_namespace"] for r, _ in entries)
+        rows.append(row([module.upper(), code(namespace), links], module))
+    shown = "\n".join(f"- {link(url, label)}" for label, url in listings)
+    write(
+        root / "docs/original/index.md",
+        "# Original files\n\n"
+        "This site does not serve the original files; each link goes to the host "
+        "that holds them. The repository keeps a saved copy of each file in "
+        "`sources/`, with its origin and terms. The Debian package "
+        "shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0.\n\n"
+        f"{table(('Vocabulary', 'Legacy namespace', 'Links'), rows)}\n"
+        f"## Package listings\n\n{shown}\n",
     )
-    write(root / "docs/original/index.md", f"# Original files\n\n{items}\n")
 
 
 def namespaces(root):

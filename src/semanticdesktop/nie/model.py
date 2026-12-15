@@ -191,8 +191,7 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
                              'prefix_reference': 'https://w3id.org/linkml/'},
                   'nie': {'prefix_prefix': 'nie',
                           'prefix_reference': 'https://w3id.org/semanticdesktop/nie#'}},
-     'see_also': ['https://oscaf.sourceforge.net/nie.html',
-                  'https://semanticdesktop.link/original/oscaf/nie.html'],
+     'see_also': ['https://oscaf.sourceforge.net/nie.html'],
      'slots': {'byteSize': {'description': 'The overall size of the data object in '
                                            'bytes. That means the space taken by '
                                            'the DataObject in its container, and '

@@ -603,7 +603,6 @@ Copyright 2010, Andrew Lake &lt;jamboarder@yahoo.com&gt;</dcterms:rights>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
     <rdfs:label>nrl</rdfs:label>
     <rdfs:seeAlso rdf:resource="https://oscaf.sourceforge.net/nrl.html"/>
-    <rdfs:seeAlso rdf:resource="https://semanticdesktop.link/original/oscaf/nrl.html"/>
     <skos:definition>The NRL vocabulary, adapted from its upstream source.</skos:definition>
     <nrl:source_file>sources/v011_nrl.trig.in</nrl:source_file>
     <nrl:upstream_package>shared-desktop-ontologies</nrl:upstream_package>

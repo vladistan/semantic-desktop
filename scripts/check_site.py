@@ -23,12 +23,8 @@ def build():
 
 
 def pages():
-    """Return the built pages; saved upstream pages are copies, not pages."""
-    return [
-        p
-        for p in SITE.rglob("*.html")
-        if p.relative_to(SITE).parts[0] != "original" or p.name == "index.html"
-    ]
+    """Return the built pages."""
+    return list(SITE.rglob("*.html"))
 
 
 def check_images():

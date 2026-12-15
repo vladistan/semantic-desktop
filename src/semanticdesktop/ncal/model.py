@@ -1471,8 +1471,7 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
                              'prefix_reference': 'https://w3id.org/linkml/'},
                   'ncal': {'prefix_prefix': 'ncal',
                            'prefix_reference': 'https://w3id.org/semanticdesktop/ncal#'}},
-     'see_also': ['https://oscaf.sourceforge.net/ncal.html',
-                  'https://semanticdesktop.link/original/oscaf/ncal.html'],
+     'see_also': ['https://oscaf.sourceforge.net/ncal.html'],
      'slots': {'action': {'description': 'This property defines the action to be '
                                          'invoked when an alarm is triggered. '
                                          'Inspired by RFC 2445 sec 4.8.6.1. '

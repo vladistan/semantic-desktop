@@ -167,9 +167,6 @@
     "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
       {
         "@id": "https://oscaf.sourceforge.net/nso.html"
-      },
-      {
-        "@id": "https://semanticdesktop.link/original/oscaf/nso.html"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [

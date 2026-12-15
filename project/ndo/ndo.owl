@@ -163,7 +163,6 @@ Copyright 2010, Andrew Lake &lt;jamboarder@yahoo.com&gt;</dcterms:rights>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
     <rdfs:label>ndo</rdfs:label>
     <rdfs:seeAlso rdf:resource="https://oscaf.sourceforge.net/ndo.html"/>
-    <rdfs:seeAlso rdf:resource="https://semanticdesktop.link/original/oscaf/ndo.html"/>
     <skos:definition>The NDO vocabulary, adapted from its upstream source.</skos:definition>
     <ndo:source_file>sources/v011_ndo.trig.in</ndo:source_file>
     <ndo:upstream_package>shared-desktop-ontologies</ndo:upstream_package>

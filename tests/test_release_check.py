@@ -126,11 +126,6 @@ def test_broken_internal_link_stops(repo):
     assert check(repo).stops == ["index.html links to missing gone/"]
 
 
-def test_links_in_original_files_are_not_checked(repo):
-    write(repo, "site/original/a/page.html", '<a href="gone.html">g</a>')
-    assert check(repo).stops == []
-
-
 def test_latest_and_own_host_links_resolve_inside_the_site(repo):
     write(repo, "site/_redirects", "/latest/* /0.3.0/:splat 302\n")
     write(repo, "site/0.3.0/m.ttl", "x")

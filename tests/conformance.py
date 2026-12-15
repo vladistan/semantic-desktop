@@ -355,10 +355,7 @@ def check_header(schema, source, record):
         found.append(f"header.license: {licence!r} does not take the BSD-style terms")
     if not re.fullmatch(r"\d+\.\d+\.\d+", str(schema.get("version", ""))):
         found.append(f"header.version: {schema.get('version')!r} is not semver")
-    links = [
-        f"https://oscaf.sourceforge.net/{module}.html",
-        f"{SITE}original/oscaf/{module}.html",
-    ]
+    links = [f"https://oscaf.sourceforge.net/{module}.html"]
     if module == "nid3":  # upstream published no page
         links = None
     expect(found, "header", "see_also", schema.get("see_also"), links)

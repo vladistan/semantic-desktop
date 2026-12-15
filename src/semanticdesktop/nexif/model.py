@@ -264,8 +264,7 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
                              'prefix_reference': 'https://w3id.org/linkml/'},
                   'nexif': {'prefix_prefix': 'nexif',
                             'prefix_reference': 'https://w3id.org/semanticdesktop/nexif#'}},
-     'see_also': ['https://oscaf.sourceforge.net/nexif.html',
-                  'https://semanticdesktop.link/original/oscaf/nexif.html'],
+     'see_also': ['https://oscaf.sourceforge.net/nexif.html'],
      'slots': {'apertureValue': {'broad_mappings': ['http://www.kanzaki.com/ns/exif#apertureValue'],
                                  'description': 'tagNumber: 37378\n'
                                                 'The lens aperture. The unit is '

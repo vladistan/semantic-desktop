@@ -575,7 +575,6 @@ Copyright 2010, Andrew Lake &lt;jamboarder@yahoo.com&gt;</dcterms:rights>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
     <rdfs:label>nmo</rdfs:label>
     <rdfs:seeAlso rdf:resource="https://oscaf.sourceforge.net/nmo.html"/>
-    <rdfs:seeAlso rdf:resource="https://semanticdesktop.link/original/oscaf/nmo.html"/>
     <skos:definition>The NMO vocabulary, adapted from its upstream source.</skos:definition>
     <nmo:source_file>sources/v011_nmo.trig.in</nmo:source_file>
     <nmo:upstream_package>shared-desktop-ontologies</nmo:upstream_package>

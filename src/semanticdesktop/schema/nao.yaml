@@ -14,7 +14,6 @@ annotations:
     http://www.w3.org/2000/01/rdf-schema#Class http://www.w3.org/2000/01/rdf-schema#Resource
 see_also:
 - https://oscaf.sourceforge.net/nao.html
-- https://semanticdesktop.link/original/oscaf/nao.html
 prefixes:
   linkml: https://w3id.org/linkml/
   nao: https://w3id.org/semanticdesktop/nao#

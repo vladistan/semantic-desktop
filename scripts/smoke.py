@@ -2,7 +2,8 @@
 
 Usage: smoke.py [--w3id] [--site-url URL] [--w3id-url URL]
 Reads the expected bytes from the checkout, so run it at the released commit.
-Saved original pages are checked as pages: the host rewrites their links.
+The original files are links to other hosts, so only their index page is checked here;
+`check_originals.py` follows the links.
 `NETLIFY_APEX_IP` overrides the load balancer address.
 """
 
@@ -17,7 +18,6 @@ import urllib.request
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
-import yaml
 from assemble_site import MEDIA_TYPES
 from gen_pages import SITE_URL, module_names, releases, schema_path
 from release_check import OPENER
@@ -60,7 +60,7 @@ def bytes_row(url, local):
 
 
 def page_row(url):
-    """A saved page is a page; the host rewrites its links, so its bytes differ."""
+    """The link index is a page: it answers 200 with a body."""
     status, headers, body = fetch(url)
     expect("status", status, 200)
     expect("media type", headers.get_content_type(), "text/html")
@@ -91,12 +91,6 @@ def resolved_row(url, accept, local):
         raise AssertionError(f"differs from {local.name}")
 
 
-def originals(root):
-    index = root / "sources/index.yaml"
-    for record in yaml.safe_load(index.read_text(encoding="utf-8")):
-        yield record["site_path"], root / "sources" / record["path"]
-
-
 def host_rows(root, site, resolve, address):
     """Return the rows that need the host only, as name and check."""
     site = site.rstrip("/") + "/"
@@ -104,21 +98,19 @@ def host_rows(root, site, resolve, address):
     for version in releases(root)[-1:]:
         folder = root / "releases" / version
         published += [(f"{version}/{p.name}", p) for p in sorted(folder.iterdir())]
-    published += list(originals(root))
     rows = [("host server", functools.partial(server_row, site))]
     typed = {}
     for path, local in published:
         suffix = next((s for s in MEDIA_TYPES if path.endswith(s)), None)
         if suffix and suffix not in typed:
             typed[suffix] = path
-        if path.startswith("original/") and path.endswith(".html"):
-            rows.append((f"page {path}", functools.partial(page_row, site + path)))
-        elif path.startswith("original/") or path.count("/") == 1:
+        if path.count("/") == 1:
             check = functools.partial(bytes_row, site + path, local)
             rows.append((f"bytes {path}", check))
     for suffix, path in typed.items():
         check = functools.partial(type_row, site + path, MEDIA_TYPES[suffix])
         rows.append((f"type {suffix}", check))
+    rows.append(("page original/", functools.partial(page_row, site + "original/")))
     host = urlsplit(site).hostname
     rows.append(("apex record", functools.partial(apex_row, host, resolve, address)))
     return rows

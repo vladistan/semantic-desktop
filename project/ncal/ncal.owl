@@ -2732,7 +2732,6 @@ Copyright 2010, Andrew Lake &lt;jamboarder@yahoo.com&gt;</dcterms:rights>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
     <rdfs:label>ncal</rdfs:label>
     <rdfs:seeAlso rdf:resource="https://oscaf.sourceforge.net/ncal.html"/>
-    <rdfs:seeAlso rdf:resource="https://semanticdesktop.link/original/oscaf/ncal.html"/>
     <skos:definition>The NCAL vocabulary, adapted from its upstream source.</skos:definition>
     <ncal:source_file>sources/v011_ncal.trig.in</ncal:source_file>
     <ncal:upstream_package>shared-desktop-ontologies</ncal:upstream_package>

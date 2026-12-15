@@ -1,4 +1,4 @@
-"""The assembled site: releases, originals, host rules and element pages."""
+"""The assembled site: releases, host rules and element pages."""
 
 import hashlib
 import re
@@ -7,7 +7,6 @@ from pathlib import Path
 
 import assemble_site
 import pytest
-import yaml
 from linkml_runtime import SchemaView
 
 ROOT = Path(__file__).parent.parent
@@ -28,7 +27,6 @@ MODULES = (
     "nexif",
     "nid3",
 )
-RECORDS = yaml.safe_load((ROOT / "sources/index.yaml").read_text(encoding="utf-8"))
 
 
 def sha(path):
@@ -42,10 +40,11 @@ def test_each_module_has_a_data_dictionary_and_its_yaml(built_site, module):
     assert sha(published) == sha(ROOT / f"src/semanticdesktop/schema/{module}.yaml")
 
 
-@pytest.mark.parametrize("record", RECORDS, ids=lambda r: r["site_path"])
-def test_original_is_byte_identical(built_site, record):
-    served = built_site / "site" / record["site_path"]
-    assert sha(served) == sha(ROOT / "sources" / record["path"])
+def test_the_site_serves_no_copy_of_an_original_file(built_site):
+    served = {
+        p.name for p in (built_site / "site" / "original").rglob("*") if p.is_file()
+    }
+    assert served == {"index.html"}
 
 
 @pytest.mark.parametrize("module", MODULES)
@@ -65,11 +64,8 @@ def test_every_element_has_its_own_page(built_site, module):
 def released(tmp_path):
     """A small site with two releases and a stray Python file."""
     root, site = tmp_path / "root", tmp_path / "site"
-    (root / "sources").mkdir(parents=True)
-    (root / "sources/a.trig.in").write_text("a", encoding="utf-8")
-    (root / "sources/index.yaml").write_text(
-        "- {path: a.trig.in, site_path: original/p/a.trig.in}\n", encoding="utf-8"
-    )
+    root.mkdir()
+    (root / "a.rdf").write_text("a", encoding="utf-8")
     for version in ("0.2.0", "0.10.0"):
         folder = root / "releases" / version
         folder.mkdir(parents=True)
@@ -77,7 +73,7 @@ def released(tmp_path):
             (folder / f"m.{suffix}").write_text(version, encoding="utf-8")
     site.mkdir()
     (site / "stray.py").write_text("x", encoding="utf-8")
-    shutil.copy(root / "sources/a.trig.in", site / "keep.rdf")
+    shutil.copy(root / "a.rdf", site / "keep.rdf")
     assemble_site.assemble(root, site)
     return site
 
@@ -102,7 +98,6 @@ def rules(site):
         ("/0.2.0/m.owl", "application/rdf+xml"),
         ("/0.2.0/m.jsonld", "application/ld+json"),
         ("/0.2.0/m.yaml", "text/yaml; charset=utf-8"),
-        ("/original/p/a.trig.in", "application/trig"),
         ("/keep.rdf", "application/rdf+xml"),
     ],
 )
@@ -110,7 +105,7 @@ def test_headers_name_the_media_type(released, path, media):
     assert rules(released)[path]["Content-Type"] == media
 
 
-@pytest.mark.parametrize("path", ["/0.2.0/m.ttl", "/original/p/a.trig.in", "/latest/*"])
+@pytest.mark.parametrize("path", ["/0.2.0/m.ttl", "/latest/*"])
 def test_headers_allow_any_origin(released, path):
     assert rules(released)[path]["Access-Control-Allow-Origin"] == "*"
 

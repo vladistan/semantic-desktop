@@ -615,7 +615,6 @@ Copyright 2010, Andrew Lake &lt;jamboarder@yahoo.com&gt;</dcterms:rights>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
     <rdfs:label>nao</rdfs:label>
     <rdfs:seeAlso rdf:resource="https://oscaf.sourceforge.net/nao.html"/>
-    <rdfs:seeAlso rdf:resource="https://semanticdesktop.link/original/oscaf/nao.html"/>
     <skos:definition>The NAO vocabulary, adapted from its upstream source.</skos:definition>
     <nao:skipped_subjects>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#Graph http://www.w3.org/1999/02/22-rdf-syntax-ns#Property http://www.w3.org/2000/01/rdf-schema#Class http://www.w3.org/2000/01/rdf-schema#Resource</nao:skipped_subjects>
     <nao:source_file>sources/v011_nao.trig.in</nao:source_file>

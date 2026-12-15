@@ -138,9 +138,7 @@ def check_versions(root, version):
 
 
 def is_upstream(name):
-    """Tell whether a repository or site path holds bytes copied from upstream."""
-    if name.startswith("site/original/"):
-        return not name.endswith("/index.html")
+    """Tell whether a repository path holds bytes copied from upstream."""
     return name.startswith("sources/") and name != "sources/index.yaml"
 
 

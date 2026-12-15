@@ -12,7 +12,6 @@ annotations:
   upstream_version: 0.11.0-1
 see_also:
 - https://oscaf.sourceforge.net/nie.html
-- https://semanticdesktop.link/original/oscaf/nie.html
 prefixes:
   linkml: https://w3id.org/linkml/
   nie: https://w3id.org/semanticdesktop/nie#

@@ -542,8 +542,7 @@ Copyright 2010, Andrew Lake <jamboarder@yahoo.com>""" ;
     dcterms:source <https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nrl/nrl.trig.in> ;
     dcterms:title "NRL vocabulary" ;
     pav:version "0.1.0" ;
-    rdfs:seeAlso <https://oscaf.sourceforge.net/nrl.html>,
-        <https://semanticdesktop.link/original/oscaf/nrl.html> ;
+    rdfs:seeAlso <https://oscaf.sourceforge.net/nrl.html> ;
     skos:definition "The NRL vocabulary, adapted from its upstream source." ;
     nrl:source_file "sources/v011_nrl.trig.in" ;
     nrl:upstream_package "shared-desktop-ontologies" ;

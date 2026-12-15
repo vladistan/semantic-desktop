@@ -338,8 +338,7 @@ Copyright 2010, Andrew Lake <jamboarder@yahoo.com>""" ;
     dcterms:source <https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nuao/nuao.trig.in> ;
     dcterms:title "NUAO vocabulary" ;
     pav:version "0.1.0" ;
-    rdfs:seeAlso <https://oscaf.sourceforge.net/nuao.html>,
-        <https://semanticdesktop.link/original/oscaf/nuao.html> ;
+    rdfs:seeAlso <https://oscaf.sourceforge.net/nuao.html> ;
     skos:definition "The NUAO vocabulary, adapted from its upstream source." ;
     nuao:source_file "sources/v011_nuao.trig.in" ;
     nuao:upstream_package "shared-desktop-ontologies" ;

@@ -12,7 +12,6 @@ annotations:
   upstream_version: 0.11.0-1
 see_also:
 - https://oscaf.sourceforge.net/nso.html
-- https://semanticdesktop.link/original/oscaf/nso.html
 prefixes:
   linkml: https://w3id.org/linkml/
   nso: https://w3id.org/semanticdesktop/nso#

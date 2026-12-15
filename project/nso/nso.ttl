@@ -108,8 +108,7 @@ Copyright 2010, Andrew Lake <jamboarder@yahoo.com>""" ;
     dcterms:source <https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nso/nso.trig.in> ;
     dcterms:title "NSO vocabulary" ;
     pav:version "0.1.0" ;
-    rdfs:seeAlso <https://oscaf.sourceforge.net/nso.html>,
-        <https://semanticdesktop.link/original/oscaf/nso.html> ;
+    rdfs:seeAlso <https://oscaf.sourceforge.net/nso.html> ;
     skos:definition "The NSO vocabulary, adapted from its upstream source." ;
     nso:source_file "sources/v011_nso.trig.in" ;
     nso:upstream_package "shared-desktop-ontologies" ;

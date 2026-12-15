@@ -428,9 +428,6 @@
     "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
       {
         "@id": "https://oscaf.sourceforge.net/nie.html"
-      },
-      {
-        "@id": "https://semanticdesktop.link/original/oscaf/nie.html"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [

@@ -1234,7 +1234,6 @@ Copyright 2010, Andrew Lake &lt;jamboarder@yahoo.com&gt;</dcterms:rights>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
     <rdfs:label>pimo</rdfs:label>
     <rdfs:seeAlso rdf:resource="https://oscaf.sourceforge.net/pimo.html"/>
-    <rdfs:seeAlso rdf:resource="https://semanticdesktop.link/original/oscaf/pimo.html"/>
     <skos:definition>The PIMO vocabulary, adapted from its upstream source.</skos:definition>
     <pimo:skipped_subjects>http://www.w3.org/2003/01/geo/wgs84_pos#alt http://www.w3.org/2003/01/geo/wgs84_pos#lat http://www.w3.org/2003/01/geo/wgs84_pos#long</pimo:skipped_subjects>
     <pimo:source_file>sources/v011_pimo.trig.in</pimo:source_file>

@@ -127,7 +127,6 @@ Copyright 2010, Andrew Lake &lt;jamboarder@yahoo.com&gt;</dcterms:rights>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
     <rdfs:label>nso</rdfs:label>
     <rdfs:seeAlso rdf:resource="https://oscaf.sourceforge.net/nso.html"/>
-    <rdfs:seeAlso rdf:resource="https://semanticdesktop.link/original/oscaf/nso.html"/>
     <skos:definition>The NSO vocabulary, adapted from its upstream source.</skos:definition>
     <nso:source_file>sources/v011_nso.trig.in</nso:source_file>
     <nso:upstream_package>shared-desktop-ontologies</nso:upstream_package>

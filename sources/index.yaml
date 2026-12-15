@@ -6,7 +6,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2008/05/20/tmo#
   source_kind: saved page
   notice: 'Origin: https://web.archive.org/web/2020/http://oscaf.sourceforge.net/tmo.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
-  site_path: original/wayback/tmo.html
   module: tmo
 - path: https___oscaf.sourceforge.net_ncal.html
   upstream_url: https://oscaf.sourceforge.net/ncal.html
@@ -15,7 +14,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/04/02/ncal#
   source_kind: saved page
   notice: 'Origin: https://oscaf.sourceforge.net/ncal.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
-  site_path: original/oscaf/ncal.html
   module: ncal
 - path: https___oscaf.sourceforge.net_nco.html
   upstream_url: https://oscaf.sourceforge.net/nco.html
@@ -24,7 +22,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/03/22/nco#
   source_kind: saved page
   notice: 'Origin: https://oscaf.sourceforge.net/nco.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
-  site_path: original/oscaf/nco.html
   module: nco
 - path: https___oscaf.sourceforge.net_pimo.html
   upstream_url: https://oscaf.sourceforge.net/pimo.html
@@ -33,7 +30,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#
   source_kind: saved page
   notice: 'Origin: https://oscaf.sourceforge.net/pimo.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
-  site_path: original/oscaf/pimo.html
   module: pimo
 - path: https___oscaf.sourceforge.net_tmo.html
   upstream_url: https://oscaf.sourceforge.net/tmo.html
@@ -42,7 +38,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2008/05/20/tmo#
   source_kind: saved page
   notice: 'Origin: https://oscaf.sourceforge.net/tmo.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
-  site_path: original/oscaf/tmo.html
   module: tmo
 - path: https___sources.debian.org_data_main_s_shared-desktop-ontologies_0.5-1_nco_nco.trig
   upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.5-1/nco/nco.trig
@@ -51,7 +46,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/03/22/nco#
   source_kind: ontology
   notice: ''
-  site_path: original/shared-desktop-ontologies/0.5-1/nco/nco.trig
   module: nco
 - path: https___sources.debian.org_data_main_s_shared-desktop-ontologies_0.5-1_pimo_pimo.trig
   upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.5-1/pimo/pimo.trig
@@ -60,7 +54,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#
   source_kind: ontology
   notice: ''
-  site_path: original/shared-desktop-ontologies/0.5-1/pimo/pimo.trig
   module: pimo
 - path: https___sources.debian.org_src_shared-desktop-ontologies_0.11.0-1_
   upstream_url: https://sources.debian.org/src/shared-desktop-ontologies/0.11.0-1/
@@ -69,7 +62,6 @@
   legacy_namespace: ''
   source_kind: listing
   notice: 'Origin: https://sources.debian.org/src/shared-desktop-ontologies/0.11.0-1/. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
-  site_path: original/debsources/shared-desktop-ontologies_0.11.0-1.html
   module: ''
 - path: https___sources.debian.org_src_shared-desktop-ontologies_0.5-1_
   upstream_url: https://sources.debian.org/src/shared-desktop-ontologies/0.5-1/
@@ -78,7 +70,6 @@
   legacy_namespace: ''
   source_kind: listing
   notice: 'Origin: https://sources.debian.org/src/shared-desktop-ontologies/0.5-1/. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
-  site_path: original/debsources/shared-desktop-ontologies_0.5-1.html
   module: ''
 - path: v011_ncal.trig.in
   upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/ncal/ncal.trig.in
@@ -87,7 +78,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/04/02/ncal#
   source_kind: ontology
   notice: ''
-  site_path: original/shared-desktop-ontologies/0.11.0-1/ncal/ncal.trig.in
   module: ncal
 - path: v011_nco.trig.in
   upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nco/nco.trig.in
@@ -96,7 +86,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/03/22/nco#
   source_kind: ontology
   notice: ''
-  site_path: original/shared-desktop-ontologies/0.11.0-1/nco/nco.trig.in
   module: nco
 - path: v011_pimo.trig.in
   upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/pimo/pimo.trig.in
@@ -105,7 +94,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/11/01/pimo#
   source_kind: ontology
   notice: ''
-  site_path: original/shared-desktop-ontologies/0.11.0-1/pimo/pimo.trig.in
   module: pimo
 - path: v011_tmo.trig.in
   upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/tmo/tmo.trig.in
@@ -114,7 +102,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2008/05/20/tmo#
   source_kind: ontology
   notice: ''
-  site_path: original/shared-desktop-ontologies/0.11.0-1/tmo/tmo.trig.in
   module: tmo
 - path: https___oscaf.sourceforge.net_nie.html
   upstream_url: https://oscaf.sourceforge.net/nie.html
@@ -123,7 +110,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/01/19/nie#
   source_kind: saved page
   notice: 'Origin: https://oscaf.sourceforge.net/nie.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
-  site_path: original/oscaf/nie.html
   module: nie
 - path: v011_nie.trig.in
   upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nie/nie.trig.in
@@ -132,7 +118,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/01/19/nie#
   source_kind: ontology
   notice: ''
-  site_path: original/shared-desktop-ontologies/0.11.0-1/nie/nie.trig.in
   module: nie
 - path: https___oscaf.sourceforge.net_nao.html
   upstream_url: https://oscaf.sourceforge.net/nao.html
@@ -141,7 +126,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/08/15/nao#
   source_kind: saved page
   notice: 'Origin: https://oscaf.sourceforge.net/nao.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
-  site_path: original/oscaf/nao.html
   module: nao
 - path: v011_nao.trig.in
   upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nao/nao.trig.in
@@ -150,7 +134,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/08/15/nao#
   source_kind: ontology
   notice: ''
-  site_path: original/shared-desktop-ontologies/0.11.0-1/nao/nao.trig.in
   module: nao
 - path: https___oscaf.sourceforge.net_nrl.html
   upstream_url: https://oscaf.sourceforge.net/nrl.html
@@ -159,7 +142,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#
   source_kind: saved page
   notice: 'Origin: https://oscaf.sourceforge.net/nrl.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
-  site_path: original/oscaf/nrl.html
   module: nrl
 - path: v011_nrl.trig.in
   upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nrl/nrl.trig.in
@@ -168,7 +150,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#
   source_kind: ontology
   notice: ''
-  site_path: original/shared-desktop-ontologies/0.11.0-1/nrl/nrl.trig.in
   module: nrl
 - path: https___oscaf.sourceforge.net_nfo.html
   upstream_url: https://oscaf.sourceforge.net/nfo.html
@@ -177,7 +158,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#
   source_kind: saved page
   notice: 'Origin: https://oscaf.sourceforge.net/nfo.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
-  site_path: original/oscaf/nfo.html
   module: nfo
 - path: v011_nfo.trig.in
   upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nfo/nfo.trig.in
@@ -186,7 +166,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#
   source_kind: ontology
   notice: ''
-  site_path: original/shared-desktop-ontologies/0.11.0-1/nfo/nfo.trig.in
   module: nfo
 - path: https___oscaf.sourceforge.net_nuao.html
   upstream_url: https://oscaf.sourceforge.net/nuao.html
@@ -195,7 +174,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#
   source_kind: saved page
   notice: 'Origin: https://oscaf.sourceforge.net/nuao.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
-  site_path: original/oscaf/nuao.html
   module: nuao
 - path: v011_nuao.trig.in
   upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nuao/nuao.trig.in
@@ -204,7 +182,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#
   source_kind: ontology
   notice: ''
-  site_path: original/shared-desktop-ontologies/0.11.0-1/nuao/nuao.trig.in
   module: nuao
 - path: https___oscaf.sourceforge.net_nso.html
   upstream_url: https://oscaf.sourceforge.net/nso.html
@@ -213,7 +190,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2009/11/08/nso#
   source_kind: saved page
   notice: 'Origin: https://oscaf.sourceforge.net/nso.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
-  site_path: original/oscaf/nso.html
   module: nso
 - path: v011_nso.trig.in
   upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nso/nso.trig.in
@@ -222,7 +198,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2009/11/08/nso#
   source_kind: ontology
   notice: ''
-  site_path: original/shared-desktop-ontologies/0.11.0-1/nso/nso.trig.in
   module: nso
 - path: https___oscaf.sourceforge.net_ndo.html
   upstream_url: https://oscaf.sourceforge.net/ndo.html
@@ -231,7 +206,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2010/04/30/ndo#
   source_kind: saved page
   notice: 'Origin: https://oscaf.sourceforge.net/ndo.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
-  site_path: original/oscaf/ndo.html
   module: ndo
 - path: v011_ndo.trig.in
   upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/ndo/ndo.trig.in
@@ -240,7 +214,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2010/04/30/ndo#
   source_kind: ontology
   notice: ''
-  site_path: original/shared-desktop-ontologies/0.11.0-1/ndo/ndo.trig.in
   module: ndo
 - path: https___oscaf.sourceforge.net_nmm.html
   upstream_url: https://oscaf.sourceforge.net/nmm.html
@@ -249,7 +222,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#
   source_kind: saved page
   notice: 'Origin: https://oscaf.sourceforge.net/nmm.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
-  site_path: original/oscaf/nmm.html
   module: nmm
 - path: v011_nmm.trig.in
   upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nmm/nmm.trig.in
@@ -258,7 +230,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#
   source_kind: ontology
   notice: ''
-  site_path: original/shared-desktop-ontologies/0.11.0-1/nmm/nmm.trig.in
   module: nmm
 - path: https___oscaf.sourceforge.net_nmo.html
   upstream_url: https://oscaf.sourceforge.net/nmo.html
@@ -267,7 +238,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#
   source_kind: saved page
   notice: 'Origin: https://oscaf.sourceforge.net/nmo.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
-  site_path: original/oscaf/nmo.html
   module: nmo
 - path: v011_nmo.trig.in
   upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nmo/nmo.trig.in
@@ -276,7 +246,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#
   source_kind: ontology
   notice: ''
-  site_path: original/shared-desktop-ontologies/0.11.0-1/nmo/nmo.trig.in
   module: nmo
 - path: https___oscaf.sourceforge.net_nexif.html
   upstream_url: https://oscaf.sourceforge.net/nexif.html
@@ -285,7 +254,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/05/10/nexif#
   source_kind: saved page
   notice: 'Origin: https://oscaf.sourceforge.net/nexif.html. The Debian package shared-desktop-ontologies states its terms as BSD-style or CC BY-SA 3.0. This copy is removed on request.'
-  site_path: original/oscaf/nexif.html
   module: nexif
 - path: v011_nexif.trig.in
   upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nexif/nexif.trig.in
@@ -294,7 +262,6 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/05/10/nexif#
   source_kind: ontology
   notice: ''
-  site_path: original/shared-desktop-ontologies/0.11.0-1/nexif/nexif.trig.in
   module: nexif
 - path: v011_nid3.trig.in
   upstream_url: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nid3/nid3.trig.in
@@ -303,5 +270,4 @@
   legacy_namespace: http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#
   source_kind: ontology
   notice: ''
-  site_path: original/shared-desktop-ontologies/0.11.0-1/nid3/nid3.trig.in
   module: nid3
