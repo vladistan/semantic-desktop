@@ -11,7 +11,7 @@ ROOT = Path(__file__).parent.parent
 EXTRA = {
     "vocabularies": {
         "Core": {"nrl": "Representation"},
-        "Personal": {"nco": "Contacts"},
+        "Personal": {"nco": "Contacts", "pimo": "Personal Information Model"},
     },
 }
 
@@ -37,6 +37,7 @@ def test_switcher_keeps_the_page_type():
     assert [(link.url, link.current) for link in links] == [
         ("nrl/datadict/", False),
         ("nco/datadict/", True),
+        ("pimo/datadict/", False),
     ]
     assert [link.label for link in values["page_links"] if link.current] == [
         "Data dictionary"
@@ -104,3 +105,22 @@ def test_built_rail_puts_home_above_the_groups(built_site):
 
     assert rail.index(">Home</a>") < rail.index("Foundation")
     assert ">Home</a>" not in links
+
+
+def test_the_title_is_sized_by_the_longest_heading():
+    for url in ("nco/", "nrl/", "licence/"):
+        values = nav_hook.navigation(url, EXTRA)
+        assert values["widest_vocabulary"] == "PIMO · Personal Information Model"
+
+
+def test_built_title_holds_the_name_and_the_longest_heading(built_site):
+    config = yaml.safe_load((ROOT / "mkdocs.yml").read_text(encoding="utf-8"))
+    groups = config["extra"]["vocabularies"].values()
+    widest = max(
+        (nav_hook.heading(code, name) for g in groups for code, name in g.items()),
+        key=len,
+    )
+    content = (built_site / "site/nco/index.html").read_text(encoding="utf-8")
+
+    assert '<span class="sd-bar__name">NCO · Contacts</span>' in content
+    assert f'aria-hidden="true">{widest}</span>' in content

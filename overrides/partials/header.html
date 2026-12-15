@@ -5,7 +5,8 @@
     </label>
     <div class="sd-bar__title">
       {% if vocabulary %}
-        {{ vocabulary }}
+        <span class="sd-bar__name">{{ vocabulary }}</span>
+        <span class="sd-bar__sizer" aria-hidden="true">{{ widest_vocabulary }}</span>
       {% elif page %}
         {{ page.meta.title if page.meta and page.meta.title else page.title }}
       {% endif %}

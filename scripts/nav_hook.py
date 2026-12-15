@@ -34,6 +34,15 @@ def locate(url, codes):
     return code, folder
 
 
+def widest(found):
+    """Return the longest vocabulary heading, which sizes the top bar title."""
+    return max((heading(code, name) for code, name in found.items()), key=len)
+
+
+def heading(code, name):
+    return f"{code.upper()} · {name}"
+
+
 def navigation(url, extra):
     """Return the template values for a page; the switcher keeps the page type."""
     groups = extra["vocabularies"]
@@ -49,11 +58,11 @@ def navigation(url, extra):
     pages = [
         Link(f"{code}/{f}", label, label, f == folder) for f, label in PAGES if code
     ]
-    heading = f"{code.upper()} · {found[code]}" if code else ""
     return {
         "switcher": switcher,
         "page_links": pages,
-        "vocabulary": heading,
+        "vocabulary": heading(code, found[code]) if code else "",
+        "widest_vocabulary": widest(found),
     }
 
 

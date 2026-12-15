@@ -226,13 +226,35 @@
     }
 }
 
-/* The top bar: vocabulary name, its pages, then the controls. */
+/* The top bar: vocabulary name, its pages, then the controls. It spans the header. */
+.sd-bar.md-grid {
+    max-width: none;
+    padding-left: 0;
+}
+
+/*
+ * The name starts 8px from the bar edge. The title is as wide as the longest
+ * heading: a hidden copy of it, 5% larger, sets the width, so the page links
+ * keep their place from one vocabulary to the next.
+ */
 .sd-bar__title {
-    padding: 0 0.6rem;
+    display: grid;
+    padding: 0 0 0 8px;
     color: var(--brand-heading);
     font-size: 0.8rem;
     font-weight: 700;
     white-space: nowrap;
+}
+
+.sd-bar__name,
+.sd-bar__sizer {
+    grid-area: 1 / 1;
+}
+
+.sd-bar__sizer {
+    height: 0;
+    visibility: hidden;
+    font-size: 1.05em;
 }
 
 .sd-pages {
