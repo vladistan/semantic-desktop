@@ -124,3 +124,34 @@ def test_built_title_holds_the_name_and_the_longest_heading(built_site):
 
     assert '<span class="sd-bar__name">NCO · Contacts</span>' in content
     assert f'aria-hidden="true">{widest}</span>' in content
+
+
+@pytest.mark.parametrize(
+    "page",
+    [
+        "index.html",
+        "licence/index.html",
+        "changelog/index.html",
+        "vocabularies/index.html",
+        "original/index.html",
+        "404.html",
+    ],
+)
+def test_pages_without_tabs_show_no_badge(built_site, page):
+    content = (built_site / "site" / page).read_text(encoding="utf-8")
+    bar = content.split('class="md-header__inner')[1].split("</header>")[0]
+
+    assert "sd-bar__title" not in bar
+    assert "sd-pages" not in bar
+    assert 'data-md-component="palette"' in bar
+    assert 'data-md-component="search"' in bar
+    assert "md-header__source" in bar
+
+
+@pytest.mark.parametrize("page", ["nco/index.html", "nrl/datadict/index.html"])
+def test_vocabulary_pages_keep_the_badge_and_the_tabs(built_site, page):
+    content = (built_site / "site" / page).read_text(encoding="utf-8")
+    bar = content.split('class="md-header__inner')[1].split("</header>")[0]
+
+    assert "sd-bar__title" in bar
+    assert "sd-pages" in bar

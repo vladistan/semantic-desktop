@@ -3,14 +3,12 @@
     <label class="md-header__button md-icon" for="__drawer">
       {% include ".icons/material/menu.svg" %}
     </label>
-    <div class="sd-bar__title">
-      {% if vocabulary %}
+    {% if vocabulary %}
+      <div class="sd-bar__title">
         <span class="sd-bar__name">{{ vocabulary }}</span>
         <span class="sd-bar__sizer" aria-hidden="true">{{ widest_vocabulary }}</span>
-      {% elif page %}
-        {{ page.meta.title if page.meta and page.meta.title else page.title }}
-      {% endif %}
-    </div>
+      </div>
+    {% endif %}
     {% if page_links %}
       <ul class="sd-pages">
         {% for link in page_links %}
