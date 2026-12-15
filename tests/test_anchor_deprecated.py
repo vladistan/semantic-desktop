@@ -22,3 +22,12 @@ def test_empty_class_diagram_section_is_dropped(tmp_path, theme):
     page.write_text(f"# NSO\n\n{empty}## ERD Diagram\n\n{drawn}", encoding="utf-8")
     assert anchor_deprecated.main([str(page)]) == 0
     assert page.read_text(encoding="utf-8") == f"# NSO\n\n## ERD Diagram\n\n{drawn}"
+
+
+def test_legend_does_not_name_a_fill_colour(tmp_path):
+    page = tmp_path / "index.md"
+    page.write_text("there, the class itself has a yellow fill.\n", encoding="utf-8")
+    assert anchor_deprecated.main([str(page)]) == 0
+    assert (
+        page.read_text(encoding="utf-8") == "there, the class itself is highlighted.\n"
+    )
