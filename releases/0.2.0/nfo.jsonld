@@ -1,0 +1,6755 @@
+[
+  {
+    "@id": "_:cb178309a53575ab93142e6861b273902e723ac6ce63ec66931ce8e7ae191a2ecc7",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#encoding"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb188f3d5f4b5695e2226fd03fc428eb073c89a94f8d92bb25b6094a495b5307b96",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#streamPosition"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb190c5b5c4040dae95fe9205b25c2ff8e83689684f050c549a8ccaf186c8d005f2",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#frameCount"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb1a423c87f18d8d1451bc95d9f9d7f74c05d514bbc1a82c4aa2a0e336081168a98",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#totalSpace"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb1b7e8dd862ada5076340c6be7e16894267cc022df3dcb1519ea8c2882c07aa40f",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#cardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#hashValue"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb1b818d218335052393bea1d789df44a39bd3d8b242b013c1ef88e0775de46f4b9",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#filesystemType"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb1c0a68f33978c48a7531a127ece3ab7a7b8405c2ec9547020bc7d0cc180ee1058",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#sampleRate"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb1c6e44ed577586845e495713f05a941fdf3447970668d56a1c9e0ffc7143d5d87",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#fontFamily"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb1e6fe2efa2ff1980bc601a9211e596c9ee1c7fcfed129d1cc2ba87dacf9e6a7ab",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#cardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/base#id"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb1f267352e9ed101d15b76e6f3f4ff8d35d5885669c040e97e63fd5f10c4d28a7e",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#bitsPerSample"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb1f74e61a4775d3fd54e48c6feaf1494950dcf326da8fad5603ae052d2771887ba",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#bitDepth"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb1ffbab103b5248d3da90e0052367420df666842dbc1f1a0799a73e34244fc5af9",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#verticalResolution"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb205324a9993df7ce8b858fc2d31c94d97358a903c489497f4b5109402f4edc192",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#sampleCount"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb2132a690e691b6edbefba7860b6eeb67ad45927690d8ce69039a9e75de291e477",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#wordCount"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb2141f2085536a9689375ac0f83f6b238dc10a9c3a2362d144c683a2c94219958e",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#hashAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb21668c63da7c47f7c2ee32382d74f5250c395df2f5dd7d318663e87341592c2f0",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#compressionType"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb21680719afc7cef786d589b257e8fa98f4f1f8d92fe92538758fdf841a970ec59",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#colorCount"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb21a62d4d5c71a99406431e1bdfe34365cb786673af369ae02b8c7d3abda2ab3cb",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#permissions"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb21aa0dd44d6f9bcdb3686be8310f8c86fb731fb439155d191903a652b07d1f03a",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#duration"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb21f4426ab1919f5084d1fb0ad1cbaaddf20468f12294943a8a47f960015706595",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#paletteSize"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb226ca71ca6d78843dfcd8f593ab2e8a6bd0eddc38d2fc5ab604812892184e3f7c",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#occupiedSpace"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb2280ce866906b6c62c19f4db533dfc11e16ffc84395d6fd55e895c9e8af8a811f",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#uncompressedSize"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb2286b6efc6cddcdc88bd431cb0f6ddc08ccd0af23590082ac4fe840c871b9141a",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#foundry"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb229ad8a8e860c398aa89474bdaa8ffae62817c376d9ee06601f85db8d03f2f637",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#pageNumber"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb22e27e66d9e1286bb2e1489c6ff728b37316a29242ff5c373eee9bee512b3e612",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#width"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb23524ff7767e936b9743e9c7d9d5ffd1a6b0ff60eabd3f40b5d99ea6ff683bbd0",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#characterPosition"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb23b5f8ed811a06808f08b904fc36e9a4be3839a3879b64dcf32b9c8ac7dc636ca",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#fileName"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb23c492f4048b865c795c304bdbd6d9f4264f9f606c009ac75ebafc688e5b4676c",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#originalLocation"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb23c5ae668102bb13c15eda5609e7754181caf2c20f987033042fed91340b49e50",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#cardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#bookmarks"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb245acd6402c3b5aa29883c73c48e63dbc65bb23252726f63878e834a13034864b",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#channels"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb252fc7dfbcfef365eceeb3061c5c11ffbfcff71ca62cf3508ebdaf0c6a252f1b6",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#frameRate"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb253d47988fe1bae5e617ef1fbd460e58d1e3173fa0d62802958bc783ae03cea7e",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#fileSize"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb257abc062dcb0d07c492092d807a94ccf1b58fb4abc5914ba6cebf41a64e756fb",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#commentCharacterCount"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb25e7751bcc93a4aa3ecf13b0ca4825b2e51edb84ccd94fcbf4f241aa9cbb8ca21",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#averageBitrate"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb260eb4211b9a79297de0b0935d770ee09e49fc839724be927791b60e5e21990de",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#horizontalResolution"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb264f9ae7fc9ac01d7d3426260e5e02add9f21dc762f591fef90529d35efd9b803",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#deletionDate"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb26a982278e4dfd2ea4798650ff84584951e1b3c440954abc15d35301a84f72e93",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#interlaceMode"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb26fb94d6d66937cf04fe7d3918e82795a03dde100568f1ee6ac861cc17b0e325d",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#fileOwner"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb2794cb0f9bdc8b12c3ba9604aa25defc518e6ab3f9dc941b69bef377ab6ce2753",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#freeSpace"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb28a093da135151550a1f6534cf686261c78a961d8a9650a8571ec8940928ae607",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#pageCount"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb29463779364747b5ad4e36d3360fb1bd479369aa6748a7ff47f4aa87828323823",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#fileLastAccessed"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb29f7bc4d09559b00fa375efaee2eb49d020904b11b9cb301e0f53d014c16aaa67",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#isPasswordProtected"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb2a25e2ac5cc2bad3b71d337a06875076b5decc1cc383dc99981ee0464b7f1fbda",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#bitrateType"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb2ac24a65ff91159de8490c212c90c5313e112d27de76c4aa433f3227f7ae0211e",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#characterCount"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb2b063f08ee908cc51d4561b06b46c72fc302c47da04bf7bf5e22c8e8ba32ad170",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#aspectRatio"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb2b60d45b1cf95e48a726dda9bded229915883844102c322a407ae59bc391b9d5a",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#lineCount"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb2ff7d699c2d6ce2d61048ef2daf1a589addf98f1ad5512e1fdf82077752ddf785",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#fileCreated"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb3008b78651d66af8b65288ab6a7865cc2774b9ad1faebadedbb4a0b5b108d5143",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#height"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb32601445859283ea1c9b2e8645b9739a91f9992ff648f786d4f5e3964cb342d84",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#colorDepth"
+      }
+    ]
+  },
+  {
+    "@id": "http://purl.org/dc/terms/license",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/dc/terms/source",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/dc/terms/title",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/pav/version",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2000/01/rdf-schema#Resource",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Resource"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb1e6fe2efa2ff1980bc601a9211e596c9ee1c7fcfed129d1cc2ba87dacf9e6a7ab"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Anything that has an identifier; the root of every module."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/base#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/base"
+      }
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2004/02/skos/core#broadMatch",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2004/02/skos/core#definition",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2004/02/skos/core#exactMatch",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2004/02/skos/core#inScheme",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/linkml/permissible_values",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/base#XsdDuration",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/TypeDefinition"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/base#id",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "id"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Uriorcurie"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Identifier of a resource."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/base"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Ontology"
+    ],
+    "http://purl.org/dc/terms/license": [
+      {
+        "@id": "https://semanticdesktop.link/licence/"
+      }
+    ],
+    "http://purl.org/dc/terms/rights": [
+      {
+        "@value": "Copyright 2007, NEPOMUK Consortium\nCopyright 2007-2009, DFKI\nCopyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>\nCopyright 2009, Leo Sauermann <leo.sauermann@dfki.de>\nCopyright 2009-2012, Sebastian Trueg <trueg@kde.org>\nCopyright 2010, Andrew Lake <jamboarder@yahoo.com>"
+      }
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nfo/nfo.trig.in"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "NFO vocabulary"
+      }
+    ],
+    "http://purl.org/pav/version": [
+      {
+        "@value": "0.2.0"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "nfo"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "https://oscaf.sourceforge.net/nfo.html"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The NFO vocabulary, adapted from its upstream source."
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nfo#source_file": [
+      {
+        "@value": "sources/v011_nfo.trig.in"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nfo#upstream_package": [
+      {
+        "@value": "shared-desktop-ontologies"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nfo#upstream_version": [
+      {
+        "@value": "0.11.0-1"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#Application",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Application"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Application"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Software"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "An application"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Application"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Application"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#Archive",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Archive"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Archive"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb2280ce866906b6c62c19f4db533dfc11e16ffc84395d6fd55e895c9e8af8a811f"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#DataContainer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A compressed file. May contain other files or folder inside. "
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Archive"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Archive"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#ArchiveItem",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "ArchiveItem"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "ArchiveItem"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb29f7bc4d09559b00fa375efaee2eb49d020904b11b9cb301e0f53d014c16aaa67"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#EmbeddedFileDataObject"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A file entity inside an archive."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#ArchiveItem"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#ArchiveItem"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#Attachment",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Attachment"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Attachment"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#EmbeddedFileDataObject"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A file attached to another data object. Many data formats allow for attachments: emails, vcards, ical events, id3 and exif..."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Attachment"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Attachment"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#Audio",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Audio"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Audio"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb1c0a68f33978c48a7531a127ece3ab7a7b8405c2ec9547020bc7d0cc180ee1058"
+      },
+      {
+        "@id": "_:cb1f267352e9ed101d15b76e6f3f4ff8d35d5885669c040e97e63fd5f10c4d28a7e"
+      },
+      {
+        "@id": "_:cb205324a9993df7ce8b858fc2d31c94d97358a903c489497f4b5109402f4edc192"
+      },
+      {
+        "@id": "_:cb245acd6402c3b5aa29883c73c48e63dbc65bb23252726f63878e834a13034864b"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Media"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A file containing audio content"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Audio"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Audio"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#Bookmark",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Bookmark"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Bookmark"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb188f3d5f4b5695e2226fd03fc428eb073c89a94f8d92bb25b6094a495b5307b96"
+      },
+      {
+        "@id": "_:cb229ad8a8e860c398aa89474bdaa8ffae62817c376d9ee06601f85db8d03f2f637"
+      },
+      {
+        "@id": "_:cb23524ff7767e936b9743e9c7d9d5ffd1a6b0ff60eabd3f40b5d99ea6ff683bbd0"
+      },
+      {
+        "@id": "_:cb23c5ae668102bb13c15eda5609e7754181caf2c20f987033042fed91340b49e50"
+      },
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A bookmark of a webbrowser. Use nie:title for the name/label, nie:contentCreated to represent the date when the user added the bookmark, and nie:contentLastModified for modifications. nfo:bookmarks to store the link."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Bookmark"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Bookmark"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#BookmarkFolder",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Bookmark Folder"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "BookmarkFolder"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A folder with bookmarks of a webbrowser. Use nfo:containsBookmark to relate Bookmarks. Folders can contain subfolders, use containsBookmarkFolder to relate them."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#BookmarkFolder"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#BookmarkFolder"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#CompressionType",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "CompressionType"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "CompressionType"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Type of compression. Instances of this class represent the limited set of values allowed for the nfo:compressionType property."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#CompressionType"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#CompressionType"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#CompressionTypeEnum",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/EnumDefinition"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "CompressionTypeEnum"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#unionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://w3id.org/semanticdesktop/nfo#losslessCompressionType"
+          },
+          {
+            "@id": "https://w3id.org/semanticdesktop/nfo#lossyCompressionType"
+          }
+        ]
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Individuals of the class CompressionType."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ],
+    "https://w3id.org/linkml/permissible_values": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#losslessCompressionType"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#lossyCompressionType"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nfo#instances_of": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nfo#CompressionType"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#Cursor",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Cursor"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Cursor"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#RasterImage"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A Cursor."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Cursor"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Cursor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#DataContainer",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "DataContainer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "DataContainer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A superclass for all entities, whose primary purpose is to serve as containers for other data object. They usually don't have any \"meaning\" by themselves. Examples include folders, archives and optical disc images."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#DataContainer"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#DataContainer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#DeletedResource",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "DeletedResource"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "DeletedResource"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb23c492f4048b865c795c304bdbd6d9f4264f9f606c009ac75ebafc688e5b4676c"
+      },
+      {
+        "@id": "_:cb264f9ae7fc9ac01d7d3426260e5e02add9f21dc762f591fef90529d35efd9b803"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#FileDataObject"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A file entity that has been deleted from the original source. Usually such entities are stored within various kinds of 'Trash' or 'Recycle Bin' folders."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#DeletedResource"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#DeletedResource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#Document",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Document"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Document"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A generic document. A common superclass for all documents on the desktop."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Document"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Document"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#EmbeddedFileDataObject",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "EmbeddedFileDataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "EmbeddedFileDataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb178309a53575ab93142e6861b273902e723ac6ce63ec66931ce8e7ae191a2ecc7"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#FileDataObject"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A file embedded in another data object. There are many ways in which a file may be embedded in another one. Use this class directly only in cases if none of the subclasses gives a better description of your case."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#EmbeddedFileDataObject"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#EmbeddedFileDataObject"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#EncryptionStatus",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "EncryptionStatus"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "EncryptionStatus"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The status of the encryption of an InformationElement. nfo:encryptedStatus means that the InformationElement has been encrypted and couldn't be decrypted by the extraction software, thus no content is available. nfo:decryptedStatus means that decryption was successfull and the content is available."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#EncryptionStatus"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#EncryptionStatus"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#EncryptionStatusEnum",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/EnumDefinition"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "EncryptionStatusEnum"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#unionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://w3id.org/semanticdesktop/nfo#decryptedStatus"
+          },
+          {
+            "@id": "https://w3id.org/semanticdesktop/nfo#encryptedStatus"
+          }
+        ]
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Individuals of the class EncryptionStatus."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ],
+    "https://w3id.org/linkml/permissible_values": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#decryptedStatus"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#encryptedStatus"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nfo#instances_of": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nfo#EncryptionStatus"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#Executable",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Executable"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Executable"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "An executable file."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Executable"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Executable"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#FileDataObject",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "file"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "FileDataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb21a62d4d5c71a99406431e1bdfe34365cb786673af369ae02b8c7d3abda2ab3cb"
+      },
+      {
+        "@id": "_:cb23b5f8ed811a06808f08b904fc36e9a4be3839a3879b64dcf32b9c8ac7dc636ca"
+      },
+      {
+        "@id": "_:cb253d47988fe1bae5e617ef1fbd460e58d1e3173fa0d62802958bc783ae03cea7e"
+      },
+      {
+        "@id": "_:cb26fb94d6d66937cf04fe7d3918e82795a03dde100568f1ee6ac861cc17b0e325d"
+      },
+      {
+        "@id": "_:cb29463779364747b5ad4e36d3360fb1bd479369aa6748a7ff47f4aa87828323823"
+      },
+      {
+        "@id": "_:cb2ff7d699c2d6ce2d61048ef2daf1a589addf98f1ad5512e1fdf82077752ddf785"
+      },
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#DataObject"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A resource containing a finite sequence of bytes with arbitrary information, that is available to a computer program and is usually based on some kind of durable storage. A file is durable in the sense that it remains available for programs to use after the current program has finished."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#FileDataObject"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#FileDataObject"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#FileHash",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "FileHash"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "FileHash"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb1b7e8dd862ada5076340c6be7e16894267cc022df3dcb1519ea8c2882c07aa40f"
+      },
+      {
+        "@id": "_:cb2141f2085536a9689375ac0f83f6b238dc10a9c3a2362d144c683a2c94219958e"
+      },
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A fingerprint of the file, generated by some hashing function."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#FileHash"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#FileHash"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#Filesystem",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Filesystem"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Filesystem"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb1a423c87f18d8d1451bc95d9f9d7f74c05d514bbc1a82c4aa2a0e336081168a98"
+      },
+      {
+        "@id": "_:cb1b818d218335052393bea1d789df44a39bd3d8b242b013c1ef88e0775de46f4b9"
+      },
+      {
+        "@id": "_:cb226ca71ca6d78843dfcd8f593ab2e8a6bd0eddc38d2fc5ab604812892184e3f7c"
+      },
+      {
+        "@id": "_:cb2794cb0f9bdc8b12c3ba9604aa25defc518e6ab3f9dc941b69bef377ab6ce2753"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#DataContainer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A filesystem. Examples of filesystems include hard disk partitions, removable media, but also images thereof stored in files such as ISO."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Filesystem"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Filesystem"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#FilesystemImage",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "FilesystemImage"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "FilesystemImage"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Filesystem"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "An image of a filesystem. Instances of this class may include CD images, DVD images or hard disk partition images created by various pieces of software (e.g. Norton Ghost). Deprecated in favor of nfo:Filesystem."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#FilesystemImage"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#FilesystemImage"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#Folder",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Folder"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Folder"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#DataContainer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A folder/directory. Examples of folders include folders on a filesystem and message folders in a mailbox."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Folder"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#Font",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Font"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Font"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb1c6e44ed577586845e495713f05a941fdf3447970668d56a1c9e0ffc7143d5d87"
+      },
+      {
+        "@id": "_:cb2286b6efc6cddcdc88bd431cb0f6ddc08ccd0af23590082ac4fe840c871b9141a"
+      },
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A font."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Font"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Font"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#HardDiskPartition",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "HardDiskPartition"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "HardDiskPartition"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#DataObject"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A partition on a hard disk"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#HardDiskPartition"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#HardDiskPartition"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#HtmlDocument",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "HtmlDocument"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "HtmlDocument"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#PlainTextDocument"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A HTML document, may contain links to other files."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#HtmlDocument"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#HtmlDocument"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#Icon",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Icon"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Icon"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Image"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "An Icon (regardless of whether it's a raster or a vector icon. A resource representing an icon could have two types (Icon and Raster, or Icon and Vector) if required."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Icon"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Icon"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#Image",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Image"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Image"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb1ffbab103b5248d3da90e0052367420df666842dbc1f1a0799a73e34244fc5af9"
+      },
+      {
+        "@id": "_:cb260eb4211b9a79297de0b0935d770ee09e49fc839724be927791b60e5e21990de"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Visual"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A file containing an image."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Image"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Image"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#LocalFileDataObject",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "local file"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "LocalFileDataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#FileDataObject"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A local file data object which is stored on a local file system. Its nie:url always uses the file:/ protocol. The main use of this class is to distinguish local and non-local files."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#LocalFileDataObject"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#LocalFileDataObject"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#Media",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Media"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Media"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb1f74e61a4775d3fd54e48c6feaf1494950dcf326da8fad5603ae052d2771887ba"
+      },
+      {
+        "@id": "_:cb21668c63da7c47f7c2ee32382d74f5250c395df2f5dd7d318663e87341592c2f0"
+      },
+      {
+        "@id": "_:cb21aa0dd44d6f9bcdb3686be8310f8c86fb731fb439155d191903a652b07d1f03a"
+      },
+      {
+        "@id": "_:cb25e7751bcc93a4aa3ecf13b0ca4825b2e51edb84ccd94fcbf4f241aa9cbb8ca21"
+      },
+      {
+        "@id": "_:cb2a25e2ac5cc2bad3b71d337a06875076b5decc1cc383dc99981ee0464b7f1fbda"
+      },
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A piece of media content. This class may be used to express complex media containers with many streams of various media content (both aural and visual)."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Media"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Media"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#MediaFileListEntry",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "MediaFileListEntry"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "MediaFileListEntry"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A single node in the list of media files contained within an MediaList instance. This class is intended to provide a type all those links have. In valid NRL untyped resources cannot be linked. There are no properties defined for this class but the application may expect rdf:first and rdf:last links. The former points to the DataObject instance, interpreted as Media the latter points at another MediaFileListEntr. At the end of the list there is a link to rdf:nil."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#MediaFileListEntry"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#MediaFileListEntry"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#MediaList",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "MediaList"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "MediaList"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A file containing a list of media files.e.g. a playlist"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#MediaList"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#MediaList"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#MediaStream",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "MediaStream"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "MediaStream"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#DataObject"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A stream of multimedia content, usually contained within a media container such as a movie (containing both audio and video) or a DVD (possibly containing many streams of audio and video). Most common interpretations for such a DataObject include Audio and Video."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#MediaStream"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#MediaStream"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#MindMap",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "MindMap"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "MindMap"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Document"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A MindMap, created by a mind-mapping utility. Examples might include FreeMind or mind mapper."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#MindMap"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#MindMap"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#OperatingSystem",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "OperatingSystem"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "OperatingSystem"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Software"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "An OperatingSystem"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#OperatingSystem"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#OperatingSystem"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#PaginatedTextDocument",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "PaginatedTextDocument"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "PaginatedTextDocument"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb28a093da135151550a1f6534cf686261c78a961d8a9650a8571ec8940928ae607"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#TextDocument"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A file containing a text document, that is unambiguously divided into pages. Examples might include PDF, DOC, PS, DVI etc."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#PaginatedTextDocument"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#PaginatedTextDocument"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#PlainTextDocument",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "PlainTextDocument"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "PlainTextDocument"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#TextDocument"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A file containing plain text (ASCII, Unicode or other encodings). Examples may include TXT, HTML, XML, program source code etc."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#PlainTextDocument"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#PlainTextDocument"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#Presentation",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Presentation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Presentation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Document"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A Presentation made by some presentation software (Corel Presentations, OpenOffice Impress, MS Powerpoint etc.)"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Presentation"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Presentation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#RasterImage",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "RasterImage"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "RasterImage"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb21680719afc7cef786d589b257e8fa98f4f1f8d92fe92538758fdf841a970ec59"
+      },
+      {
+        "@id": "_:cb21f4426ab1919f5084d1fb0ad1cbaaddf20468f12294943a8a47f960015706595"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Image"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A raster image."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#RasterImage"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#RasterImage"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#RemoteDataObject",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "RemoteDataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "RemoteDataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#FileDataObject"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A file data object stored at a remote location. Don't confuse this class with a RemotePortAddress. This one applies to a particular resource, RemotePortAddress applies to an address, that can have various interpretations."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#RemoteDataObject"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#RemoteDataObject"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#RemotePortAddress",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "RemotePortAddress"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "RemotePortAddress"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#DataObject"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "An address specifying a remote host and port. Such an address can be interpreted in many ways (examples of such interpretations include mailboxes, websites, remote calendars or filesystems), depending on an interpretation, various kinds of data may be extracted from such an address."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#RemotePortAddress"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#RemotePortAddress"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#Software",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Software"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Software"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#Agent"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A piece of software. Examples may include applications and the operating system. This interpretation most commonly applies to SoftwareItems."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Software"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Software"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#SoftwareItem",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "SoftwareItem"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "SoftwareItem"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#DataObject"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A DataObject representing a piece of software. Examples of interpretations of a SoftwareItem include an Application and an OperatingSystem."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#SoftwareItem"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#SoftwareItem"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#SoftwareService",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "SoftwareService"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "SoftwareService"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#DataObject"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A service published by a piece of software, either by an operating system or an application. Examples of such services may include calendar, addressbook and mailbox managed by a PIM application. This category is introduced to distinguish between data available directly from the applications (Via some Interprocess Communication Mechanisms) and data available from files on a disk. In either case both DataObjects would receive a similar interpretation (e.g. a Mailbox) and wouldn't differ on the content level."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#SoftwareService"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#SoftwareService"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#SourceCode",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "SourceCode"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "SourceCode"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb257abc062dcb0d07c492092d807a94ccf1b58fb4abc5914ba6cebf41a64e756fb"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#PlainTextDocument"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Code in a compilable or interpreted programming language."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#SourceCode"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#SourceCode"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#Spreadsheet",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Spreadsheet"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Spreadsheet"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Document"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A spreadsheet, created by a spreadsheet application. Examples might include Gnumeric, OpenOffice Calc or MS Excel."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Spreadsheet"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Spreadsheet"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#TextDocument",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "TextDocument"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "TextDocument"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb2132a690e691b6edbefba7860b6eeb67ad45927690d8ce69039a9e75de291e477"
+      },
+      {
+        "@id": "_:cb2ac24a65ff91159de8490c212c90c5313e112d27de76c4aa433f3227f7ae0211e"
+      },
+      {
+        "@id": "_:cb2b60d45b1cf95e48a726dda9bded229915883844102c322a407ae59bc391b9d5a"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Document"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A text document"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#TextDocument"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#TextDocument"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#Trash",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Trash"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Trash"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#DataContainer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Represents a container for deleted files, a feature common in modern operating systems."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Trash"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Trash"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#VectorImage",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "VectorImage"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "VectorImage"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Image"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The source gives no description."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#VectorImage"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#VectorImage"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#Video",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Video"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Video"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb190c5b5c4040dae95fe9205b25c2ff8e83689684f050c549a8ccaf186c8d005f2"
+      },
+      {
+        "@id": "_:cb252fc7dfbcfef365eceeb3061c5c11ffbfcff71ca62cf3508ebdaf0c6a252f1b6"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Visual"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A video file."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Video"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Video"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#Visual",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Visual"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Visual"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb22e27e66d9e1286bb2e1489c6ff728b37316a29242ff5c373eee9bee512b3e612"
+      },
+      {
+        "@id": "_:cb26a982278e4dfd2ea4798650ff84584951e1b3c440954abc15d35301a84f72e93"
+      },
+      {
+        "@id": "_:cb2b063f08ee908cc51d4561b06b46c72fc302c47da04bf7bf5e22c8e8ba32ad170"
+      },
+      {
+        "@id": "_:cb3008b78651d66af8b65288ab6a7865cc2774b9ad1faebadedbb4a0b5b108d5143"
+      },
+      {
+        "@id": "_:cb32601445859283ea1c9b2e8645b9739a91f9992ff648f786d4f5e3964cb342d84"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Media"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "File containing visual content."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Visual"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Visual"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#WebDataObject",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "web data object"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "WebDataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#DataObject"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "An information resources of which representations (files, streams) can be retrieved through a web server. They may be generated at retrieval time. Typical examples are pages served by PHP or AJAX or mp3 streams."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#WebDataObject"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#WebDataObject"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#Website",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Website"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Website"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A website, usually a container for remote resources, that may be interpreted as HTMLDocuments, images or other types of content."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Website"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Website"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#aspectRatio",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "aspectRatio"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Visual"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "aspectRatio"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Float"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Visual content aspect ratio. (Width divided by Height)"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#aspectRatio"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#averageBitrate",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "averageBitrate"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Media"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "averageBitrate"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Float"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#rate"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The average overall bitrate of a media container. (i.e. the size of the piece of media in bits, divided by it's duration expressed in seconds)."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#averageBitrate"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#belongsToContainer",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "belongsToContainer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "belongsToContainer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#DataContainer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#isPartOf"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Models the containment relations between Files and Folders (or CompressedFiles)."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#belongsToContainer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nfo#domain_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nie#DataObject"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#bitDepth",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "bitDepth"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Media"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "bitDepth"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A common superproperty for all properties signifying the amount of bits for an atomic unit of data. Examples of subproperties may include bitsPerSample and bitsPerPixel"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#bitDepth"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#bitrateType",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "bitrateType"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Media"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "bitrateType"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The type of the bitrate. Examples may include CBR and VBR."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#bitrateType"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#bitsPerSample",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "bitsPerSample"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Audio"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "bitsPerSample"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#bitDepth"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Amount of bits in each audio sample."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#bitsPerSample"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#bookmarks",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "link"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Bookmark"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "bookmarks"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#links"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The address of the linked object. Usually a web URI."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#bookmarks"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nfo#range_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nie#DataObject"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#channels",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "channels"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Audio"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "channels"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Number of channels. This property is to be used directly if no detailed information is necessary. Otherwise use more detailed subproperties."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#channels"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#characterCount",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "characterCount"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#TextDocument"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "characterCount"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The amount of characters in the document."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#characterCount"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#characterPosition",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "characterPosition"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Bookmark"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "characterPosition"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Character position of the bookmark."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#characterPosition"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#codec",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "codec"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Media"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "codec"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The name of the codec necessary to decode a piece of media."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#codec"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#colorCount",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "color count"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#RasterImage"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "colorCount"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The number of colors used/available in a raster image."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#colorCount"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#colorDepth",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "colorDepth"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Visual"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "colorDepth"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#bitDepth"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Amount of bits used to express the color of each pixel."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#colorDepth"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#commentCharacterCount",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "commentCharacterCount"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#SourceCode"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "commentCharacterCount"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The amount of character in comments i.e. characters ignored by the compiler/interpreter."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#commentCharacterCount"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#compressionType",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "compressionType"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Media"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "compressionType"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#CompressionType"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The type of the compression. Values include, 'lossy' and 'lossless'."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#compressionType"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#conflicts",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "conflicts"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Software"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "conflicts"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Software"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "States that a piece of software is in conflict with another piece of software."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#conflicts"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#containsBookmark",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "contains bookmark"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#BookmarkFolder"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "containsBookmark"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Bookmark"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#hasLogicalPart"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The folder contains a bookmark."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#containsBookmark"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#containsBookmarkFolder",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "contains folder"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#BookmarkFolder"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "containsBookmarkFolder"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#BookmarkFolder"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#hasLogicalPart"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The folder contains a bookmark folder."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#containsBookmarkFolder"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#count",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "count"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Media"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "count"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A common superproperty for all properties signifying the amount of atomic media data units. Examples of subproperties may include sampleCount and frameCount."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#count"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#decryptedStatus",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/semanticdesktop/nfo#EncryptionStatusEnum"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "DecryptedStatus"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "decryptedStatus"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#EncryptionStatusEnum"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The source gives no description."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#decryptedStatus"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#definesClass",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "definesClass"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#SourceCode"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "definesClass"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Name of a class defined in the source code file."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#definesClass"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#definesFunction",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "definesFunction"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#SourceCode"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "definesFunction"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A name of a function/method defined in the given source code file."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#definesFunction"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#definesGlobalVariable",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "definesGlobalVariable"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#SourceCode"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "definesGlobalVariable"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Name of a global variable defined within the source code file."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#definesGlobalVariable"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#deletionDate",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "deletionDate"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#DeletedResource"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "deletionDate"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Datetime"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The date and time of the deletion."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#deletionDate"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#depiction",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "depiction"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "depiction"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Image"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#depicts"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Relates an information element to an image which depicts said element."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#depiction"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nfo#domain_term": [
+      {
+        "@value": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#depicts",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "depicts"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Image"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "depicts"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#depiction"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Relates an image to the information elements it depicts."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#depicts"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#domain_declared",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#domain_term",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#duration",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "duration"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Media"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "duration"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/base#XsdDuration"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Duration of a media piece."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#duration"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#encoding",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "encoding"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#EmbeddedFileDataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "encoding"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The encoding used for the Embedded File. Examples might include BASE64 or UUEncode"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#encoding"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#encryptedStatus",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/semanticdesktop/nfo#EncryptionStatusEnum"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "EncryptedStatus"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "encryptedStatus"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#EncryptionStatusEnum"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The source gives no description."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#encryptedStatus"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#encryptionStatus",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "encryptionStatus"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "encryptionStatus"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#EncryptionStatus"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The status of the encryption of the InformationElement."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#encryptionStatus"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nfo#domain_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#fileCreated",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "fileCreated"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#FileDataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "fileCreated"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Datetime"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#created"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "File creation date"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#fileCreated"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#fileLastAccessed",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "fileLastAccessed"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#FileDataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "fileLastAccessed"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Datetime"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://purl.org/dc/elements/1.1/date"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Time when the file was last accessed."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#fileLastAccessed"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#fileLastModified",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "fileLastModified"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#FileDataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "fileLastModified"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Datetime"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#lastModified"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "last modification date"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#fileLastModified"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#fileName",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "fileName"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#FileDataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "fileName"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#prefLabel"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Name of the file, together with the extension"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#fileName"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#fileOwner",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "fileOwner"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#FileDataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "fileOwner"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The owner of the file as defined by the file system access rights feature."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#fileOwner"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nfo#range_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nco#Contact"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#fileSize",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "fileSize"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#FileDataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "fileSize"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#byteSize"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The size of the file in bytes. For compressed files it means the size of the packed file, not of the contents. For folders it means the aggregated size of all contained files and folders "
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#fileSize"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#fileUrl",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "fileUrl"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#FileDataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "fileUrl"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#url"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "URL of the file. It points at the location of the file. In cases where creating a simple file:// or http:// URL for a file is difficult (e.g. for files inside compressed archives) the applications are encouraged to use conventions defined by Apache Commons VFS Project at http://jakarta.apache.org/  commons/ vfs/ filesystems.html."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#fileUrl"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#filesystemType",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "filesystemType"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Filesystem"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "filesystemType"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Type of filesystem such as ext3 and ntfs."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#filesystemType"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#fontFamily",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "fontFamily"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Font"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "fontFamily"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The name of the font family."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#fontFamily"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#foundry",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "foundry"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Font"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "foundry"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nco#creator"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The foundry, the organization that created the font."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#foundry"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nfo#range_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nco#Contact"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#frameCount",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "frameCount"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Video"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "frameCount"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#count"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The amount of frames in a video sequence."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#frameCount"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#frameRate",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "frameRate"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Video"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "frameRate"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Float"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#rate"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Amount of video frames per second."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#frameRate"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#freeSpace",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "freeSpace"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Filesystem"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "freeSpace"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Unoccupied storage space of the filesystem."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#freeSpace"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#frontChannels",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "frontChannels"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "frontChannels"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#channels"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Number of front channels."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#frontChannels"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nfo#domain_declared": [
+      {
+        "@value": "false"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#hasHash",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "hasHash"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#FileDataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "hasHash"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#FileHash"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Links the file with it's hash value."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#hasHash"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nfo#source_property_type": [
+      {
+        "@value": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nfo#userVisible": [
+      {
+        "@value": "false"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#hasMediaFileListEntry",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "hasMediaFileListEntry"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#MediaList"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "hasMediaFileListEntry"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#MediaFileListEntry"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "This property is intended to point to an RDF list of MediaFiles."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#hasMediaFileListEntry"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#hasMediaStream",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "hasMediaStream"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Media"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "hasMediaStream"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#hasPart"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Connects a media container with a single media stream contained within."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#hasMediaStream"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nfo#range_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nie#DataObject"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#hashAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "hashAlgorithm"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#FileHash"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "hashAlgorithm"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Name of the algorithm used to compute the hash value. Examples might include CRC32, MD5, SHA, TTH etc."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#hashAlgorithm"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#hashValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "hashValue"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#FileHash"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "hashValue"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The actual value of the hash."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#hashValue"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#height",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "height"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Visual"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "height"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Visual content height in pixels."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#height"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#horizontalResolution",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "horizontalResolution"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Image"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "horizontalResolution"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Horizontal resolution of an image (if printed). Expressed in DPI."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#horizontalResolution"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#instances_of",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#interlaceMode",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "interlaceMode"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Visual"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "interlaceMode"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Boolean"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "True if the image is interlaced, false if not."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#interlaceMode"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#isPasswordProtected",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "isPasswordProtected"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#ArchiveItem"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "isPasswordProtected"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Boolean"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "States if a given resource is password-protected."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#isPasswordProtected"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#lfeChannels",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "lfeChannels"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "lfeChannels"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#channels"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Number of Low Frequency Expansion (subwoofer) channels."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#lfeChannels"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nfo#domain_declared": [
+      {
+        "@value": "false"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#lineCount",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "lineCount"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#TextDocument"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "lineCount"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The amount of lines in a text document"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#lineCount"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#losslessCompressionType",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/semanticdesktop/nfo#CompressionTypeEnum"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "losslessCompressionType"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "losslessCompressionType"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#CompressionTypeEnum"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The source gives no description."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#losslessCompressionType"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#lossyCompressionType",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/semanticdesktop/nfo#CompressionTypeEnum"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "lossyCompressionType"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "lossyCompressionType"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#CompressionTypeEnum"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The source gives no description."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#lossyCompressionType"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#occupiedSpace",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "occupiedSpace"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Filesystem"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "occupiedSpace"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Occupied storage space of the filesystem."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#occupiedSpace"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#originalLocation",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "originalLocation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#DeletedResource"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "originalLocation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The original location of the deleted resource."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#originalLocation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#pageCount",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "pageCount"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#PaginatedTextDocument"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "pageCount"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Number of pages."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#pageCount"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#pageNumber",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "pageNumber"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Bookmark"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "pageNumber"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Page linked by the bookmark."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#pageNumber"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#paletteSize",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "palette size"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#RasterImage"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "paletteSize"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The number of colors defined in palette of the raster image."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#paletteSize"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#permissions",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "permissions"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#FileDataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "permissions"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A string containing the permissions of a file. A feature common in many UNIX-like operating systems."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#permissions"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#programmingLanguage",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "programmingLanguage"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#SourceCode"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "programmingLanguage"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Indicates the name of the programming language this source code file is written in. Examples might include 'C', 'C++', 'Java' etc."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#programmingLanguage"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#range_term",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#rate",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "rate"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Media"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "rate"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Float"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A common superproperty for all properties specifying the media rate. Examples of subproperties may include frameRate for video and sampleRate for audio. This property is expressed in units per second."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#rate"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#rearChannels",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "rearChannels"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "rearChannels"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#channels"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Number of rear channels."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#rearChannels"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nfo#domain_declared": [
+      {
+        "@value": "false"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#sampleCount",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "sampleCount"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Audio"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "sampleCount"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#count"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The amount of samples in an audio clip."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#sampleCount"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#sampleRate",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "sampleRate"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Audio"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "sampleRate"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Float"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#rate"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The amount of audio samples per second."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#sampleRate"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#sideChannels",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "sideChannels"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "sideChannels"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#channels"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Number of side channels"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#sideChannels"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nfo#domain_declared": [
+      {
+        "@value": "false"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#source_file",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#source_property_type",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#streamPosition",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "streamPosition"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Bookmark"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "streamPosition"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Stream position of the bookmark, suitable for e.g. audio books. Expressed in milliseconds"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#streamPosition"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#supercedes",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "supercedes"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Software"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "supercedes"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Software"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "States that a piece of software supercedes another piece of software."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#supercedes"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#totalSpace",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "totalSpace"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Filesystem"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "totalSpace"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Total storage space of the filesystem, which can be different from nie:contentSize because the latter includes filesystem format overhead."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#totalSpace"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#uncompressedSize",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "uncompressedSize"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Archive"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "uncompressedSize"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Uncompressed size of the content of a compressed file."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#uncompressedSize"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#upstream_package",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#upstream_version",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#userVisible",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#uuid",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "uuid"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Filesystem"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "uuid"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#identifier"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Universally unique identifier of the filesystem. In the future, this property may have its parent changed to a more generic class."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#uuid"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#verticalResolution",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "verticalResolution"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Image"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "verticalResolution"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Vertical resolution of an Image (if printed). Expressed in DPI"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#verticalResolution"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#width",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "width"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Visual"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "width"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Visual content width in pixels."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#width"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nfo#wordCount",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "wordCount"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#TextDocument"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "wordCount"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The amount of words in a text document."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#wordCount"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo"
+      }
+    ]
+  }
+]

@@ -1,0 +1,787 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Copyright 2007, NEPOMUK Consortium
+Copyright 2007-2009, DFKI
+Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+Copyright 2010, Andrew Lake <jamboarder@yahoo.com>
+Licence: https://semanticdesktop.link/licence/
+-->
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:nmm="https://w3id.org/semanticdesktop/nmm#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:pav="http://purl.org/pav/"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/title">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/pav/version">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#Resource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Resource</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="cb1e6fe2efa2ff1980bc601a9211e596c9ee1c7fcfed129d1cc2ba87dacf9e6a7ab"/>
+    <skos:definition>Anything that has an identifier; the root of every module.</skos:definition>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/base#Resource"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/base"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#broadMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#exactMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#inScheme">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/base#XsdDuration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/TypeDefinition"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/linkml/String"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/base#id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>id</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Uriorcurie"/>
+    <skos:definition>Identifier of a resource.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/base"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#Movie">
+    <dcterms:title>movie</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Movie</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#Video"/>
+    <skos:definition>A Movie</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#Movie"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nmm#Movie"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#MusicAlbum">
+    <dcterms:title>music album</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>MusicAlbum</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subClassOf rdf:nodeID="cb24f0e5ac83cf311ea961155e5c886305528bed51deb2dd8ec15f44dc832f8bf8a"/>
+    <rdfs:subClassOf rdf:nodeID="cb25274fc1f5e99c713851900c4048051055e25441308dd327966fc4b426c605d32"/>
+    <rdfs:subClassOf rdf:nodeID="cb25440fbabaeb77b143bd81813cf2457bb1d28ebb4fa87895f6f0210373ba865e1"/>
+    <rdfs:subClassOf rdf:nodeID="cb2acd63119c43ae0134de7b5d5518147fe9e98f8675facc119d83200df94880e3a"/>
+    <rdfs:subClassOf rdf:nodeID="cb2e102b2aac20b022032128bafe6493024b5ad9efc1587b5bd57dfa5707889a0c2"/>
+    <rdfs:subClassOf rdf:nodeID="cb31cb09e2083fed596e8ea002b044f1b3ccbc0b79f7cd906b84432b81bf6809312"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#MediaList"/>
+    <skos:definition>The music album as provided by the publisher. Not to be confused with media lists or collections.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#MusicAlbum"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nmm#MusicAlbum"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#MusicPiece">
+    <dcterms:title>music</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>MusicPiece</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subClassOf rdf:nodeID="cb1d375b0fa35b2e7bf631a0f21fdba16113487e097811c5ba8bd7f7ee6258a3eb0"/>
+    <rdfs:subClassOf rdf:nodeID="cb1d9818ab248ce184113e57315ccbf8c355ffbc7e1b082c5ee99f26cdb35d4de39"/>
+    <rdfs:subClassOf rdf:nodeID="cb1df37f7747de90449b519a267c30add0d6a06a7ce9937018cb02fc947f26c79f4"/>
+    <rdfs:subClassOf rdf:nodeID="cb22ebabb923273786b6431ea7e2d2471f867f3be36b489462f3d12c7795a597648"/>
+    <rdfs:subClassOf rdf:nodeID="cb28debfc790d11be3bd4a5426a86ad553bd0a504e5b255113e2bb534b32483e806"/>
+    <rdfs:subClassOf rdf:nodeID="cb2a8b5a9620c42ed83786edb4070fc660b2ec624241d68ed65e8601728dc75c578"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#Audio"/>
+    <skos:definition>Used to assign music-specific properties such a BPM to video and audio</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#MusicPiece"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nmm#MusicPiece"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#TVSeason">
+    <dcterms:title>tv season</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>TVSeason</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subClassOf rdf:nodeID="cb2da999dc323b52208d81645f9dc3e903bb89fae7b73c7ec3db62947060d6c26a1"/>
+    <rdfs:subClassOf rdf:nodeID="cb2eca7bd7cd547586f5758caacd5ae19516f634078f10ef58202d8dba6de82b217"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#InformationElement"/>
+    <skos:definition>A season of a TV Show</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#TVSeason"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nmm#TVSeason"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#TVSeries">
+    <dcterms:title>tv series</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>TVSeries</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#InformationElement"/>
+    <skos:definition>A TV Series has multiple seasons and episodes</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#TVSeries"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nmm#TVSeries"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#TVShow">
+    <dcterms:title>tv show</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>TVShow</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subClassOf rdf:nodeID="cb1b3919bab020b6bf24564e7491202f532012dba4d15e62f1238500a0ad304f738"/>
+    <rdfs:subClassOf rdf:nodeID="cb1bfdbd2661e1ed51adbedd5a0a05015c239ba619cdd82ebdcf7a1c572974671f6"/>
+    <rdfs:subClassOf rdf:nodeID="cb2276097f3d82b6effac2088f47c67d8ce2df0bf8128c0fa0e1e2c92feb884275e"/>
+    <rdfs:subClassOf rdf:nodeID="cb26be31bf1684109cdff174da329e529fa368f7cb0ca5de3adb1651ac2e9c674ff"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#Video"/>
+    <skos:definition>A TV Show</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#TVShow"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nmm#TVShow"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#actor">
+    <dcterms:title>actor</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>actor</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nco#contributor"/>
+    <skos:definition>Actor</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#actor"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+    <nmm:domain_term>https://w3id.org/semanticdesktop/nfo#Video</nmm:domain_term>
+    <nmm:range_term>https://w3id.org/semanticdesktop/nco#Contact</nmm:range_term>
+    <nmm:source_property_type>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty</nmm:source_property_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#albumArtist">
+    <dcterms:title>album artist</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#MusicAlbum"/>
+    <rdfs:label>albumArtist</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nco#contributor"/>
+    <skos:definition>The artist of a music album, not to be confused with the performers of the individual music pieces.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#albumArtist"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+    <nmm:range_term>https://w3id.org/semanticdesktop/nco#Contact</nmm:range_term>
+    <nmm:source_property_type>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty</nmm:source_property_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#albumConductor">
+    <dcterms:title>album conductor</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#MusicAlbum"/>
+    <rdfs:label>albumConductor</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nco#contributor"/>
+    <skos:definition>The conductor of the orchestra of a classical music album.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#albumConductor"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+    <nmm:range_term>https://w3id.org/semanticdesktop/nco#Contact</nmm:range_term>
+    <nmm:source_property_type>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty</nmm:source_property_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#albumGain">
+    <dcterms:title>album gain</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#MusicAlbum"/>
+    <rdfs:label>albumGain</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Float"/>
+    <skos:definition>ReplayGain album(audiophile) gain</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#albumGain"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#albumPeakGain">
+    <dcterms:title>album peak gain</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#MusicAlbum"/>
+    <rdfs:label>albumPeakGain</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Float"/>
+    <skos:definition>ReplayGain album(audiophile) peak gain</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#albumPeakGain"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#albumProducer">
+    <dcterms:title>album producer</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#MusicAlbum"/>
+    <rdfs:label>albumProducer</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nco#contributor"/>
+    <skos:definition>The producer of a music album.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#albumProducer"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+    <nmm:range_term>https://w3id.org/semanticdesktop/nco#Contact</nmm:range_term>
+    <nmm:source_property_type>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty</nmm:source_property_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#albumTrackCount">
+    <dcterms:title>album track count</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#MusicAlbum"/>
+    <rdfs:label>albumTrackCount</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>The number of tracks in a music album.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#albumTrackCount"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#artwork">
+    <dcterms:title>artwork</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>artwork</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#depiction"/>
+    <skos:definition>Associated Artwork</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#artwork"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+    <nmm:domain_term>https://w3id.org/semanticdesktop/nfo#Media</nmm:domain_term>
+    <nmm:range_term>https://w3id.org/semanticdesktop/nfo#Image</nmm:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#assistantDirector">
+    <dcterms:title>assistant director</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>assistantDirector</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nco#contributor"/>
+    <skos:definition>The source gives no description.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#assistantDirector"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+    <nmm:domain_term>https://w3id.org/semanticdesktop/nfo#Video</nmm:domain_term>
+    <nmm:range_term>https://w3id.org/semanticdesktop/nco#Contact</nmm:range_term>
+    <nmm:source_property_type>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty</nmm:source_property_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#audienceRating">
+    <dcterms:title>audience rating</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>audienceRating</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nao#rating"/>
+    <skos:definition>Rating used to identify appropriate audience for video (MPAA rating, BBFC, FSK, TV content rating, etc.)</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#audienceRating"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+    <nmm:domain_term>https://w3id.org/semanticdesktop/nfo#Video</nmm:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#beatsPerMinute">
+    <dcterms:title>Beats per minute</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#MusicPiece"/>
+    <rdfs:label>beatsPerMinute</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>beats per minute</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#beatsPerMinute"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#cinematographer">
+    <dcterms:title>cinematographer</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>cinematographer</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nco#contributor"/>
+    <skos:definition>The source gives no description.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#cinematographer"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+    <nmm:domain_term>https://w3id.org/semanticdesktop/nfo#Video</nmm:domain_term>
+    <nmm:range_term>https://w3id.org/semanticdesktop/nco#Contact</nmm:range_term>
+    <nmm:source_property_type>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty</nmm:source_property_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#composer">
+    <dcterms:title>composer</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#MusicPiece"/>
+    <rdfs:label>composer</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nco#contributor"/>
+    <skos:definition>Composer</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#composer"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+    <nmm:range_term>https://w3id.org/semanticdesktop/nco#Contact</nmm:range_term>
+    <nmm:source_property_type>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty</nmm:source_property_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#director">
+    <dcterms:title>director</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>director</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nco#contributor"/>
+    <skos:definition>Director</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#director"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+    <nmm:domain_term>https://w3id.org/semanticdesktop/nfo#Video</nmm:domain_term>
+    <nmm:range_term>https://w3id.org/semanticdesktop/nco#Contact</nmm:range_term>
+    <nmm:source_property_type>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty</nmm:source_property_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#domain_term">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#episodeNumber">
+    <dcterms:title>Episode number</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#TVShow"/>
+    <rdfs:label>episodeNumber</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>The source gives no description.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#episodeNumber"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#genre">
+    <dcterms:title>genre</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>genre</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>Genre</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#genre"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+    <nmm:domain_term>https://w3id.org/semanticdesktop/nfo#Media</nmm:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#hasEpisode">
+    <dcterms:title>has episode</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#TVSeries"/>
+    <rdfs:label>hasEpisode</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nmm#TVShow"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/nmm#series"/>
+    <skos:definition>A TVSeries has many episodes</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#hasEpisode"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#hasSeason">
+    <dcterms:title>has season</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#TVSeries"/>
+    <rdfs:label>hasSeason</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nmm#TVSeason"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/nmm#seasonOf"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#hasLogicalPart"/>
+    <skos:definition>Relates a TV Series to its seasons</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#hasSeason"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#hasSeasonEpisode">
+    <dcterms:title>has episode</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#TVSeason"/>
+    <rdfs:label>hasSeasonEpisode</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nmm#TVShow"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/nmm#isPartOfSeason"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#hasLogicalPart"/>
+    <skos:definition>Relates a TV Show season to its episodes</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#hasSeasonEpisode"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#internationalStandardRecordingCode">
+    <dcterms:title>international standard recording code</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#MusicAlbum"/>
+    <rdfs:label>internationalStandardRecordingCode</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#identifier"/>
+    <skos:definition>ISRC ID. Format: 'CC-XXX-YY-NNNNN'</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#internationalStandardRecordingCode"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#isPartOfSeason">
+    <dcterms:title>season</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#TVShow"/>
+    <rdfs:label>isPartOfSeason</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nmm#TVSeason"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/nmm#hasSeasonEpisode"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#isLogicalPartOf"/>
+    <skos:definition>Relates a TV Show to its season</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#isPartOfSeason"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+    <nmm:source_property_type>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty</nmm:source_property_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#lyricist">
+    <dcterms:title>lyricist</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#MusicPiece"/>
+    <rdfs:label>lyricist</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nco#contributor"/>
+    <skos:definition>Lyricist</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#lyricist"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+    <nmm:range_term>https://w3id.org/semanticdesktop/nco#Contact</nmm:range_term>
+    <nmm:source_property_type>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty</nmm:source_property_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#musicAlbum">
+    <dcterms:title>album</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#MusicPiece"/>
+    <rdfs:label>musicAlbum</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nmm#MusicAlbum"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#isLogicalPartOf"/>
+    <skos:definition>Album the music belongs to</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#musicAlbum"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#musicBrainzAlbumID">
+    <dcterms:title>musicbrainz album ID</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#MusicAlbum"/>
+    <rdfs:label>musicBrainzAlbumID</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#identifier"/>
+    <skos:definition>MusicBrainz album ID</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#musicBrainzAlbumID"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#musicBrainzTrackID">
+    <dcterms:title>musicbrainz track ID</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#MusicPiece"/>
+    <rdfs:label>musicBrainzTrackID</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#identifier"/>
+    <skos:definition>MusicBrainz track ID</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#musicBrainzTrackID"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#musicCDIdentifier">
+    <dcterms:title>music CD identifier</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#MusicAlbum"/>
+    <rdfs:label>musicCDIdentifier</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#identifier"/>
+    <skos:definition>Music CD identifier to for databases like FreeDB.org. This property is intended for music that comes from a CD, so that the CD can be identified in external databases.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#musicCDIdentifier"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#performer">
+    <dcterms:title>performer</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#MusicPiece"/>
+    <rdfs:label>performer</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nco#contributor"/>
+    <skos:definition>Performer</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#performer"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+    <nmm:range_term>https://w3id.org/semanticdesktop/nco#Contact</nmm:range_term>
+    <nmm:source_property_type>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty</nmm:source_property_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#producer">
+    <dcterms:title>producer</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>producer</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nco#contributor"/>
+    <skos:definition>Producer</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#producer"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+    <nmm:domain_term>https://w3id.org/semanticdesktop/nfo#Video</nmm:domain_term>
+    <nmm:range_term>https://w3id.org/semanticdesktop/nco#Contact</nmm:range_term>
+    <nmm:source_property_type>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty</nmm:source_property_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#range_term">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#releaseDate">
+    <dcterms:title>release date</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>releaseDate</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Datetime"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#informationElementDate"/>
+    <skos:definition>The date the media was released.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#releaseDate"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+    <nmm:domain_term>https://w3id.org/semanticdesktop/nfo#Media</nmm:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#season">
+    <dcterms:title>Season</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#TVShow"/>
+    <rdfs:label>season</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>The season number. This property is deprecated. Use nmm:Season and nmm:hasSeason instead.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#season"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#seasonNumber">
+    <dcterms:title>season number</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#TVSeason"/>
+    <rdfs:label>seasonNumber</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>The number of a season</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#seasonNumber"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#seasonOf">
+    <dcterms:title>has season</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#TVSeason"/>
+    <rdfs:label>seasonOf</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nmm#TVSeries"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/nmm#hasSeason"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#isLogicalPartOf"/>
+    <skos:definition>Relates a TV Season to its series</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#seasonOf"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+    <nmm:source_property_type>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty</nmm:source_property_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#series">
+    <dcterms:title>series</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#TVShow"/>
+    <rdfs:label>series</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nmm#TVSeries"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/nmm#hasEpisode"/>
+    <skos:definition>series</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#series"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+    <nmm:source_property_type>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty</nmm:source_property_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#setNumber">
+    <dcterms:title>set number</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#MusicPiece"/>
+    <rdfs:label>setNumber</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>The part of a set the audio came from.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#setNumber"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#setSize">
+    <dcterms:title>set size</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#MusicAlbum"/>
+    <rdfs:label>setSize</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>The number of parts in the set.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#setSize"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#source_file">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#source_property_type">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#synopsis">
+    <dcterms:title>synopsis</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>synopsis</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#description"/>
+    <skos:definition>Long form description of video content (plot, premise, etc.)</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#synopsis"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+    <nmm:domain_term>https://w3id.org/semanticdesktop/nfo#Video</nmm:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#trackGain">
+    <dcterms:title>track gain</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#MusicPiece"/>
+    <rdfs:label>trackGain</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Float"/>
+    <skos:definition>ReplayGain track gain</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#trackGain"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#trackNumber">
+    <dcterms:title>track number</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#MusicPiece"/>
+    <rdfs:label>trackNumber</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>Track number of the music in its album</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#trackNumber"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#trackPeakGain">
+    <dcterms:title>track peak gain</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmm#MusicPiece"/>
+    <rdfs:label>trackPeakGain</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Float"/>
+    <skos:definition>ReplayGain track peak gain</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#trackPeakGain"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#upstream_package">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#upstream_version">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm#writer">
+    <dcterms:title>writer</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>writer</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nco#contributor"/>
+    <skos:definition>Writer</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#writer"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmm"/>
+    <nmm:domain_term>https://w3id.org/semanticdesktop/nfo#Video</nmm:domain_term>
+    <nmm:range_term>https://w3id.org/semanticdesktop/nco#Contact</nmm:range_term>
+    <nmm:source_property_type>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty</nmm:source_property_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmm">
+    <dcterms:license rdf:resource="https://semanticdesktop.link/licence/"/>
+    <dcterms:rights>Copyright 2007, NEPOMUK Consortium
+Copyright 2007-2009, DFKI
+Copyright 2009-2010, Evgeny Egorochkin &lt;phreedom.stdin@gmail.com&gt;
+Copyright 2009, Leo Sauermann &lt;leo.sauermann@dfki.de&gt;
+Copyright 2009-2012, Sebastian Trueg &lt;trueg@kde.org&gt;
+Copyright 2010, Andrew Lake &lt;jamboarder@yahoo.com&gt;</dcterms:rights>
+    <dcterms:source rdf:resource="https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nmm/nmm.trig.in"/>
+    <dcterms:title>NMM vocabulary</dcterms:title>
+    <pav:version>0.2.0</pav:version>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label>nmm</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://oscaf.sourceforge.net/nmm.html"/>
+    <skos:definition>The NMM vocabulary, adapted from its upstream source.</skos:definition>
+    <nmm:source_file>sources/v011_nmm.trig.in</nmm:source_file>
+    <nmm:upstream_package>shared-desktop-ontologies</nmm:upstream_package>
+    <nmm:upstream_version>0.11.0-1</nmm:upstream_version>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1b3919bab020b6bf24564e7491202f532012dba4d15e62f1238500a0ad304f738">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmm#episodeNumber"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1bfdbd2661e1ed51adbedd5a0a05015c239ba619cdd82ebdcf7a1c572974671f6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmm#season"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1d375b0fa35b2e7bf631a0f21fdba16113487e097811c5ba8bd7f7ee6258a3eb0">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmm#trackPeakGain"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1d9818ab248ce184113e57315ccbf8c355ffbc7e1b082c5ee99f26cdb35d4de39">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmm#musicBrainzTrackID"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1df37f7747de90449b519a267c30add0d6a06a7ce9937018cb02fc947f26c79f4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmm#setNumber"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1e6fe2efa2ff1980bc601a9211e596c9ee1c7fcfed129d1cc2ba87dacf9e6a7ab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:cardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/base#id"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb2276097f3d82b6effac2088f47c67d8ce2df0bf8128c0fa0e1e2c92feb884275e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmm#series"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb22ebabb923273786b6431ea7e2d2471f867f3be36b489462f3d12c7795a597648">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmm#trackGain"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb24f0e5ac83cf311ea961155e5c886305528bed51deb2dd8ec15f44dc832f8bf8a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmm#albumGain"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb25274fc1f5e99c713851900c4048051055e25441308dd327966fc4b426c605d32">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmm#albumTrackCount"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb25440fbabaeb77b143bd81813cf2457bb1d28ebb4fa87895f6f0210373ba865e1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmm#musicBrainzAlbumID"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb26be31bf1684109cdff174da329e529fa368f7cb0ca5de3adb1651ac2e9c674ff">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmm#isPartOfSeason"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb28debfc790d11be3bd4a5426a86ad553bd0a504e5b255113e2bb534b32483e806">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmm#musicAlbum"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb2a8b5a9620c42ed83786edb4070fc660b2ec624241d68ed65e8601728dc75c578">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmm#trackNumber"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb2acd63119c43ae0134de7b5d5518147fe9e98f8675facc119d83200df94880e3a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmm#setSize"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb2da999dc323b52208d81645f9dc3e903bb89fae7b73c7ec3db62947060d6c26a1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:cardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmm#seasonNumber"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb2e102b2aac20b022032128bafe6493024b5ad9efc1587b5bd57dfa5707889a0c2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmm#internationalStandardRecordingCode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb2eca7bd7cd547586f5758caacd5ae19516f634078f10ef58202d8dba6de82b217">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:cardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmm#seasonOf"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb31cb09e2083fed596e8ea002b044f1b3ccbc0b79f7cd906b84432b81bf6809312">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmm#albumPeakGain"/>
+  </rdf:Description>
+</rdf:RDF>

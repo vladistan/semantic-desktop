@@ -1,0 +1,663 @@
+# Copyright 2007, NEPOMUK Consortium
+# Copyright 2007-2009, DFKI
+# Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+# Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+# Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+# Copyright 2010, Andrew Lake <jamboarder@yahoo.com>
+# Licence: https://semanticdesktop.link/licence/
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix legacy_nmm: <http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#> .
+@prefix linkml: <https://w3id.org/linkml/> .
+@prefix nmm: <https://w3id.org/semanticdesktop/nmm#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+dcterms:license a owl:AnnotationProperty .
+
+dcterms:source a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty .
+
+pav:version a owl:AnnotationProperty .
+
+skos:broadMatch a owl:AnnotationProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:exactMatch a owl:AnnotationProperty .
+
+skos:inScheme a owl:AnnotationProperty .
+
+<https://w3id.org/semanticdesktop/base#XsdDuration> a owl:Class,
+        linkml:TypeDefinition ;
+    rdfs:subClassOf linkml:String .
+
+nmm:actor a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "actor" ;
+    dcterms:title "actor" ;
+    rdfs:range rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nco#contributor> ;
+    skos:definition "Actor" ;
+    skos:exactMatch legacy_nmm:actor ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> ;
+    nmm:domain_term "https://w3id.org/semanticdesktop/nfo#Video" ;
+    nmm:range_term "https://w3id.org/semanticdesktop/nco#Contact" ;
+    nmm:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nmm:albumArtist a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "albumArtist" ;
+    dcterms:title "album artist" ;
+    rdfs:domain nmm:MusicAlbum ;
+    rdfs:range rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nco#contributor> ;
+    skos:definition "The artist of a music album, not to be confused with the performers of the individual music pieces." ;
+    skos:exactMatch legacy_nmm:albumArtist ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> ;
+    nmm:range_term "https://w3id.org/semanticdesktop/nco#Contact" ;
+    nmm:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nmm:albumConductor a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "albumConductor" ;
+    dcterms:title "album conductor" ;
+    rdfs:domain nmm:MusicAlbum ;
+    rdfs:range rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nco#contributor> ;
+    skos:definition "The conductor of the orchestra of a classical music album." ;
+    skos:exactMatch legacy_nmm:albumConductor ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> ;
+    nmm:range_term "https://w3id.org/semanticdesktop/nco#Contact" ;
+    nmm:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nmm:albumProducer a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "albumProducer" ;
+    dcterms:title "album producer" ;
+    rdfs:domain nmm:MusicAlbum ;
+    rdfs:range rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nco#contributor> ;
+    skos:definition "The producer of a music album." ;
+    skos:exactMatch legacy_nmm:albumProducer ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> ;
+    nmm:range_term "https://w3id.org/semanticdesktop/nco#Contact" ;
+    nmm:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nmm:artwork a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "artwork" ;
+    dcterms:title "artwork" ;
+    rdfs:range rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nfo#depiction> ;
+    skos:definition "Associated Artwork" ;
+    skos:exactMatch legacy_nmm:artwork ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> ;
+    nmm:domain_term "https://w3id.org/semanticdesktop/nfo#Media" ;
+    nmm:range_term "https://w3id.org/semanticdesktop/nfo#Image" .
+
+nmm:assistantDirector a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "assistantDirector" ;
+    dcterms:title "assistant director" ;
+    rdfs:range rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nco#contributor> ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_nmm:assistantDirector ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> ;
+    nmm:domain_term "https://w3id.org/semanticdesktop/nfo#Video" ;
+    nmm:range_term "https://w3id.org/semanticdesktop/nco#Contact" ;
+    nmm:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nmm:audienceRating a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "audienceRating" ;
+    dcterms:title "audience rating" ;
+    rdfs:range linkml:String ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nao#rating> ;
+    skos:definition "Rating used to identify appropriate audience for video (MPAA rating, BBFC, FSK, TV content rating, etc.)" ;
+    skos:exactMatch legacy_nmm:audienceRating ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> ;
+    nmm:domain_term "https://w3id.org/semanticdesktop/nfo#Video" .
+
+nmm:beatsPerMinute a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "beatsPerMinute" ;
+    dcterms:title "Beats per minute" ;
+    rdfs:domain nmm:MusicPiece ;
+    rdfs:range linkml:Integer ;
+    skos:definition "beats per minute" ;
+    skos:exactMatch legacy_nmm:beatsPerMinute ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> .
+
+nmm:cinematographer a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "cinematographer" ;
+    dcterms:title "cinematographer" ;
+    rdfs:range rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nco#contributor> ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_nmm:cinematographer ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> ;
+    nmm:domain_term "https://w3id.org/semanticdesktop/nfo#Video" ;
+    nmm:range_term "https://w3id.org/semanticdesktop/nco#Contact" ;
+    nmm:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nmm:composer a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "composer" ;
+    dcterms:title "composer" ;
+    rdfs:domain nmm:MusicPiece ;
+    rdfs:range rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nco#contributor> ;
+    skos:definition "Composer" ;
+    skos:exactMatch legacy_nmm:composer ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> ;
+    nmm:range_term "https://w3id.org/semanticdesktop/nco#Contact" ;
+    nmm:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nmm:director a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "director" ;
+    dcterms:title "director" ;
+    rdfs:range rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nco#contributor> ;
+    skos:definition "Director" ;
+    skos:exactMatch legacy_nmm:director ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> ;
+    nmm:domain_term "https://w3id.org/semanticdesktop/nfo#Video" ;
+    nmm:range_term "https://w3id.org/semanticdesktop/nco#Contact" ;
+    nmm:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nmm:domain_term a owl:AnnotationProperty .
+
+nmm:genre a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "genre" ;
+    dcterms:title "genre" ;
+    rdfs:range linkml:String ;
+    skos:definition "Genre" ;
+    skos:exactMatch legacy_nmm:genre ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> ;
+    nmm:domain_term "https://w3id.org/semanticdesktop/nfo#Media" .
+
+nmm:lyricist a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "lyricist" ;
+    dcterms:title "lyricist" ;
+    rdfs:domain nmm:MusicPiece ;
+    rdfs:range rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nco#contributor> ;
+    skos:definition "Lyricist" ;
+    skos:exactMatch legacy_nmm:lyricist ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> ;
+    nmm:range_term "https://w3id.org/semanticdesktop/nco#Contact" ;
+    nmm:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nmm:musicCDIdentifier a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "musicCDIdentifier" ;
+    dcterms:title "music CD identifier" ;
+    rdfs:domain nmm:MusicAlbum ;
+    rdfs:range linkml:String ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#identifier> ;
+    skos:definition "Music CD identifier to for databases like FreeDB.org. This property is intended for music that comes from a CD, so that the CD can be identified in external databases." ;
+    skos:exactMatch legacy_nmm:musicCDIdentifier ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> .
+
+nmm:performer a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "performer" ;
+    dcterms:title "performer" ;
+    rdfs:domain nmm:MusicPiece ;
+    rdfs:range rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nco#contributor> ;
+    skos:definition "Performer" ;
+    skos:exactMatch legacy_nmm:performer ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> ;
+    nmm:range_term "https://w3id.org/semanticdesktop/nco#Contact" ;
+    nmm:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nmm:producer a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "producer" ;
+    dcterms:title "producer" ;
+    rdfs:range rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nco#contributor> ;
+    skos:definition "Producer" ;
+    skos:exactMatch legacy_nmm:producer ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> ;
+    nmm:domain_term "https://w3id.org/semanticdesktop/nfo#Video" ;
+    nmm:range_term "https://w3id.org/semanticdesktop/nco#Contact" ;
+    nmm:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nmm:range_term a owl:AnnotationProperty .
+
+nmm:releaseDate a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "releaseDate" ;
+    dcterms:title "release date" ;
+    rdfs:range linkml:Datetime ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#informationElementDate> ;
+    skos:definition "The date the media was released." ;
+    skos:exactMatch legacy_nmm:releaseDate ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> ;
+    nmm:domain_term "https://w3id.org/semanticdesktop/nfo#Media" .
+
+nmm:source_file a owl:AnnotationProperty .
+
+nmm:source_property_type a owl:AnnotationProperty .
+
+nmm:synopsis a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "synopsis" ;
+    dcterms:title "synopsis" ;
+    rdfs:range linkml:String ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#description> ;
+    skos:definition "Long form description of video content (plot, premise, etc.)" ;
+    skos:exactMatch legacy_nmm:synopsis ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> ;
+    nmm:domain_term "https://w3id.org/semanticdesktop/nfo#Video" .
+
+nmm:upstream_package a owl:AnnotationProperty .
+
+nmm:upstream_version a owl:AnnotationProperty .
+
+nmm:writer a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "writer" ;
+    dcterms:title "writer" ;
+    rdfs:range rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nco#contributor> ;
+    skos:definition "Writer" ;
+    skos:exactMatch legacy_nmm:writer ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> ;
+    nmm:domain_term "https://w3id.org/semanticdesktop/nfo#Video" ;
+    nmm:range_term "https://w3id.org/semanticdesktop/nco#Contact" ;
+    nmm:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+<https://w3id.org/semanticdesktop/base#id> a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "id" ;
+    rdfs:range linkml:Uriorcurie ;
+    skos:definition "Identifier of a resource." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/base> .
+
+nmm:Movie a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Movie" ;
+    dcterms:title "movie" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nfo#Video> ;
+    skos:definition "A Movie" ;
+    skos:exactMatch legacy_nmm:Movie,
+        nmm:Movie ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> .
+
+nmm:albumGain a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "albumGain" ;
+    dcterms:title "album gain" ;
+    rdfs:domain nmm:MusicAlbum ;
+    rdfs:range linkml:Float ;
+    skos:definition "ReplayGain album(audiophile) gain" ;
+    skos:exactMatch legacy_nmm:albumGain ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> .
+
+nmm:albumPeakGain a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "albumPeakGain" ;
+    dcterms:title "album peak gain" ;
+    rdfs:domain nmm:MusicAlbum ;
+    rdfs:range linkml:Float ;
+    skos:definition "ReplayGain album(audiophile) peak gain" ;
+    skos:exactMatch legacy_nmm:albumPeakGain ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> .
+
+nmm:albumTrackCount a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "albumTrackCount" ;
+    dcterms:title "album track count" ;
+    rdfs:domain nmm:MusicAlbum ;
+    rdfs:range linkml:Integer ;
+    skos:definition "The number of tracks in a music album." ;
+    skos:exactMatch legacy_nmm:albumTrackCount ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> .
+
+nmm:episodeNumber a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "episodeNumber" ;
+    dcterms:title "Episode number" ;
+    rdfs:domain nmm:TVShow ;
+    rdfs:range linkml:Integer ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_nmm:episodeNumber ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> .
+
+nmm:hasEpisode a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "hasEpisode" ;
+    dcterms:title "has episode" ;
+    rdfs:domain nmm:TVSeries ;
+    rdfs:range nmm:TVShow ;
+    owl:inverseOf nmm:series ;
+    skos:definition "A TVSeries has many episodes" ;
+    skos:exactMatch legacy_nmm:hasEpisode ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> .
+
+nmm:hasSeason a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "hasSeason" ;
+    dcterms:title "has season" ;
+    rdfs:domain nmm:TVSeries ;
+    rdfs:range nmm:TVSeason ;
+    owl:inverseOf nmm:seasonOf ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#hasLogicalPart> ;
+    skos:definition "Relates a TV Series to its seasons" ;
+    skos:exactMatch legacy_nmm:hasSeason ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> .
+
+nmm:hasSeasonEpisode a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "hasSeasonEpisode" ;
+    dcterms:title "has episode" ;
+    rdfs:domain nmm:TVSeason ;
+    rdfs:range nmm:TVShow ;
+    owl:inverseOf nmm:isPartOfSeason ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#hasLogicalPart> ;
+    skos:definition "Relates a TV Show season to its episodes" ;
+    skos:exactMatch legacy_nmm:hasSeasonEpisode ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> .
+
+nmm:internationalStandardRecordingCode a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "internationalStandardRecordingCode" ;
+    dcterms:title "international standard recording code" ;
+    rdfs:domain nmm:MusicAlbum ;
+    rdfs:range linkml:String ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#identifier> ;
+    skos:definition "ISRC ID. Format: 'CC-XXX-YY-NNNNN'" ;
+    skos:exactMatch legacy_nmm:internationalStandardRecordingCode ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> .
+
+nmm:musicAlbum a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "musicAlbum" ;
+    dcterms:title "album" ;
+    rdfs:domain nmm:MusicPiece ;
+    rdfs:range nmm:MusicAlbum ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#isLogicalPartOf> ;
+    skos:definition "Album the music belongs to" ;
+    skos:exactMatch legacy_nmm:musicAlbum ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> .
+
+nmm:musicBrainzAlbumID a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "musicBrainzAlbumID" ;
+    dcterms:title "musicbrainz album ID" ;
+    rdfs:domain nmm:MusicAlbum ;
+    rdfs:range linkml:String ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#identifier> ;
+    skos:definition "MusicBrainz album ID" ;
+    skos:exactMatch legacy_nmm:musicBrainzAlbumID ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> .
+
+nmm:musicBrainzTrackID a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "musicBrainzTrackID" ;
+    dcterms:title "musicbrainz track ID" ;
+    rdfs:domain nmm:MusicPiece ;
+    rdfs:range linkml:String ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#identifier> ;
+    skos:definition "MusicBrainz track ID" ;
+    skos:exactMatch legacy_nmm:musicBrainzTrackID ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> .
+
+nmm:season a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "season" ;
+    dcterms:title "Season" ;
+    rdfs:domain nmm:TVShow ;
+    rdfs:range linkml:Integer ;
+    skos:definition "The season number. This property is deprecated. Use nmm:Season and nmm:hasSeason instead." ;
+    skos:exactMatch legacy_nmm:season ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> .
+
+nmm:seasonNumber a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "seasonNumber" ;
+    dcterms:title "season number" ;
+    rdfs:domain nmm:TVSeason ;
+    rdfs:range linkml:Integer ;
+    skos:definition "The number of a season" ;
+    skos:exactMatch legacy_nmm:seasonNumber ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> .
+
+nmm:setNumber a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "setNumber" ;
+    dcterms:title "set number" ;
+    rdfs:domain nmm:MusicPiece ;
+    rdfs:range linkml:Integer ;
+    skos:definition "The part of a set the audio came from." ;
+    skos:exactMatch legacy_nmm:setNumber ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> .
+
+nmm:setSize a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "setSize" ;
+    dcterms:title "set size" ;
+    rdfs:domain nmm:MusicAlbum ;
+    rdfs:range linkml:Integer ;
+    skos:definition "The number of parts in the set." ;
+    skos:exactMatch legacy_nmm:setSize ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> .
+
+nmm:trackGain a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "trackGain" ;
+    dcterms:title "track gain" ;
+    rdfs:domain nmm:MusicPiece ;
+    rdfs:range linkml:Float ;
+    skos:definition "ReplayGain track gain" ;
+    skos:exactMatch legacy_nmm:trackGain ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> .
+
+nmm:trackNumber a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "trackNumber" ;
+    dcterms:title "track number" ;
+    rdfs:domain nmm:MusicPiece ;
+    rdfs:range linkml:Integer ;
+    skos:definition "Track number of the music in its album" ;
+    skos:exactMatch legacy_nmm:trackNumber ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> .
+
+nmm:trackPeakGain a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "trackPeakGain" ;
+    dcterms:title "track peak gain" ;
+    rdfs:domain nmm:MusicPiece ;
+    rdfs:range linkml:Float ;
+    skos:definition "ReplayGain track peak gain" ;
+    skos:exactMatch legacy_nmm:trackPeakGain ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> .
+
+nmm:isPartOfSeason a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "isPartOfSeason" ;
+    dcterms:title "season" ;
+    rdfs:domain nmm:TVShow ;
+    rdfs:range nmm:TVSeason ;
+    owl:inverseOf nmm:hasSeasonEpisode ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#isLogicalPartOf> ;
+    skos:definition "Relates a TV Show to its season" ;
+    skos:exactMatch legacy_nmm:isPartOfSeason ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> ;
+    nmm:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nmm:seasonOf a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "seasonOf" ;
+    dcterms:title "has season" ;
+    rdfs:domain nmm:TVSeason ;
+    rdfs:range nmm:TVSeries ;
+    owl:inverseOf nmm:hasSeason ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#isLogicalPartOf> ;
+    skos:definition "Relates a TV Season to its series" ;
+    skos:exactMatch legacy_nmm:seasonOf ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> ;
+    nmm:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nmm:series a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "series" ;
+    dcterms:title "series" ;
+    rdfs:domain nmm:TVShow ;
+    rdfs:range nmm:TVSeries ;
+    owl:inverseOf nmm:hasEpisode ;
+    skos:definition "series" ;
+    skos:exactMatch legacy_nmm:series ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> ;
+    nmm:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nmm:TVSeries a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "TVSeries" ;
+    dcterms:title "tv series" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#InformationElement> ;
+    skos:definition "A TV Series has multiple seasons and episodes" ;
+    skos:exactMatch legacy_nmm:TVSeries,
+        nmm:TVSeries ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> .
+
+nmm:TVSeason a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "TVSeason" ;
+    dcterms:title "tv season" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty nmm:seasonNumber ],
+        [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty nmm:seasonOf ],
+        rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#InformationElement> ;
+    skos:definition "A season of a TV Show" ;
+    skos:exactMatch legacy_nmm:TVSeason,
+        nmm:TVSeason ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> .
+
+nmm:TVShow a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "TVShow" ;
+    dcterms:title "tv show" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmm:episodeNumber ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmm:season ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmm:series ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmm:isPartOfSeason ],
+        rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nfo#Video> ;
+    skos:definition "A TV Show" ;
+    skos:exactMatch legacy_nmm:TVShow,
+        nmm:TVShow ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> .
+
+nmm:MusicPiece a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "MusicPiece" ;
+    dcterms:title "music" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmm:trackPeakGain ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmm:musicBrainzTrackID ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmm:setNumber ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmm:trackGain ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmm:musicAlbum ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmm:trackNumber ],
+        rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nfo#Audio> ;
+    skos:definition "Used to assign music-specific properties such a BPM to video and audio" ;
+    skos:exactMatch legacy_nmm:MusicPiece,
+        nmm:MusicPiece ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> .
+
+nmm:MusicAlbum a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "MusicAlbum" ;
+    dcterms:title "music album" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmm:albumGain ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmm:albumTrackCount ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmm:musicBrainzAlbumID ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmm:setSize ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmm:internationalStandardRecordingCode ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmm:albumPeakGain ],
+        rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nfo#MediaList> ;
+    skos:definition "The music album as provided by the publisher. Not to be confused with media lists or collections." ;
+    skos:exactMatch legacy_nmm:MusicAlbum,
+        nmm:MusicAlbum ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmm> .
+
+rdfs:Resource a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Resource" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty <https://w3id.org/semanticdesktop/base#id> ] ;
+    skos:definition "Anything that has an identifier; the root of every module." ;
+    skos:exactMatch <https://w3id.org/semanticdesktop/base#Resource> ;
+    skos:inScheme <https://w3id.org/semanticdesktop/base> .
+
+<https://w3id.org/semanticdesktop/nmm> a owl:Ontology ;
+    rdfs:label "nmm" ;
+    dcterms:license <https://semanticdesktop.link/licence/> ;
+    dcterms:rights """Copyright 2007, NEPOMUK Consortium
+Copyright 2007-2009, DFKI
+Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+Copyright 2010, Andrew Lake <jamboarder@yahoo.com>""" ;
+    dcterms:source <https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nmm/nmm.trig.in> ;
+    dcterms:title "NMM vocabulary" ;
+    pav:version "0.2.0" ;
+    rdfs:seeAlso <https://oscaf.sourceforge.net/nmm.html> ;
+    skos:definition "The NMM vocabulary, adapted from its upstream source." ;
+    nmm:source_file "sources/v011_nmm.trig.in" ;
+    nmm:upstream_package "shared-desktop-ontologies" ;
+    nmm:upstream_version "0.11.0-1" .
+

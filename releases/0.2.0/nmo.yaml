@@ -1,0 +1,539 @@
+id: https://w3id.org/semanticdesktop/nmo
+name: nmo
+title: NMO vocabulary
+description: The NMO vocabulary, adapted from its upstream source.
+version: 0.2.0
+license: 'BSD-style terms of the upstream LICENSE (upstream offers BSD-style or CC BY-SA 3.0):
+  https://semanticdesktop.link/licence/'
+source: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nmo/nmo.trig.in
+annotations:
+  source_file: sources/v011_nmo.trig.in
+  upstream_package: shared-desktop-ontologies
+  upstream_version: 0.11.0-1
+see_also:
+- https://oscaf.sourceforge.net/nmo.html
+prefixes:
+  linkml: https://w3id.org/linkml/
+  nmo: https://w3id.org/semanticdesktop/nmo#
+  legacy_nmo: http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#
+default_prefix: nmo
+default_range: string
+imports:
+- linkml:types
+- base
+classes:
+  Email:
+    title: Email
+    description: An email.
+    class_uri: nmo:Email
+    exact_mappings:
+    - legacy_nmo:Email
+    is_a: Message
+    slots:
+    - bcc
+    - cc
+    - contentMimeType
+    - emailBcc
+    - emailCc
+    - emailTo
+    - to
+  IMMessage:
+    title: IMMessage
+    description: A message sent with Instant Messaging software.
+    class_uri: nmo:IMMessage
+    exact_mappings:
+    - legacy_nmo:IMMessage
+    is_a: Message
+  Mailbox:
+    title: Mailbox
+    description: A mailbox - container for MailboxDataObjects.
+    class_uri: nmo:Mailbox
+    exact_mappings:
+    - legacy_nmo:Mailbox
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#InformationElement
+  MailboxDataObject:
+    title: MailboxDataObject
+    description: An entity encountered in a mailbox. Most common interpretations for such
+      an entity include Message or Folder
+    class_uri: nmo:MailboxDataObject
+    exact_mappings:
+    - legacy_nmo:MailboxDataObject
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#DataObject
+  Message:
+    title: Message
+    description: A message. Could be an email, instant messanging message, SMS message etc.
+    class_uri: nmo:Message
+    exact_mappings:
+    - legacy_nmo:Message
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#InformationElement
+    slots:
+    - from
+    - hasAttachment
+    - htmlMessageContent
+    - inReplyTo
+    - isRead
+    - messageFrom
+    - messageHeader
+    - messageId
+    - messageRecipient
+    - messageReplyTo
+    - messageSender
+    - messageSubject
+    - plainTextMessageContent
+    - primaryMessageRecipient
+    - primaryRecipient
+    - receivedDate
+    - recipient
+    - references
+    - replyTo
+    - secondaryMessageRecipient
+    - secondaryRecipient
+    - sender
+    - sentDate
+  MessageHeader:
+    title: MessageHeader
+    description: An arbitrary message header.
+    class_uri: nmo:MessageHeader
+    exact_mappings:
+    - legacy_nmo:MessageHeader
+    is_a: Resource
+    slots:
+    - headerName
+    - headerValue
+  MimeEntity:
+    title: MimeEntity
+    description: A MIME entity, as defined in RFC2045, Section 2.4.
+    class_uri: nmo:MimeEntity
+    exact_mappings:
+    - legacy_nmo:MimeEntity
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#InformationElement
+slots:
+  bcc:
+    title: bcc
+    description: deprecated in favor of nmo:emailBcc
+    deprecated: The source marks this term as deprecated.
+    slot_uri: nmo:bcc
+    exact_mappings:
+    - legacy_nmo:bcc
+    domain: Email
+    range: Resource
+    multivalued: true
+    required: false
+    is_a: secondaryRecipient
+    annotations:
+      range_term: https://w3id.org/semanticdesktop/nco#Contact
+  cc:
+    title: cc
+    description: deprecated in favor of nmo:emailCc
+    deprecated: The source marks this term as deprecated.
+    slot_uri: nmo:cc
+    exact_mappings:
+    - legacy_nmo:cc
+    domain: Email
+    range: Resource
+    multivalued: true
+    required: false
+    is_a: secondaryRecipient
+    annotations:
+      range_term: https://w3id.org/semanticdesktop/nco#Contact
+  contentMimeType:
+    title: contentMimeType
+    description: 'Key used to store the MIME type of the content of an object when it is different
+      from the object''s main MIME type. This value can be used, for example, to model an
+      e-mail message whose mime type is"message/rfc822", but whose content has type "text/html".
+      If not specified, the MIME type of the
+
+      content defaults to the value specified by the ''mimeType'' property.'
+    slot_uri: nmo:contentMimeType
+    exact_mappings:
+    - legacy_nmo:contentMimeType
+    domain: Email
+    range: string
+    multivalued: false
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#mimeType
+  emailBcc:
+    title: bcc
+    description: A Contact that is to receive a bcc of the email. A Bcc (blind carbon copy)
+      is a copy of an email message sent to a recipient whose email address does not appear
+      in the message.
+    slot_uri: nmo:emailBcc
+    exact_mappings:
+    - legacy_nmo:emailBcc
+    domain: Email
+    range: Resource
+    multivalued: true
+    required: false
+    is_a: secondaryMessageRecipient
+    annotations:
+      range_term: https://w3id.org/semanticdesktop/nco#ContactMedium
+  emailCc:
+    title: cc
+    description: A Contact that is to receive a cc of the email. A cc (carbon copy) is a copy
+      of an email message whose recipient appears on the recipient list, so that all other
+      recipients are aware of it.
+    slot_uri: nmo:emailCc
+    exact_mappings:
+    - legacy_nmo:emailCc
+    domain: Email
+    range: Resource
+    multivalued: true
+    required: false
+    is_a: secondaryMessageRecipient
+    annotations:
+      range_term: https://w3id.org/semanticdesktop/nco#ContactMedium
+  emailTo:
+    title: to
+    description: The primary intended recipient of an email.
+    slot_uri: nmo:emailTo
+    exact_mappings:
+    - legacy_nmo:emailTo
+    domain: Email
+    range: Resource
+    multivalued: true
+    required: false
+    is_a: primaryMessageRecipient
+    annotations:
+      range_term: https://w3id.org/semanticdesktop/nco#ContactMedium
+  from:
+    title: from
+    description: deprecated in favor of nmo:messageFrom
+    deprecated: The source marks this term as deprecated.
+    slot_uri: nmo:from
+    exact_mappings:
+    - legacy_nmo:from
+    domain: Message
+    range: Resource
+    multivalued: true
+    required: false
+    annotations:
+      range_term: https://w3id.org/semanticdesktop/nco#Contact
+  hasAttachment:
+    title: hasAttachment
+    description: Links a message with files that were sent as attachments.
+    slot_uri: nmo:hasAttachment
+    exact_mappings:
+    - legacy_nmo:hasAttachment
+    domain: Message
+    range: Resource
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#hasPart
+    annotations:
+      range_term: https://w3id.org/semanticdesktop/nfo#Attachment
+  headerName:
+    title: headerName
+    description: Name of the message header.
+    slot_uri: nmo:headerName
+    exact_mappings:
+    - legacy_nmo:headerName
+    domain: MessageHeader
+    range: string
+    multivalued: false
+    required: false
+  headerValue:
+    title: headerValue
+    description: Value of the message header.
+    slot_uri: nmo:headerValue
+    exact_mappings:
+    - legacy_nmo:headerValue
+    domain: MessageHeader
+    range: string
+    multivalued: false
+    required: false
+  htmlMessageContent:
+    title: htmlMessageContent
+    description: HTML representation of the body of the message. For multipart messages, all
+      parts are concatenated into the value of this property. Attachments, whose mimeTypes
+      are different from text/plain or message/rfc822 are considered separate DataObjects
+      and are therefore not included in the value of this property.
+    slot_uri: nmo:htmlMessageContent
+    exact_mappings:
+    - legacy_nmo:htmlMessageContent
+    domain: Message
+    range: string
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#htmlContent
+  inReplyTo:
+    title: inReplyTo
+    description: Signifies that a message is a reply to another message. This feature is commonly
+      used to link messages into conversations. Note that it is more specific than nmo:references.
+      See RFC 2822 sec. 3.6.4
+    slot_uri: nmo:inReplyTo
+    exact_mappings:
+    - legacy_nmo:inReplyTo
+    domain: Message
+    range: Message
+    multivalued: false
+    required: false
+    is_a: references
+  isRead:
+    title: isRead
+    description: A flag that states the fact that a MailboxDataObject has been read.
+    slot_uri: nmo:isRead
+    exact_mappings:
+    - legacy_nmo:isRead
+    domain: Message
+    range: boolean
+    multivalued: false
+    required: false
+  messageFrom:
+    title: from
+    description: The sender of the message
+    slot_uri: nmo:messageFrom
+    exact_mappings:
+    - legacy_nmo:messageFrom
+    domain: Message
+    range: Resource
+    multivalued: false
+    required: false
+    annotations:
+      range_term: https://w3id.org/semanticdesktop/nco#ContactMedium
+  messageHeader:
+    title: messageHeader
+    description: Links the message with an arbitrary message header.
+    slot_uri: nmo:messageHeader
+    exact_mappings:
+    - legacy_nmo:messageHeader
+    domain: Message
+    range: MessageHeader
+    multivalued: true
+    required: false
+  messageId:
+    title: messageId
+    description: An identifier of a message. This property has been inspired by the message-id
+      property defined in RFC 2822, Sec. 3.6.4. It should be used for all kinds of identifiers
+      used by various messaging applications to connect multiple messages into conversations.
+      For email messageids, values are according to RFC2822/sec 3.6.4 and the literal value
+      in RDF must include the brackets.
+    slot_uri: nmo:messageId
+    exact_mappings:
+    - legacy_nmo:messageId
+    domain: Message
+    range: string
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#identifier
+  messageRecipient:
+    title: recipient
+    description: A common superproperty for all properties that link a message with its recipients.
+      Please don't use this property directly.
+    slot_uri: nmo:messageRecipient
+    exact_mappings:
+    - legacy_nmo:messageRecipient
+    domain: Message
+    range: Resource
+    multivalued: true
+    required: false
+    annotations:
+      range_term: https://w3id.org/semanticdesktop/nco#ContactMedium
+  messageReplyTo:
+    title: replyTo
+    description: An address where the reply should be sent.
+    slot_uri: nmo:messageReplyTo
+    exact_mappings:
+    - legacy_nmo:messageReplyTo
+    domain: Message
+    range: Resource
+    multivalued: false
+    required: false
+    annotations:
+      range_term: https://w3id.org/semanticdesktop/nco#ContactMedium
+  messageSender:
+    title: sender
+    description: The person or agent submitting the message to the network, if other from
+      the one given with the nmo:from property. Defined in RFC 822 sec. 4.4.2
+    slot_uri: nmo:messageSender
+    exact_mappings:
+    - legacy_nmo:messageSender
+    domain: Message
+    range: Resource
+    multivalued: false
+    required: false
+    is_a: messageRecipient
+    annotations:
+      range_term: https://w3id.org/semanticdesktop/nco#ContactMedium
+  messageSubject:
+    title: messageSubject
+    description: The subject of a message
+    slot_uri: nmo:messageSubject
+    exact_mappings:
+    - legacy_nmo:messageSubject
+    domain: Message
+    range: string
+    multivalued: false
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#subject
+  plainTextMessageContent:
+    title: plainTextMessageContent
+    description: Plain text representation of the body of the message. For multipart messages,
+      all parts are concatenated into the value of this property. Attachments, whose mimeTypes
+      are different from text/plain or message/rfc822 are considered separate DataObjects
+      and are therefore not included in the value of this property.
+    slot_uri: nmo:plainTextMessageContent
+    exact_mappings:
+    - legacy_nmo:plainTextMessageContent
+    domain: Message
+    range: string
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#plainTextContent
+  primaryMessageRecipient:
+    title: primaryRecipient
+    description: The primary intended recipient of a message.
+    slot_uri: nmo:primaryMessageRecipient
+    exact_mappings:
+    - legacy_nmo:primaryMessageRecipient
+    domain: Message
+    range: Resource
+    multivalued: true
+    required: false
+    is_a: messageRecipient
+    annotations:
+      range_term: https://w3id.org/semanticdesktop/nco#ContactMedium
+  primaryRecipient:
+    title: primaryRecipient
+    description: deprecated in favor of primaryMessageRecipient
+    deprecated: The source marks this term as deprecated.
+    slot_uri: nmo:primaryRecipient
+    exact_mappings:
+    - legacy_nmo:primaryRecipient
+    domain: Message
+    range: Resource
+    multivalued: true
+    required: false
+    is_a: recipient
+    annotations:
+      range_term: https://w3id.org/semanticdesktop/nco#Contact
+  receivedDate:
+    title: receivedDate
+    description: Date when this message was received.
+    slot_uri: nmo:receivedDate
+    exact_mappings:
+    - legacy_nmo:receivedDate
+    domain: Message
+    range: datetime
+    multivalued: false
+    required: false
+    broad_mappings:
+    - http://purl.org/dc/elements/1.1/date
+  recipient:
+    title: recipient
+    description: deprecated in favor of nmo:messageRecipient
+    deprecated: The source marks this term as deprecated.
+    slot_uri: nmo:recipient
+    exact_mappings:
+    - legacy_nmo:recipient
+    domain: Message
+    range: Resource
+    multivalued: true
+    required: false
+    annotations:
+      range_term: https://w3id.org/semanticdesktop/nco#Contact
+  references:
+    title: references
+    description: Signifies that a message references another message. This property is a generic
+      one. See RFC 2822 Sec. 3.6.4
+    slot_uri: nmo:references
+    exact_mappings:
+    - legacy_nmo:references
+    domain: Message
+    range: Message
+    multivalued: true
+    required: false
+  replyTo:
+    title: replyTo
+    description: deprecated in favor of nmo:messageReplyTo
+    deprecated: The source marks this term as deprecated.
+    slot_uri: nmo:replyTo
+    exact_mappings:
+    - legacy_nmo:replyTo
+    domain: Message
+    range: Resource
+    multivalued: true
+    required: false
+    annotations:
+      range_term: https://w3id.org/semanticdesktop/nco#Contact
+  secondaryMessageRecipient:
+    title: secondaryRecipient
+    description: A superproperty for all "additional" recipients of a message.
+    slot_uri: nmo:secondaryMessageRecipient
+    exact_mappings:
+    - legacy_nmo:secondaryMessageRecipient
+    domain: Message
+    range: Resource
+    multivalued: true
+    required: false
+    is_a: messageRecipient
+    annotations:
+      range_term: https://w3id.org/semanticdesktop/nco#ContactMedium
+  secondaryRecipient:
+    title: secondaryRecipient
+    description: deprecated in favor of nmo:secondaryMessageRecipient
+    deprecated: The source marks this term as deprecated.
+    slot_uri: nmo:secondaryRecipient
+    exact_mappings:
+    - legacy_nmo:secondaryRecipient
+    domain: Message
+    range: Resource
+    multivalued: true
+    required: false
+    is_a: recipient
+    annotations:
+      range_term: https://w3id.org/semanticdesktop/nco#Contact
+  sender:
+    title: sender
+    description: deprecated in favor of nmo:messageSender
+    deprecated: The source marks this term as deprecated.
+    slot_uri: nmo:sender
+    exact_mappings:
+    - legacy_nmo:sender
+    domain: Message
+    range: Resource
+    multivalued: true
+    required: false
+    is_a: recipient
+    annotations:
+      range_term: https://w3id.org/semanticdesktop/nco#Contact
+  sentDate:
+    title: sentDate
+    description: Date when this message was sent.
+    slot_uri: nmo:sentDate
+    exact_mappings:
+    - legacy_nmo:sentDate
+    domain: Message
+    range: datetime
+    multivalued: false
+    required: false
+    broad_mappings:
+    - http://purl.org/dc/elements/1.1/date
+    - https://w3id.org/semanticdesktop/nie#contentCreated
+  to:
+    title: to
+    description: deprecated in favor of nmo:emailTo
+    deprecated: The source marks this term as deprecated.
+    slot_uri: nmo:to
+    exact_mappings:
+    - legacy_nmo:to
+    domain: Email
+    range: Resource
+    multivalued: true
+    required: false
+    is_a: primaryRecipient
+    annotations:
+      range_term: https://w3id.org/semanticdesktop/nco#Contact

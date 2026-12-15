@@ -1,0 +1,291 @@
+id: https://w3id.org/semanticdesktop/nuao
+name: nuao
+title: NUAO vocabulary
+description: The NUAO vocabulary, adapted from its upstream source.
+version: 0.2.0
+license: 'BSD-style terms of the upstream LICENSE (upstream offers BSD-style or CC BY-SA 3.0):
+  https://semanticdesktop.link/licence/'
+source: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nuao/nuao.trig.in
+annotations:
+  source_file: sources/v011_nuao.trig.in
+  upstream_package: shared-desktop-ontologies
+  upstream_version: 0.11.0-1
+see_also:
+- https://oscaf.sourceforge.net/nuao.html
+prefixes:
+  linkml: https://w3id.org/linkml/
+  nuao: https://w3id.org/semanticdesktop/nuao#
+  legacy_nuao: http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#
+default_prefix: nuao
+default_range: string
+imports:
+- linkml:types
+- base
+classes:
+  DesktopEvent:
+    title: desktop event
+    description: 'A desktop event: activity performed by an user. A "hook" class that should
+      be extended by other ontologies such as desktop service ontology to specify which application
+      or service was involved in the desktop event.'
+    class_uri: nuao:DesktopEvent
+    exact_mappings:
+    - legacy_nuao:DesktopEvent
+    is_a: Event
+  Event:
+    title: event
+    description: 'An event: activity that have a specific start datetime and possibly a duration'
+    class_uri: nuao:Event
+    exact_mappings:
+    - legacy_nuao:Event
+    is_a: Resource
+    annotations:
+      userVisible: 'false'
+    slots:
+    - duration
+    - end
+    - initiatingAgent
+    - involves
+    - start
+    - targettedResource
+  FocusEvent:
+    title: focus event
+    description: An event which refers to the timespan in which a resource was in the focus
+      of the user.
+    class_uri: nuao:FocusEvent
+    exact_mappings:
+    - legacy_nuao:FocusEvent
+    is_a: DesktopEvent
+  ModificationEvent:
+    title: desktop event
+    description: An event that lead to changes of the resource that are meaningful to the
+      user
+    class_uri: nuao:ModificationEvent
+    exact_mappings:
+    - legacy_nuao:ModificationEvent
+    is_a: DesktopEvent
+  UsageEvent:
+    title: desktop event
+    description: An event of primary or intended use of the resource by the user. Primary
+      or intended use is defined as the use by the consumer of the resource, such as watching
+      a movie or listening to a song. Not to be confused with a low-level read on a file.
+    class_uri: nuao:UsageEvent
+    exact_mappings:
+    - legacy_nuao:UsageEvent
+    is_a: DesktopEvent
+slots:
+  duration:
+    title: duration
+    description: Duration of the event. Deprecated in favor of nuao:end.
+    deprecated: The source marks this term as deprecated.
+    slot_uri: nuao:duration
+    exact_mappings:
+    - legacy_nuao:duration
+    domain: Event
+    range: xsdDuration
+    multivalued: false
+    required: false
+  end:
+    title: end time
+    description: The time the event finished
+    slot_uri: nuao:end
+    exact_mappings:
+    - legacy_nuao:end
+    domain: Event
+    range: datetime
+    multivalued: false
+    required: false
+  eventCount:
+    title: event count
+    description: The total number of events
+    slot_uri: nuao:eventCount
+    exact_mappings:
+    - legacy_nuao:eventCount
+    range: integer
+    multivalued: false
+    required: false
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  firstEvent:
+    title: first event
+    description: The start time of the first event
+    slot_uri: nuao:firstEvent
+    exact_mappings:
+    - legacy_nuao:firstEvent
+    range: datetime
+    multivalued: false
+    required: false
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  firstModification:
+    title: first modification event
+    description: The start time of the first modification
+    slot_uri: nuao:firstModification
+    exact_mappings:
+    - legacy_nuao:firstModification
+    range: datetime
+    multivalued: false
+    required: false
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  firstUsage:
+    title: first usage
+    description: The start time of the first usage
+    slot_uri: nuao:firstUsage
+    exact_mappings:
+    - legacy_nuao:firstUsage
+    range: datetime
+    multivalued: false
+    required: false
+    is_a: firstEvent
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  initiatingAgent:
+    title: initiating agent
+    description: Relates an event to the agent initiating the event.
+    slot_uri: nuao:initiatingAgent
+    exact_mappings:
+    - legacy_nuao:initiatingAgent
+    domain: Event
+    range: Resource
+    multivalued: false
+    required: true
+    is_a: involves
+    annotations:
+      range_term: https://w3id.org/semanticdesktop/nao#Agent
+  involves:
+    title: involves
+    description: Relates an event to the resources that are involved in the event.
+    slot_uri: nuao:involves
+    exact_mappings:
+    - legacy_nuao:involves
+    domain: Event
+    range: Resource
+    multivalued: true
+    required: false
+  lastEvent:
+    title: last event
+    description: The start time of the last event
+    slot_uri: nuao:lastEvent
+    exact_mappings:
+    - legacy_nuao:lastEvent
+    range: datetime
+    multivalued: false
+    required: false
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  lastModification:
+    title: last modification
+    description: The start time of the last modification
+    slot_uri: nuao:lastModification
+    exact_mappings:
+    - legacy_nuao:lastModification
+    range: datetime
+    multivalued: false
+    required: false
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  lastUsage:
+    title: last usage
+    description: The start time of the last usage
+    slot_uri: nuao:lastUsage
+    exact_mappings:
+    - legacy_nuao:lastUsage
+    range: datetime
+    multivalued: false
+    required: false
+    is_a: lastEvent
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  modificationCount:
+    title: modification count
+    description: The total number of modifications
+    slot_uri: nuao:modificationCount
+    exact_mappings:
+    - legacy_nuao:modificationCount
+    range: integer
+    multivalued: false
+    required: false
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  start:
+    title: start time
+    description: The time of the start of the event
+    slot_uri: nuao:start
+    exact_mappings:
+    - legacy_nuao:start
+    domain: Event
+    range: datetime
+    multivalued: false
+    required: false
+  targettedResource:
+    title: targetted resource
+    description: Relates an event to the resource that was targetted in the event.
+    slot_uri: nuao:targettedResource
+    exact_mappings:
+    - legacy_nuao:targettedResource
+    domain: Event
+    range: Resource
+    multivalued: true
+    required: true
+    is_a: involves
+    annotations:
+      range_term: https://w3id.org/semanticdesktop/nie#InformationElement
+  totalEventDuration:
+    title: event count
+    description: The total duration of all events
+    slot_uri: nuao:totalEventDuration
+    exact_mappings:
+    - legacy_nuao:totalEventDuration
+    range: xsdDuration
+    multivalued: false
+    required: false
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  totalFocusDuration:
+    title: total focus duration
+    description: The total amount of time a resource was in focus during a UsageEvent. This
+      property should be used to 'compress' several FocusEvent instances into the essential
+      information.
+    slot_uri: nuao:totalFocusDuration
+    exact_mappings:
+    - legacy_nuao:totalFocusDuration
+    range: xsdDuration
+    multivalued: false
+    required: false
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#UsageEvent
+  totalModificationDuration:
+    title: modification count
+    description: The total duration of all modifications
+    slot_uri: nuao:totalModificationDuration
+    exact_mappings:
+    - legacy_nuao:totalModificationDuration
+    range: xsdDuration
+    multivalued: false
+    required: false
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  totalUsageDuration:
+    title: usage count
+    description: The total duration of all usages
+    slot_uri: nuao:totalUsageDuration
+    exact_mappings:
+    - legacy_nuao:totalUsageDuration
+    range: xsdDuration
+    multivalued: false
+    required: false
+    is_a: totalEventDuration
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+  usageCount:
+    title: usage count
+    description: The total number of usages
+    slot_uri: nuao:usageCount
+    exact_mappings:
+    - legacy_nuao:usageCount
+    range: integer
+    multivalued: false
+    required: false
+    is_a: eventCount
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource

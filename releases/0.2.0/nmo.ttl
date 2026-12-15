@@ -1,0 +1,550 @@
+# Copyright 2007, NEPOMUK Consortium
+# Copyright 2007-2009, DFKI
+# Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+# Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+# Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+# Copyright 2010, Andrew Lake <jamboarder@yahoo.com>
+# Licence: https://semanticdesktop.link/licence/
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix legacy_nmo: <http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#> .
+@prefix linkml: <https://w3id.org/linkml/> .
+@prefix nmo: <https://w3id.org/semanticdesktop/nmo#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+dcterms:license a owl:AnnotationProperty .
+
+dcterms:source a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty .
+
+pav:version a owl:AnnotationProperty .
+
+skos:broadMatch a owl:AnnotationProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:exactMatch a owl:AnnotationProperty .
+
+skos:inScheme a owl:AnnotationProperty .
+
+<https://w3id.org/semanticdesktop/base#XsdDuration> a owl:Class,
+        linkml:TypeDefinition ;
+    rdfs:subClassOf linkml:String .
+
+nmo:bcc a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "bcc" ;
+    dcterms:title "bcc" ;
+    rdfs:domain nmo:Email ;
+    rdfs:range rdfs:Resource ;
+    rdfs:subPropertyOf nmo:secondaryRecipient ;
+    skos:definition "deprecated in favor of nmo:emailBcc" ;
+    skos:exactMatch legacy_nmo:bcc ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> ;
+    nmo:range_term "https://w3id.org/semanticdesktop/nco#Contact" .
+
+nmo:cc a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "cc" ;
+    dcterms:title "cc" ;
+    rdfs:domain nmo:Email ;
+    rdfs:range rdfs:Resource ;
+    rdfs:subPropertyOf nmo:secondaryRecipient ;
+    skos:definition "deprecated in favor of nmo:emailCc" ;
+    skos:exactMatch legacy_nmo:cc ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> ;
+    nmo:range_term "https://w3id.org/semanticdesktop/nco#Contact" .
+
+nmo:emailBcc a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "emailBcc" ;
+    dcterms:title "bcc" ;
+    rdfs:domain nmo:Email ;
+    rdfs:range rdfs:Resource ;
+    rdfs:subPropertyOf nmo:secondaryMessageRecipient ;
+    skos:definition "A Contact that is to receive a bcc of the email. A Bcc (blind carbon copy) is a copy of an email message sent to a recipient whose email address does not appear in the message." ;
+    skos:exactMatch legacy_nmo:emailBcc ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> ;
+    nmo:range_term "https://w3id.org/semanticdesktop/nco#ContactMedium" .
+
+nmo:emailCc a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "emailCc" ;
+    dcterms:title "cc" ;
+    rdfs:domain nmo:Email ;
+    rdfs:range rdfs:Resource ;
+    rdfs:subPropertyOf nmo:secondaryMessageRecipient ;
+    skos:definition "A Contact that is to receive a cc of the email. A cc (carbon copy) is a copy of an email message whose recipient appears on the recipient list, so that all other recipients are aware of it." ;
+    skos:exactMatch legacy_nmo:emailCc ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> ;
+    nmo:range_term "https://w3id.org/semanticdesktop/nco#ContactMedium" .
+
+nmo:emailTo a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "emailTo" ;
+    dcterms:title "to" ;
+    rdfs:domain nmo:Email ;
+    rdfs:range rdfs:Resource ;
+    rdfs:subPropertyOf nmo:primaryMessageRecipient ;
+    skos:definition "The primary intended recipient of an email." ;
+    skos:exactMatch legacy_nmo:emailTo ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> ;
+    nmo:range_term "https://w3id.org/semanticdesktop/nco#ContactMedium" .
+
+nmo:from a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "from" ;
+    dcterms:title "from" ;
+    rdfs:domain nmo:Message ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "deprecated in favor of nmo:messageFrom" ;
+    skos:exactMatch legacy_nmo:from ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> ;
+    nmo:range_term "https://w3id.org/semanticdesktop/nco#Contact" .
+
+nmo:hasAttachment a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "hasAttachment" ;
+    dcterms:title "hasAttachment" ;
+    rdfs:domain nmo:Message ;
+    rdfs:range rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#hasPart> ;
+    skos:definition "Links a message with files that were sent as attachments." ;
+    skos:exactMatch legacy_nmo:hasAttachment ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> ;
+    nmo:range_term "https://w3id.org/semanticdesktop/nfo#Attachment" .
+
+nmo:htmlMessageContent a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "htmlMessageContent" ;
+    dcterms:title "htmlMessageContent" ;
+    rdfs:domain nmo:Message ;
+    rdfs:range linkml:String ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#htmlContent> ;
+    skos:definition "HTML representation of the body of the message. For multipart messages, all parts are concatenated into the value of this property. Attachments, whose mimeTypes are different from text/plain or message/rfc822 are considered separate DataObjects and are therefore not included in the value of this property." ;
+    skos:exactMatch legacy_nmo:htmlMessageContent ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> .
+
+nmo:messageHeader a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "messageHeader" ;
+    dcterms:title "messageHeader" ;
+    rdfs:domain nmo:Message ;
+    rdfs:range nmo:MessageHeader ;
+    skos:definition "Links the message with an arbitrary message header." ;
+    skos:exactMatch legacy_nmo:messageHeader ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> .
+
+nmo:messageId a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "messageId" ;
+    dcterms:title "messageId" ;
+    rdfs:domain nmo:Message ;
+    rdfs:range linkml:String ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#identifier> ;
+    skos:definition "An identifier of a message. This property has been inspired by the message-id property defined in RFC 2822, Sec. 3.6.4. It should be used for all kinds of identifiers used by various messaging applications to connect multiple messages into conversations. For email messageids, values are according to RFC2822/sec 3.6.4 and the literal value in RDF must include the brackets." ;
+    skos:exactMatch legacy_nmo:messageId ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> .
+
+nmo:plainTextMessageContent a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "plainTextMessageContent" ;
+    dcterms:title "plainTextMessageContent" ;
+    rdfs:domain nmo:Message ;
+    rdfs:range linkml:String ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#plainTextContent> ;
+    skos:definition "Plain text representation of the body of the message. For multipart messages, all parts are concatenated into the value of this property. Attachments, whose mimeTypes are different from text/plain or message/rfc822 are considered separate DataObjects and are therefore not included in the value of this property." ;
+    skos:exactMatch legacy_nmo:plainTextMessageContent ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> .
+
+nmo:range_term a owl:AnnotationProperty .
+
+nmo:replyTo a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "replyTo" ;
+    dcterms:title "replyTo" ;
+    rdfs:domain nmo:Message ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "deprecated in favor of nmo:messageReplyTo" ;
+    skos:exactMatch legacy_nmo:replyTo ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> ;
+    nmo:range_term "https://w3id.org/semanticdesktop/nco#Contact" .
+
+nmo:sender a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "sender" ;
+    dcterms:title "sender" ;
+    rdfs:domain nmo:Message ;
+    rdfs:range rdfs:Resource ;
+    rdfs:subPropertyOf nmo:recipient ;
+    skos:definition "deprecated in favor of nmo:messageSender" ;
+    skos:exactMatch legacy_nmo:sender ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> ;
+    nmo:range_term "https://w3id.org/semanticdesktop/nco#Contact" .
+
+nmo:source_file a owl:AnnotationProperty .
+
+nmo:to a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "to" ;
+    dcterms:title "to" ;
+    rdfs:domain nmo:Email ;
+    rdfs:range rdfs:Resource ;
+    rdfs:subPropertyOf nmo:primaryRecipient ;
+    skos:definition "deprecated in favor of nmo:emailTo" ;
+    skos:exactMatch legacy_nmo:to ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> ;
+    nmo:range_term "https://w3id.org/semanticdesktop/nco#Contact" .
+
+nmo:upstream_package a owl:AnnotationProperty .
+
+nmo:upstream_version a owl:AnnotationProperty .
+
+<https://w3id.org/semanticdesktop/base#id> a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "id" ;
+    rdfs:range linkml:Uriorcurie ;
+    skos:definition "Identifier of a resource." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/base> .
+
+nmo:IMMessage a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "IMMessage" ;
+    dcterms:title "IMMessage" ;
+    rdfs:subClassOf nmo:Message ;
+    skos:definition "A message sent with Instant Messaging software." ;
+    skos:exactMatch legacy_nmo:IMMessage,
+        nmo:IMMessage ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> .
+
+nmo:Mailbox a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Mailbox" ;
+    dcterms:title "Mailbox" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#InformationElement> ;
+    skos:definition "A mailbox - container for MailboxDataObjects." ;
+    skos:exactMatch legacy_nmo:Mailbox,
+        nmo:Mailbox ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> .
+
+nmo:MailboxDataObject a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "MailboxDataObject" ;
+    dcterms:title "MailboxDataObject" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#DataObject> ;
+    skos:definition "An entity encountered in a mailbox. Most common interpretations for such an entity include Message or Folder" ;
+    skos:exactMatch legacy_nmo:MailboxDataObject,
+        nmo:MailboxDataObject ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> .
+
+nmo:MimeEntity a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "MimeEntity" ;
+    dcterms:title "MimeEntity" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#InformationElement> ;
+    skos:definition "A MIME entity, as defined in RFC2045, Section 2.4." ;
+    skos:exactMatch legacy_nmo:MimeEntity,
+        nmo:MimeEntity ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> .
+
+nmo:contentMimeType a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "contentMimeType" ;
+    dcterms:title "contentMimeType" ;
+    rdfs:domain nmo:Email ;
+    rdfs:range linkml:String ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#mimeType> ;
+    skos:definition """Key used to store the MIME type of the content of an object when it is different from the object's main MIME type. This value can be used, for example, to model an e-mail message whose mime type is"message/rfc822", but whose content has type "text/html". If not specified, the MIME type of the
+content defaults to the value specified by the 'mimeType' property.""" ;
+    skos:exactMatch legacy_nmo:contentMimeType ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> .
+
+nmo:headerName a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "headerName" ;
+    dcterms:title "headerName" ;
+    rdfs:domain nmo:MessageHeader ;
+    rdfs:range linkml:String ;
+    skos:definition "Name of the message header." ;
+    skos:exactMatch legacy_nmo:headerName ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> .
+
+nmo:headerValue a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "headerValue" ;
+    dcterms:title "headerValue" ;
+    rdfs:domain nmo:MessageHeader ;
+    rdfs:range linkml:String ;
+    skos:definition "Value of the message header." ;
+    skos:exactMatch legacy_nmo:headerValue ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> .
+
+nmo:inReplyTo a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "inReplyTo" ;
+    dcterms:title "inReplyTo" ;
+    rdfs:domain nmo:Message ;
+    rdfs:range nmo:Message ;
+    rdfs:subPropertyOf nmo:references ;
+    skos:definition "Signifies that a message is a reply to another message. This feature is commonly used to link messages into conversations. Note that it is more specific than nmo:references. See RFC 2822 sec. 3.6.4" ;
+    skos:exactMatch legacy_nmo:inReplyTo ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> .
+
+nmo:isRead a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "isRead" ;
+    dcterms:title "isRead" ;
+    rdfs:domain nmo:Message ;
+    rdfs:range linkml:Boolean ;
+    skos:definition "A flag that states the fact that a MailboxDataObject has been read." ;
+    skos:exactMatch legacy_nmo:isRead ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> .
+
+nmo:messageFrom a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "messageFrom" ;
+    dcterms:title "from" ;
+    rdfs:domain nmo:Message ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "The sender of the message" ;
+    skos:exactMatch legacy_nmo:messageFrom ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> ;
+    nmo:range_term "https://w3id.org/semanticdesktop/nco#ContactMedium" .
+
+nmo:messageReplyTo a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "messageReplyTo" ;
+    dcterms:title "replyTo" ;
+    rdfs:domain nmo:Message ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "An address where the reply should be sent." ;
+    skos:exactMatch legacy_nmo:messageReplyTo ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> ;
+    nmo:range_term "https://w3id.org/semanticdesktop/nco#ContactMedium" .
+
+nmo:messageSender a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "messageSender" ;
+    dcterms:title "sender" ;
+    rdfs:domain nmo:Message ;
+    rdfs:range rdfs:Resource ;
+    rdfs:subPropertyOf nmo:messageRecipient ;
+    skos:definition "The person or agent submitting the message to the network, if other from the one given with the nmo:from property. Defined in RFC 822 sec. 4.4.2" ;
+    skos:exactMatch legacy_nmo:messageSender ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> ;
+    nmo:range_term "https://w3id.org/semanticdesktop/nco#ContactMedium" .
+
+nmo:messageSubject a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "messageSubject" ;
+    dcterms:title "messageSubject" ;
+    rdfs:domain nmo:Message ;
+    rdfs:range linkml:String ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#subject> ;
+    skos:definition "The subject of a message" ;
+    skos:exactMatch legacy_nmo:messageSubject ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> .
+
+nmo:primaryMessageRecipient a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "primaryMessageRecipient" ;
+    dcterms:title "primaryRecipient" ;
+    rdfs:domain nmo:Message ;
+    rdfs:range rdfs:Resource ;
+    rdfs:subPropertyOf nmo:messageRecipient ;
+    skos:definition "The primary intended recipient of a message." ;
+    skos:exactMatch legacy_nmo:primaryMessageRecipient ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> ;
+    nmo:range_term "https://w3id.org/semanticdesktop/nco#ContactMedium" .
+
+nmo:primaryRecipient a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "primaryRecipient" ;
+    dcterms:title "primaryRecipient" ;
+    rdfs:domain nmo:Message ;
+    rdfs:range rdfs:Resource ;
+    rdfs:subPropertyOf nmo:recipient ;
+    skos:definition "deprecated in favor of primaryMessageRecipient" ;
+    skos:exactMatch legacy_nmo:primaryRecipient ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> ;
+    nmo:range_term "https://w3id.org/semanticdesktop/nco#Contact" .
+
+nmo:receivedDate a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "receivedDate" ;
+    dcterms:title "receivedDate" ;
+    rdfs:domain nmo:Message ;
+    rdfs:range linkml:Datetime ;
+    skos:broadMatch dc:date ;
+    skos:definition "Date when this message was received." ;
+    skos:exactMatch legacy_nmo:receivedDate ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> .
+
+nmo:references a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "references" ;
+    dcterms:title "references" ;
+    rdfs:domain nmo:Message ;
+    rdfs:range nmo:Message ;
+    skos:definition "Signifies that a message references another message. This property is a generic one. See RFC 2822 Sec. 3.6.4" ;
+    skos:exactMatch legacy_nmo:references ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> .
+
+nmo:sentDate a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "sentDate" ;
+    dcterms:title "sentDate" ;
+    rdfs:domain nmo:Message ;
+    rdfs:range linkml:Datetime ;
+    skos:broadMatch dc:date,
+        <https://w3id.org/semanticdesktop/nie#contentCreated> ;
+    skos:definition "Date when this message was sent." ;
+    skos:exactMatch legacy_nmo:sentDate ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> .
+
+nmo:secondaryMessageRecipient a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "secondaryMessageRecipient" ;
+    dcterms:title "secondaryRecipient" ;
+    rdfs:domain nmo:Message ;
+    rdfs:range rdfs:Resource ;
+    rdfs:subPropertyOf nmo:messageRecipient ;
+    skos:definition "A superproperty for all \"additional\" recipients of a message." ;
+    skos:exactMatch legacy_nmo:secondaryMessageRecipient ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> ;
+    nmo:range_term "https://w3id.org/semanticdesktop/nco#ContactMedium" .
+
+nmo:secondaryRecipient a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "secondaryRecipient" ;
+    dcterms:title "secondaryRecipient" ;
+    rdfs:domain nmo:Message ;
+    rdfs:range rdfs:Resource ;
+    rdfs:subPropertyOf nmo:recipient ;
+    skos:definition "deprecated in favor of nmo:secondaryMessageRecipient" ;
+    skos:exactMatch legacy_nmo:secondaryRecipient ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> ;
+    nmo:range_term "https://w3id.org/semanticdesktop/nco#Contact" .
+
+nmo:messageRecipient a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "messageRecipient" ;
+    dcterms:title "recipient" ;
+    rdfs:domain nmo:Message ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "A common superproperty for all properties that link a message with its recipients. Please don't use this property directly." ;
+    skos:exactMatch legacy_nmo:messageRecipient ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> ;
+    nmo:range_term "https://w3id.org/semanticdesktop/nco#ContactMedium" .
+
+nmo:recipient a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "recipient" ;
+    dcterms:title "recipient" ;
+    rdfs:domain nmo:Message ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "deprecated in favor of nmo:messageRecipient" ;
+    skos:exactMatch legacy_nmo:recipient ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> ;
+    nmo:range_term "https://w3id.org/semanticdesktop/nco#Contact" .
+
+nmo:MessageHeader a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "MessageHeader" ;
+    dcterms:title "MessageHeader" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmo:headerValue ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmo:headerName ],
+        rdfs:Resource ;
+    skos:definition "An arbitrary message header." ;
+    skos:exactMatch legacy_nmo:MessageHeader,
+        nmo:MessageHeader ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> .
+
+nmo:Email a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Email" ;
+    dcterms:title "Email" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmo:contentMimeType ],
+        nmo:Message ;
+    skos:definition "An email." ;
+    skos:exactMatch legacy_nmo:Email,
+        nmo:Email ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> .
+
+rdfs:Resource a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Resource" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty <https://w3id.org/semanticdesktop/base#id> ] ;
+    skos:definition "Anything that has an identifier; the root of every module." ;
+    skos:exactMatch <https://w3id.org/semanticdesktop/base#Resource> ;
+    skos:inScheme <https://w3id.org/semanticdesktop/base> .
+
+nmo:Message a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Message" ;
+    dcterms:title "Message" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmo:sentDate ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmo:messageFrom ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmo:receivedDate ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmo:messageSender ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmo:messageSubject ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmo:messageReplyTo ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmo:isRead ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nmo:inReplyTo ],
+        rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#InformationElement> ;
+    skos:definition "A message. Could be an email, instant messanging message, SMS message etc." ;
+    skos:exactMatch legacy_nmo:Message,
+        nmo:Message ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nmo> .
+
+<https://w3id.org/semanticdesktop/nmo> a owl:Ontology ;
+    rdfs:label "nmo" ;
+    dcterms:license <https://semanticdesktop.link/licence/> ;
+    dcterms:rights """Copyright 2007, NEPOMUK Consortium
+Copyright 2007-2009, DFKI
+Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+Copyright 2010, Andrew Lake <jamboarder@yahoo.com>""" ;
+    dcterms:source <https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nmo/nmo.trig.in> ;
+    dcterms:title "NMO vocabulary" ;
+    pav:version "0.2.0" ;
+    rdfs:seeAlso <https://oscaf.sourceforge.net/nmo.html> ;
+    skos:definition "The NMO vocabulary, adapted from its upstream source." ;
+    nmo:source_file "sources/v011_nmo.trig.in" ;
+    nmo:upstream_package "shared-desktop-ontologies" ;
+    nmo:upstream_version "0.11.0-1" .
+

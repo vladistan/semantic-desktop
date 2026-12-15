@@ -1,0 +1,1570 @@
+# Copyright 2007, NEPOMUK Consortium
+# Copyright 2007-2009, DFKI
+# Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+# Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+# Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+# Copyright 2010, Andrew Lake <jamboarder@yahoo.com>
+# Licence: https://semanticdesktop.link/licence/
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix legacy_nfo: <http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#> .
+@prefix linkml: <https://w3id.org/linkml/> .
+@prefix nfo: <https://w3id.org/semanticdesktop/nfo#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+dcterms:license a owl:AnnotationProperty .
+
+dcterms:source a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty .
+
+pav:version a owl:AnnotationProperty .
+
+skos:broadMatch a owl:AnnotationProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:exactMatch a owl:AnnotationProperty .
+
+skos:inScheme a owl:AnnotationProperty .
+
+linkml:permissible_values a owl:AnnotationProperty .
+
+nfo:belongsToContainer a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "belongsToContainer" ;
+    dcterms:title "belongsToContainer" ;
+    rdfs:range nfo:DataContainer ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#isPartOf> ;
+    skos:definition "Models the containment relations between Files and Folders (or CompressedFiles)." ;
+    skos:exactMatch legacy_nfo:belongsToContainer ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> ;
+    nfo:domain_term "https://w3id.org/semanticdesktop/nie#DataObject" .
+
+nfo:codec a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "codec" ;
+    dcterms:title "codec" ;
+    rdfs:domain nfo:Media ;
+    rdfs:range linkml:String ;
+    skos:definition "The name of the codec necessary to decode a piece of media." ;
+    skos:exactMatch legacy_nfo:codec ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:conflicts a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "conflicts" ;
+    dcterms:title "conflicts" ;
+    rdfs:domain nfo:Software ;
+    rdfs:range nfo:Software ;
+    skos:definition "States that a piece of software is in conflict with another piece of software." ;
+    skos:exactMatch legacy_nfo:conflicts ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:containsBookmark a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "containsBookmark" ;
+    dcterms:title "contains bookmark" ;
+    rdfs:domain nfo:BookmarkFolder ;
+    rdfs:range nfo:Bookmark ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#hasLogicalPart> ;
+    skos:definition "The folder contains a bookmark." ;
+    skos:exactMatch legacy_nfo:containsBookmark ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:containsBookmarkFolder a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "containsBookmarkFolder" ;
+    dcterms:title "contains folder" ;
+    rdfs:domain nfo:BookmarkFolder ;
+    rdfs:range nfo:BookmarkFolder ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#hasLogicalPart> ;
+    skos:definition "The folder contains a bookmark folder." ;
+    skos:exactMatch legacy_nfo:containsBookmarkFolder ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:definesClass a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "definesClass" ;
+    dcterms:title "definesClass" ;
+    rdfs:domain nfo:SourceCode ;
+    rdfs:range linkml:String ;
+    skos:definition "Name of a class defined in the source code file." ;
+    skos:exactMatch legacy_nfo:definesClass ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:definesFunction a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "definesFunction" ;
+    dcterms:title "definesFunction" ;
+    rdfs:domain nfo:SourceCode ;
+    rdfs:range linkml:String ;
+    skos:definition "A name of a function/method defined in the given source code file." ;
+    skos:exactMatch legacy_nfo:definesFunction ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:definesGlobalVariable a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "definesGlobalVariable" ;
+    dcterms:title "definesGlobalVariable" ;
+    rdfs:domain nfo:SourceCode ;
+    rdfs:range linkml:String ;
+    skos:definition "Name of a global variable defined within the source code file." ;
+    skos:exactMatch legacy_nfo:definesGlobalVariable ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:domain_declared a owl:AnnotationProperty .
+
+nfo:domain_term a owl:AnnotationProperty .
+
+nfo:encryptionStatus a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "encryptionStatus" ;
+    dcterms:title "encryptionStatus" ;
+    rdfs:range nfo:EncryptionStatus ;
+    skos:definition "The status of the encryption of the InformationElement." ;
+    skos:exactMatch legacy_nfo:encryptionStatus ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> ;
+    nfo:domain_term "https://w3id.org/semanticdesktop/nie#InformationElement" .
+
+nfo:fileLastModified a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "fileLastModified" ;
+    dcterms:title "fileLastModified" ;
+    rdfs:domain nfo:FileDataObject ;
+    rdfs:range linkml:Datetime ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#lastModified> ;
+    skos:definition "last modification date" ;
+    skos:exactMatch legacy_nfo:fileLastModified ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:fileUrl a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "fileUrl" ;
+    dcterms:title "fileUrl" ;
+    rdfs:domain nfo:FileDataObject ;
+    rdfs:range rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#url> ;
+    skos:definition "URL of the file. It points at the location of the file. In cases where creating a simple file:// or http:// URL for a file is difficult (e.g. for files inside compressed archives) the applications are encouraged to use conventions defined by Apache Commons VFS Project at http://jakarta.apache.org/  commons/ vfs/ filesystems.html." ;
+    skos:exactMatch legacy_nfo:fileUrl ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:frontChannels a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "frontChannels" ;
+    dcterms:title "frontChannels" ;
+    rdfs:range linkml:Integer ;
+    rdfs:subPropertyOf nfo:channels ;
+    skos:definition "Number of front channels." ;
+    skos:exactMatch legacy_nfo:frontChannels ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> ;
+    nfo:domain_declared "false" .
+
+nfo:hasHash a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "hasHash" ;
+    dcterms:title "hasHash" ;
+    rdfs:domain nfo:FileDataObject ;
+    rdfs:range nfo:FileHash ;
+    skos:definition "Links the file with it's hash value." ;
+    skos:exactMatch legacy_nfo:hasHash ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> ;
+    nfo:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" ;
+    nfo:userVisible "false" .
+
+nfo:hasMediaFileListEntry a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "hasMediaFileListEntry" ;
+    dcterms:title "hasMediaFileListEntry" ;
+    rdfs:domain nfo:MediaList ;
+    rdfs:range nfo:MediaFileListEntry ;
+    skos:definition "This property is intended to point to an RDF list of MediaFiles." ;
+    skos:exactMatch legacy_nfo:hasMediaFileListEntry ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:hasMediaStream a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "hasMediaStream" ;
+    dcterms:title "hasMediaStream" ;
+    rdfs:domain nfo:Media ;
+    rdfs:range rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#hasPart> ;
+    skos:definition "Connects a media container with a single media stream contained within." ;
+    skos:exactMatch legacy_nfo:hasMediaStream ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> ;
+    nfo:range_term "https://w3id.org/semanticdesktop/nie#DataObject" .
+
+nfo:instances_of a owl:AnnotationProperty .
+
+nfo:lfeChannels a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "lfeChannels" ;
+    dcterms:title "lfeChannels" ;
+    rdfs:range linkml:Integer ;
+    rdfs:subPropertyOf nfo:channels ;
+    skos:definition "Number of Low Frequency Expansion (subwoofer) channels." ;
+    skos:exactMatch legacy_nfo:lfeChannels ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> ;
+    nfo:domain_declared "false" .
+
+nfo:programmingLanguage a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "programmingLanguage" ;
+    dcterms:title "programmingLanguage" ;
+    rdfs:domain nfo:SourceCode ;
+    rdfs:range linkml:String ;
+    skos:definition "Indicates the name of the programming language this source code file is written in. Examples might include 'C', 'C++', 'Java' etc." ;
+    skos:exactMatch legacy_nfo:programmingLanguage ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:range_term a owl:AnnotationProperty .
+
+nfo:rearChannels a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "rearChannels" ;
+    dcterms:title "rearChannels" ;
+    rdfs:range linkml:Integer ;
+    rdfs:subPropertyOf nfo:channels ;
+    skos:definition "Number of rear channels." ;
+    skos:exactMatch legacy_nfo:rearChannels ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> ;
+    nfo:domain_declared "false" .
+
+nfo:sideChannels a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "sideChannels" ;
+    dcterms:title "sideChannels" ;
+    rdfs:range linkml:Integer ;
+    rdfs:subPropertyOf nfo:channels ;
+    skos:definition "Number of side channels" ;
+    skos:exactMatch legacy_nfo:sideChannels ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> ;
+    nfo:domain_declared "false" .
+
+nfo:source_file a owl:AnnotationProperty .
+
+nfo:source_property_type a owl:AnnotationProperty .
+
+nfo:supercedes a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "supercedes" ;
+    dcterms:title "supercedes" ;
+    rdfs:domain nfo:Software ;
+    rdfs:range nfo:Software ;
+    skos:definition "States that a piece of software supercedes another piece of software." ;
+    skos:exactMatch legacy_nfo:supercedes ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:upstream_package a owl:AnnotationProperty .
+
+nfo:upstream_version a owl:AnnotationProperty .
+
+nfo:userVisible a owl:AnnotationProperty .
+
+nfo:uuid a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "uuid" ;
+    dcterms:title "uuid" ;
+    rdfs:domain nfo:Filesystem ;
+    rdfs:range linkml:String ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#identifier> ;
+    skos:definition "Universally unique identifier of the filesystem. In the future, this property may have its parent changed to a more generic class." ;
+    skos:exactMatch legacy_nfo:uuid ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+<https://w3id.org/semanticdesktop/base#XsdDuration> a owl:Class,
+        linkml:TypeDefinition ;
+    rdfs:subClassOf linkml:String .
+
+<https://w3id.org/semanticdesktop/base#id> a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "id" ;
+    rdfs:range linkml:Uriorcurie ;
+    skos:definition "Identifier of a resource." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/base> .
+
+nfo:Application a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Application" ;
+    dcterms:title "Application" ;
+    rdfs:subClassOf nfo:Software ;
+    skos:definition "An application" ;
+    skos:exactMatch legacy_nfo:Application,
+        nfo:Application ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:Attachment a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Attachment" ;
+    dcterms:title "Attachment" ;
+    rdfs:subClassOf nfo:EmbeddedFileDataObject ;
+    skos:definition "A file attached to another data object. Many data formats allow for attachments: emails, vcards, ical events, id3 and exif..." ;
+    skos:exactMatch legacy_nfo:Attachment,
+        nfo:Attachment ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:Cursor a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Cursor" ;
+    dcterms:title "Cursor" ;
+    rdfs:subClassOf nfo:RasterImage ;
+    skos:definition "A Cursor." ;
+    skos:exactMatch legacy_nfo:Cursor,
+        nfo:Cursor ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:Executable a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Executable" ;
+    dcterms:title "Executable" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#InformationElement> ;
+    skos:definition "An executable file." ;
+    skos:exactMatch legacy_nfo:Executable,
+        nfo:Executable ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:FilesystemImage a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "FilesystemImage" ;
+    dcterms:title "FilesystemImage" ;
+    rdfs:subClassOf nfo:Filesystem ;
+    skos:definition "An image of a filesystem. Instances of this class may include CD images, DVD images or hard disk partition images created by various pieces of software (e.g. Norton Ghost). Deprecated in favor of nfo:Filesystem." ;
+    skos:exactMatch legacy_nfo:FilesystemImage,
+        nfo:FilesystemImage ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:Folder a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Folder" ;
+    dcterms:title "Folder" ;
+    rdfs:subClassOf nfo:DataContainer ;
+    skos:definition "A folder/directory. Examples of folders include folders on a filesystem and message folders in a mailbox." ;
+    skos:exactMatch legacy_nfo:Folder,
+        nfo:Folder ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:HardDiskPartition a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "HardDiskPartition" ;
+    dcterms:title "HardDiskPartition" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#DataObject> ;
+    skos:definition "A partition on a hard disk" ;
+    skos:exactMatch legacy_nfo:HardDiskPartition,
+        nfo:HardDiskPartition ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:HtmlDocument a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "HtmlDocument" ;
+    dcterms:title "HtmlDocument" ;
+    rdfs:subClassOf nfo:PlainTextDocument ;
+    skos:definition "A HTML document, may contain links to other files." ;
+    skos:exactMatch legacy_nfo:HtmlDocument,
+        nfo:HtmlDocument ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:Icon a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Icon" ;
+    dcterms:title "Icon" ;
+    rdfs:subClassOf nfo:Image ;
+    skos:definition "An Icon (regardless of whether it's a raster or a vector icon. A resource representing an icon could have two types (Icon and Raster, or Icon and Vector) if required." ;
+    skos:exactMatch legacy_nfo:Icon,
+        nfo:Icon ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:LocalFileDataObject a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "LocalFileDataObject" ;
+    dcterms:title "local file" ;
+    rdfs:subClassOf nfo:FileDataObject ;
+    skos:definition "A local file data object which is stored on a local file system. Its nie:url always uses the file:/ protocol. The main use of this class is to distinguish local and non-local files." ;
+    skos:exactMatch legacy_nfo:LocalFileDataObject,
+        nfo:LocalFileDataObject ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:MediaStream a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "MediaStream" ;
+    dcterms:title "MediaStream" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#DataObject> ;
+    skos:definition "A stream of multimedia content, usually contained within a media container such as a movie (containing both audio and video) or a DVD (possibly containing many streams of audio and video). Most common interpretations for such a DataObject include Audio and Video." ;
+    skos:exactMatch legacy_nfo:MediaStream,
+        nfo:MediaStream ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:MindMap a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "MindMap" ;
+    dcterms:title "MindMap" ;
+    rdfs:subClassOf nfo:Document ;
+    skos:definition "A MindMap, created by a mind-mapping utility. Examples might include FreeMind or mind mapper." ;
+    skos:exactMatch legacy_nfo:MindMap,
+        nfo:MindMap ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:OperatingSystem a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "OperatingSystem" ;
+    dcterms:title "OperatingSystem" ;
+    rdfs:subClassOf nfo:Software ;
+    skos:definition "An OperatingSystem" ;
+    skos:exactMatch legacy_nfo:OperatingSystem,
+        nfo:OperatingSystem ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:Presentation a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Presentation" ;
+    dcterms:title "Presentation" ;
+    rdfs:subClassOf nfo:Document ;
+    skos:definition "A Presentation made by some presentation software (Corel Presentations, OpenOffice Impress, MS Powerpoint etc.)" ;
+    skos:exactMatch legacy_nfo:Presentation,
+        nfo:Presentation ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:RemoteDataObject a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "RemoteDataObject" ;
+    dcterms:title "RemoteDataObject" ;
+    rdfs:subClassOf nfo:FileDataObject ;
+    skos:definition "A file data object stored at a remote location. Don't confuse this class with a RemotePortAddress. This one applies to a particular resource, RemotePortAddress applies to an address, that can have various interpretations." ;
+    skos:exactMatch legacy_nfo:RemoteDataObject,
+        nfo:RemoteDataObject ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:RemotePortAddress a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "RemotePortAddress" ;
+    dcterms:title "RemotePortAddress" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#DataObject> ;
+    skos:definition "An address specifying a remote host and port. Such an address can be interpreted in many ways (examples of such interpretations include mailboxes, websites, remote calendars or filesystems), depending on an interpretation, various kinds of data may be extracted from such an address." ;
+    skos:exactMatch legacy_nfo:RemotePortAddress,
+        nfo:RemotePortAddress ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:SoftwareItem a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "SoftwareItem" ;
+    dcterms:title "SoftwareItem" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#DataObject> ;
+    skos:definition "A DataObject representing a piece of software. Examples of interpretations of a SoftwareItem include an Application and an OperatingSystem." ;
+    skos:exactMatch legacy_nfo:SoftwareItem,
+        nfo:SoftwareItem ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:SoftwareService a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "SoftwareService" ;
+    dcterms:title "SoftwareService" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#DataObject> ;
+    skos:definition "A service published by a piece of software, either by an operating system or an application. Examples of such services may include calendar, addressbook and mailbox managed by a PIM application. This category is introduced to distinguish between data available directly from the applications (Via some Interprocess Communication Mechanisms) and data available from files on a disk. In either case both DataObjects would receive a similar interpretation (e.g. a Mailbox) and wouldn't differ on the content level." ;
+    skos:exactMatch legacy_nfo:SoftwareService,
+        nfo:SoftwareService ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:Spreadsheet a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Spreadsheet" ;
+    dcterms:title "Spreadsheet" ;
+    rdfs:subClassOf nfo:Document ;
+    skos:definition "A spreadsheet, created by a spreadsheet application. Examples might include Gnumeric, OpenOffice Calc or MS Excel." ;
+    skos:exactMatch legacy_nfo:Spreadsheet,
+        nfo:Spreadsheet ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:Trash a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Trash" ;
+    dcterms:title "Trash" ;
+    rdfs:subClassOf nfo:DataContainer ;
+    skos:definition "Represents a container for deleted files, a feature common in modern operating systems." ;
+    skos:exactMatch legacy_nfo:Trash,
+        nfo:Trash ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:VectorImage a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "VectorImage" ;
+    dcterms:title "VectorImage" ;
+    rdfs:subClassOf nfo:Image ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_nfo:VectorImage,
+        nfo:VectorImage ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:WebDataObject a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "WebDataObject" ;
+    dcterms:title "web data object" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#DataObject> ;
+    skos:definition "An information resources of which representations (files, streams) can be retrieved through a web server. They may be generated at retrieval time. Typical examples are pages served by PHP or AJAX or mp3 streams." ;
+    skos:exactMatch legacy_nfo:WebDataObject,
+        nfo:WebDataObject ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:Website a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Website" ;
+    dcterms:title "Website" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#InformationElement> ;
+    skos:definition "A website, usually a container for remote resources, that may be interpreted as HTMLDocuments, images or other types of content." ;
+    skos:exactMatch legacy_nfo:Website,
+        nfo:Website ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:aspectRatio a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "aspectRatio" ;
+    dcterms:title "aspectRatio" ;
+    rdfs:domain nfo:Visual ;
+    rdfs:range linkml:Float ;
+    skos:definition "Visual content aspect ratio. (Width divided by Height)" ;
+    skos:exactMatch legacy_nfo:aspectRatio ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:averageBitrate a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "averageBitrate" ;
+    dcterms:title "averageBitrate" ;
+    rdfs:domain nfo:Media ;
+    rdfs:range linkml:Float ;
+    rdfs:subPropertyOf nfo:rate ;
+    skos:definition "The average overall bitrate of a media container. (i.e. the size of the piece of media in bits, divided by it's duration expressed in seconds)." ;
+    skos:exactMatch legacy_nfo:averageBitrate ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:bitrateType a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "bitrateType" ;
+    dcterms:title "bitrateType" ;
+    rdfs:domain nfo:Media ;
+    rdfs:range linkml:String ;
+    skos:definition "The type of the bitrate. Examples may include CBR and VBR." ;
+    skos:exactMatch legacy_nfo:bitrateType ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:bitsPerSample a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "bitsPerSample" ;
+    dcterms:title "bitsPerSample" ;
+    rdfs:domain nfo:Audio ;
+    rdfs:range linkml:Integer ;
+    rdfs:subPropertyOf nfo:bitDepth ;
+    skos:definition "Amount of bits in each audio sample." ;
+    skos:exactMatch legacy_nfo:bitsPerSample ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:bookmarks a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "bookmarks" ;
+    dcterms:title "link" ;
+    rdfs:domain nfo:Bookmark ;
+    rdfs:range rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#links> ;
+    skos:definition "The address of the linked object. Usually a web URI." ;
+    skos:exactMatch legacy_nfo:bookmarks ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> ;
+    nfo:range_term "https://w3id.org/semanticdesktop/nie#DataObject" .
+
+nfo:characterCount a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "characterCount" ;
+    dcterms:title "characterCount" ;
+    rdfs:domain nfo:TextDocument ;
+    rdfs:range linkml:Integer ;
+    skos:definition "The amount of characters in the document." ;
+    skos:exactMatch legacy_nfo:characterCount ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:characterPosition a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "characterPosition" ;
+    dcterms:title "characterPosition" ;
+    rdfs:domain nfo:Bookmark ;
+    rdfs:range linkml:Integer ;
+    skos:definition "Character position of the bookmark." ;
+    skos:exactMatch legacy_nfo:characterPosition ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:colorCount a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "colorCount" ;
+    dcterms:title "color count" ;
+    rdfs:domain nfo:RasterImage ;
+    rdfs:range linkml:Integer ;
+    skos:definition "The number of colors used/available in a raster image." ;
+    skos:exactMatch legacy_nfo:colorCount ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:colorDepth a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "colorDepth" ;
+    dcterms:title "colorDepth" ;
+    rdfs:domain nfo:Visual ;
+    rdfs:range linkml:Integer ;
+    rdfs:subPropertyOf nfo:bitDepth ;
+    skos:definition "Amount of bits used to express the color of each pixel." ;
+    skos:exactMatch legacy_nfo:colorDepth ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:commentCharacterCount a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "commentCharacterCount" ;
+    dcterms:title "commentCharacterCount" ;
+    rdfs:domain nfo:SourceCode ;
+    rdfs:range linkml:Integer ;
+    skos:definition "The amount of character in comments i.e. characters ignored by the compiler/interpreter." ;
+    skos:exactMatch legacy_nfo:commentCharacterCount ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:compressionType a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "compressionType" ;
+    dcterms:title "compressionType" ;
+    rdfs:domain nfo:Media ;
+    rdfs:range nfo:CompressionType ;
+    skos:definition "The type of the compression. Values include, 'lossy' and 'lossless'." ;
+    skos:exactMatch legacy_nfo:compressionType ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:deletionDate a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "deletionDate" ;
+    dcterms:title "deletionDate" ;
+    rdfs:domain nfo:DeletedResource ;
+    rdfs:range linkml:Datetime ;
+    skos:definition "The date and time of the deletion." ;
+    skos:exactMatch legacy_nfo:deletionDate ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:depiction a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "depiction" ;
+    dcterms:title "depiction" ;
+    rdfs:range nfo:Image ;
+    owl:inverseOf nfo:depicts ;
+    skos:definition "Relates an information element to an image which depicts said element." ;
+    skos:exactMatch legacy_nfo:depiction ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> ;
+    nfo:domain_term "http://www.w3.org/2000/01/rdf-schema#Resource" .
+
+nfo:depicts a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "depicts" ;
+    dcterms:title "depicts" ;
+    rdfs:domain nfo:Image ;
+    rdfs:range rdfs:Resource ;
+    owl:inverseOf nfo:depiction ;
+    skos:definition "Relates an image to the information elements it depicts." ;
+    skos:exactMatch legacy_nfo:depicts ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:duration a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "duration" ;
+    dcterms:title "duration" ;
+    rdfs:domain nfo:Media ;
+    rdfs:range <https://w3id.org/semanticdesktop/base#XsdDuration> ;
+    skos:definition "Duration of a media piece." ;
+    skos:exactMatch legacy_nfo:duration ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:encoding a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "encoding" ;
+    dcterms:title "encoding" ;
+    rdfs:domain nfo:EmbeddedFileDataObject ;
+    rdfs:range linkml:String ;
+    skos:definition "The encoding used for the Embedded File. Examples might include BASE64 or UUEncode" ;
+    skos:exactMatch legacy_nfo:encoding ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:fileCreated a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "fileCreated" ;
+    dcterms:title "fileCreated" ;
+    rdfs:domain nfo:FileDataObject ;
+    rdfs:range linkml:Datetime ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#created> ;
+    skos:definition "File creation date" ;
+    skos:exactMatch legacy_nfo:fileCreated ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:fileLastAccessed a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "fileLastAccessed" ;
+    dcterms:title "fileLastAccessed" ;
+    rdfs:domain nfo:FileDataObject ;
+    rdfs:range linkml:Datetime ;
+    skos:broadMatch dc:date ;
+    skos:definition "Time when the file was last accessed." ;
+    skos:exactMatch legacy_nfo:fileLastAccessed ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:fileName a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "fileName" ;
+    dcterms:title "fileName" ;
+    rdfs:domain nfo:FileDataObject ;
+    rdfs:range linkml:String ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nao#prefLabel> ;
+    skos:definition "Name of the file, together with the extension" ;
+    skos:exactMatch legacy_nfo:fileName ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:fileOwner a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "fileOwner" ;
+    dcterms:title "fileOwner" ;
+    rdfs:domain nfo:FileDataObject ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "The owner of the file as defined by the file system access rights feature." ;
+    skos:exactMatch legacy_nfo:fileOwner ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> ;
+    nfo:range_term "https://w3id.org/semanticdesktop/nco#Contact" .
+
+nfo:fileSize a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "fileSize" ;
+    dcterms:title "fileSize" ;
+    rdfs:domain nfo:FileDataObject ;
+    rdfs:range linkml:Integer ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#byteSize> ;
+    skos:definition "The size of the file in bytes. For compressed files it means the size of the packed file, not of the contents. For folders it means the aggregated size of all contained files and folders " ;
+    skos:exactMatch legacy_nfo:fileSize ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:filesystemType a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "filesystemType" ;
+    dcterms:title "filesystemType" ;
+    rdfs:domain nfo:Filesystem ;
+    rdfs:range linkml:String ;
+    skos:definition "Type of filesystem such as ext3 and ntfs." ;
+    skos:exactMatch legacy_nfo:filesystemType ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:fontFamily a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "fontFamily" ;
+    dcterms:title "fontFamily" ;
+    rdfs:domain nfo:Font ;
+    rdfs:range linkml:String ;
+    skos:definition "The name of the font family." ;
+    skos:exactMatch legacy_nfo:fontFamily ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:foundry a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "foundry" ;
+    dcterms:title "foundry" ;
+    rdfs:domain nfo:Font ;
+    rdfs:range rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nco#creator> ;
+    skos:definition "The foundry, the organization that created the font." ;
+    skos:exactMatch legacy_nfo:foundry ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> ;
+    nfo:range_term "https://w3id.org/semanticdesktop/nco#Contact" .
+
+nfo:frameCount a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "frameCount" ;
+    dcterms:title "frameCount" ;
+    rdfs:domain nfo:Video ;
+    rdfs:range linkml:Integer ;
+    rdfs:subPropertyOf nfo:count ;
+    skos:definition "The amount of frames in a video sequence." ;
+    skos:exactMatch legacy_nfo:frameCount ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:frameRate a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "frameRate" ;
+    dcterms:title "frameRate" ;
+    rdfs:domain nfo:Video ;
+    rdfs:range linkml:Float ;
+    rdfs:subPropertyOf nfo:rate ;
+    skos:definition "Amount of video frames per second." ;
+    skos:exactMatch legacy_nfo:frameRate ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:freeSpace a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "freeSpace" ;
+    dcterms:title "freeSpace" ;
+    rdfs:domain nfo:Filesystem ;
+    rdfs:range linkml:Integer ;
+    skos:definition "Unoccupied storage space of the filesystem." ;
+    skos:exactMatch legacy_nfo:freeSpace ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:hashAlgorithm a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "hashAlgorithm" ;
+    dcterms:title "hashAlgorithm" ;
+    rdfs:domain nfo:FileHash ;
+    rdfs:range linkml:String ;
+    skos:definition "Name of the algorithm used to compute the hash value. Examples might include CRC32, MD5, SHA, TTH etc." ;
+    skos:exactMatch legacy_nfo:hashAlgorithm ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:hashValue a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "hashValue" ;
+    dcterms:title "hashValue" ;
+    rdfs:domain nfo:FileHash ;
+    rdfs:range linkml:String ;
+    skos:definition "The actual value of the hash." ;
+    skos:exactMatch legacy_nfo:hashValue ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:height a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "height" ;
+    dcterms:title "height" ;
+    rdfs:domain nfo:Visual ;
+    rdfs:range linkml:Integer ;
+    skos:definition "Visual content height in pixels." ;
+    skos:exactMatch legacy_nfo:height ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:horizontalResolution a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "horizontalResolution" ;
+    dcterms:title "horizontalResolution" ;
+    rdfs:domain nfo:Image ;
+    rdfs:range linkml:Integer ;
+    skos:definition "Horizontal resolution of an image (if printed). Expressed in DPI." ;
+    skos:exactMatch legacy_nfo:horizontalResolution ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:interlaceMode a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "interlaceMode" ;
+    dcterms:title "interlaceMode" ;
+    rdfs:domain nfo:Visual ;
+    rdfs:range linkml:Boolean ;
+    skos:definition "True if the image is interlaced, false if not." ;
+    skos:exactMatch legacy_nfo:interlaceMode ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:isPasswordProtected a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "isPasswordProtected" ;
+    dcterms:title "isPasswordProtected" ;
+    rdfs:domain nfo:ArchiveItem ;
+    rdfs:range linkml:Boolean ;
+    skos:definition "States if a given resource is password-protected." ;
+    skos:exactMatch legacy_nfo:isPasswordProtected ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:lineCount a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "lineCount" ;
+    dcterms:title "lineCount" ;
+    rdfs:domain nfo:TextDocument ;
+    rdfs:range linkml:Integer ;
+    skos:definition "The amount of lines in a text document" ;
+    skos:exactMatch legacy_nfo:lineCount ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:occupiedSpace a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "occupiedSpace" ;
+    dcterms:title "occupiedSpace" ;
+    rdfs:domain nfo:Filesystem ;
+    rdfs:range linkml:Integer ;
+    skos:definition "Occupied storage space of the filesystem." ;
+    skos:exactMatch legacy_nfo:occupiedSpace ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:originalLocation a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "originalLocation" ;
+    dcterms:title "originalLocation" ;
+    rdfs:domain nfo:DeletedResource ;
+    rdfs:range linkml:String ;
+    skos:definition "The original location of the deleted resource." ;
+    skos:exactMatch legacy_nfo:originalLocation ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:pageCount a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "pageCount" ;
+    dcterms:title "pageCount" ;
+    rdfs:domain nfo:PaginatedTextDocument ;
+    rdfs:range linkml:Integer ;
+    skos:definition "Number of pages." ;
+    skos:exactMatch legacy_nfo:pageCount ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:pageNumber a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "pageNumber" ;
+    dcterms:title "pageNumber" ;
+    rdfs:domain nfo:Bookmark ;
+    rdfs:range linkml:Integer ;
+    skos:definition "Page linked by the bookmark." ;
+    skos:exactMatch legacy_nfo:pageNumber ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:paletteSize a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "paletteSize" ;
+    dcterms:title "palette size" ;
+    rdfs:domain nfo:RasterImage ;
+    rdfs:range linkml:Integer ;
+    skos:definition "The number of colors defined in palette of the raster image." ;
+    skos:exactMatch legacy_nfo:paletteSize ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:permissions a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "permissions" ;
+    dcterms:title "permissions" ;
+    rdfs:domain nfo:FileDataObject ;
+    rdfs:range linkml:String ;
+    skos:definition "A string containing the permissions of a file. A feature common in many UNIX-like operating systems." ;
+    skos:exactMatch legacy_nfo:permissions ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:sampleCount a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "sampleCount" ;
+    dcterms:title "sampleCount" ;
+    rdfs:domain nfo:Audio ;
+    rdfs:range linkml:Integer ;
+    rdfs:subPropertyOf nfo:count ;
+    skos:definition "The amount of samples in an audio clip." ;
+    skos:exactMatch legacy_nfo:sampleCount ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:sampleRate a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "sampleRate" ;
+    dcterms:title "sampleRate" ;
+    rdfs:domain nfo:Audio ;
+    rdfs:range linkml:Float ;
+    rdfs:subPropertyOf nfo:rate ;
+    skos:definition "The amount of audio samples per second." ;
+    skos:exactMatch legacy_nfo:sampleRate ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:streamPosition a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "streamPosition" ;
+    dcterms:title "streamPosition" ;
+    rdfs:domain nfo:Bookmark ;
+    rdfs:range linkml:Integer ;
+    skos:definition "Stream position of the bookmark, suitable for e.g. audio books. Expressed in milliseconds" ;
+    skos:exactMatch legacy_nfo:streamPosition ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:totalSpace a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "totalSpace" ;
+    dcterms:title "totalSpace" ;
+    rdfs:domain nfo:Filesystem ;
+    rdfs:range linkml:Integer ;
+    skos:definition "Total storage space of the filesystem, which can be different from nie:contentSize because the latter includes filesystem format overhead." ;
+    skos:exactMatch legacy_nfo:totalSpace ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:uncompressedSize a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "uncompressedSize" ;
+    dcterms:title "uncompressedSize" ;
+    rdfs:domain nfo:Archive ;
+    rdfs:range linkml:Integer ;
+    skos:definition "Uncompressed size of the content of a compressed file." ;
+    skos:exactMatch legacy_nfo:uncompressedSize ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:verticalResolution a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "verticalResolution" ;
+    dcterms:title "verticalResolution" ;
+    rdfs:domain nfo:Image ;
+    rdfs:range linkml:Integer ;
+    skos:definition "Vertical resolution of an Image (if printed). Expressed in DPI" ;
+    skos:exactMatch legacy_nfo:verticalResolution ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:width a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "width" ;
+    dcterms:title "width" ;
+    rdfs:domain nfo:Visual ;
+    rdfs:range linkml:Integer ;
+    skos:definition "Visual content width in pixels." ;
+    skos:exactMatch legacy_nfo:width ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:wordCount a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "wordCount" ;
+    dcterms:title "wordCount" ;
+    rdfs:domain nfo:TextDocument ;
+    rdfs:range linkml:Integer ;
+    skos:definition "The amount of words in a text document." ;
+    skos:exactMatch legacy_nfo:wordCount ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:Archive a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Archive" ;
+    dcterms:title "Archive" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:uncompressedSize ],
+        nfo:DataContainer ;
+    skos:definition "A compressed file. May contain other files or folder inside. " ;
+    skos:exactMatch legacy_nfo:Archive,
+        nfo:Archive ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:ArchiveItem a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "ArchiveItem" ;
+    dcterms:title "ArchiveItem" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:isPasswordProtected ],
+        nfo:EmbeddedFileDataObject ;
+    skos:definition "A file entity inside an archive." ;
+    skos:exactMatch legacy_nfo:ArchiveItem,
+        nfo:ArchiveItem ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:CompressionType a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "CompressionType" ;
+    dcterms:title "CompressionType" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "Type of compression. Instances of this class represent the limited set of values allowed for the nfo:compressionType property." ;
+    skos:exactMatch legacy_nfo:CompressionType,
+        nfo:CompressionType ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:EncryptionStatus a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "EncryptionStatus" ;
+    dcterms:title "EncryptionStatus" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "The status of the encryption of an InformationElement. nfo:encryptedStatus means that the InformationElement has been encrypted and couldn't be decrypted by the extraction software, thus no content is available. nfo:decryptedStatus means that decryption was successfull and the content is available." ;
+    skos:exactMatch legacy_nfo:EncryptionStatus,
+        nfo:EncryptionStatus ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:MediaFileListEntry a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "MediaFileListEntry" ;
+    dcterms:title "MediaFileListEntry" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "A single node in the list of media files contained within an MediaList instance. This class is intended to provide a type all those links have. In valid NRL untyped resources cannot be linked. There are no properties defined for this class but the application may expect rdf:first and rdf:last links. The former points to the DataObject instance, interpreted as Media the latter points at another MediaFileListEntr. At the end of the list there is a link to rdf:nil." ;
+    skos:exactMatch legacy_nfo:MediaFileListEntry,
+        nfo:MediaFileListEntry ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:MediaList a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "MediaList" ;
+    dcterms:title "MediaList" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#InformationElement> ;
+    skos:definition "A file containing a list of media files.e.g. a playlist" ;
+    skos:exactMatch legacy_nfo:MediaList,
+        nfo:MediaList ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:PaginatedTextDocument a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "PaginatedTextDocument" ;
+    dcterms:title "PaginatedTextDocument" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:pageCount ],
+        nfo:TextDocument ;
+    skos:definition "A file containing a text document, that is unambiguously divided into pages. Examples might include PDF, DOC, PS, DVI etc." ;
+    skos:exactMatch legacy_nfo:PaginatedTextDocument,
+        nfo:PaginatedTextDocument ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:count a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "count" ;
+    dcterms:title "count" ;
+    rdfs:domain nfo:Media ;
+    rdfs:range linkml:Integer ;
+    skos:definition "A common superproperty for all properties signifying the amount of atomic media data units. Examples of subproperties may include sampleCount and frameCount." ;
+    skos:exactMatch legacy_nfo:count ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:decryptedStatus a owl:Class,
+        nfo:EncryptionStatusEnum ;
+    rdfs:label "decryptedStatus" ;
+    dcterms:title "DecryptedStatus" ;
+    rdfs:subClassOf nfo:EncryptionStatusEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_nfo:decryptedStatus .
+
+nfo:encryptedStatus a owl:Class,
+        nfo:EncryptionStatusEnum ;
+    rdfs:label "encryptedStatus" ;
+    dcterms:title "EncryptedStatus" ;
+    rdfs:subClassOf nfo:EncryptionStatusEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_nfo:encryptedStatus .
+
+nfo:losslessCompressionType a owl:Class,
+        nfo:CompressionTypeEnum ;
+    rdfs:label "losslessCompressionType" ;
+    dcterms:title "losslessCompressionType" ;
+    rdfs:subClassOf nfo:CompressionTypeEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_nfo:losslessCompressionType .
+
+nfo:lossyCompressionType a owl:Class,
+        nfo:CompressionTypeEnum ;
+    rdfs:label "lossyCompressionType" ;
+    dcterms:title "lossyCompressionType" ;
+    rdfs:subClassOf nfo:CompressionTypeEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_nfo:lossyCompressionType .
+
+nfo:DeletedResource a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "DeletedResource" ;
+    dcterms:title "DeletedResource" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:originalLocation ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:deletionDate ],
+        nfo:FileDataObject ;
+    skos:definition "A file entity that has been deleted from the original source. Usually such entities are stored within various kinds of 'Trash' or 'Recycle Bin' folders." ;
+    skos:exactMatch legacy_nfo:DeletedResource,
+        nfo:DeletedResource ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:Font a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Font" ;
+    dcterms:title "Font" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:fontFamily ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:foundry ],
+        rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#InformationElement> ;
+    skos:definition "A font." ;
+    skos:exactMatch legacy_nfo:Font,
+        nfo:Font ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:PlainTextDocument a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "PlainTextDocument" ;
+    dcterms:title "PlainTextDocument" ;
+    rdfs:subClassOf nfo:TextDocument ;
+    skos:definition "A file containing plain text (ASCII, Unicode or other encodings). Examples may include TXT, HTML, XML, program source code etc." ;
+    skos:exactMatch legacy_nfo:PlainTextDocument,
+        nfo:PlainTextDocument ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:Video a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Video" ;
+    dcterms:title "Video" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:frameCount ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:frameRate ],
+        nfo:Visual ;
+    skos:definition "A video file." ;
+    skos:exactMatch legacy_nfo:Video,
+        nfo:Video ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:bitDepth a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "bitDepth" ;
+    dcterms:title "bitDepth" ;
+    rdfs:domain nfo:Media ;
+    rdfs:range linkml:String ;
+    skos:definition "A common superproperty for all properties signifying the amount of bits for an atomic unit of data. Examples of subproperties may include bitsPerSample and bitsPerPixel" ;
+    skos:exactMatch legacy_nfo:bitDepth ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:rate a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "rate" ;
+    dcterms:title "rate" ;
+    rdfs:domain nfo:Media ;
+    rdfs:range linkml:Float ;
+    skos:definition "A common superproperty for all properties specifying the media rate. Examples of subproperties may include frameRate for video and sampleRate for audio. This property is expressed in units per second." ;
+    skos:exactMatch legacy_nfo:rate ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:BookmarkFolder a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "BookmarkFolder" ;
+    dcterms:title "Bookmark Folder" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#InformationElement> ;
+    skos:definition "A folder with bookmarks of a webbrowser. Use nfo:containsBookmark to relate Bookmarks. Folders can contain subfolders, use containsBookmarkFolder to relate them." ;
+    skos:exactMatch legacy_nfo:BookmarkFolder,
+        nfo:BookmarkFolder ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:CompressionTypeEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "CompressionTypeEnum" ;
+    owl:unionOf ( nfo:losslessCompressionType nfo:lossyCompressionType ) ;
+    skos:definition "Individuals of the class CompressionType." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> ;
+    linkml:permissible_values nfo:losslessCompressionType,
+        nfo:lossyCompressionType ;
+    nfo:instances_of "https://w3id.org/semanticdesktop/nfo#CompressionType" .
+
+nfo:EmbeddedFileDataObject a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "EmbeddedFileDataObject" ;
+    dcterms:title "EmbeddedFileDataObject" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:encoding ],
+        nfo:FileDataObject ;
+    skos:definition "A file embedded in another data object. There are many ways in which a file may be embedded in another one. Use this class directly only in cases if none of the subclasses gives a better description of your case." ;
+    skos:exactMatch legacy_nfo:EmbeddedFileDataObject,
+        nfo:EmbeddedFileDataObject ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:EncryptionStatusEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "EncryptionStatusEnum" ;
+    owl:unionOf ( nfo:decryptedStatus nfo:encryptedStatus ) ;
+    skos:definition "Individuals of the class EncryptionStatus." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> ;
+    linkml:permissible_values nfo:decryptedStatus,
+        nfo:encryptedStatus ;
+    nfo:instances_of "https://w3id.org/semanticdesktop/nfo#EncryptionStatus" .
+
+nfo:FileHash a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "FileHash" ;
+    dcterms:title "FileHash" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty nfo:hashValue ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:hashAlgorithm ],
+        rdfs:Resource ;
+    skos:definition "A fingerprint of the file, generated by some hashing function." ;
+    skos:exactMatch legacy_nfo:FileHash,
+        nfo:FileHash ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:RasterImage a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "RasterImage" ;
+    dcterms:title "RasterImage" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:colorCount ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:paletteSize ],
+        nfo:Image ;
+    skos:definition "A raster image." ;
+    skos:exactMatch legacy_nfo:RasterImage,
+        nfo:RasterImage ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:Audio a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Audio" ;
+    dcterms:title "Audio" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:sampleRate ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:bitsPerSample ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:sampleCount ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:channels ],
+        nfo:Media ;
+    skos:definition "A file containing audio content" ;
+    skos:exactMatch legacy_nfo:Audio,
+        nfo:Audio ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:Document a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Document" ;
+    dcterms:title "Document" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#InformationElement> ;
+    skos:definition "A generic document. A common superclass for all documents on the desktop." ;
+    skos:exactMatch legacy_nfo:Document,
+        nfo:Document ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:channels a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "channels" ;
+    dcterms:title "channels" ;
+    rdfs:domain nfo:Audio ;
+    rdfs:range linkml:Integer ;
+    skos:definition "Number of channels. This property is to be used directly if no detailed information is necessary. Otherwise use more detailed subproperties." ;
+    skos:exactMatch legacy_nfo:channels ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:Bookmark a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Bookmark" ;
+    dcterms:title "Bookmark" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:streamPosition ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:pageNumber ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:characterPosition ],
+        [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty nfo:bookmarks ],
+        rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#InformationElement> ;
+    skos:definition "A bookmark of a webbrowser. Use nie:title for the name/label, nie:contentCreated to represent the date when the user added the bookmark, and nie:contentLastModified for modifications. nfo:bookmarks to store the link." ;
+    skos:exactMatch legacy_nfo:Bookmark,
+        nfo:Bookmark ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:DataContainer a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "DataContainer" ;
+    dcterms:title "DataContainer" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#InformationElement> ;
+    skos:definition "A superclass for all entities, whose primary purpose is to serve as containers for other data object. They usually don't have any \"meaning\" by themselves. Examples include folders, archives and optical disc images." ;
+    skos:exactMatch legacy_nfo:DataContainer,
+        nfo:DataContainer ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:SourceCode a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "SourceCode" ;
+    dcterms:title "SourceCode" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:commentCharacterCount ],
+        nfo:PlainTextDocument ;
+    skos:definition "Code in a compilable or interpreted programming language." ;
+    skos:exactMatch legacy_nfo:SourceCode,
+        nfo:SourceCode ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:TextDocument a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "TextDocument" ;
+    dcterms:title "TextDocument" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:wordCount ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:characterCount ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:lineCount ],
+        nfo:Document ;
+    skos:definition "A text document" ;
+    skos:exactMatch legacy_nfo:TextDocument,
+        nfo:TextDocument ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:Filesystem a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Filesystem" ;
+    dcterms:title "Filesystem" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:totalSpace ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:filesystemType ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:occupiedSpace ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:freeSpace ],
+        nfo:DataContainer ;
+    skos:definition "A filesystem. Examples of filesystems include hard disk partitions, removable media, but also images thereof stored in files such as ISO." ;
+    skos:exactMatch legacy_nfo:Filesystem,
+        nfo:Filesystem ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:Software a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Software" ;
+    dcterms:title "Software" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nao#Agent>,
+        <https://w3id.org/semanticdesktop/nie#InformationElement> ;
+    skos:definition "A piece of software. Examples may include applications and the operating system. This interpretation most commonly applies to SoftwareItems." ;
+    skos:exactMatch legacy_nfo:Software,
+        nfo:Software ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:Image a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Image" ;
+    dcterms:title "Image" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:verticalResolution ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:horizontalResolution ],
+        nfo:Visual ;
+    skos:definition "A file containing an image." ;
+    skos:exactMatch legacy_nfo:Image,
+        nfo:Image ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:Visual a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Visual" ;
+    dcterms:title "Visual" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:width ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:interlaceMode ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:aspectRatio ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:height ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:colorDepth ],
+        nfo:Media ;
+    skos:definition "File containing visual content." ;
+    skos:exactMatch legacy_nfo:Visual,
+        nfo:Visual ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:Media a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Media" ;
+    dcterms:title "Media" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:bitDepth ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:compressionType ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:duration ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:averageBitrate ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:bitrateType ],
+        rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#InformationElement> ;
+    skos:definition "A piece of media content. This class may be used to express complex media containers with many streams of various media content (both aural and visual)." ;
+    skos:exactMatch legacy_nfo:Media,
+        nfo:Media ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+nfo:FileDataObject a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "FileDataObject" ;
+    dcterms:title "file" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:permissions ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:fileName ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:fileSize ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:fileOwner ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:fileLastAccessed ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nfo:fileCreated ],
+        rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#DataObject> ;
+    skos:definition "A resource containing a finite sequence of bytes with arbitrary information, that is available to a computer program and is usually based on some kind of durable storage. A file is durable in the sense that it remains available for programs to use after the current program has finished." ;
+    skos:exactMatch legacy_nfo:FileDataObject,
+        nfo:FileDataObject ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nfo> .
+
+rdfs:Resource a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Resource" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty <https://w3id.org/semanticdesktop/base#id> ] ;
+    skos:definition "Anything that has an identifier; the root of every module." ;
+    skos:exactMatch <https://w3id.org/semanticdesktop/base#Resource> ;
+    skos:inScheme <https://w3id.org/semanticdesktop/base> .
+
+<https://w3id.org/semanticdesktop/nfo> a owl:Ontology ;
+    rdfs:label "nfo" ;
+    dcterms:license <https://semanticdesktop.link/licence/> ;
+    dcterms:rights """Copyright 2007, NEPOMUK Consortium
+Copyright 2007-2009, DFKI
+Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+Copyright 2010, Andrew Lake <jamboarder@yahoo.com>""" ;
+    dcterms:source <https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nfo/nfo.trig.in> ;
+    dcterms:title "NFO vocabulary" ;
+    pav:version "0.2.0" ;
+    rdfs:seeAlso <https://oscaf.sourceforge.net/nfo.html> ;
+    skos:definition "The NFO vocabulary, adapted from its upstream source." ;
+    nfo:source_file "sources/v011_nfo.trig.in" ;
+    nfo:upstream_package "shared-desktop-ontologies" ;
+    nfo:upstream_version "0.11.0-1" .
+

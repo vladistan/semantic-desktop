@@ -1,0 +1,2590 @@
+# Copyright 2007, NEPOMUK Consortium
+# Copyright 2007-2009, DFKI
+# Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+# Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+# Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+# Copyright 2010, Andrew Lake <jamboarder@yahoo.com>
+# Licence: https://semanticdesktop.link/licence/
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix legacy_ncal: <http://www.semanticdesktop.org/ontologies/2007/04/02/ncal#> .
+@prefix linkml: <https://w3id.org/linkml/> .
+@prefix ncal: <https://w3id.org/semanticdesktop/ncal#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+dcterms:license a owl:AnnotationProperty .
+
+dcterms:source a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty .
+
+pav:version a owl:AnnotationProperty .
+
+skos:broadMatch a owl:AnnotationProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:exactMatch a owl:AnnotationProperty .
+
+skos:inScheme a owl:AnnotationProperty .
+
+linkml:permissible_values a owl:AnnotationProperty .
+
+ncal:action a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "action" ;
+    dcterms:title "action" ;
+    rdfs:domain ncal:Alarm ;
+    rdfs:range ncal:AlarmAction ;
+    skos:definition "This property defines the action to be invoked when an alarm is triggered. Inspired by RFC 2445 sec 4.8.6.1. Originally this property had a limited set of values. They are expressed as instances of the AlarmAction class." ;
+    skos:exactMatch legacy_ncal:action ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:attach a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "attach" ;
+    dcterms:title "attach" ;
+    rdfs:domain ncal:UnionOfAlarmEventJournalTodo ;
+    rdfs:range ncal:Attachment ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#hasPart> ;
+    skos:definition "The property provides the capability to associate a document object with a calendar component. Defined in the RFC 2445 sec. 4.8.1.1" ;
+    skos:exactMatch legacy_ncal:attach ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:attachmentContent a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "attachmentContent" ;
+    dcterms:title "attachmentContent" ;
+    rdfs:domain ncal:Attachment ;
+    rdfs:range linkml:String ;
+    skos:definition "The uri of the attachment. Created to express the actual value of the ATTACH property defined in RFC 2445 sec. 4.8.1.1. This property expresses the BINARY datatype of that property. see ncal:attachmentUri for the URI datatype." ;
+    skos:exactMatch legacy_ncal:attachmentContent ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:attendee a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "attendee" ;
+    dcterms:title "attendee" ;
+    rdfs:domain ncal:UnionOfAlarmEventFreebusyJournalTodo ;
+    rdfs:range ncal:Attendee ;
+    skos:definition "The property defines an \"Attendee\" within a calendar component. Inspired by RFC 2445 sec. 4.8.4.1. Originally this property accepted many parameters. The Attendee class has been introduced to express them all. Note that NCAL is aligned with NCO. The actual value (of the CAL-ADDRESS type) is expressed as an instance of nco:Contact. Remember that the CN parameter has been removed from NCAL. Instead that value should be expressed using nco:fullname property of the above mentioned nco:Contact instance. The RFC stated that whenever this property is attached to a Valarm instance, the Attendee cannot have any parameters apart from involvedContact." ;
+    skos:exactMatch legacy_ncal:attendee ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:byday a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "byday" ;
+    dcterms:title "byday" ;
+    rdfs:domain ncal:RecurrenceRule ;
+    rdfs:range ncal:BydayRulePart ;
+    skos:definition "Weekdays the recurrence should occur. Defined in RFC 2445 sec. 4.3.10" ;
+    skos:exactMatch legacy_ncal:byday ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:bydayWeekday a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "bydayWeekday" ;
+    dcterms:title "bydayWeekday" ;
+    rdfs:domain ncal:BydayRulePart ;
+    rdfs:range ncal:Weekday ;
+    skos:definition "Connects a BydayRulePath with a weekday." ;
+    skos:exactMatch legacy_ncal:bydayWeekday ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:byhour a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "byhour" ;
+    dcterms:title "byhour" ;
+    rdfs:domain ncal:RecurrenceRule ;
+    rdfs:range linkml:Integer ;
+    skos:definition "Hour of recurrence. Defined in RFC 2445 sec. 4.3.10" ;
+    skos:exactMatch legacy_ncal:byhour ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:byminute a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "byminute" ;
+    dcterms:title "byminute" ;
+    rdfs:domain ncal:RecurrenceRule ;
+    rdfs:range linkml:Integer ;
+    skos:definition "Minute of recurrence. Defined in RFC 2445 sec. 4.3.10" ;
+    skos:exactMatch legacy_ncal:byminute ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:bymonth a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "bymonth" ;
+    dcterms:title "bymonth" ;
+    rdfs:domain ncal:RecurrenceRule ;
+    rdfs:range linkml:Integer ;
+    skos:definition "Number of the month of the recurrence. Valid values are integers from 1 (January) to 12 (December). Defined in RFC 2445 sec. 4.3.10" ;
+    skos:exactMatch legacy_ncal:bymonth ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:bymonthday a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "bymonthday" ;
+    dcterms:title "bymonthday" ;
+    rdfs:domain ncal:RecurrenceRule ;
+    rdfs:range linkml:Integer ;
+    skos:definition "Day of the month when the event should recur. Defined in RFC 2445 sec. 4.3.10" ;
+    skos:exactMatch legacy_ncal:bymonthday ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:bysecond a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "bysecond" ;
+    dcterms:title "bysecond" ;
+    rdfs:domain ncal:RecurrenceRule ;
+    rdfs:range linkml:Integer ;
+    skos:definition "Second of a recurrence. Defined in RFC 2445 sec. 4.3.10" ;
+    skos:exactMatch legacy_ncal:bysecond ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:bysetpos a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "bysetpos" ;
+    dcterms:title "bysetpos" ;
+    rdfs:domain ncal:RecurrenceRule ;
+    rdfs:range linkml:Integer ;
+    skos:definition "The BYSETPOS rule part specify values which correspond to the nth occurrence within the set of events specified by the rule. Valid values are 1 to 366 or -366 to -1. It MUST only be used in conjunction with another BYxxx rule part. For example \"the last work day of the month\" could be represented as: RRULE: FREQ=MONTHLY; BYDAY=MO, TU, WE, TH, FR; BYSETPOS=-1. Each BYSETPOS value can include a positive (+n) or negative (-n)  integer. If present, this indicates the nth occurrence of the  specific occurrence within the set of events specified by the rule. Defined in RFC 2445 sec. 4.3.10" ;
+    skos:exactMatch legacy_ncal:bysetpos ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:byweekno a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "byweekno" ;
+    dcterms:title "byweekno" ;
+    rdfs:domain ncal:RecurrenceRule ;
+    rdfs:range linkml:Integer ;
+    skos:definition "The number of the week an event should recur. Defined in RFC 2445 sec. 4.3.10" ;
+    skos:exactMatch legacy_ncal:byweekno ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:byyearday a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "byyearday" ;
+    dcterms:title "byyearday" ;
+    rdfs:domain ncal:RecurrenceRule ;
+    rdfs:range linkml:Integer ;
+    skos:definition "Day of the year the event should occur. Defined in RFC 2445 sec. 4.3.10" ;
+    skos:exactMatch legacy_ncal:byyearday ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:categories a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "categories" ;
+    dcterms:title "categories" ;
+    rdfs:domain ncal:UnionOfEventJournalTodo ;
+    rdfs:range linkml:String ;
+    skos:definition "Categories for a calendar component. Inspired by RFC 2445 sec 4.8.1.2 with the following reservations: The LANGUAGE parameter has been discarded. Please use xml:lang literals to express multiple languages. This property can specify multiple comma-separated categories. The order of categories doesn't matter. Please use a separate triple for each category." ;
+    skos:exactMatch legacy_ncal:categories ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:comment a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "comment" ;
+    dcterms:title "comment" ;
+    rdfs:domain ncal:UnionOfTimezoneObservanceEventFreebusyJournalTimezoneTodo ;
+    rdfs:range linkml:String ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#comment> ;
+    skos:definition "Non-processing information intended to provide a comment to the calendar user. Inspired by RFC 2445 sec. 4.8.1.4 with the following reservations:  the LANGUAGE parameter has been discarded. Please use xml:lang literals to express language. For the ALTREP parameter use the commentAltRep property." ;
+    skos:exactMatch legacy_ncal:comment ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:commentAltRep a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "commentAltRep" ;
+    dcterms:title "commentAltRep" ;
+    rdfs:domain ncal:UnionOfTimezoneObservanceEventFreebusyJournalTimezoneTodo ;
+    rdfs:range rdfs:Resource ;
+    skos:definition """Alternate representation of the comment. Introduced to cover 
+the ALTREP parameter of the COMMENT property. See 
+documentation of ncal:comment for details.""" ;
+    skos:exactMatch legacy_ncal:commentAltRep ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:component a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "component" ;
+    dcterms:title "component" ;
+    rdfs:domain ncal:Calendar ;
+    rdfs:range ncal:CalendarDataObject ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#hasPart> ;
+    skos:definition "Links the Vcalendar instance with the calendar components. This property has no direct equivalent in the RFC specification. It has been introduced to express the containmnent relations." ;
+    skos:exactMatch legacy_ncal:component ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:contact a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "contact" ;
+    dcterms:title "contact" ;
+    rdfs:domain ncal:UnionOfEventFreebusyJournalTodo ;
+    rdfs:range linkml:String ;
+    skos:definition "The property is used to represent contact information or alternately a reference to contact information associated with the calendar component. Inspired by RFC 2445 sec. 4.8.4.2 with the following reservations: the LANGUAGE parameter has been discarded. Please use xml:lang literals to express language. For the ALTREP parameter use the contactAltRep property.RFC doesn't define any format for the string." ;
+    skos:exactMatch legacy_ncal:contact ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:contactAltRep a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "contactAltRep" ;
+    dcterms:title "contactAltRep" ;
+    rdfs:domain ncal:UnionOfEventFreebusyJournalTodo ;
+    rdfs:range rdfs:Resource ;
+    skos:definition """Alternate representation of the contact property. Introduced to cover 
+the ALTREP parameter of the CONTACT property. See 
+documentation of ncal:contact for details.""" ;
+    skos:exactMatch legacy_ncal:contactAltRep ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:cutype a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "cutype" ;
+    dcterms:title "cutype" ;
+    rdfs:domain ncal:Attendee ;
+    rdfs:range ncal:CalendarUserType ;
+    skos:definition "To specify the type of calendar user specified by the property. Inspired by RFC 2445 sec. 4.2.3. This parameter has a limited vocabulary. The terms that may serve as values for this property have been expressed as instances of CalendarUserType class. The user may use instances provided with this ontology or create his own." ;
+    skos:exactMatch legacy_ncal:cutype ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:delegatedFrom a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "delegatedFrom" ;
+    dcterms:title "delegatedFrom" ;
+    rdfs:domain ncal:Attendee ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "To specify the calendar users that have delegated their participation to the calendar user specified by the property. Inspired by RFC 2445 sec. 4.2.4. Originally the value type for this property was CAL-ADDRESS. This has been expressed as nco:Contact to promote integration between NCAL and NCO." ;
+    skos:exactMatch legacy_ncal:delegatedFrom ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> ;
+    ncal:range_term "https://w3id.org/semanticdesktop/nco#Contact" .
+
+ncal:delegatedTo a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "delegatedTo" ;
+    dcterms:title "delegatedTo" ;
+    rdfs:domain ncal:Attendee ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "To specify the calendar users to whom the calendar user specified by the property has delegated participation. Inspired by RFC 2445 sec. 4.2.5. Originally the value type for this parameter was CAL-ADDRESS. This has been expressed as nco:Contact to promote integration between NCAL and NCO." ;
+    skos:exactMatch legacy_ncal:delegatedTo ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> ;
+    ncal:range_term "https://w3id.org/semanticdesktop/nco#Contact" .
+
+ncal:description a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "description" ;
+    dcterms:title "description" ;
+    rdfs:domain ncal:UnionOfAlarmEventJournalTodo ;
+    rdfs:range linkml:String ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#description> ;
+    skos:definition "A more complete description of the calendar component, than  that provided by the ncal:summary property.Inspired by RFC 2445 sec. 4.8.1.5 with following reservations:  the LANGUAGE parameter has been discarded. Please use xml:lang literals to express language. For the ALTREP parameter use the descriptionAltRep property." ;
+    skos:exactMatch legacy_ncal:description ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:descriptionAltRep a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "descriptionAltRep" ;
+    dcterms:title "descriptionAltRep" ;
+    rdfs:domain ncal:UnionOfAlarmEventJournalTodo ;
+    rdfs:range rdfs:Resource ;
+    skos:definition """Alternate representation of the calendar entity description. Introduced to cover 
+the ALTREP parameter of the DESCRIPTION property. See 
+documentation of ncal:description for details.""" ;
+    skos:exactMatch legacy_ncal:descriptionAltRep ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:dir a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "dir" ;
+    dcterms:title "dir" ;
+    rdfs:domain ncal:AttendeeOrOrganizer ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "Specifies a reference to a directory entry associated with the calendar user specified by the property. Inspired by RFC 2445 sec. 4.2.6. Originally the data type of the value of this parameter was URI (Usually an LDAP URI). This has been expressed as rdfs:resource." ;
+    skos:exactMatch legacy_ncal:dir ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:exdate a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "exdate" ;
+    dcterms:title "exdate" ;
+    rdfs:domain ncal:UnionOfEventJournalTimezoneTodo ;
+    rdfs:range ncal:NcalDateTime ;
+    skos:definition "This property defines the list of date/time exceptions for a recurring calendar component. Inspired by RFC 2445 sec. 4.8.5.1" ;
+    skos:exactMatch legacy_ncal:exdate ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:exrule a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "exrule" ;
+    dcterms:title "exrule" ;
+    rdfs:domain ncal:UnionOfEventJournalTodo ;
+    rdfs:range ncal:RecurrenceRule ;
+    skos:definition "This property defines a rule or repeating pattern for an exception to a recurrence set. Inspired by RFC 2445 sec. 4.8.5.2." ;
+    skos:exactMatch legacy_ncal:exrule ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:freebusy a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "freebusy" ;
+    dcterms:title "freebusy" ;
+    rdfs:domain ncal:Freebusy ;
+    rdfs:range ncal:FreebusyPeriod ;
+    skos:definition "The property defines one or more free or busy time intervals. Inspired by RFC 2445 sec. 4.8.2.6. Note that the periods specified by this property can only be expressed with UTC times. Originally this property could have many comma-separated values. Please use a separate triple for each value." ;
+    skos:exactMatch legacy_ncal:freebusy ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:hasAlarm a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "hasAlarm" ;
+    dcterms:title "hasAlarm" ;
+    rdfs:domain ncal:UnionOfEventTodo ;
+    rdfs:range ncal:CalendarDataObject ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#hasPart> ;
+    skos:definition "Links an event or a todo with a DataObject that can be interpreted as an alarm. This property has no direct equivalent in the RFC 2445. It has been provided to express this relation." ;
+    skos:exactMatch legacy_ncal:hasAlarm ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:instances_of a owl:AnnotationProperty .
+
+ncal:involvedContact a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "involvedContact" ;
+    dcterms:title "involvedContact" ;
+    rdfs:domain ncal:AttendeeOrOrganizer ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "A contact of the Attendee or the organizer involved in an event or other calendar entity. This property has been introduced to express the actual value of the ATTENDEE and ORGANIZER properties. The contact will also represent the CN parameter of those properties. See documentation of ncal:attendee or ncal:organizer for more details." ;
+    skos:exactMatch legacy_ncal:involvedContact ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> ;
+    ncal:range_term "https://w3id.org/semanticdesktop/nco#Contact" .
+
+ncal:locationAltRep a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "locationAltRep" ;
+    dcterms:title "locationAltRep" ;
+    rdfs:domain ncal:UnionOfEventTodo ;
+    rdfs:range rdfs:Resource ;
+    skos:definition """Alternate representation of the event or todo location. 
+Introduced to cover the ALTREP parameter of the LOCATION 
+property. See documentation of ncal:location for details.""" ;
+    skos:exactMatch legacy_ncal:locationAltRep ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:member a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "member" ;
+    dcterms:title "member" ;
+    rdfs:domain ncal:Attendee ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "To specify the group or list membership of the calendar user specified by the property. Inspired by RFC 2445 sec. 4.2.11. Originally this parameter had a value type of CAL-ADDRESS. This has been expressed as nco:Contact to promote integration between NCAL and NCO" ;
+    skos:exactMatch legacy_ncal:member ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> ;
+    ncal:range_term "https://w3id.org/semanticdesktop/nco#Contact" .
+
+ncal:organizer a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "organizer" ;
+    dcterms:title "organizer" ;
+    rdfs:domain ncal:UnionOfEventFreebusyJournalTodo ;
+    rdfs:range ncal:Organizer ;
+    skos:definition "The property defines the organizer for a calendar component. Inspired by RFC 2445 sec. 4.8.4.3. Originally this property accepted many parameters. The Organizer class has been introduced to express them all. Note that NCAL is aligned with NCO. The actual value (of the CAL-ADDRESS type) is expressed as an instance of nco:Contact. Remember that the CN parameter has been removed from NCAL. Instead that value should be expressed using nco:fullname property of the above mentioned nco:Contact instance." ;
+    skos:exactMatch legacy_ncal:organizer ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:partstat a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "partstat" ;
+    dcterms:title "partstat" ;
+    rdfs:domain ncal:Attendee ;
+    rdfs:range ncal:ParticipationStatus ;
+    skos:definition "To specify the participation status for the calendar user specified by the property. Inspired by RFC 2445 sec. 4.2.12. Originally this parameter had three sets of allowed values. Which set applied to a particular case - depended on the type of calendar entity this parameter occured in. (event, todo, journal entry). This would be awkward to model in RDF so a single ParticipationStatus class has been introduced. Terms of the values vocabulary are expressed as instances of this class. Users are advised to pay attention which instances they use." ;
+    skos:exactMatch legacy_ncal:partstat ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:percentComplete a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "percentComplete" ;
+    dcterms:title "percentComplete" ;
+    rdfs:domain ncal:Todo ;
+    rdfs:range linkml:Integer ;
+    skos:definition "This property is used by an assignee or delegatee of a to-do to convey the percent completion of a to-do to the Organizer. Inspired by RFC 2445 sec. 4.8.1.8" ;
+    skos:exactMatch legacy_ncal:percentComplete ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:prodid a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "prodid" ;
+    dcterms:title "prodid" ;
+    rdfs:domain ncal:Calendar ;
+    rdfs:range linkml:String ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#generator> ;
+    skos:definition "This property specifies the identifier for the product that created the iCalendar object. Defined in RFC 2445 sec. 4.7.2" ;
+    skos:exactMatch legacy_ncal:prodid ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:range_term a owl:AnnotationProperty .
+
+ncal:rdate a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "rdate" ;
+    dcterms:title "rdate" ;
+    rdfs:domain ncal:UnionOfTimezoneObservanceEventJournalTimezoneTodo ;
+    rdfs:range ncal:NcalTimeEntity ;
+    skos:definition "This property defines the list of date/times for a recurrence set. Inspired by RFC 2445 sec. 4.8.5.3. Note that RFC allows both DATE, DATE-TIME and PERIOD values for this property. That's why the range has been set to NcalTimeEntity." ;
+    skos:exactMatch legacy_ncal:rdate ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:related a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "related" ;
+    dcterms:title "related" ;
+    rdfs:domain ncal:Trigger ;
+    rdfs:range ncal:TriggerRelation ;
+    skos:definition "To specify the relationship of the alarm trigger with respect to the start or end of the calendar component. Inspired by RFC 2445 4.2.14. The RFC has specified two possible values for this property ('START' and 'END') they have been expressed as instances of the TriggerRelation class." ;
+    skos:exactMatch legacy_ncal:related ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:relatedToChild a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "relatedToChild" ;
+    dcterms:title "relatedToChild" ;
+    rdfs:domain ncal:UnionOfEventJournalTodo ;
+    rdfs:range linkml:String ;
+    rdfs:subPropertyOf ncal:ncalRelation ;
+    skos:definition "The property is used to represent a relationship or reference between one calendar component and another. Inspired by RFC 2445 sec. 4.8.4.5. Originally this property had a RELTYPE parameter. It has been decided to introduce three different properties to express the values of that parameter. This property expresses the RELATED-TO property with RELTYPE=CHILD parameter." ;
+    skos:exactMatch legacy_ncal:relatedToChild ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:relatedToParent a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "relatedToParent" ;
+    dcterms:title "relatedToParent" ;
+    rdfs:domain ncal:UnionOfEventJournalTodo ;
+    rdfs:range linkml:String ;
+    rdfs:subPropertyOf ncal:ncalRelation ;
+    skos:definition "The property is used to represent a relationship or reference between one calendar component and another. Inspired by RFC 2445 sec. 4.8.4.5. Originally this property had a RELTYPE parameter. It has been decided that it is more natural to introduce three different properties to express the values of that parameter. This property expresses the RELATED-TO property with no RELTYPE parameter (the default value is PARENT), or with explicit RELTYPE=PARENT parameter." ;
+    skos:exactMatch legacy_ncal:relatedToParent ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:relatedToSibling a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "relatedToSibling" ;
+    dcterms:title "relatedToSibling" ;
+    rdfs:domain ncal:UnionOfEventJournalTodo ;
+    rdfs:range linkml:String ;
+    rdfs:subPropertyOf ncal:ncalRelation ;
+    skos:definition "The property is used to represent a relationship or reference between one calendar component and another. Inspired by RFC 2445 sec. 4.8.4.5. Originally this property had a RELTYPE parameter. It has been decided that it is more natural to introduce three different properties to express the values of that parameter. This property expresses the RELATED-TO property with RELTYPE=SIBLING parameter." ;
+    skos:exactMatch legacy_ncal:relatedToSibling ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:requestStatusData a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "requestStatusData" ;
+    dcterms:title "requestStatusData" ;
+    rdfs:domain ncal:RequestStatus ;
+    rdfs:range linkml:String ;
+    skos:definition "Additional data associated with a request status. Inspired by the third part of the structured value for the REQUEST-STATUS property defined in RFC 2445 sec. 4.8.8.2 (\"Textual exception data. For example, the offending property name and value or complete property line\")" ;
+    skos:exactMatch legacy_ncal:requestStatusData ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:resources a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "resources" ;
+    dcterms:title "resources" ;
+    rdfs:domain ncal:UnionOfEventTodo ;
+    rdfs:range linkml:String ;
+    skos:definition "Defines the equipment or resources anticipated for an activity specified by a calendar entity. Inspired by RFC 2445 sec. 4.8.1.10 with the following reservations:  the LANGUAGE parameter has been discarded. Please use xml:lang literals to express language. For the ALTREP parameter use the resourcesAltRep property. This property specifies multiple resources. The order is not important. it is recommended to introduce a separate triple for each resource." ;
+    skos:exactMatch legacy_ncal:resources ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:resourcesAltRep a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "resourcesAltRep" ;
+    dcterms:title "resourcesAltRep" ;
+    rdfs:domain ncal:UnionOfEventTodo ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "Alternate representation of the resources needed for an event or todo. Introduced to cover the ALTREP parameter of the resources property. See documentation for ncal:resources for details." ;
+    skos:exactMatch legacy_ncal:resourcesAltRep ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:role a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "role" ;
+    dcterms:title "role" ;
+    rdfs:domain ncal:Attendee ;
+    rdfs:range ncal:AttendeeRole ;
+    skos:definition "To specify the participation role for the calendar user specified by the property. Inspired by the RFC 2445 sec. 4.2.16. Originally this property had a limited vocabulary for values. The terms of that vocabulary have been expressed as instances of the AttendeeRole class." ;
+    skos:exactMatch legacy_ncal:role ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:rrule a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "rrule" ;
+    dcterms:title "rrule" ;
+    rdfs:domain ncal:UnionOfTimezoneObservanceEventJournalTimezoneTodo ;
+    rdfs:range ncal:RecurrenceRule ;
+    skos:definition "This property defines a rule or repeating pattern for recurring events, to-dos, or time zone definitions. sec. 4.8.5.4" ;
+    skos:exactMatch legacy_ncal:rrule ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:sentBy a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "sentBy" ;
+    dcterms:title "sentBy" ;
+    rdfs:domain ncal:AttendeeOrOrganizer ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "To specify the calendar user that is acting on behalf of the calendar user specified by the property. Inspired by RFC 2445 sec. 4.2.18. The original data type of this property was a mailto: URI. This has been changed to nco:Contact to promote integration between NCO and NCAL." ;
+    skos:exactMatch legacy_ncal:sentBy ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> ;
+    ncal:range_term "https://w3id.org/semanticdesktop/nco#Contact" .
+
+ncal:source_file a owl:AnnotationProperty .
+
+ncal:summary a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "summary" ;
+    dcterms:title "summary" ;
+    rdfs:domain ncal:UnionOfAlarmEventJournalTodo ;
+    rdfs:range linkml:String ;
+    skos:definition "Defines a short summary or subject for the calendar component. Inspired by RFC 2445 sec 4.8.1.12 with the following reservations: the LANGUAGE parameter has been discarded. Please use xml:lang literals to express language. For the ALTREP parameter use the summaryAltRep property." ;
+    skos:exactMatch legacy_ncal:summary ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:summaryAltRep a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "summaryAltRep" ;
+    dcterms:title "summaryAltRep" ;
+    rdfs:domain ncal:UnionOfAlarmEventJournalTodo ;
+    rdfs:range rdfs:Resource ;
+    skos:definition """Alternate representation of the comment. Introduced to cover 
+the ALTREP parameter of the SUMMARY property. See 
+documentation of ncal:summary for details.""" ;
+    skos:exactMatch legacy_ncal:summaryAltRep ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:trigger a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "trigger" ;
+    dcterms:title "trigger" ;
+    rdfs:domain ncal:UnionOfAlarmEventTodo ;
+    rdfs:range ncal:Trigger ;
+    skos:definition "This property specifies when an alarm will trigger. Inspired by RFC 2445 sec. 4.8.6.3 Originally the value of this property could accept two types : duration and date-time. To express this fact a Trigger class has been introduced. It also has a related property to account for the RELATED parameter." ;
+    skos:exactMatch legacy_ncal:trigger ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:tzname a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "tzname" ;
+    dcterms:title "tzname" ;
+    rdfs:domain ncal:TimezoneObservance ;
+    rdfs:range linkml:String ;
+    skos:definition "Specifies the customary designation for a timezone description. Inspired by RFC 2445 sec. 4.8.3.2 The LANGUAGE parameter has been discarded. Please xml:lang literals to express languages. Original specification for the domain of this property stated that it must appear within the timezone component. In this ontology the TimezoneObservance class has been itroduced to clarify this specification." ;
+    skos:exactMatch legacy_ncal:tzname ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:tzurl a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "tzurl" ;
+    dcterms:title "tzurl" ;
+    rdfs:domain ncal:Timezone ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "The TZURL provides a means for a VTIMEZONE component to point to a network location that can be used to retrieve an up-to- date version of itself. Inspired by RFC 2445 sec. 4.8.3.5. Originally the range of this property had been specified as URI." ;
+    skos:exactMatch legacy_ncal:tzurl ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:until a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "until" ;
+    dcterms:title "until" ;
+    rdfs:domain ncal:RecurrenceRule ;
+    rdfs:range linkml:Datetime ;
+    skos:definition "The UNTIL rule part defines a date-time value which bounds the recurrence rule in an inclusive manner. If the value specified by UNTIL is synchronized with the specified recurrence, this date or date-time becomes the last instance of the recurrence. If specified as a date-time value, then it MUST be specified in an UTC time format. If not present, and the COUNT rule part is also not present, the RRULE is considered to repeat forever." ;
+    skos:exactMatch legacy_ncal:until ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:upstream_package a owl:AnnotationProperty .
+
+ncal:upstream_version a owl:AnnotationProperty .
+
+ncal:version a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "version" ;
+    dcterms:title "version" ;
+    rdfs:domain ncal:Calendar ;
+    rdfs:range linkml:String ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#generatorOption> ;
+    skos:definition "This property specifies the identifier corresponding to the highest version number or the minimum and maximum range of the iCalendar specification that is required in order to interpret the iCalendar object. Defined in RFC 2445 sec. 4.7.4" ;
+    skos:exactMatch legacy_ncal:version ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+<https://w3id.org/semanticdesktop/base#id> a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "id" ;
+    rdfs:range linkml:Uriorcurie ;
+    skos:definition "Identifier of a resource." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/base> .
+
+ncal:attachmentUri a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "attachmentUri" ;
+    dcterms:title "attachmentUri" ;
+    rdfs:domain ncal:Attachment ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "The uri of the attachment. Created to express the actual value of the ATTACH property defined in RFC 2445 sec. 4.8.1.1. This property expresses the default URI datatype of that property. see ncal:attachmentContents for the BINARY datatype." ;
+    skos:exactMatch legacy_ncal:attachmentUri ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:bydayModifier a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "bydayModifier" ;
+    dcterms:title "bydayModifier" ;
+    rdfs:domain ncal:BydayRulePart ;
+    rdfs:range linkml:Integer ;
+    skos:definition "An integer modifier for the BYDAY rule part.    Each BYDAY value can also be preceded by a positive (+n) or negative  (-n) integer. If present, this indicates the nth occurrence of the specific day within the MONTHLY or YEARLY RRULE. For example, within a MONTHLY rule, +1MO (or simply 1MO) represents the first Monday within the month, whereas -1MO represents the last Monday of the month. If an integer modifier is not present, it means all days of this type within the specified frequency. For example, within a MONTHLY rule, MO represents all Mondays within the month. Inspired by RFC 2445 sec. 4.3.10" ;
+    skos:exactMatch legacy_ncal:bydayModifier ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:calscale a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "calscale" ;
+    dcterms:title "calscale" ;
+    rdfs:domain ncal:Calendar ;
+    rdfs:range ncal:CalendarScale ;
+    skos:definition "This property defines the calendar scale used for the calendar information specified in the iCalendar object. Defined in RFC 2445 sec. 4.7.1" ;
+    skos:exactMatch legacy_ncal:calscale ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:class a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "class" ;
+    dcterms:title "class" ;
+    rdfs:domain ncal:UnionOfEventJournalTodo ;
+    rdfs:range ncal:AccessClassification ;
+    skos:definition "Defines the access classification for a calendar component. Inspired by RFC 2445 sec. 4.8.1.3 with the following reservations:  this property has limited vocabulary. Possible values are:  PUBLIC, PRIVATE and CONFIDENTIAL. The default is PUBLIC. Those values are expressed as instances of the AccessClassification class. The user may create his/her own if necessary." ;
+    skos:exactMatch legacy_ncal:class ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:completed a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "completed" ;
+    dcterms:title "completed" ;
+    rdfs:domain ncal:Todo ;
+    rdfs:range linkml:Datetime ;
+    skos:definition "This property defines the date and time that a to-do was actually completed. Inspired by RFC 2445 sec. 4.8.2.1. Note that the RFC allows ONLY UTC time values for this property." ;
+    skos:exactMatch legacy_ncal:completed ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:count a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "count" ;
+    dcterms:title "count" ;
+    rdfs:domain ncal:RecurrenceRule ;
+    rdfs:range linkml:Integer ;
+    skos:definition "How many times should an event be repeated. Defined in RFC 2445 sec. 4.3.10" ;
+    skos:exactMatch legacy_ncal:count ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:created a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "created" ;
+    dcterms:title "created" ;
+    rdfs:domain ncal:UnionOfEventJournalTodo ;
+    rdfs:range linkml:Datetime ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#created> ;
+    skos:definition "This property specifies the date and time that the calendar information was created by the calendar user agent in the calendar store. Note: This is analogous to the creation date and time for a file in the file system. Inspired by RFC 2445 sec. 4.8.7.1. Note that this property is a subproperty of nie:created. The domain of nie:created is nie:DataObject. It is not a superclass of UnionOf_Vevent_Vjournal_Vtodo, but since that union is conceived as an 'abstract' class, and in real-life all resources referenced by this property will also be DataObjects, than this shouldn't cause too much of a problem. Note that RFC allows ONLY UTC time values for this property." ;
+    skos:exactMatch legacy_ncal:created ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:date a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "date" ;
+    dcterms:title "date" ;
+    rdfs:domain ncal:NcalDateTime ;
+    rdfs:range linkml:Date ;
+    skos:definition "Date an instance of NcalDateTime refers to. It was conceived to express values in DATE datatype specified in RFC 2445 4.3.4" ;
+    skos:exactMatch legacy_ncal:date ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:dateTime a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "dateTime" ;
+    dcterms:title "dateTime" ;
+    rdfs:domain ncal:NcalDateTime ;
+    rdfs:range linkml:Datetime ;
+    skos:definition "Representation of a date an instance of NcalDateTime actually refers to. It's purpose is to express values in DATE-TIME datatype, as defined in RFC 2445 sec. 4.3.5" ;
+    skos:exactMatch legacy_ncal:dateTime ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:daylight a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "daylight" ;
+    dcterms:title "daylight" ;
+    rdfs:domain ncal:Timezone ;
+    rdfs:range ncal:TimezoneObservance ;
+    skos:definition "Links a timezone with it's daylight observance. This property has no direct equivalent in the RFC 2445. It has been inspired by the structure of the Vtimezone component defined in sec.4.6.5" ;
+    skos:exactMatch legacy_ncal:daylight ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:dtend a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "dtend" ;
+    dcterms:title "dtend" ;
+    rdfs:domain ncal:UnionOfEventFreebusy ;
+    rdfs:range ncal:NcalDateTime ;
+    skos:definition "This property specifies the date and time that a calendar component ends. Inspired by RFC 2445 sec. 4.8.2.2" ;
+    skos:exactMatch legacy_ncal:dtend ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:dtstamp a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "dtstamp" ;
+    dcterms:title "dtstamp" ;
+    rdfs:domain ncal:UnionOfEventFreebusyJournalTodo ;
+    rdfs:range linkml:Datetime ;
+    skos:definition "The property indicates the date/time that the instance of the iCalendar object was created. Inspired by RFC 2445 sec. 4.8.7.1. Note that the RFC allows ONLY UTC values for this property." ;
+    skos:exactMatch legacy_ncal:dtstamp ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:dtstart a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "dtstart" ;
+    dcterms:title "dtstart" ;
+    rdfs:domain ncal:UnionOfTimezoneObservanceEventFreebusyTimezoneTodo ;
+    rdfs:range ncal:NcalDateTime ;
+    skos:definition "This property specifies when the calendar component begins. Inspired by RFC 2445 sec. 4.8.2.4" ;
+    skos:exactMatch legacy_ncal:dtstart ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:due a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "due" ;
+    dcterms:title "due" ;
+    rdfs:domain ncal:Todo ;
+    rdfs:range ncal:NcalDateTime ;
+    skos:definition "This property defines the date and time that a to-do is expected to be completed. Inspired by RFC 2445 sec. 4.8.2.3" ;
+    skos:exactMatch legacy_ncal:due ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:duration a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "duration" ;
+    dcterms:title "duration" ;
+    rdfs:domain ncal:UnionOfAlarmEventFreebusyTodo ;
+    rdfs:range <https://w3id.org/semanticdesktop/base#XsdDuration> ;
+    skos:definition "The property specifies a positive duration of time. Inspired by RFC 2445 sec. 4.8.2.5" ;
+    skos:exactMatch legacy_ncal:duration ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:encoding a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "encoding" ;
+    dcterms:title "encoding" ;
+    rdfs:domain ncal:Attachment ;
+    rdfs:range ncal:AttachmentEncoding ;
+    skos:definition "To specify an alternate inline encoding for the property value. Inspired by RFC 2445 sec. 4.2.7. Originally this property had a limited vocabulary. ('8BIT' and 'BASE64'). The terms of this vocabulary have been expressed as instances of the AttachmentEncoding class" ;
+    skos:exactMatch legacy_ncal:encoding ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:eventStatus a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "eventStatus" ;
+    dcterms:title "status" ;
+    rdfs:domain ncal:Event ;
+    rdfs:range ncal:EventStatus ;
+    skos:definition "Defines the overall status or confirmation for an Event. Based on the STATUS property defined in RFC 2445 sec. 4.8.1.11." ;
+    skos:exactMatch legacy_ncal:eventStatus ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:fbtype a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "fbtype" ;
+    dcterms:title "fbtype" ;
+    rdfs:domain ncal:FreebusyPeriod ;
+    rdfs:range ncal:FreebusyType ;
+    skos:definition "To specify the free or busy time type. Inspired by RFC 2445 sec. 4.2.9. The RFC specified a limited vocabulary for the values of this property. The terms of this vocabulary have been expressed as instances of the FreebusyType class. The user can use instances provided with this ontology or create his own." ;
+    skos:exactMatch legacy_ncal:fbtype ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:fmttype a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "fmttype" ;
+    dcterms:title "fmttype" ;
+    rdfs:domain ncal:Attachment ;
+    rdfs:range linkml:String ;
+    skos:definition "To specify the content type of a referenced object. Inspired by RFC 2445 sec. 4.2.8. The value of this property should be an IANA-registered content type (e.g. application/binary)" ;
+    skos:exactMatch legacy_ncal:fmttype ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:freq a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "freq" ;
+    dcterms:title "freq" ;
+    rdfs:domain ncal:RecurrenceRule ;
+    rdfs:range ncal:RecurrenceFrequency ;
+    skos:definition "Frequency of a recurrence rule. Defined in RFC 2445 sec. 4.3.10" ;
+    skos:exactMatch legacy_ncal:freq ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:geo a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "geo" ;
+    dcterms:title "geo" ;
+    rdfs:domain ncal:UnionOfEventTodo ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "This property specifies information related to the global position for the activity specified by a calendar component. Inspired by RFC 2445 sec. 4.8.1.6" ;
+    skos:exactMatch legacy_ncal:geo ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> ;
+    ncal:range_term "http://www.w3.org/2003/01/geo/wgs84_pos#Point" .
+
+ncal:gregorianCalendarScale a owl:Class,
+        ncal:CalendarScaleEnum ;
+    rdfs:label "gregorianCalendarScale" ;
+    dcterms:title "gregorianCalendarScale" ;
+    rdfs:subClassOf ncal:CalendarScaleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:gregorianCalendarScale .
+
+ncal:interval a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "interval" ;
+    dcterms:title "interval" ;
+    rdfs:domain ncal:RecurrenceRule ;
+    rdfs:range linkml:Integer ;
+    skos:definition "The INTERVAL rule part contains a positive integer representing how often the recurrence rule repeats. The default value is \"1\", meaning every second for a SECONDLY rule, or every minute for a MINUTELY rule, every hour for an HOURLY rule, every day for a DAILY rule, every week for a WEEKLY rule, every month for a MONTHLY rule andevery year for a YEARLY rule. Defined in RFC 2445 sec. 4.3.10" ;
+    skos:exactMatch legacy_ncal:interval ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:journalStatus a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "journalStatus" ;
+    dcterms:title "status" ;
+    rdfs:domain ncal:Journal ;
+    rdfs:range ncal:JournalStatus ;
+    skos:definition "Defines the overall status or confirmation for a journal entry. Based on the STATUS property defined in RFC 2445 sec. 4.8.1.11." ;
+    skos:exactMatch legacy_ncal:journalStatus ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:lastModified a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "lastModified" ;
+    dcterms:title "lastModified" ;
+    rdfs:domain ncal:UnionOfEventJournalTimezoneTodo ;
+    rdfs:range linkml:Datetime ;
+    skos:definition "The property specifies the date and time that the information associated with the calendar component was last revised in the calendar store. Note: This is analogous to the modification date and time for a file in the file system. Inspired by RFC 2445 sec. 4.8.7.3. Note that the RFC allows ONLY UTC time values for this property." ;
+    skos:exactMatch legacy_ncal:lastModified ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:location a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "location" ;
+    dcterms:title "location" ;
+    rdfs:domain ncal:UnionOfEventTodo ;
+    rdfs:range linkml:String ;
+    skos:definition "Defines the intended venue for the activity defined by a calendar component. Inspired by RFC 2445 sec 4.8.1.7 with the following reservations:  the LANGUAGE parameter has been discarded. Please use xml:lang literals to express language.  For the ALTREP parameter use the locationAltRep property." ;
+    skos:exactMatch legacy_ncal:location ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:method a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "method" ;
+    dcterms:title "method" ;
+    rdfs:domain ncal:Calendar ;
+    rdfs:range linkml:String ;
+    skos:definition "This property defines the iCalendar object method associated with the calendar object. Defined in RFC 2445 sec. 4.7.2" ;
+    skos:exactMatch legacy_ncal:method ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:ncalTimezone a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "ncalTimezone" ;
+    dcterms:title "ncalTimezone" ;
+    rdfs:domain ncal:NcalDateTime ;
+    rdfs:range ncal:Timezone ;
+    skos:definition "The timezone instance that should be used to interpret an NcalDateTime. The purpose of this property is similar to the TZID parameter specified in RFC 2445 sec. 4.2.19" ;
+    skos:exactMatch legacy_ncal:ncalTimezone ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:periodBegin a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "periodBegin" ;
+    dcterms:title "periodBegin" ;
+    rdfs:domain ncal:NcalPeriod ;
+    rdfs:range linkml:Datetime ;
+    skos:definition "Beginng of a period. Inspired by the first part of a structured value of the PERIOD datatype specified in RFC 2445 sec. 4.3.9" ;
+    skos:exactMatch legacy_ncal:periodBegin ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:periodDuration a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "periodDuration" ;
+    dcterms:title "periodDuration" ;
+    rdfs:domain ncal:NcalPeriod ;
+    rdfs:range <https://w3id.org/semanticdesktop/base#XsdDuration> ;
+    skos:definition "Duration of a period of time. Inspired by the second part of a structured value of the PERIOD datatype specified in RFC 2445 sec. 4.3.9. Note that a single NcalPeriod instance shouldn't have the periodEnd and periodDuration properties specified simultaneously." ;
+    skos:exactMatch legacy_ncal:periodDuration ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:periodEnd a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "periodEnd" ;
+    dcterms:title "periodEnd" ;
+    rdfs:domain ncal:NcalPeriod ;
+    rdfs:range linkml:Datetime ;
+    skos:definition "End of a period of time. Inspired by the second part of a structured value of a PERIOD datatype specified in RFC 2445 sec. 4.3.9. Note that a single NcalPeriod instance shouldn't have the periodEnd and periodDuration properties specified simultaneously." ;
+    skos:exactMatch legacy_ncal:periodEnd ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:priority a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "priority" ;
+    dcterms:title "priority" ;
+    rdfs:domain ncal:UnionOfEventTodo ;
+    rdfs:range linkml:Integer ;
+    skos:definition "The property defines the relative priority for a calendar component. Inspired by RFC 2445 sec. 4.8.1.9" ;
+    skos:exactMatch legacy_ncal:priority ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:range a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "range" ;
+    dcterms:title "range" ;
+    rdfs:domain ncal:RecurrenceIdentifier ;
+    rdfs:range ncal:RecurrenceIdentifierRange ;
+    skos:definition "To specify the effective range of recurrence instances from the instance specified by the recurrence identifier specified by the property. It is intended to express the RANGE parameter specified in RFC 2445 sec. 4.2.13. The set of possible values for this property is limited. See also the documentation for ncal:recurrenceId for more details." ;
+    skos:exactMatch legacy_ncal:range ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:recurrenceId a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "recurrenceId" ;
+    dcterms:title "recurrenceId" ;
+    rdfs:domain ncal:UnionOfEventJournalTimezoneTodo ;
+    rdfs:range ncal:RecurrenceIdentifier ;
+    skos:definition "This property is used in conjunction with the \"UID\" and \"SEQUENCE\" property to identify a specific instance of a recurring \"VEVENT\", \"VTODO\" or \"VJOURNAL\" calendar component. The property value is the effective value of the \"DTSTART\" property of the recurrence instance. Inspired by the RFC 2445 sec. 4.8.4.4" ;
+    skos:exactMatch legacy_ncal:recurrenceId ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:recurrenceIdDateTime a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "recurrenceIdDateTime" ;
+    dcterms:title "recurrenceIdDateTime" ;
+    rdfs:domain ncal:RecurrenceIdentifier ;
+    rdfs:range ncal:NcalDateTime ;
+    skos:definition "The date and time of a recurrence identifier. Provided to express the actual value of the ncal:recurrenceId property. See documentation for ncal:recurrenceId for details." ;
+    skos:exactMatch legacy_ncal:recurrenceIdDateTime ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:repeat a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "repeat" ;
+    dcterms:title "repeat" ;
+    rdfs:domain ncal:Alarm ;
+    rdfs:range linkml:Integer ;
+    skos:definition "This property defines the number of time the alarm should be repeated, after the initial trigger. Inspired by RFC 2445 sec. 4.8.6.2" ;
+    skos:exactMatch legacy_ncal:repeat ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:requestStatus a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "requestStatus" ;
+    dcterms:title "requestStatus" ;
+    rdfs:domain ncal:UnionOfEventFreebusyJournalTodo ;
+    rdfs:range ncal:RequestStatus ;
+    skos:definition "This property defines the status code returned for a scheduling request. Inspired by RFC 2445 sec. 4.8.8.2. Original value of this property was a four-element structure. The RequestStatus class has been introduced to express it. In RFC 2445 this property could have the LANGUAGE parameter. This has been discarded in this ontology. Use xml:lang literals to express it if necessary." ;
+    skos:exactMatch legacy_ncal:requestStatus ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:returnStatus a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "returnStatus" ;
+    dcterms:title "returnStatus" ;
+    rdfs:domain ncal:RequestStatus ;
+    rdfs:range linkml:String ;
+    skos:definition """Short return status. Inspired by the first element of the structured value of the REQUEST-STATUS property described in RFC 2445 sec. 4.8.8.2.
+
+The short return status is a PERIOD character (US-ASCII decimal 46) separated 3-tuple of integers. For example, "3.1.1". The successive  levels of integers provide for a successive level of status code granularity.
+
+The following are initial classes for the return status code. Individual iCalendar object methods will define specific return status codes for these classes. In addition, other classes for the return status code may be defined using the registration process defined later in this memo.
+
+ 1.xx - Preliminary success. This class of status of status code indicates that the request has request has been initially processed but that completion is pending.
+
+2.xx -Successful. This class of status code indicates that the request was completed successfuly. However, the exact status code can indicate that a fallback has been taken.
+
+3.xx - Client Error. This class of status code indicates that the request was not successful. The error is the result of either a syntax or a semantic error in the client formatted request. Request should not be retried until the condition in the request is corrected.
+
+4.xx - Scheduling Error. This class of status code indicates that the request was not successful. Some sort of error occurred within the  calendaring and scheduling service, not directly related to the request itself.""" ;
+    skos:exactMatch legacy_ncal:returnStatus ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:rsvp a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "rsvp" ;
+    dcterms:title "rsvp" ;
+    rdfs:domain ncal:Attendee ;
+    rdfs:range linkml:Boolean ;
+    skos:definition "To specify whether there is an expectation of a favor of a reply from the calendar user specified by the property value. Inspired by RFC 2445 sec. 4.2.17" ;
+    skos:exactMatch legacy_ncal:rsvp ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:sequence a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "sequence" ;
+    dcterms:title "sequence" ;
+    rdfs:domain ncal:UnionOfEventJournalTodo ;
+    rdfs:range linkml:Integer ;
+    skos:definition "This property defines the revision sequence number of the calendar component within a sequence of revisions. Inspired by RFC 2445 sec. 4.8.7.4" ;
+    skos:exactMatch legacy_ncal:sequence ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:standard a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "standard" ;
+    dcterms:title "standard" ;
+    rdfs:domain ncal:Timezone ;
+    rdfs:range ncal:TimezoneObservance ;
+    skos:definition "Links the timezone with the standard timezone observance. This property has no direct equivalent in the RFC 2445. It has been inspired by the structure of the Vtimezone component defined in sec.4.6.5" ;
+    skos:exactMatch legacy_ncal:standard ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:statusDescription a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "statusDescription" ;
+    dcterms:title "statusDescription" ;
+    rdfs:domain ncal:RequestStatus ;
+    rdfs:range linkml:String ;
+    skos:definition "Longer return status description. Inspired by the second part of the structured value of the REQUEST-STATUS property defined in RFC 2445 sec. 4.8.8.2" ;
+    skos:exactMatch legacy_ncal:statusDescription ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:todoStatus a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "todoStatus" ;
+    dcterms:title "status" ;
+    rdfs:domain ncal:Todo ;
+    rdfs:range ncal:TodoStatus ;
+    skos:definition "Defines the overall status or confirmation for a todo. Based on the STATUS property defined in RFC 2445 sec. 4.8.1.11." ;
+    skos:exactMatch legacy_ncal:todoStatus ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:transp a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "transp" ;
+    dcterms:title "transp" ;
+    rdfs:domain ncal:Event ;
+    rdfs:range ncal:TimeTransparency ;
+    skos:definition "Defines whether an event is transparent or not  to busy time searches. Inspired by RFC 2445 sec.4.8.2.7. Values for this property can be chosen from a limited vocabulary. To express this a TimeTransparency class has been introduced." ;
+    skos:exactMatch legacy_ncal:transp ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:triggerDateTime a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "triggerDateTime" ;
+    dcterms:title "triggerDateTime" ;
+    rdfs:domain ncal:Trigger ;
+    rdfs:range linkml:Datetime ;
+    skos:definition "The exact date and time of the trigger. This property has been created to express the VALUE=DATE, and VALUE=DATE-TIME parameters of the TRIGGER property. See the documentation for ncal:trigger for more details" ;
+    skos:exactMatch legacy_ncal:triggerDateTime ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:triggerDuration a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "triggerDuration" ;
+    dcterms:title "triggerDuration" ;
+    rdfs:domain ncal:Trigger ;
+    rdfs:range <https://w3id.org/semanticdesktop/base#XsdDuration> ;
+    skos:definition "The duration of a trigger. This property has been created to express the VALUE=DURATION parameter of the TRIGGER property. See documentation for ncal:trigger for more details." ;
+    skos:exactMatch legacy_ncal:triggerDuration ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:tzid a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "tzid" ;
+    dcterms:title "tzid" ;
+    rdfs:domain ncal:Timezone ;
+    rdfs:range linkml:String ;
+    skos:definition "This property specifies the text value that uniquely identifies the \"VTIMEZONE\" calendar component. Inspired by RFC 2445 sec 4.8.3.1" ;
+    skos:exactMatch legacy_ncal:tzid ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:tzoffsetfrom a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "tzoffsetfrom" ;
+    dcterms:title "tzoffsetfrom" ;
+    rdfs:domain ncal:TimezoneObservance ;
+    rdfs:range linkml:String ;
+    skos:definition "This property specifies the offset which is in use prior to this time zone observance. Inspired by RFC 2445 sec. 4.8.3.3. The original domain was underspecified. It said that this property must appear within a Timezone component. In this ontology a TimezoneObservance class has been introduced to clarify this specification. The original range was UTC-OFFSET. There is no equivalent among the XSD datatypes so plain string was chosen." ;
+    skos:exactMatch legacy_ncal:tzoffsetfrom ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:tzoffsetto a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "tzoffsetto" ;
+    dcterms:title "tzoffsetto" ;
+    rdfs:domain ncal:TimezoneObservance ;
+    rdfs:range linkml:String ;
+    skos:definition "This property specifies the offset which is in use in this time zone observance. nspired by RFC 2445 sec. 4.8.3.4. The original domain was underspecified. It said that this property must appear within a Timezone component. In this ontology a TimezoneObservance class has been introduced to clarify this specification. The original range was UTC-OFFSET. There is no equivalent among the XSD datatypes so plain string was chosen." ;
+    skos:exactMatch legacy_ncal:tzoffsetto ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:uid a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "uid" ;
+    dcterms:title "uid" ;
+    rdfs:domain ncal:UnionOfEventFreebusyJournalTodo ;
+    rdfs:range linkml:String ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#identifier> ;
+    skos:definition "This property defines the persistent, globally unique identifier for the calendar component. Inspired by the RFC 2445 sec 4.8.4.7" ;
+    skos:exactMatch legacy_ncal:uid ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:url a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "url" ;
+    dcterms:title "url" ;
+    rdfs:domain ncal:UnionOfEventFreebusyJournalTodo ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "This property defines a Uniform Resource Locator (URL) associated with the iCalendar object. Inspired by the RFC 2445 sec. 4.8.4.6. Original range had been specified as URI." ;
+    skos:exactMatch legacy_ncal:url ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:wkst a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "wkst" ;
+    dcterms:title "wkst" ;
+    rdfs:domain ncal:RecurrenceRule ;
+    rdfs:range ncal:Weekday ;
+    skos:definition "The day that's counted as the start of the week. It is used to disambiguate the byweekno rule. Defined in RFC 2445 sec. 4.3.10" ;
+    skos:exactMatch legacy_ncal:wkst ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:AccessClassification a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "AccessClassification" ;
+    dcterms:title "AccessClassification" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition """Access classification of a calendar component. Introduced to express 
+the set of values for the ncal:class property. The user may use instances
+provided with this ontology or create his/her own with desired semantics.
+See the documentation of ncal:class for details.""" ;
+    skos:exactMatch legacy_ncal:AccessClassification,
+        ncal:AccessClassification ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:AlarmAction a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "AlarmAction" ;
+    dcterms:title "AlarmAction" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "Action to be performed on alarm. This class has been introduced to express the limited set of values of the ncal:action property. Please refer to the documentation of ncal:action for details." ;
+    skos:exactMatch legacy_ncal:AlarmAction,
+        ncal:AlarmAction ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:AttachmentEncoding a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "AttachmentEncoding" ;
+    dcterms:title "AttachmentEncoding" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "Attachment encoding. This class has been introduced to express the limited vocabulary of values for the ncal:encoding property. See the documentation of ncal:encoding for details." ;
+    skos:exactMatch legacy_ncal:AttachmentEncoding,
+        ncal:AttachmentEncoding ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:AttendeeRole a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "AttendeeRole" ;
+    dcterms:title "AttendeeRole" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "A role the attendee is going to play during an event. This class has been introduced to express the limited vocabulary for the values of ncal:role property. Please refer to the documentation of ncal:role for details." ;
+    skos:exactMatch legacy_ncal:AttendeeRole,
+        ncal:AttendeeRole ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:CalendarScale a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "CalendarScale" ;
+    dcterms:title "CalendarScale" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "A calendar scale. This class has been introduced to provide the limited vocabulary for the ncal:calscale property." ;
+    skos:exactMatch legacy_ncal:CalendarScale,
+        ncal:CalendarScale ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:CalendarScaleEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "CalendarScaleEnum" ;
+    skos:definition "Individuals of the class CalendarScale." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> ;
+    linkml:permissible_values ncal:gregorianCalendarScale ;
+    ncal:instances_of "https://w3id.org/semanticdesktop/ncal#CalendarScale" .
+
+ncal:CalendarUserType a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "CalendarUserType" ;
+    dcterms:title "CalendarUserType" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "A calendar user type. This class has been introduced to express the limited vocabulary for the ncal:cutype property. See documentation of ncal:cutype for details." ;
+    skos:exactMatch legacy_ncal:CalendarUserType,
+        ncal:CalendarUserType ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:EventStatus a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "EventStatus" ;
+    dcterms:title "EventStatus" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition """A status of an event. This class has been introduced to express
+the limited set of values for the ncal:status property. The user may
+use the instances provided with this ontology or create his/her own.
+See the documentation for ncal:eventStatus for details.""" ;
+    skos:exactMatch legacy_ncal:EventStatus,
+        ncal:EventStatus ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:Freebusy a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Freebusy" ;
+    dcterms:title "Freebusy" ;
+    rdfs:subClassOf ncal:UnionOfAlarmEventFreebusyJournalTodo,
+        ncal:UnionOfAlarmEventFreebusyTodo,
+        ncal:UnionOfEventFreebusy,
+        ncal:UnionOfEventFreebusyJournalTodo,
+        ncal:UnionOfTimezoneObservanceEventFreebusyJournalTimezoneTodo,
+        ncal:UnionOfTimezoneObservanceEventFreebusyTimezoneTodo ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#InformationElement> ;
+    skos:definition "Provide a grouping of component properties that describe either a request for free/busy time, describe a response to a request for free/busy time or describe a published set of busy time." ;
+    skos:exactMatch legacy_ncal:Freebusy,
+        ncal:Freebusy ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:FreebusyType a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "FreebusyType" ;
+    dcterms:title "FreebusyType" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "Type of a Freebusy indication. This class has been introduced to serve as a limited set of values for the ncal:fbtype property. See the documentation of ncal:fbtype for details." ;
+    skos:exactMatch legacy_ncal:FreebusyType,
+        ncal:FreebusyType ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:Journal a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Journal" ;
+    dcterms:title "Journal" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:journalStatus ],
+        ncal:UnionOfAlarmEventFreebusyJournalTodo,
+        ncal:UnionOfAlarmEventJournalTodo,
+        ncal:UnionOfEventFreebusyJournalTodo,
+        ncal:UnionOfEventJournalTimezoneTodo,
+        ncal:UnionOfEventJournalTodo,
+        ncal:UnionOfTimezoneObservanceEventFreebusyJournalTimezoneTodo,
+        ncal:UnionOfTimezoneObservanceEventJournalTimezoneTodo ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#InformationElement> ;
+    skos:definition "Provide a grouping of component properties that describe a journal entry." ;
+    skos:exactMatch legacy_ncal:Journal,
+        ncal:Journal ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:JournalStatus a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "JournalStatus" ;
+    dcterms:title "JournalStatus" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition """A status of a journal entry. This class has been introduced to express
+the limited set of values for the ncal:status property. The user may
+use the instances provided with this ontology or create his/her own.
+See the documentation for ncal:journalStatus for details.""" ;
+    skos:exactMatch legacy_ncal:JournalStatus,
+        ncal:JournalStatus ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:Organizer a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Organizer" ;
+    dcterms:title "Organizer" ;
+    rdfs:subClassOf ncal:AttendeeOrOrganizer ;
+    skos:definition "An organizer of an event. This class has been introduced to serve as a range of ncal:organizer property. See documentation of ncal:organizer for details." ;
+    skos:exactMatch legacy_ncal:Organizer,
+        ncal:Organizer ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:ParticipationStatus a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "ParticipationStatus" ;
+    dcterms:title "ParticipationStatus" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "Participation Status. This class has been introduced to express the limited vocabulary of values for the ncal:partstat property. See the documentation of ncal:partstat for details." ;
+    skos:exactMatch legacy_ncal:ParticipationStatus,
+        ncal:ParticipationStatus ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:RecurrenceFrequency a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "RecurrenceFrequency" ;
+    dcterms:title "RecurrenceFrequency" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "Frequency of a recurrence rule. This class has been introduced to express a limited set of allowed values for the ncal:freq property. See the documentation of ncal:freq for details." ;
+    skos:exactMatch legacy_ncal:RecurrenceFrequency,
+        ncal:RecurrenceFrequency ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:RecurrenceIdentifierRange a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "RecurrenceIdentifierRange" ;
+    dcterms:title "RecurrenceIdentifierRange" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "Recurrence Identifier Range. This class has been created to provide means to express the limited set of values for the ncal:range property. See documentation for ncal:range for details." ;
+    skos:exactMatch legacy_ncal:RecurrenceIdentifierRange,
+        ncal:RecurrenceIdentifierRange ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:TimeTransparency a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "TimeTransparency" ;
+    dcterms:title "TimeTransparency" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition """Time transparency. Introduced to provide a way to express
+the limited vocabulary for the values of ncal:transp property.
+See documentation of ncal:transp for details.""" ;
+    skos:exactMatch legacy_ncal:TimeTransparency,
+        ncal:TimeTransparency ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:TodoStatus a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "TodoStatus" ;
+    dcterms:title "TodoStatus" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition """A status of a calendar entity. This class has been introduced to express
+the limited set of values for the ncal:status property. The user may
+use the instances provided with this ontology or create his/her own.
+See the documentation for ncal:todoStatus for details.""" ;
+    skos:exactMatch legacy_ncal:TodoStatus,
+        ncal:TodoStatus ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:TriggerRelation a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "TriggerRelation" ;
+    dcterms:title "TriggerRelation" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "The relation between the trigger and its parent calendar component. This class has been introduced to express the limited vocabulary for the ncal:related property. See the documentation for ncal:related for more details." ;
+    skos:exactMatch legacy_ncal:TriggerRelation,
+        ncal:TriggerRelation ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:_8bitEncoding a owl:Class,
+        ncal:AttachmentEncodingEnum ;
+    rdfs:label "_8bitEncoding" ;
+    dcterms:title "_8bitEncoding" ;
+    rdfs:subClassOf ncal:AttachmentEncodingEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:_8bitEncoding .
+
+ncal:acceptedParticipationStatus a owl:Class,
+        ncal:ParticipationStatusEnum ;
+    rdfs:label "acceptedParticipationStatus" ;
+    dcterms:title "acceptedParticipationStatus" ;
+    rdfs:subClassOf ncal:ParticipationStatusEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:acceptedParticipationStatus .
+
+ncal:audioAction a owl:Class,
+        ncal:AlarmActionEnum ;
+    rdfs:label "audioAction" ;
+    dcterms:title "audioAction" ;
+    rdfs:subClassOf ncal:AlarmActionEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:audioAction .
+
+ncal:base64Encoding a owl:Class,
+        ncal:AttachmentEncodingEnum ;
+    rdfs:label "base64Encoding" ;
+    dcterms:title "base64Encoding" ;
+    rdfs:subClassOf ncal:AttachmentEncodingEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:base64Encoding .
+
+ncal:busyFreebusyType a owl:Class,
+        ncal:FreebusyTypeEnum ;
+    rdfs:label "busyFreebusyType" ;
+    dcterms:title "busyFreebusyType" ;
+    rdfs:subClassOf ncal:FreebusyTypeEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:busyFreebusyType .
+
+ncal:busyTentativeFreebusyType a owl:Class,
+        ncal:FreebusyTypeEnum ;
+    rdfs:label "busyTentativeFreebusyType" ;
+    dcterms:title "busyTentativeFreebusyType" ;
+    rdfs:subClassOf ncal:FreebusyTypeEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:busyTentativeFreebusyType .
+
+ncal:busyUnavailableFreebusyType a owl:Class,
+        ncal:FreebusyTypeEnum ;
+    rdfs:label "busyUnavailableFreebusyType" ;
+    dcterms:title "busyUnavailableFreebusyType" ;
+    rdfs:subClassOf ncal:FreebusyTypeEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:busyUnavailableFreebusyType .
+
+ncal:cancelledEventStatus a owl:Class,
+        ncal:EventStatusEnum ;
+    rdfs:label "cancelledEventStatus" ;
+    dcterms:title "cancelledEventStatus" ;
+    rdfs:subClassOf ncal:EventStatusEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:cancelledEventStatus .
+
+ncal:cancelledJournalStatus a owl:Class,
+        ncal:JournalStatusEnum ;
+    rdfs:label "cancelledJournalStatus" ;
+    dcterms:title "cancelledJournalStatus" ;
+    rdfs:subClassOf ncal:JournalStatusEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:cancelledJournalStatus .
+
+ncal:cancelledTodoStatus a owl:Class,
+        ncal:TodoStatusEnum ;
+    rdfs:label "cancelledTodoStatus" ;
+    dcterms:title "cancelledTodoStatus" ;
+    rdfs:subClassOf ncal:TodoStatusEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:cancelledTodoStatus .
+
+ncal:chairRole a owl:Class,
+        ncal:AttendeeRoleEnum ;
+    rdfs:label "chairRole" ;
+    dcterms:title "chairRole" ;
+    rdfs:subClassOf ncal:AttendeeRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:chairRole .
+
+ncal:completedParticipationStatus a owl:Class,
+        ncal:ParticipationStatusEnum ;
+    rdfs:label "completedParticipationStatus" ;
+    dcterms:title "completedParticipationStatus" ;
+    rdfs:subClassOf ncal:ParticipationStatusEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:completedParticipationStatus .
+
+ncal:completedStatus a owl:Class,
+        ncal:TodoStatusEnum ;
+    rdfs:label "completedStatus" ;
+    dcterms:title "completedStatus" ;
+    rdfs:subClassOf ncal:TodoStatusEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:completedStatus .
+
+ncal:confidentialClassification a owl:Class,
+        ncal:AccessClassificationEnum ;
+    rdfs:label "confidentialClassification" ;
+    dcterms:title "confidentialClassification" ;
+    rdfs:subClassOf ncal:AccessClassificationEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:confidentialClassification .
+
+ncal:confirmedStatus a owl:Class,
+        ncal:EventStatusEnum ;
+    rdfs:label "confirmedStatus" ;
+    dcterms:title "confirmedStatus" ;
+    rdfs:subClassOf ncal:EventStatusEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:confirmedStatus .
+
+ncal:daily a owl:Class,
+        ncal:RecurrenceFrequencyEnum ;
+    rdfs:label "daily" ;
+    dcterms:title "daily" ;
+    rdfs:subClassOf ncal:RecurrenceFrequencyEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:daily .
+
+ncal:declinedParticipationStatus a owl:Class,
+        ncal:ParticipationStatusEnum ;
+    rdfs:label "declinedParticipationStatus" ;
+    dcterms:title "declinedParticipationStatus" ;
+    rdfs:subClassOf ncal:ParticipationStatusEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:declinedParticipationStatus .
+
+ncal:delegatedParticipationStatus a owl:Class,
+        ncal:ParticipationStatusEnum ;
+    rdfs:label "delegatedParticipationStatus" ;
+    dcterms:title "delegatedParticipationStatus" ;
+    rdfs:subClassOf ncal:ParticipationStatusEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:delegatedParticipationStatus .
+
+ncal:displayAction a owl:Class,
+        ncal:AlarmActionEnum ;
+    rdfs:label "displayAction" ;
+    dcterms:title "displayAction" ;
+    rdfs:subClassOf ncal:AlarmActionEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:displayAction .
+
+ncal:draftStatus a owl:Class,
+        ncal:JournalStatusEnum ;
+    rdfs:label "draftStatus" ;
+    dcterms:title "draftStatus" ;
+    rdfs:subClassOf ncal:JournalStatusEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:draftStatus .
+
+ncal:emailAction a owl:Class,
+        ncal:AlarmActionEnum ;
+    rdfs:label "emailAction" ;
+    dcterms:title "emailAction" ;
+    rdfs:subClassOf ncal:AlarmActionEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:emailAction .
+
+ncal:endTriggerRelation a owl:Class,
+        ncal:TriggerRelationEnum ;
+    rdfs:label "endTriggerRelation" ;
+    dcterms:title "endTriggerRelation" ;
+    rdfs:subClassOf ncal:TriggerRelationEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:endTriggerRelation .
+
+ncal:finalStatus a owl:Class,
+        ncal:JournalStatusEnum ;
+    rdfs:label "finalStatus" ;
+    dcterms:title "finalStatus" ;
+    rdfs:subClassOf ncal:JournalStatusEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:finalStatus .
+
+ncal:freeFreebusyType a owl:Class,
+        ncal:FreebusyTypeEnum ;
+    rdfs:label "freeFreebusyType" ;
+    dcterms:title "freeFreebusyType" ;
+    rdfs:subClassOf ncal:FreebusyTypeEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:freeFreebusyType .
+
+ncal:friday a owl:Class,
+        ncal:WeekdayEnum ;
+    rdfs:label "friday" ;
+    dcterms:title "friday" ;
+    rdfs:subClassOf ncal:WeekdayEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:friday .
+
+ncal:groupUserType a owl:Class,
+        ncal:CalendarUserTypeEnum ;
+    rdfs:label "groupUserType" ;
+    dcterms:title "groupUserType" ;
+    rdfs:subClassOf ncal:CalendarUserTypeEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:groupUserType .
+
+ncal:hourly a owl:Class,
+        ncal:RecurrenceFrequencyEnum ;
+    rdfs:label "hourly" ;
+    dcterms:title "hourly" ;
+    rdfs:subClassOf ncal:RecurrenceFrequencyEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:hourly .
+
+ncal:inProcessParticipationStatus a owl:Class,
+        ncal:ParticipationStatusEnum ;
+    rdfs:label "inProcessParticipationStatus" ;
+    dcterms:title "inProcessParticipationStatus" ;
+    rdfs:subClassOf ncal:ParticipationStatusEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:inProcessParticipationStatus .
+
+ncal:inProcessStatus a owl:Class,
+        ncal:TodoStatusEnum ;
+    rdfs:label "inProcessStatus" ;
+    dcterms:title "inProcessStatus" ;
+    rdfs:subClassOf ncal:TodoStatusEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:inProcessStatus .
+
+ncal:individualUserType a owl:Class,
+        ncal:CalendarUserTypeEnum ;
+    rdfs:label "individualUserType" ;
+    dcterms:title "individualUserType" ;
+    rdfs:subClassOf ncal:CalendarUserTypeEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:individualUserType .
+
+ncal:minutely a owl:Class,
+        ncal:RecurrenceFrequencyEnum ;
+    rdfs:label "minutely" ;
+    dcterms:title "minutely" ;
+    rdfs:subClassOf ncal:RecurrenceFrequencyEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:minutely .
+
+ncal:monday a owl:Class,
+        ncal:WeekdayEnum ;
+    rdfs:label "monday" ;
+    dcterms:title "monday" ;
+    rdfs:subClassOf ncal:WeekdayEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:monday .
+
+ncal:monthly a owl:Class,
+        ncal:RecurrenceFrequencyEnum ;
+    rdfs:label "monthly" ;
+    dcterms:title "monthly" ;
+    rdfs:subClassOf ncal:RecurrenceFrequencyEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:monthly .
+
+ncal:needsActionParticipationStatus a owl:Class,
+        ncal:ParticipationStatusEnum ;
+    rdfs:label "needsActionParticipationStatus" ;
+    dcterms:title "needsActionParticipationStatus" ;
+    rdfs:subClassOf ncal:ParticipationStatusEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:needsActionParticipationStatus .
+
+ncal:needsActionStatus a owl:Class,
+        ncal:TodoStatusEnum ;
+    rdfs:label "needsActionStatus" ;
+    dcterms:title "needsActionStatus" ;
+    rdfs:subClassOf ncal:TodoStatusEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:needsActionStatus .
+
+ncal:nonParticipantRole a owl:Class,
+        ncal:AttendeeRoleEnum ;
+    rdfs:label "nonParticipantRole" ;
+    dcterms:title "nonParticipantRole" ;
+    rdfs:subClassOf ncal:AttendeeRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:nonParticipantRole .
+
+ncal:opaqueTransparency a owl:Class,
+        ncal:TimeTransparencyEnum ;
+    rdfs:label "opaqueTransparency" ;
+    dcterms:title "opaqueTransparency" ;
+    rdfs:subClassOf ncal:TimeTransparencyEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:opaqueTransparency .
+
+ncal:optParticipantRole a owl:Class,
+        ncal:AttendeeRoleEnum ;
+    rdfs:label "optParticipantRole" ;
+    dcterms:title "optParticipantRole" ;
+    rdfs:subClassOf ncal:AttendeeRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:optParticipantRole .
+
+ncal:privateClassification a owl:Class,
+        ncal:AccessClassificationEnum ;
+    rdfs:label "privateClassification" ;
+    dcterms:title "privateClassification" ;
+    rdfs:subClassOf ncal:AccessClassificationEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:privateClassification .
+
+ncal:procedureAction a owl:Class,
+        ncal:AlarmActionEnum ;
+    rdfs:label "procedureAction" ;
+    dcterms:title "procedureAction" ;
+    rdfs:subClassOf ncal:AlarmActionEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:procedureAction .
+
+ncal:publicClassification a owl:Class,
+        ncal:AccessClassificationEnum ;
+    rdfs:label "publicClassification" ;
+    dcterms:title "publicClassification" ;
+    rdfs:subClassOf ncal:AccessClassificationEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:publicClassification .
+
+ncal:reqParticipantRole a owl:Class,
+        ncal:AttendeeRoleEnum ;
+    rdfs:label "reqParticipantRole" ;
+    dcterms:title "reqParticipantRole" ;
+    rdfs:subClassOf ncal:AttendeeRoleEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:reqParticipantRole .
+
+ncal:resourceUserType a owl:Class,
+        ncal:CalendarUserTypeEnum ;
+    rdfs:label "resourceUserType" ;
+    dcterms:title "resourceUserType" ;
+    rdfs:subClassOf ncal:CalendarUserTypeEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:resourceUserType .
+
+ncal:roomUserType a owl:Class,
+        ncal:CalendarUserTypeEnum ;
+    rdfs:label "roomUserType" ;
+    dcterms:title "roomUserType" ;
+    rdfs:subClassOf ncal:CalendarUserTypeEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:roomUserType .
+
+ncal:saturday a owl:Class,
+        ncal:WeekdayEnum ;
+    rdfs:label "saturday" ;
+    dcterms:title "saturday" ;
+    rdfs:subClassOf ncal:WeekdayEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:saturday .
+
+ncal:secondly a owl:Class,
+        ncal:RecurrenceFrequencyEnum ;
+    rdfs:label "secondly" ;
+    dcterms:title "secondly" ;
+    rdfs:subClassOf ncal:RecurrenceFrequencyEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:secondly .
+
+ncal:startTriggerRelation a owl:Class,
+        ncal:TriggerRelationEnum ;
+    rdfs:label "startTriggerRelation" ;
+    dcterms:title "startTriggerRelation" ;
+    rdfs:subClassOf ncal:TriggerRelationEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:startTriggerRelation .
+
+ncal:sunday a owl:Class,
+        ncal:WeekdayEnum ;
+    rdfs:label "sunday" ;
+    dcterms:title "sunday" ;
+    rdfs:subClassOf ncal:WeekdayEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:sunday .
+
+ncal:tentativeParticipationStatus a owl:Class,
+        ncal:ParticipationStatusEnum ;
+    rdfs:label "tentativeParticipationStatus" ;
+    dcterms:title "tentativeParticipationStatus" ;
+    rdfs:subClassOf ncal:ParticipationStatusEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:tentativeParticipationStatus .
+
+ncal:tentativeStatus a owl:Class,
+        ncal:EventStatusEnum ;
+    rdfs:label "tentativeStatus" ;
+    dcterms:title "tentativeStatus" ;
+    rdfs:subClassOf ncal:EventStatusEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:tentativeStatus .
+
+ncal:thisAndFutureRange a owl:Class,
+        ncal:RecurrenceIdentifierRangeEnum ;
+    rdfs:label "thisAndFutureRange" ;
+    dcterms:title "thisAndFutureRange" ;
+    rdfs:subClassOf ncal:RecurrenceIdentifierRangeEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:thisAndFutureRange .
+
+ncal:thisAndPriorRange a owl:Class,
+        ncal:RecurrenceIdentifierRangeEnum ;
+    rdfs:label "thisAndPriorRange" ;
+    dcterms:title "thisAndPriorRange" ;
+    rdfs:subClassOf ncal:RecurrenceIdentifierRangeEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:thisAndPriorRange .
+
+ncal:thursday a owl:Class,
+        ncal:WeekdayEnum ;
+    rdfs:label "thursday" ;
+    dcterms:title "thursday" ;
+    rdfs:subClassOf ncal:WeekdayEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:thursday .
+
+ncal:transparentTransparency a owl:Class,
+        ncal:TimeTransparencyEnum ;
+    rdfs:label "transparentTransparency" ;
+    dcterms:title "transparentTransparency" ;
+    rdfs:subClassOf ncal:TimeTransparencyEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:transparentTransparency .
+
+ncal:tuesday a owl:Class,
+        ncal:WeekdayEnum ;
+    rdfs:label "tuesday" ;
+    dcterms:title "tuesday" ;
+    rdfs:subClassOf ncal:WeekdayEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:tuesday .
+
+ncal:unknownUserType a owl:Class,
+        ncal:CalendarUserTypeEnum ;
+    rdfs:label "unknownUserType" ;
+    dcterms:title "unknownUserType" ;
+    rdfs:subClassOf ncal:CalendarUserTypeEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:unknownUserType .
+
+ncal:wednesday a owl:Class,
+        ncal:WeekdayEnum ;
+    rdfs:label "wednesday" ;
+    dcterms:title "wednesday" ;
+    rdfs:subClassOf ncal:WeekdayEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:wednesday .
+
+ncal:weekly a owl:Class,
+        ncal:RecurrenceFrequencyEnum ;
+    rdfs:label "weekly" ;
+    dcterms:title "weekly" ;
+    rdfs:subClassOf ncal:RecurrenceFrequencyEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:weekly .
+
+ncal:yearly a owl:Class,
+        ncal:RecurrenceFrequencyEnum ;
+    rdfs:label "yearly" ;
+    dcterms:title "yearly" ;
+    rdfs:subClassOf ncal:RecurrenceFrequencyEnum ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:yearly .
+
+<https://w3id.org/semanticdesktop/base#XsdDuration> a owl:Class,
+        linkml:TypeDefinition ;
+    rdfs:subClassOf linkml:String .
+
+ncal:Alarm a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Alarm" ;
+    dcterms:title "Alarm" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:repeat ],
+        ncal:UnionOfAlarmEventFreebusyJournalTodo,
+        ncal:UnionOfAlarmEventFreebusyTodo,
+        ncal:UnionOfAlarmEventJournalTodo,
+        ncal:UnionOfAlarmEventTodo ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#InformationElement> ;
+    skos:definition "Provide a grouping of component properties that define an alarm." ;
+    skos:exactMatch legacy_ncal:Alarm,
+        ncal:Alarm ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:CalendarDataObject a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "CalendarDataObject" ;
+    dcterms:title "CalendarDataObject" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#DataObject> ;
+    skos:definition "A DataObject found in a calendar. It is usually interpreted as one of the calendar entity types (e.g. Event, Journal, Todo etc.)" ;
+    skos:exactMatch legacy_ncal:CalendarDataObject,
+        ncal:CalendarDataObject ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:Event a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Event" ;
+    dcterms:title "Event" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:eventStatus ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:transp ],
+        ncal:UnionOfAlarmEventFreebusyJournalTodo,
+        ncal:UnionOfAlarmEventFreebusyTodo,
+        ncal:UnionOfAlarmEventJournalTodo,
+        ncal:UnionOfAlarmEventTodo,
+        ncal:UnionOfEventFreebusy,
+        ncal:UnionOfEventFreebusyJournalTodo,
+        ncal:UnionOfEventJournalTimezoneTodo,
+        ncal:UnionOfEventJournalTodo,
+        ncal:UnionOfEventTodo,
+        ncal:UnionOfTimezoneObservanceEventFreebusyJournalTimezoneTodo,
+        ncal:UnionOfTimezoneObservanceEventFreebusyTimezoneTodo,
+        ncal:UnionOfTimezoneObservanceEventJournalTimezoneTodo ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#InformationElement> ;
+    skos:definition "Provide a grouping of component properties that describe an event." ;
+    skos:exactMatch legacy_ncal:Event,
+        ncal:Event ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:FreebusyPeriod a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "FreebusyPeriod" ;
+    dcterms:title "FreebusyPeriod" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:fbtype ],
+        ncal:NcalPeriod ;
+    skos:definition "An aggregate of a period and a freebusy type. This class has been introduced to serve as a range of the ncal:freebusy property. See documentation for ncal:freebusy for details. Note that the specification of freebusy property states that the period is to be expressed using UTC time, so the timezone properties should NOT be used for instances of this class." ;
+    skos:exactMatch legacy_ncal:FreebusyPeriod,
+        ncal:FreebusyPeriod ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:Weekday a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Weekday" ;
+    dcterms:title "Weekday" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "Day of the week. This class has been created to provide the limited vocabulary for ncal:byday property. See the documentation for ncal:byday for details." ;
+    skos:exactMatch legacy_ncal:Weekday,
+        ncal:Weekday ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:ncalRelation a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "ncalRelation" ;
+    dcterms:title "ncalRelation" ;
+    rdfs:domain ncal:UnionOfEventJournalTodo ;
+    rdfs:range linkml:String ;
+    skos:broadMatch dc:relation ;
+    skos:definition "A common superproperty for all types of ncal relations. It is not to be used directly." ;
+    skos:exactMatch legacy_ncal:ncalRelation ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:AttachmentEncodingEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "AttachmentEncodingEnum" ;
+    owl:unionOf ( ncal:_8bitEncoding ncal:base64Encoding ) ;
+    skos:definition "Individuals of the class AttachmentEncoding." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> ;
+    linkml:permissible_values ncal:_8bitEncoding,
+        ncal:base64Encoding ;
+    ncal:instances_of "https://w3id.org/semanticdesktop/ncal#AttachmentEncoding" .
+
+ncal:BydayRulePart a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "BydayRulePart" ;
+    dcterms:title "BydayRulePart" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:bydayModifier ],
+        rdfs:Resource ;
+    skos:definition "Expresses the compound value of a byday part of a recurrence rule. It stores the weekday and the integer modifier. Inspired by RFC 2445 sec. 4.3.10" ;
+    skos:exactMatch legacy_ncal:BydayRulePart,
+        ncal:BydayRulePart ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:NcalTimeEntity a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "NcalTimeEntity" ;
+    dcterms:title "NcalTimeEntity" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "A time entity. Conceived as a common superclass for NcalDateTime and NcalPeriod. According to RFC 2445 both DateTime and Period can be interpreted in different timezones. The first case is explored in many properties. The second case is theoretically possible in ncal:rdate property. Therefore the timezone properties have been defined at this level." ;
+    skos:exactMatch legacy_ncal:NcalTimeEntity,
+        ncal:NcalTimeEntity ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:RecurrenceIdentifier a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "RecurrenceIdentifier" ;
+    dcterms:title "RecurrenceIdentifier" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:range ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:recurrenceIdDateTime ],
+        rdfs:Resource ;
+    skos:definition "Recurrence Identifier. Introduced to provide a structure for the value of ncal:recurrenceId property. See the documentation of ncal:recurrenceId for details." ;
+    skos:exactMatch legacy_ncal:RecurrenceIdentifier,
+        ncal:RecurrenceIdentifier ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:RecurrenceIdentifierRangeEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "RecurrenceIdentifierRangeEnum" ;
+    owl:unionOf ( ncal:thisAndFutureRange ncal:thisAndPriorRange ) ;
+    skos:definition "Individuals of the class RecurrenceIdentifierRange." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> ;
+    linkml:permissible_values ncal:thisAndFutureRange,
+        ncal:thisAndPriorRange ;
+    ncal:instances_of "https://w3id.org/semanticdesktop/ncal#RecurrenceIdentifierRange" .
+
+ncal:TimeTransparencyEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "TimeTransparencyEnum" ;
+    owl:unionOf ( ncal:opaqueTransparency ncal:transparentTransparency ) ;
+    skos:definition "Individuals of the class TimeTransparency." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> ;
+    linkml:permissible_values ncal:opaqueTransparency,
+        ncal:transparentTransparency ;
+    ncal:instances_of "https://w3id.org/semanticdesktop/ncal#TimeTransparency" .
+
+ncal:TriggerRelationEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "TriggerRelationEnum" ;
+    owl:unionOf ( ncal:endTriggerRelation ncal:startTriggerRelation ) ;
+    skos:definition "Individuals of the class TriggerRelation." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> ;
+    linkml:permissible_values ncal:endTriggerRelation,
+        ncal:startTriggerRelation ;
+    ncal:instances_of "https://w3id.org/semanticdesktop/ncal#TriggerRelation" .
+
+ncal:UnionOfEventFreebusy a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "UnionOfEventFreebusy" ;
+    dcterms:title "UnionOfEventFreebusy" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:dtend ],
+        ncal:UnionParentClass ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:UnionOfEventFreebusy,
+        ncal:UnionOfEventFreebusy ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:NcalPeriod a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "NcalPeriod" ;
+    dcterms:title "NcalPeriod" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:periodBegin ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:periodEnd ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:periodDuration ],
+        ncal:NcalTimeEntity ;
+    skos:definition "A period of time. Inspired by the PERIOD datatype specified in RFC 2445 sec. 4.3.9" ;
+    skos:exactMatch legacy_ncal:NcalPeriod,
+        ncal:NcalPeriod ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:RequestStatus a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "RequestStatus" ;
+    dcterms:title "RequestStatus" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:returnStatus ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:statusDescription ],
+        rdfs:Resource ;
+    skos:definition "Request Status. A class that was introduced to provide a structure for the value of ncal:requestStatus property. See documentation for ncal:requestStatus for details." ;
+    skos:exactMatch legacy_ncal:RequestStatus,
+        ncal:RequestStatus ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:Todo a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Todo" ;
+    dcterms:title "Todo" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:completed ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:due ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:todoStatus ],
+        ncal:UnionOfAlarmEventFreebusyJournalTodo,
+        ncal:UnionOfAlarmEventFreebusyTodo,
+        ncal:UnionOfAlarmEventJournalTodo,
+        ncal:UnionOfAlarmEventTodo,
+        ncal:UnionOfEventFreebusyJournalTodo,
+        ncal:UnionOfEventJournalTimezoneTodo,
+        ncal:UnionOfEventJournalTodo,
+        ncal:UnionOfEventTodo,
+        ncal:UnionOfTimezoneObservanceEventFreebusyJournalTimezoneTodo,
+        ncal:UnionOfTimezoneObservanceEventFreebusyTimezoneTodo,
+        ncal:UnionOfTimezoneObservanceEventJournalTimezoneTodo ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#InformationElement> ;
+    skos:definition "Provide a grouping of calendar properties that describe a to-do." ;
+    skos:exactMatch legacy_ncal:Todo,
+        ncal:Todo ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:Trigger a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Trigger" ;
+    dcterms:title "Trigger" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:triggerDuration ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:triggerDateTime ],
+        rdfs:Resource ;
+    skos:definition "An alarm trigger. This class has been created to serve as the range of ncal:trigger property. See the documentation for ncal:trigger for more details." ;
+    skos:exactMatch legacy_ncal:Trigger,
+        ncal:Trigger ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:UnionOfAlarmEventTodo a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "UnionOfAlarmEventTodo" ;
+    dcterms:title "UnionOfAlarmEventTodo" ;
+    rdfs:subClassOf ncal:UnionParentClass ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:UnionOfAlarmEventTodo,
+        ncal:UnionOfAlarmEventTodo ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:AccessClassificationEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "AccessClassificationEnum" ;
+    owl:unionOf ( ncal:confidentialClassification ncal:privateClassification ncal:publicClassification ) ;
+    skos:definition "Individuals of the class AccessClassification." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> ;
+    linkml:permissible_values ncal:confidentialClassification,
+        ncal:privateClassification,
+        ncal:publicClassification ;
+    ncal:instances_of "https://w3id.org/semanticdesktop/ncal#AccessClassification" .
+
+ncal:Attachment a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Attachment" ;
+    dcterms:title "Attachment" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:encoding ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:attachmentUri ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:fmttype ],
+        rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nfo#Attachment> ;
+    skos:definition "An object attached to a calendar entity. This class has been introduced to serve as a structured value of the ncal:attach property. See the documentation of ncal:attach for details." ;
+    skos:exactMatch legacy_ncal:Attachment,
+        ncal:Attachment ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:AttendeeOrOrganizer a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "AttendeeOrOrganizer" ;
+    dcterms:title "AttendeeOrOrganizer" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "A common superclass for ncal:Attendee and ncal:Organizer." ;
+    skos:exactMatch legacy_ncal:AttendeeOrOrganizer,
+        ncal:AttendeeOrOrganizer ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:Calendar a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Calendar" ;
+    dcterms:title "Calendar" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:calscale ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:method ],
+        rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#InformationElement> ;
+    skos:definition "A calendar. Inspirations for this class can be traced to the VCALENDAR component defined in RFC 2445 sec. 4.4, but it may just as well be used to represent any kind of Calendar." ;
+    skos:exactMatch legacy_ncal:Calendar,
+        ncal:Calendar ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:EventStatusEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "EventStatusEnum" ;
+    owl:unionOf ( ncal:cancelledEventStatus ncal:confirmedStatus ncal:tentativeStatus ) ;
+    skos:definition "Individuals of the class EventStatus." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> ;
+    linkml:permissible_values ncal:cancelledEventStatus,
+        ncal:confirmedStatus,
+        ncal:tentativeStatus ;
+    ncal:instances_of "https://w3id.org/semanticdesktop/ncal#EventStatus" .
+
+ncal:JournalStatusEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "JournalStatusEnum" ;
+    owl:unionOf ( ncal:cancelledJournalStatus ncal:draftStatus ncal:finalStatus ) ;
+    skos:definition "Individuals of the class JournalStatus." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> ;
+    linkml:permissible_values ncal:cancelledJournalStatus,
+        ncal:draftStatus,
+        ncal:finalStatus ;
+    ncal:instances_of "https://w3id.org/semanticdesktop/ncal#JournalStatus" .
+
+ncal:Timezone a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Timezone" ;
+    dcterms:title "Timezone" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:tzid ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:daylight ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:standard ],
+        ncal:UnionOfEventJournalTimezoneTodo,
+        ncal:UnionOfTimezoneObservanceEventFreebusyJournalTimezoneTodo,
+        ncal:UnionOfTimezoneObservanceEventFreebusyTimezoneTodo,
+        ncal:UnionOfTimezoneObservanceEventJournalTimezoneTodo ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#InformationElement> ;
+    skos:definition "Provide a grouping of component properties that defines a time zone." ;
+    skos:exactMatch legacy_ncal:Timezone,
+        ncal:Timezone ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:TimezoneObservance a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "TimezoneObservance" ;
+    dcterms:title "TimezoneObservance" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:tzoffsetto ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:tzoffsetfrom ],
+        ncal:UnionOfTimezoneObservanceEventFreebusyJournalTimezoneTodo,
+        ncal:UnionOfTimezoneObservanceEventFreebusyTimezoneTodo,
+        ncal:UnionOfTimezoneObservanceEventJournalTimezoneTodo ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:TimezoneObservance,
+        ncal:TimezoneObservance ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:UnionOfAlarmEventFreebusyTodo a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "UnionOfAlarmEventFreebusyTodo" ;
+    dcterms:title "UnionOfAlarmEventFreebusyTodo" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:duration ],
+        ncal:UnionParentClass ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:UnionOfAlarmEventFreebusyTodo,
+        ncal:UnionOfAlarmEventFreebusyTodo ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:UnionOfAlarmEventFreebusyJournalTodo a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "UnionOfAlarmEventFreebusyJournalTodo" ;
+    dcterms:title "UnionOfAlarmEventFreebusyJournalTodo" ;
+    rdfs:subClassOf ncal:UnionParentClass ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:UnionOfAlarmEventFreebusyJournalTodo,
+        ncal:UnionOfAlarmEventFreebusyJournalTodo ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:UnionOfTimezoneObservanceEventFreebusyTimezoneTodo a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "UnionOfTimezoneObservanceEventFreebusyTimezoneTodo" ;
+    dcterms:title "UnionOfTimezoneObservanceEventFreebusyTimezoneTodo" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:dtstart ],
+        ncal:UnionParentClass ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:UnionOfTimezoneObservanceEventFreebusyTimezoneTodo,
+        ncal:UnionOfTimezoneObservanceEventFreebusyTimezoneTodo ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:AlarmActionEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "AlarmActionEnum" ;
+    owl:unionOf ( ncal:audioAction ncal:displayAction ncal:emailAction ncal:procedureAction ) ;
+    skos:definition "Individuals of the class AlarmAction." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> ;
+    linkml:permissible_values ncal:audioAction,
+        ncal:displayAction,
+        ncal:emailAction,
+        ncal:procedureAction ;
+    ncal:instances_of "https://w3id.org/semanticdesktop/ncal#AlarmAction" .
+
+ncal:AttendeeRoleEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "AttendeeRoleEnum" ;
+    owl:unionOf ( ncal:chairRole ncal:nonParticipantRole ncal:optParticipantRole ncal:reqParticipantRole ) ;
+    skos:definition "Individuals of the class AttendeeRole." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> ;
+    linkml:permissible_values ncal:chairRole,
+        ncal:nonParticipantRole,
+        ncal:optParticipantRole,
+        ncal:reqParticipantRole ;
+    ncal:instances_of "https://w3id.org/semanticdesktop/ncal#AttendeeRole" .
+
+ncal:FreebusyTypeEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "FreebusyTypeEnum" ;
+    owl:unionOf ( ncal:busyFreebusyType ncal:busyTentativeFreebusyType ncal:busyUnavailableFreebusyType ncal:freeFreebusyType ) ;
+    skos:definition "Individuals of the class FreebusyType." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> ;
+    linkml:permissible_values ncal:busyFreebusyType,
+        ncal:busyTentativeFreebusyType,
+        ncal:busyUnavailableFreebusyType,
+        ncal:freeFreebusyType ;
+    ncal:instances_of "https://w3id.org/semanticdesktop/ncal#FreebusyType" .
+
+ncal:TodoStatusEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "TodoStatusEnum" ;
+    owl:unionOf ( ncal:cancelledTodoStatus ncal:completedStatus ncal:inProcessStatus ncal:needsActionStatus ) ;
+    skos:definition "Individuals of the class TodoStatus." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> ;
+    linkml:permissible_values ncal:cancelledTodoStatus,
+        ncal:completedStatus,
+        ncal:inProcessStatus,
+        ncal:needsActionStatus ;
+    ncal:instances_of "https://w3id.org/semanticdesktop/ncal#TodoStatus" .
+
+ncal:UnionOfEventJournalTimezoneTodo a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "UnionOfEventJournalTimezoneTodo" ;
+    dcterms:title "UnionOfEventJournalTimezoneTodo" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:lastModified ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:recurrenceId ],
+        ncal:UnionParentClass ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:UnionOfEventJournalTimezoneTodo,
+        ncal:UnionOfEventJournalTimezoneTodo ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:UnionOfTimezoneObservanceEventJournalTimezoneTodo a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "UnionOfTimezoneObservanceEventJournalTimezoneTodo" ;
+    dcterms:title "UnionOfTimezoneObservanceEventJournalTimezoneTodo" ;
+    rdfs:subClassOf ncal:UnionParentClass ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:UnionOfTimezoneObservanceEventJournalTimezoneTodo,
+        ncal:UnionOfTimezoneObservanceEventJournalTimezoneTodo ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:Attendee a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Attendee" ;
+    dcterms:title "Attendee" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:rsvp ],
+        ncal:AttendeeOrOrganizer ;
+    skos:definition "An attendee of an event. This class has been introduced to serve as the range for ncal:attendee property. See documentation of ncal:attendee for details." ;
+    skos:exactMatch legacy_ncal:Attendee,
+        ncal:Attendee ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:NcalDateTime a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "NcalDateTime" ;
+    dcterms:title "NcalDateTime" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:date ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:ncalTimezone ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:dateTime ],
+        ncal:NcalTimeEntity ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:NcalDateTime,
+        ncal:NcalDateTime ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:UnionOfTimezoneObservanceEventFreebusyJournalTimezoneTodo a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "UnionOfTimezoneObservanceEventFreebusyJournalTimezoneTodo" ;
+    dcterms:title "UnionOfTimezoneObservanceEventFreebusyJournalTimezoneTodo" ;
+    rdfs:subClassOf ncal:UnionParentClass ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:UnionOfTimezoneObservanceEventFreebusyJournalTimezoneTodo,
+        ncal:UnionOfTimezoneObservanceEventFreebusyJournalTimezoneTodo ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:CalendarUserTypeEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "CalendarUserTypeEnum" ;
+    owl:unionOf ( ncal:groupUserType ncal:individualUserType ncal:resourceUserType ncal:roomUserType ncal:unknownUserType ) ;
+    skos:definition "Individuals of the class CalendarUserType." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> ;
+    linkml:permissible_values ncal:groupUserType,
+        ncal:individualUserType,
+        ncal:resourceUserType,
+        ncal:roomUserType,
+        ncal:unknownUserType ;
+    ncal:instances_of "https://w3id.org/semanticdesktop/ncal#CalendarUserType" .
+
+ncal:UnionOfAlarmEventJournalTodo a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "UnionOfAlarmEventJournalTodo" ;
+    dcterms:title "UnionOfAlarmEventJournalTodo" ;
+    rdfs:subClassOf ncal:UnionParentClass ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:UnionOfAlarmEventJournalTodo,
+        ncal:UnionOfAlarmEventJournalTodo ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:UnionOfEventTodo a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "UnionOfEventTodo" ;
+    dcterms:title "UnionOfEventTodo" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:priority ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:location ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:geo ],
+        ncal:UnionParentClass ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:UnionOfEventTodo,
+        ncal:UnionOfEventTodo ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:UnionOfEventFreebusyJournalTodo a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "UnionOfEventFreebusyJournalTodo" ;
+    dcterms:title "UnionOfEventFreebusyJournalTodo" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:uid ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:requestStatus ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:dtstamp ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:url ],
+        ncal:UnionParentClass ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:UnionOfEventFreebusyJournalTodo,
+        ncal:UnionOfEventFreebusyJournalTodo ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:UnionOfEventJournalTodo a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "UnionOfEventJournalTodo" ;
+    dcterms:title "UnionOfEventJournalTodo" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:created ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:class ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:sequence ],
+        ncal:UnionParentClass ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:UnionOfEventJournalTodo,
+        ncal:UnionOfEventJournalTodo ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:UnionParentClass a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "UnionParentClass" ;
+    dcterms:title "UnionParentClass" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:UnionParentClass,
+        ncal:UnionParentClass ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+ncal:ParticipationStatusEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "ParticipationStatusEnum" ;
+    owl:unionOf ( ncal:acceptedParticipationStatus ncal:completedParticipationStatus ncal:declinedParticipationStatus ncal:delegatedParticipationStatus ncal:inProcessParticipationStatus ncal:needsActionParticipationStatus ncal:tentativeParticipationStatus ) ;
+    skos:definition "Individuals of the class ParticipationStatus." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> ;
+    linkml:permissible_values ncal:acceptedParticipationStatus,
+        ncal:completedParticipationStatus,
+        ncal:declinedParticipationStatus,
+        ncal:delegatedParticipationStatus,
+        ncal:inProcessParticipationStatus,
+        ncal:needsActionParticipationStatus,
+        ncal:tentativeParticipationStatus ;
+    ncal:instances_of "https://w3id.org/semanticdesktop/ncal#ParticipationStatus" .
+
+ncal:RecurrenceFrequencyEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "RecurrenceFrequencyEnum" ;
+    owl:unionOf ( ncal:daily ncal:hourly ncal:minutely ncal:monthly ncal:secondly ncal:weekly ncal:yearly ) ;
+    skos:definition "Individuals of the class RecurrenceFrequency." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> ;
+    linkml:permissible_values ncal:daily,
+        ncal:hourly,
+        ncal:minutely,
+        ncal:monthly,
+        ncal:secondly,
+        ncal:weekly,
+        ncal:yearly ;
+    ncal:instances_of "https://w3id.org/semanticdesktop/ncal#RecurrenceFrequency" .
+
+ncal:WeekdayEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "WeekdayEnum" ;
+    owl:unionOf ( ncal:friday ncal:monday ncal:saturday ncal:sunday ncal:thursday ncal:tuesday ncal:wednesday ) ;
+    skos:definition "Individuals of the class Weekday." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> ;
+    linkml:permissible_values ncal:friday,
+        ncal:monday,
+        ncal:saturday,
+        ncal:sunday,
+        ncal:thursday,
+        ncal:tuesday,
+        ncal:wednesday ;
+    ncal:instances_of "https://w3id.org/semanticdesktop/ncal#Weekday" .
+
+ncal:RecurrenceRule a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "RecurrenceRule" ;
+    dcterms:title "RecurrenceRule" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:wkst ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:count ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:freq ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty ncal:interval ],
+        rdfs:Resource ;
+    skos:definition "The source gives no description." ;
+    skos:exactMatch legacy_ncal:RecurrenceRule,
+        ncal:RecurrenceRule ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ncal> .
+
+rdfs:Resource a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Resource" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty <https://w3id.org/semanticdesktop/base#id> ] ;
+    skos:definition "Anything that has an identifier; the root of every module." ;
+    skos:exactMatch <https://w3id.org/semanticdesktop/base#Resource> ;
+    skos:inScheme <https://w3id.org/semanticdesktop/base> .
+
+<https://w3id.org/semanticdesktop/ncal> a owl:Ontology ;
+    rdfs:label "ncal" ;
+    dcterms:license <https://semanticdesktop.link/licence/> ;
+    dcterms:rights """Copyright 2007, NEPOMUK Consortium
+Copyright 2007-2009, DFKI
+Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+Copyright 2010, Andrew Lake <jamboarder@yahoo.com>""" ;
+    dcterms:source <https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/ncal/ncal.trig.in> ;
+    dcterms:title "NCAL vocabulary" ;
+    pav:version "0.2.0" ;
+    rdfs:seeAlso <https://oscaf.sourceforge.net/ncal.html> ;
+    skos:definition "The NCAL vocabulary, adapted from its upstream source." ;
+    ncal:source_file "sources/v011_ncal.trig.in" ;
+    ncal:upstream_package "shared-desktop-ontologies" ;
+    ncal:upstream_version "0.11.0-1" .
+

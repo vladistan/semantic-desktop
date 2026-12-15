@@ -1,0 +1,2682 @@
+[
+  {
+    "@id": "_:cb17a32e98f4972d6fe397e8c8c9a813d2593440f120134c4450e4a917447e0dc78",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#title"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb1e53aa167ded4d5ee3454038b73ef29cc692e217e188b4dfa641a9d2277506a97",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#characterSet"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb1e6fe2efa2ff1980bc601a9211e596c9ee1c7fcfed129d1cc2ba87dacf9e6a7ab",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#cardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/base#id"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb1e929052d5bc61aae7d3cc8536dd1f613a4ebc83bf48086869dee31d27b974baa",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#url"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb1fd6451cb9fdefb7928fdf2ad0b007b1822bdb15b52b6a40bc110e827fd2bb857",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#lastModified"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb2106b965cf07fb9f15e5a90e4004594e29f4401623c068da66edadad4afeef089",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#contentLastModified"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb212b31f858b02a7a4f00d66a54172031ccbc723be68171c53a169092045b5f290",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#htmlContent"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb23dc4f82b108ed9fe69ea056af26c47d630141cb3e4884191b862b9ed6f56f52f",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#plainTextContent"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb246f248cd722f8fb35c5357551f5afcb2cc4601842eb55c068c3f35c34e1dfd95",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#language"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb24eef3976aaba341386a8f8126f54c868965554378479db7aba57729c4be9691d",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#mimeType"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb2508c1f5eeb0768ef1f33817358baba819eb2ecc6b84a086cf1e6dc1fcd0fa7a6",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#contentCreated"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb25244d360217145dfe089cb24c9b13c44d1c583290dc41e34286421f5d383507a",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#lastRefreshed"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb25efd7ca5772c6fcd0145670d2b64109092e7c8904c8d60ebeab9efe32e5a0ea5",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#contentSize"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb26820f81743705abb4581273d1d2c5d74f21dd1b1fb08d8f2ffceb500f15d30ed",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#minCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#dataSource"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb2aac255631ef72c30c46eec4710feb130bc81257a66db30eaa115d88d83895825",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#byteSize"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb2b9f61ab38e896890753467a1201180114892f139f1838c7ecd3d439c985e90ac",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#created"
+      }
+    ]
+  },
+  {
+    "@id": "http://purl.org/dc/terms/license",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/dc/terms/source",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/dc/terms/title",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/pav/version",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2000/01/rdf-schema#Resource",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Resource"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb1e6fe2efa2ff1980bc601a9211e596c9ee1c7fcfed129d1cc2ba87dacf9e6a7ab"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Anything that has an identifier; the root of every module."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/base#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/base"
+      }
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2004/02/skos/core#broadMatch",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2004/02/skos/core#definition",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2004/02/skos/core#exactMatch",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2004/02/skos/core#inScheme",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/base#XsdDuration",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/TypeDefinition"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/base#id",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "id"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Uriorcurie"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Identifier of a resource."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/base"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Ontology"
+    ],
+    "http://purl.org/dc/terms/license": [
+      {
+        "@id": "https://semanticdesktop.link/licence/"
+      }
+    ],
+    "http://purl.org/dc/terms/rights": [
+      {
+        "@value": "Copyright 2007, NEPOMUK Consortium\nCopyright 2007-2009, DFKI\nCopyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>\nCopyright 2009, Leo Sauermann <leo.sauermann@dfki.de>\nCopyright 2009-2012, Sebastian Trueg <trueg@kde.org>\nCopyright 2010, Andrew Lake <jamboarder@yahoo.com>"
+      }
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nie/nie.trig.in"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "NIE vocabulary"
+      }
+    ],
+    "http://purl.org/pav/version": [
+      {
+        "@value": "0.2.0"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "nie"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "https://oscaf.sourceforge.net/nie.html"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The NIE vocabulary, adapted from its upstream source."
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nie#source_file": [
+      {
+        "@value": "sources/v011_nie.trig.in"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nie#upstream_package": [
+      {
+        "@value": "shared-desktop-ontologies"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nie#upstream_version": [
+      {
+        "@value": "0.11.0-1"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#DataObject",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "DataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "DataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb1e929052d5bc61aae7d3cc8536dd1f613a4ebc83bf48086869dee31d27b974baa"
+      },
+      {
+        "@id": "_:cb1fd6451cb9fdefb7928fdf2ad0b007b1822bdb15b52b6a40bc110e827fd2bb857"
+      },
+      {
+        "@id": "_:cb25244d360217145dfe089cb24c9b13c44d1c583290dc41e34286421f5d383507a"
+      },
+      {
+        "@id": "_:cb26820f81743705abb4581273d1d2c5d74f21dd1b1fb08d8f2ffceb500f15d30ed"
+      },
+      {
+        "@id": "_:cb2aac255631ef72c30c46eec4710feb130bc81257a66db30eaa115d88d83895825"
+      },
+      {
+        "@id": "_:cb2b9f61ab38e896890753467a1201180114892f139f1838c7ecd3d439c985e90ac"
+      },
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A unit of data that is created, annotated and processed on the user desktop. It represents a native structure the user works with. The usage of the term 'native' is important. It means that a DataObject can be directly mapped to a data structure maintained by a native application. This may be a file, a set of files or a part of a file. The granularity depends on the user. This class is not intended to be instantiated by itself. Use more specific subclasses."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataObject"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#DataObject"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#DataSource",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "DataSource"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "DataSource"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A superclass for all entities from which DataObjects can be extracted. Each entity represents a native application or some other system that manages information that may be of interest to the user of the Semantic Desktop. Subclasses may include FileSystems, Mailboxes, Calendars, websites etc. The exact choice of subclasses and their properties is considered application-specific. Each data extraction application is supposed to provide it's own DataSource ontology. Such an ontology should contain supported data source types coupled with properties necessary for the application to gain access to the data sources.  (paths, urls, passwords  etc...)"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#DataSource"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#DataSource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#InformationElement",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb17a32e98f4972d6fe397e8c8c9a813d2593440f120134c4450e4a917447e0dc78"
+      },
+      {
+        "@id": "_:cb1e53aa167ded4d5ee3454038b73ef29cc692e217e188b4dfa641a9d2277506a97"
+      },
+      {
+        "@id": "_:cb2106b965cf07fb9f15e5a90e4004594e29f4401623c068da66edadad4afeef089"
+      },
+      {
+        "@id": "_:cb212b31f858b02a7a4f00d66a54172031ccbc723be68171c53a169092045b5f290"
+      },
+      {
+        "@id": "_:cb23dc4f82b108ed9fe69ea056af26c47d630141cb3e4884191b862b9ed6f56f52f"
+      },
+      {
+        "@id": "_:cb246f248cd722f8fb35c5357551f5afcb2cc4601842eb55c068c3f35c34e1dfd95"
+      },
+      {
+        "@id": "_:cb24eef3976aaba341386a8f8126f54c868965554378479db7aba57729c4be9691d"
+      },
+      {
+        "@id": "_:cb2508c1f5eeb0768ef1f33817358baba819eb2ecc6b84a086cf1e6dc1fcd0fa7a6"
+      },
+      {
+        "@id": "_:cb25efd7ca5772c6fcd0145670d2b64109092e7c8904c8d60ebeab9efe32e5a0ea5"
+      },
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A unit of content the user works with. This is a superclass for all interpretations of a DataObject."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#InformationElement"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#byteSize",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "byteSize"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#DataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "byteSize"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The overall size of the data object in bytes. That means the space taken by the DataObject in its container, and not the size of the content that is of interest to the user. For cases where the content size is different (e.g. in compressed files the content is larger, in messages the content excludes headings and is smaller) use more specific properties, not necessarily subproperties of this one."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#byteSize"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#characterSet",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "characterSet"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "characterSet"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Characterset in which the content of the InformationElement was created. Example: ISO-8859-1, UTF-8. One of the registered character sets at http://www.iana.org/assignments/character-sets. This characterSet is used to interpret any textual parts of the content. If more than one characterSet is used within one data object, use more specific properties."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#characterSet"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#comment",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "comment"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "comment"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A user comment about an InformationElement."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#comment"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#contentCreated",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "contentCreated"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "contentCreated"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Datetime"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#contentModified"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#informationElementDate"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#created"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The date of the content creation. This may not necessarily be equal to the date when the DataObject (i.e. the physical representation) itself was created. Compare with nie:created property."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#contentCreated"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#contentLastModified",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "contentLastModified"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "contentLastModified"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Datetime"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#contentModified"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#informationElementDate"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#lastModified"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The date of the last modification of the original content (not its corresponding DataObject or local copy). Compare with nie:lastModified."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#contentLastModified"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#contentModified",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "modified"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "contentModified"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Datetime"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The date of a modification of the original content (not its corresponding DataObject or local copy). Compare with nie:modified."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#contentModified"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#contentSize",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "contentSize"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "contentSize"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The size of the content. This property can be used whenever the size of the content of an InformationElement differs from the size of the DataObject. (e.g. because of compression, encoding, encryption or any other representation issues). The contentSize in expressed in bytes."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#contentSize"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#copyright",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "copyright"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "copyright"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#legal"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://purl.org/dc/terms/accessRights"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Content copyright"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#copyright"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nie#domain_declared": [
+      {
+        "@value": "false"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#coreGraph",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "coreGraph"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#DataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "coreGraph"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Connects the data object with the graph that contains information about it. Deprecated in favor of a more generic nao:isDataGraphFor."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#coreGraph"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nie#range_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nrl#InstanceBase"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#created",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "created"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#DataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "created"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Datetime"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#modified"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://purl.org/dc/terms/created"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#created"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Date of creation of the DataObject. Note that this date refers to the creation of the DataObject itself (i.e. the physical representation). Compare with nie:contentCreated."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#created"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#dataSource",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "dataSource"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#DataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "dataSource"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#DataSource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://purl.org/dc/elements/1.1/source"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Marks the provenance of a DataObject, what source does a data object come from."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#dataSource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#depends",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "depends"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "depends"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#DataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#relatedTo"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Dependency relation. A piece of content depends on another piece of data in order to be properly understood/used/interpreted."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#depends"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nie#domain_declared": [
+      {
+        "@value": "false"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#description",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "description"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "description"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://purl.org/dc/elements/1.1/description"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#description"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A textual description of the resource. This property may be used for any metadata fields that provide some meta-information or comment about a resource in the form of a passage of text. This property is not to be confused with nie:plainTextContent. Use more specific subproperties wherever possible."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#description"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#disclaimer",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "disclaimer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "disclaimer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#legal"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A disclaimer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#disclaimer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nie#domain_declared": [
+      {
+        "@value": "false"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#domain_declared",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#generator",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "generator"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "generator"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Software used to \"generate\" the contents. E.g. a word processor name."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#generator"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#generatorOption",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "generatorOption"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "generatorOption"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A common superproperty for all settings used by the generating software. This may include compression settings, algorithms, autosave, interlaced/non-interlaced etc. Note that this property has no range specified and therefore should not be used directly. Always use more specific properties."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#generatorOption"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nie#range_declared": [
+      {
+        "@value": "false"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#hasLogicalPart",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "hasLogicalPart"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "hasLogicalPart"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#isLogicalPartOf"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://purl.org/dc/terms/hasPart"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Generic property used to express 'logical' containment relationships between InformationElements. NIE extensions are encouraged to provide more specific subproperties of this one. It is advisable for actual instances of InformationElement to use those specific subproperties. Note the difference between 'physical' containment (hasPart) and logical containment (hasLogicalPart)"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasLogicalPart"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#hasPart",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "hasPart"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "hasPart"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#DataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#relatedTo"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#isPartOf"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://purl.org/dc/terms/hasPart"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Generic property used to express 'physical' containment relationships between DataObjects. NIE extensions are encouraged to provide more specific subproperties of this one. It is advisable for actual instances of DataObjects to use those specific subproperties. Note to the developers: Please be aware of the distinction between containment relation and provenance. The hasPart relation models physical containment, an InformationElement (a nmo:Message) can have a 'physical' part (an nfo:Attachment).  Also, please note the difference between physical containment (hasPart) and logical containment (hasLogicalPart) the former has more strict meaning. They may occur independently of each other."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#hasPart"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nie#source_property_type": [
+      {
+        "@value": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nie#userVisible": [
+      {
+        "@value": "false"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#htmlContent",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "html content"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "htmlContent"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The HTML content of an information element. This property can be used to store text including formatting in a generic fashion."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#htmlContent"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#identifier",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "identifier"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "identifier"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://purl.org/dc/elements/1.1/identifier"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#identifier"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "An unambiguous reference to the InformationElement within a given context. Recommended best practice is to identify the resource by means of a string conforming to a formal identification system."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#identifier"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#informationElementDate",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "informationElementDate"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "informationElementDate"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Datetime"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://purl.org/dc/elements/1.1/date"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A point or period of time associated with an event in the lifecycle of an Information Element. A common superproperty for all date-related properties of InformationElements in the NIE Framework."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#informationElementDate"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#interpretedAs",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "interpretedAs"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#DataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "interpretedAs"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#isStoredAs"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Links the DataObject with the InformationElement it is interpreted as."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#interpretedAs"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#isLogicalPartOf",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "isLogicalPartOf"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "isLogicalPartOf"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#hasLogicalPart"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://purl.org/dc/terms/isPartOf"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Generic property used to express 'logical' containment relationships between DataObjects. NIE extensions are encouraged to provide more specific subproperties of this one. It is advisable for actual instances of InformationElement to use those specific subproperties. Note the difference between 'physical' containment (isPartOf) and logical containment (isLogicalPartOf)"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#isLogicalPartOf"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nie#source_property_type": [
+      {
+        "@value": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#isPartOf",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "isPartOf"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#DataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "isPartOf"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#hasPart"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://purl.org/dc/terms/isPartOf"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Generic property used to express containment relationships between DataObjects. NIE extensions are encouraged to provide more specific subproperties of this one. It is advisable for actual instances of DataObjects to use those specific subproperties. Note to the developers: Please be aware of the distinction between containment relation and provenance. The isPartOf relation models physical containment, a nie:DataObject (e.g. an nfo:Attachment) is a 'physical' part of an nie:InformationElement (a nmo:Message). Also, please note the difference between physical containment (isPartOf) and logical containment (isLogicalPartOf) the former has more strict meaning. They may occur independently of each other."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#isPartOf"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nie#source_property_type": [
+      {
+        "@value": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#FunctionalProperty"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nie#userVisible": [
+      {
+        "@value": "false"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#isStoredAs",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "isStoredAs"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "isStoredAs"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#DataObject"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#interpretedAs"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Links the information element with the DataObject it is stored in."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#isStoredAs"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#keyword",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "keyword"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "keyword"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Adapted DublinCore: The topic of the content of the resource, as keyword. No sentences here. Recommended best practice is to select a value from a controlled vocabulary or formal classification scheme. "
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#keyword"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#language",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "language"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "language"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://purl.org/dc/elements/1.1/language"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Language the InformationElement is expressed in. This property applies to the data object in its entirety. If the data object is divisible into parts expressed in multiple languages - more specific properties should be used. Users are encouraged to use the two-letter code specified in the RFC 3066"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#language"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#lastModified",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "lastModified"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#DataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "lastModified"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Datetime"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#modified"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://purl.org/dc/elements/1.1/date"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#lastModified"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Last modification date of the DataObject. Note that this date refers to the modification of the DataObject itself (i.e. the physical representation). Compare with nie:contentLastModified."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#lastModified"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#lastRefreshed",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "lastRefreshed"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#DataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "lastRefreshed"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Datetime"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://purl.org/dc/elements/1.1/date"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Date when information about this data object was retrieved (for the first time) or last refreshed from the data source. This property is important for metadata extraction applications that don't receive any notifications of changes in the data source and have to poll it regularly. This may lead to information becoming out of date. In these cases this property may be used to determine the age of data, which is an important element of it's dependability. "
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#lastRefreshed"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#legal",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "legal"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "legal"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://purl.org/dc/elements/1.1/rights"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A common superproperty for all properties that point at legal information about an Information Element"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#legal"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#license",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "license"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "license"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#legal"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://purl.org/dc/terms/license"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Terms and intellectual property rights licensing conditions."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#license"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nie#domain_declared": [
+      {
+        "@value": "false"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#licenseType",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "licenseType"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "licenseType"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#legal"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The type of the license. Possible values for this field may include \"GPL\", \"BSD\", \"Creative Commons\" etc."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#licenseType"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nie#domain_declared": [
+      {
+        "@value": "false"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#links",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "links"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "links"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#DataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#relatedTo"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A linking relation. A piece of content links/mentions a piece of data"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#links"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#mimeType",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "mimeType"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "mimeType"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The mime type of the resource, if available. Example: \"text/plain\". See http://www.iana.org/assignments/media-types/. This property applies to data objects that can be described with one mime type. In cases where the object as a whole has one mime type, while it's parts have other mime types, or there is no mime type that can be applied to the object as a whole, but some parts of the content have mime types - use more specific properties."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#mimeType"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#modified",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "modified"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#DataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "modified"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Datetime"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Date the DataObject was changed in any way.  Note that this date refers to the modification of the DataObject itself (i.e. the physical representation). Compare with nie:contentModified."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#modified"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#plainTextContent",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "plainTextContent"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "plainTextContent"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Plain-text representation of the content of a InformationElement with all markup removed. The main purpose of this property is full-text indexing and search. Its exact content is considered application-specific. The user can make no assumptions about what is and what is not contained within. Applications should use more specific properties wherever possible."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#plainTextContent"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#range_declared",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#range_term",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#relatedTo",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "relatedTo"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "relatedTo"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#DataObject"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://purl.org/dc/elements/1.1/relation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A common superproperty for all relations between a piece of content and other pieces of data (which may be interpreted as other pieces of content)."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#relatedTo"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#rootElementOf",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "rootElementOf"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "rootElementOf"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#DataSource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "DataObjects extracted from a single data source are organized into a containment tree. This property links the root of that tree with the datasource it has been extracted from"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#rootElementOf"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#source_file",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#source_property_type",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#subject",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "subject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "subject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://purl.org/dc/elements/1.1/subject"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "An overall topic of the content of a InformationElement"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#subject"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#title",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "title"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "title"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://purl.org/dc/elements/1.1/title"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#prefLabel"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Name given to an InformationElement"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#title"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#upstream_package",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#upstream_version",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#url",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "url"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#DataObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "url"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "URL of a DataObject. It points to the location of the object. A typial usage is FileDataObject. In cases where creating a simple file:// or http:// URL for a file is difficult (e.g. for files inside compressed archives) the applications are encouraged to use conventions defined by Apache Commons VFS Project at http://jakarta.apache.org/  commons/ vfs/ filesystems.html."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#url"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nie#source_property_type": [
+      {
+        "@value": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#userVisible",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nie#version",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "version"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "version"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://purl.org/dc/terms/hasVersion"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The current version of the given data object. Exact semantics is unspecified at this level. Use more specific subproperties if needed."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2007/01/19/nie#version"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie"
+      }
+    ]
+  }
+]

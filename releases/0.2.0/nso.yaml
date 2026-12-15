@@ -1,0 +1,69 @@
+id: https://w3id.org/semanticdesktop/nso
+name: nso
+title: NSO vocabulary
+description: The NSO vocabulary, adapted from its upstream source.
+version: 0.2.0
+license: 'BSD-style terms of the upstream LICENSE (upstream offers BSD-style or CC BY-SA 3.0):
+  https://semanticdesktop.link/licence/'
+source: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nso/nso.trig.in
+annotations:
+  source_file: sources/v011_nso.trig.in
+  upstream_package: shared-desktop-ontologies
+  upstream_version: 0.11.0-1
+see_also:
+- https://oscaf.sourceforge.net/nso.html
+prefixes:
+  linkml: https://w3id.org/linkml/
+  nso: https://w3id.org/semanticdesktop/nso#
+  legacy_nso: http://www.semanticdesktop.org/ontologies/2009/11/08/nso#
+default_prefix: nso
+default_range: string
+imports:
+- linkml:types
+- base
+slots:
+  sharedWithContact:
+    title: shared with contact
+    description: "The subject resource is shared with the object contact. \nThe resource and\
+      \ its subresources are transferred to the receiver.\nAn existing sharedWithContact relation\
+      \ implies that updates on the resource should be transferred to the contact. \nThe contact\
+      \ may ask for updates actively, then the sharing party's software should send a new\
+      \ copy of the shared resource to the contact.\nDomain should be either a nie:InformationElement\
+      \ or a pimo:Thing but no DataObject. This includes ncal:Event instances and other resources\
+      \ we find on a desktop.\nDataObjects are the specific binary stream where an Information\
+      \ Element is stored, and can't be shared because the recipient will form a new binary\
+      \ stream to store the data object. \nAs there is no superclass of both nie:InformationElement\
+      \ and pimo:Thing, the domain is rdfs:Resource. \nOne resource can be shared to multiple\
+      \ contacts, the cardinality is 0..n. "
+    slot_uri: nso:sharedWithContact
+    exact_mappings:
+    - legacy_nso:sharedWithContact
+    range: Resource
+    multivalued: true
+    required: false
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+      range_term: https://w3id.org/semanticdesktop/nco#Contact
+  sharedWithGroup:
+    title: shared with group
+    description: "The subject resource is shared with all contacts belonging to the object\
+      \ contact group. \nThe resource and its subresources are transferred to the receivers.\n\
+      An existing sharedWithGroup relation implies that updates on the resource should be\
+      \ transferred to the members belonging to the group. \nThe contact may ask for updates\
+      \ actively, then the sharing party's software should send a new copy of the shared resource\
+      \ to the contact.\nDomain should be either a nie:InformationElement or a pimo:Thing\
+      \ but no DataObject. This includes ncal:Event instances and other resources we find\
+      \ on a desktop.\nDataObjects are the specific binary stream where an Information Element\
+      \ is stored, and can't be shared because the recipient will form a new binary stream\
+      \ to store the data object. \nAs there is no superclass of both nie:InformationElement\
+      \ and pimo:Thing, the domain is rdfs:Resource. \nOne resource can be shared to multiple\
+      \ contact groups, the cardinality is 0..n. "
+    slot_uri: nso:sharedWithGroup
+    exact_mappings:
+    - legacy_nso:sharedWithGroup
+    range: Resource
+    multivalued: true
+    required: false
+    annotations:
+      domain_term: http://www.w3.org/2000/01/rdf-schema#Resource
+      range_term: https://w3id.org/semanticdesktop/nco#ContactGroup

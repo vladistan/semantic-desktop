@@ -1,0 +1,637 @@
+# Copyright 2007, NEPOMUK Consortium
+# Copyright 2007-2009, DFKI
+# Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+# Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+# Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+# Copyright 2010, Andrew Lake <jamboarder@yahoo.com>
+# Licence: https://semanticdesktop.link/licence/
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix legacy_nie: <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#> .
+@prefix linkml: <https://w3id.org/linkml/> .
+@prefix nie: <https://w3id.org/semanticdesktop/nie#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+dcterms:source a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty .
+
+pav:version a owl:AnnotationProperty .
+
+skos:broadMatch a owl:AnnotationProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:exactMatch a owl:AnnotationProperty .
+
+skos:inScheme a owl:AnnotationProperty .
+
+<https://w3id.org/semanticdesktop/base#XsdDuration> a owl:Class,
+        linkml:TypeDefinition ;
+    rdfs:subClassOf linkml:String .
+
+nie:comment a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "comment" ;
+    dcterms:title "comment" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range linkml:String ;
+    skos:definition "A user comment about an InformationElement." ;
+    skos:exactMatch legacy_nie:comment ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:copyright a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "copyright" ;
+    dcterms:title "copyright" ;
+    rdfs:range linkml:String ;
+    rdfs:subPropertyOf nie:legal ;
+    skos:broadMatch dcterms:accessRights ;
+    skos:definition "Content copyright" ;
+    skos:exactMatch legacy_nie:copyright ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> ;
+    nie:domain_declared "false" .
+
+nie:coreGraph a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "coreGraph" ;
+    dcterms:title "coreGraph" ;
+    rdfs:domain nie:DataObject ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "Connects the data object with the graph that contains information about it. Deprecated in favor of a more generic nao:isDataGraphFor." ;
+    skos:exactMatch legacy_nie:coreGraph ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> ;
+    nie:range_term "https://w3id.org/semanticdesktop/nrl#InstanceBase" .
+
+nie:depends a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "depends" ;
+    dcterms:title "depends" ;
+    rdfs:range nie:DataObject ;
+    rdfs:subPropertyOf nie:relatedTo ;
+    skos:definition "Dependency relation. A piece of content depends on another piece of data in order to be properly understood/used/interpreted." ;
+    skos:exactMatch legacy_nie:depends ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> ;
+    nie:domain_declared "false" .
+
+nie:description a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "description" ;
+    dcterms:title "description" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range linkml:String ;
+    skos:broadMatch dc:description,
+        <https://w3id.org/semanticdesktop/nao#description> ;
+    skos:definition "A textual description of the resource. This property may be used for any metadata fields that provide some meta-information or comment about a resource in the form of a passage of text. This property is not to be confused with nie:plainTextContent. Use more specific subproperties wherever possible." ;
+    skos:exactMatch legacy_nie:description ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:disclaimer a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "disclaimer" ;
+    dcterms:title "disclaimer" ;
+    rdfs:range linkml:String ;
+    rdfs:subPropertyOf nie:legal ;
+    skos:definition "A disclaimer" ;
+    skos:exactMatch legacy_nie:disclaimer ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> ;
+    nie:domain_declared "false" .
+
+nie:domain_declared a owl:AnnotationProperty .
+
+nie:generator a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "generator" ;
+    dcterms:title "generator" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range linkml:String ;
+    skos:definition "Software used to \"generate\" the contents. E.g. a word processor name." ;
+    skos:exactMatch legacy_nie:generator ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:generatorOption a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "generatorOption" ;
+    dcterms:title "generatorOption" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "A common superproperty for all settings used by the generating software. This may include compression settings, algorithms, autosave, interlaced/non-interlaced etc. Note that this property has no range specified and therefore should not be used directly. Always use more specific properties." ;
+    skos:exactMatch legacy_nie:generatorOption ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> ;
+    nie:range_declared "false" .
+
+nie:identifier a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "identifier" ;
+    dcterms:title "identifier" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range linkml:String ;
+    skos:broadMatch dc:identifier,
+        <https://w3id.org/semanticdesktop/nao#identifier> ;
+    skos:definition "An unambiguous reference to the InformationElement within a given context. Recommended best practice is to identify the resource by means of a string conforming to a formal identification system." ;
+    skos:exactMatch legacy_nie:identifier ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:keyword a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "keyword" ;
+    dcterms:title "keyword" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range linkml:String ;
+    skos:definition "Adapted DublinCore: The topic of the content of the resource, as keyword. No sentences here. Recommended best practice is to select a value from a controlled vocabulary or formal classification scheme. " ;
+    skos:exactMatch legacy_nie:keyword ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:license a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "license" ;
+    dcterms:title "license" ;
+    rdfs:range linkml:String ;
+    rdfs:subPropertyOf nie:legal ;
+    skos:broadMatch dcterms:license ;
+    skos:definition "Terms and intellectual property rights licensing conditions." ;
+    skos:exactMatch legacy_nie:license ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> ;
+    nie:domain_declared "false" .
+
+nie:licenseType a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "licenseType" ;
+    dcterms:title "licenseType" ;
+    rdfs:range linkml:String ;
+    rdfs:subPropertyOf nie:legal ;
+    skos:definition "The type of the license. Possible values for this field may include \"GPL\", \"BSD\", \"Creative Commons\" etc." ;
+    skos:exactMatch legacy_nie:licenseType ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> ;
+    nie:domain_declared "false" .
+
+nie:links a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "links" ;
+    dcterms:title "links" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range nie:DataObject ;
+    rdfs:subPropertyOf nie:relatedTo ;
+    skos:definition "A linking relation. A piece of content links/mentions a piece of data" ;
+    skos:exactMatch legacy_nie:links ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:range_declared a owl:AnnotationProperty .
+
+nie:range_term a owl:AnnotationProperty .
+
+nie:rootElementOf a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "rootElementOf" ;
+    dcterms:title "rootElementOf" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range nie:DataSource ;
+    skos:definition "DataObjects extracted from a single data source are organized into a containment tree. This property links the root of that tree with the datasource it has been extracted from" ;
+    skos:exactMatch legacy_nie:rootElementOf ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:source_file a owl:AnnotationProperty .
+
+nie:source_property_type a owl:AnnotationProperty .
+
+nie:subject a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "subject" ;
+    dcterms:title "subject" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range linkml:String ;
+    skos:broadMatch dc:subject ;
+    skos:definition "An overall topic of the content of a InformationElement" ;
+    skos:exactMatch legacy_nie:subject ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:upstream_package a owl:AnnotationProperty .
+
+nie:upstream_version a owl:AnnotationProperty .
+
+nie:userVisible a owl:AnnotationProperty .
+
+nie:version a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "version" ;
+    dcterms:title "version" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range linkml:String ;
+    skos:broadMatch dcterms:hasVersion ;
+    skos:definition "The current version of the given data object. Exact semantics is unspecified at this level. Use more specific subproperties if needed." ;
+    skos:exactMatch legacy_nie:version ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+dcterms:license a owl:AnnotationProperty .
+
+<https://w3id.org/semanticdesktop/base#id> a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "id" ;
+    rdfs:range linkml:Uriorcurie ;
+    skos:definition "Identifier of a resource." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/base> .
+
+nie:byteSize a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "byteSize" ;
+    dcterms:title "byteSize" ;
+    rdfs:domain nie:DataObject ;
+    rdfs:range linkml:Integer ;
+    skos:definition "The overall size of the data object in bytes. That means the space taken by the DataObject in its container, and not the size of the content that is of interest to the user. For cases where the content size is different (e.g. in compressed files the content is larger, in messages the content excludes headings and is smaller) use more specific properties, not necessarily subproperties of this one." ;
+    skos:exactMatch legacy_nie:byteSize ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:characterSet a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "characterSet" ;
+    dcterms:title "characterSet" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range linkml:String ;
+    skos:definition "Characterset in which the content of the InformationElement was created. Example: ISO-8859-1, UTF-8. One of the registered character sets at http://www.iana.org/assignments/character-sets. This characterSet is used to interpret any textual parts of the content. If more than one characterSet is used within one data object, use more specific properties." ;
+    skos:exactMatch legacy_nie:characterSet ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:contentCreated a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "contentCreated" ;
+    dcterms:title "contentCreated" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range linkml:Datetime ;
+    rdfs:subPropertyOf nie:contentModified,
+        nie:informationElementDate ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nao#created> ;
+    skos:definition "The date of the content creation. This may not necessarily be equal to the date when the DataObject (i.e. the physical representation) itself was created. Compare with nie:created property." ;
+    skos:exactMatch legacy_nie:contentCreated ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:contentLastModified a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "contentLastModified" ;
+    dcterms:title "contentLastModified" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range linkml:Datetime ;
+    rdfs:subPropertyOf nie:contentModified,
+        nie:informationElementDate ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nao#lastModified> ;
+    skos:definition "The date of the last modification of the original content (not its corresponding DataObject or local copy). Compare with nie:lastModified." ;
+    skos:exactMatch legacy_nie:contentLastModified ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:contentSize a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "contentSize" ;
+    dcterms:title "contentSize" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range linkml:Integer ;
+    skos:definition "The size of the content. This property can be used whenever the size of the content of an InformationElement differs from the size of the DataObject. (e.g. because of compression, encoding, encryption or any other representation issues). The contentSize in expressed in bytes." ;
+    skos:exactMatch legacy_nie:contentSize ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:created a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "created" ;
+    dcterms:title "created" ;
+    rdfs:domain nie:DataObject ;
+    rdfs:range linkml:Datetime ;
+    rdfs:subPropertyOf nie:modified ;
+    skos:broadMatch dcterms:created,
+        <https://w3id.org/semanticdesktop/nao#created> ;
+    skos:definition "Date of creation of the DataObject. Note that this date refers to the creation of the DataObject itself (i.e. the physical representation). Compare with nie:contentCreated." ;
+    skos:exactMatch legacy_nie:created ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:dataSource a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "dataSource" ;
+    dcterms:title "dataSource" ;
+    rdfs:domain nie:DataObject ;
+    rdfs:range nie:DataSource ;
+    skos:broadMatch dc:source ;
+    skos:definition "Marks the provenance of a DataObject, what source does a data object come from." ;
+    skos:exactMatch legacy_nie:dataSource ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:hasLogicalPart a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "hasLogicalPart" ;
+    dcterms:title "hasLogicalPart" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range nie:InformationElement ;
+    owl:inverseOf nie:isLogicalPartOf ;
+    skos:broadMatch dcterms:hasPart ;
+    skos:definition "Generic property used to express 'logical' containment relationships between InformationElements. NIE extensions are encouraged to provide more specific subproperties of this one. It is advisable for actual instances of InformationElement to use those specific subproperties. Note the difference between 'physical' containment (hasPart) and logical containment (hasLogicalPart)" ;
+    skos:exactMatch legacy_nie:hasLogicalPart ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:hasPart a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "hasPart" ;
+    dcterms:title "hasPart" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range nie:DataObject ;
+    rdfs:subPropertyOf nie:relatedTo ;
+    owl:inverseOf nie:isPartOf ;
+    skos:broadMatch dcterms:hasPart ;
+    skos:definition "Generic property used to express 'physical' containment relationships between DataObjects. NIE extensions are encouraged to provide more specific subproperties of this one. It is advisable for actual instances of DataObjects to use those specific subproperties. Note to the developers: Please be aware of the distinction between containment relation and provenance. The hasPart relation models physical containment, an InformationElement (a nmo:Message) can have a 'physical' part (an nfo:Attachment).  Also, please note the difference between physical containment (hasPart) and logical containment (hasLogicalPart) the former has more strict meaning. They may occur independently of each other." ;
+    skos:exactMatch legacy_nie:hasPart ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> ;
+    nie:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty" ;
+    nie:userVisible "false" .
+
+nie:htmlContent a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "htmlContent" ;
+    dcterms:title "html content" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range linkml:String ;
+    skos:definition "The HTML content of an information element. This property can be used to store text including formatting in a generic fashion." ;
+    skos:exactMatch legacy_nie:htmlContent ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:interpretedAs a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "interpretedAs" ;
+    dcterms:title "interpretedAs" ;
+    rdfs:domain nie:DataObject ;
+    rdfs:range nie:InformationElement ;
+    owl:inverseOf nie:isStoredAs ;
+    skos:definition "Links the DataObject with the InformationElement it is interpreted as." ;
+    skos:exactMatch legacy_nie:interpretedAs ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:isLogicalPartOf a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "isLogicalPartOf" ;
+    dcterms:title "isLogicalPartOf" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range nie:InformationElement ;
+    owl:inverseOf nie:hasLogicalPart ;
+    skos:broadMatch dcterms:isPartOf ;
+    skos:definition "Generic property used to express 'logical' containment relationships between DataObjects. NIE extensions are encouraged to provide more specific subproperties of this one. It is advisable for actual instances of InformationElement to use those specific subproperties. Note the difference between 'physical' containment (isPartOf) and logical containment (isLogicalPartOf)" ;
+    skos:exactMatch legacy_nie:isLogicalPartOf ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> ;
+    nie:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nie:isPartOf a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "isPartOf" ;
+    dcterms:title "isPartOf" ;
+    rdfs:domain nie:DataObject ;
+    rdfs:range nie:InformationElement ;
+    owl:inverseOf nie:hasPart ;
+    skos:broadMatch dcterms:isPartOf ;
+    skos:definition "Generic property used to express containment relationships between DataObjects. NIE extensions are encouraged to provide more specific subproperties of this one. It is advisable for actual instances of DataObjects to use those specific subproperties. Note to the developers: Please be aware of the distinction between containment relation and provenance. The isPartOf relation models physical containment, a nie:DataObject (e.g. an nfo:Attachment) is a 'physical' part of an nie:InformationElement (a nmo:Message). Also, please note the difference between physical containment (isPartOf) and logical containment (isLogicalPartOf) the former has more strict meaning. They may occur independently of each other." ;
+    skos:exactMatch legacy_nie:isPartOf ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> ;
+    nie:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#FunctionalProperty" ;
+    nie:userVisible "false" .
+
+nie:isStoredAs a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "isStoredAs" ;
+    dcterms:title "isStoredAs" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range nie:DataObject ;
+    owl:inverseOf nie:interpretedAs ;
+    skos:definition "Links the information element with the DataObject it is stored in." ;
+    skos:exactMatch legacy_nie:isStoredAs ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:language a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "language" ;
+    dcterms:title "language" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range linkml:String ;
+    skos:broadMatch dc:language ;
+    skos:definition "Language the InformationElement is expressed in. This property applies to the data object in its entirety. If the data object is divisible into parts expressed in multiple languages - more specific properties should be used. Users are encouraged to use the two-letter code specified in the RFC 3066" ;
+    skos:exactMatch legacy_nie:language ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:lastModified a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "lastModified" ;
+    dcterms:title "lastModified" ;
+    rdfs:domain nie:DataObject ;
+    rdfs:range linkml:Datetime ;
+    rdfs:subPropertyOf nie:modified ;
+    skos:broadMatch dc:date,
+        <https://w3id.org/semanticdesktop/nao#lastModified> ;
+    skos:definition "Last modification date of the DataObject. Note that this date refers to the modification of the DataObject itself (i.e. the physical representation). Compare with nie:contentLastModified." ;
+    skos:exactMatch legacy_nie:lastModified ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:lastRefreshed a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "lastRefreshed" ;
+    dcterms:title "lastRefreshed" ;
+    rdfs:domain nie:DataObject ;
+    rdfs:range linkml:Datetime ;
+    skos:broadMatch dc:date ;
+    skos:definition "Date when information about this data object was retrieved (for the first time) or last refreshed from the data source. This property is important for metadata extraction applications that don't receive any notifications of changes in the data source and have to poll it regularly. This may lead to information becoming out of date. In these cases this property may be used to determine the age of data, which is an important element of it's dependability. " ;
+    skos:exactMatch legacy_nie:lastRefreshed ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:mimeType a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "mimeType" ;
+    dcterms:title "mimeType" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range linkml:String ;
+    skos:definition "The mime type of the resource, if available. Example: \"text/plain\". See http://www.iana.org/assignments/media-types/. This property applies to data objects that can be described with one mime type. In cases where the object as a whole has one mime type, while it's parts have other mime types, or there is no mime type that can be applied to the object as a whole, but some parts of the content have mime types - use more specific properties." ;
+    skos:exactMatch legacy_nie:mimeType ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:plainTextContent a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "plainTextContent" ;
+    dcterms:title "plainTextContent" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range linkml:String ;
+    skos:definition "Plain-text representation of the content of a InformationElement with all markup removed. The main purpose of this property is full-text indexing and search. Its exact content is considered application-specific. The user can make no assumptions about what is and what is not contained within. Applications should use more specific properties wherever possible." ;
+    skos:exactMatch legacy_nie:plainTextContent ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:title a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "title" ;
+    dcterms:title "title" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range linkml:String ;
+    skos:broadMatch dc:title,
+        <https://w3id.org/semanticdesktop/nao#prefLabel> ;
+    skos:definition "Name given to an InformationElement" ;
+    skos:exactMatch legacy_nie:title ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:url a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "url" ;
+    dcterms:title "url" ;
+    rdfs:domain nie:DataObject ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "URL of a DataObject. It points to the location of the object. A typial usage is FileDataObject. In cases where creating a simple file:// or http:// URL for a file is difficult (e.g. for files inside compressed archives) the applications are encouraged to use conventions defined by Apache Commons VFS Project at http://jakarta.apache.org/  commons/ vfs/ filesystems.html." ;
+    skos:exactMatch legacy_nie:url ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> ;
+    nie:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty" .
+
+nie:contentModified a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "contentModified" ;
+    dcterms:title "modified" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range linkml:Datetime ;
+    skos:definition "The date of a modification of the original content (not its corresponding DataObject or local copy). Compare with nie:modified." ;
+    skos:exactMatch legacy_nie:contentModified ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:informationElementDate a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "informationElementDate" ;
+    dcterms:title "informationElementDate" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range linkml:Datetime ;
+    skos:broadMatch dc:date ;
+    skos:definition "A point or period of time associated with an event in the lifecycle of an Information Element. A common superproperty for all date-related properties of InformationElements in the NIE Framework." ;
+    skos:exactMatch legacy_nie:informationElementDate ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:modified a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "modified" ;
+    dcterms:title "modified" ;
+    rdfs:domain nie:DataObject ;
+    rdfs:range linkml:Datetime ;
+    skos:definition "Date the DataObject was changed in any way.  Note that this date refers to the modification of the DataObject itself (i.e. the physical representation). Compare with nie:contentModified." ;
+    skos:exactMatch legacy_nie:modified ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:DataSource a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "DataSource" ;
+    dcterms:title "DataSource" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "A superclass for all entities from which DataObjects can be extracted. Each entity represents a native application or some other system that manages information that may be of interest to the user of the Semantic Desktop. Subclasses may include FileSystems, Mailboxes, Calendars, websites etc. The exact choice of subclasses and their properties is considered application-specific. Each data extraction application is supposed to provide it's own DataSource ontology. Such an ontology should contain supported data source types coupled with properties necessary for the application to gain access to the data sources.  (paths, urls, passwords  etc...)" ;
+    skos:exactMatch legacy_nie:DataSource,
+        nie:DataSource ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:relatedTo a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "relatedTo" ;
+    dcterms:title "relatedTo" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range nie:DataObject ;
+    skos:broadMatch dc:relation ;
+    skos:definition "A common superproperty for all relations between a piece of content and other pieces of data (which may be interpreted as other pieces of content)." ;
+    skos:exactMatch legacy_nie:relatedTo ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:legal a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "legal" ;
+    dcterms:title "legal" ;
+    rdfs:domain nie:InformationElement ;
+    rdfs:range linkml:String ;
+    skos:broadMatch dc:rights ;
+    skos:definition "A common superproperty for all properties that point at legal information about an Information Element" ;
+    skos:exactMatch legacy_nie:legal ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+rdfs:Resource a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Resource" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty <https://w3id.org/semanticdesktop/base#id> ] ;
+    skos:definition "Anything that has an identifier; the root of every module." ;
+    skos:exactMatch <https://w3id.org/semanticdesktop/base#Resource> ;
+    skos:inScheme <https://w3id.org/semanticdesktop/base> .
+
+nie:DataObject a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "DataObject" ;
+    dcterms:title "DataObject" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nie:url ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nie:lastModified ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nie:lastRefreshed ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty nie:dataSource ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nie:byteSize ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nie:created ],
+        rdfs:Resource ;
+    skos:definition "A unit of data that is created, annotated and processed on the user desktop. It represents a native structure the user works with. The usage of the term 'native' is important. It means that a DataObject can be directly mapped to a data structure maintained by a native application. This may be a file, a set of files or a part of a file. The granularity depends on the user. This class is not intended to be instantiated by itself. Use more specific subclasses." ;
+    skos:exactMatch legacy_nie:DataObject,
+        nie:DataObject ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+nie:InformationElement a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "InformationElement" ;
+    dcterms:title "InformationElement" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nie:title ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nie:characterSet ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nie:contentLastModified ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nie:htmlContent ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nie:plainTextContent ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nie:language ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nie:mimeType ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nie:contentCreated ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nie:contentSize ],
+        rdfs:Resource ;
+    skos:definition "A unit of content the user works with. This is a superclass for all interpretations of a DataObject." ;
+    skos:exactMatch legacy_nie:InformationElement,
+        nie:InformationElement ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nie> .
+
+<https://w3id.org/semanticdesktop/nie> a owl:Ontology ;
+    rdfs:label "nie" ;
+    dcterms:license <https://semanticdesktop.link/licence/> ;
+    dcterms:rights """Copyright 2007, NEPOMUK Consortium
+Copyright 2007-2009, DFKI
+Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+Copyright 2010, Andrew Lake <jamboarder@yahoo.com>""" ;
+    dcterms:source <https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nie/nie.trig.in> ;
+    dcterms:title "NIE vocabulary" ;
+    pav:version "0.2.0" ;
+    rdfs:seeAlso <https://oscaf.sourceforge.net/nie.html> ;
+    skos:definition "The NIE vocabulary, adapted from its upstream source." ;
+    nie:source_file "sources/v011_nie.trig.in" ;
+    nie:upstream_package "shared-desktop-ontologies" ;
+    nie:upstream_version "0.11.0-1" .
+
