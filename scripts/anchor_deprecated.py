@@ -1,8 +1,10 @@
-"""Give each struck-through heading the anchor that links to its class use.
+"""Repair a generated data dictionary page.
 
 Usage: anchor_deprecated.py <page.md>...
 The data dictionary generator marks a deprecated class in its heading. That text
 changes the heading's anchor, so links to the class name find no target.
+A module without classes gets a class diagram with no line, which the diagram
+server refuses; that section is dropped.
 """
 
 import re
@@ -10,6 +12,8 @@ import sys
 from pathlib import Path
 
 HEADING = re.compile(r"^(#+ ~~(\w+)~~ _\(deprecated\)_)$", re.MULTILINE)
+
+EMPTY_DIAGRAM = "## Class Diagram\n\n```mermaid\nclassDiagram\n```\n\n"
 
 
 def anchored(text):
@@ -20,7 +24,8 @@ def main(argv):
     # A build step with a plain file list, so no CLI framework dependency.
     for name in argv:
         page = Path(name)
-        page.write_text(anchored(page.read_text(encoding="utf-8")), encoding="utf-8")
+        text = page.read_text(encoding="utf-8").replace(EMPTY_DIAGRAM, "")
+        page.write_text(anchored(text), encoding="utf-8")
     return 0
 
 

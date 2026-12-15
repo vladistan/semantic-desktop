@@ -34,12 +34,6 @@ def locate(url, codes):
     return code, folder
 
 
-def unmodelled(groups, upstream):
-    """Return the upstream vocabularies that no switcher group lists."""
-    listed = names(groups)
-    return {code.upper(): name for code, name in upstream.items() if code not in listed}
-
-
 def navigation(url, extra):
     """Return the template values for a page; the switcher keeps the page type."""
     groups = extra["vocabularies"]
@@ -58,7 +52,6 @@ def navigation(url, extra):
     heading = f"{code.upper()} · {found[code]}" if code else ""
     return {
         "switcher": switcher,
-        "unmodelled": unmodelled(groups, extra["upstream_vocabularies"]),
         "page_links": pages,
         "vocabulary": heading,
     }

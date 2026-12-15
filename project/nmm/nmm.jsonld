@@ -1,0 +1,2759 @@
+[
+  {
+    "@id": "_:cb1b3919bab020b6bf24564e7491202f532012dba4d15e62f1238500a0ad304f738",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#episodeNumber"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb1bfdbd2661e1ed51adbedd5a0a05015c239ba619cdd82ebdcf7a1c572974671f6",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#season"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb1d375b0fa35b2e7bf631a0f21fdba16113487e097811c5ba8bd7f7ee6258a3eb0",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#trackPeakGain"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb1d9818ab248ce184113e57315ccbf8c355ffbc7e1b082c5ee99f26cdb35d4de39",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#musicBrainzTrackID"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb1df37f7747de90449b519a267c30add0d6a06a7ce9937018cb02fc947f26c79f4",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#setNumber"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb1e6fe2efa2ff1980bc601a9211e596c9ee1c7fcfed129d1cc2ba87dacf9e6a7ab",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#cardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/base#id"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb2276097f3d82b6effac2088f47c67d8ce2df0bf8128c0fa0e1e2c92feb884275e",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#series"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb22ebabb923273786b6431ea7e2d2471f867f3be36b489462f3d12c7795a597648",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#trackGain"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb24f0e5ac83cf311ea961155e5c886305528bed51deb2dd8ec15f44dc832f8bf8a",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#albumGain"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb25274fc1f5e99c713851900c4048051055e25441308dd327966fc4b426c605d32",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#albumTrackCount"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb25440fbabaeb77b143bd81813cf2457bb1d28ebb4fa87895f6f0210373ba865e1",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#musicBrainzAlbumID"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb26be31bf1684109cdff174da329e529fa368f7cb0ca5de3adb1651ac2e9c674ff",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#isPartOfSeason"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb28debfc790d11be3bd4a5426a86ad553bd0a504e5b255113e2bb534b32483e806",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#musicAlbum"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb2a8b5a9620c42ed83786edb4070fc660b2ec624241d68ed65e8601728dc75c578",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#trackNumber"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb2acd63119c43ae0134de7b5d5518147fe9e98f8675facc119d83200df94880e3a",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#setSize"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb2da999dc323b52208d81645f9dc3e903bb89fae7b73c7ec3db62947060d6c26a1",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#cardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#seasonNumber"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb2e102b2aac20b022032128bafe6493024b5ad9efc1587b5bd57dfa5707889a0c2",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#internationalStandardRecordingCode"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb2eca7bd7cd547586f5758caacd5ae19516f634078f10ef58202d8dba6de82b217",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#cardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#seasonOf"
+      }
+    ]
+  },
+  {
+    "@id": "_:cb31cb09e2083fed596e8ea002b044f1b3ccbc0b79f7cd906b84432b81bf6809312",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#albumPeakGain"
+      }
+    ]
+  },
+  {
+    "@id": "http://www.w3.org/2000/01/rdf-schema#Resource",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Resource"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb1e6fe2efa2ff1980bc601a9211e596c9ee1c7fcfed129d1cc2ba87dacf9e6a7ab"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Anything that has an identifier; the root of every module."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/base#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/base"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/base#XsdDuration",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/TypeDefinition"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/base#id",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "id"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Uriorcurie"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Identifier of a resource."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/base"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Ontology"
+    ],
+    "http://purl.org/dc/terms/license": [
+      {
+        "@id": "https://semanticdesktop.link/licence/"
+      }
+    ],
+    "http://purl.org/dc/terms/rights": [
+      {
+        "@value": "Copyright 2007, NEPOMUK Consortium\nCopyright 2007-2009, DFKI\nCopyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>\nCopyright 2009, Leo Sauermann <leo.sauermann@dfki.de>\nCopyright 2009-2012, Sebastian Trueg <trueg@kde.org>\nCopyright 2010, Andrew Lake <jamboarder@yahoo.com>"
+      }
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nmm/nmm.trig.in"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "NMM vocabulary"
+      }
+    ],
+    "http://purl.org/pav/version": [
+      {
+        "@value": "0.1.0"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "nmm"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "https://oscaf.sourceforge.net/nmm.html"
+      },
+      {
+        "@id": "https://semanticdesktop.link/original/oscaf/nmm.html"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The NMM vocabulary, adapted from its upstream source."
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#source_file": [
+      {
+        "@value": "sources/v011_nmm.trig.in"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#upstream_package": [
+      {
+        "@value": "shared-desktop-ontologies"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#upstream_version": [
+      {
+        "@value": "0.11.0-1"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#Movie",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "movie"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Movie"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Video"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A Movie"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#Movie"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#Movie"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#MusicAlbum",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "music album"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "MusicAlbum"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb24f0e5ac83cf311ea961155e5c886305528bed51deb2dd8ec15f44dc832f8bf8a"
+      },
+      {
+        "@id": "_:cb25274fc1f5e99c713851900c4048051055e25441308dd327966fc4b426c605d32"
+      },
+      {
+        "@id": "_:cb25440fbabaeb77b143bd81813cf2457bb1d28ebb4fa87895f6f0210373ba865e1"
+      },
+      {
+        "@id": "_:cb2acd63119c43ae0134de7b5d5518147fe9e98f8675facc119d83200df94880e3a"
+      },
+      {
+        "@id": "_:cb2e102b2aac20b022032128bafe6493024b5ad9efc1587b5bd57dfa5707889a0c2"
+      },
+      {
+        "@id": "_:cb31cb09e2083fed596e8ea002b044f1b3ccbc0b79f7cd906b84432b81bf6809312"
+      },
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#MediaList"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The music album as provided by the publisher. Not to be confused with media lists or collections."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#MusicAlbum"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#MusicAlbum"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#MusicPiece",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "music"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "MusicPiece"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb1d375b0fa35b2e7bf631a0f21fdba16113487e097811c5ba8bd7f7ee6258a3eb0"
+      },
+      {
+        "@id": "_:cb1d9818ab248ce184113e57315ccbf8c355ffbc7e1b082c5ee99f26cdb35d4de39"
+      },
+      {
+        "@id": "_:cb1df37f7747de90449b519a267c30add0d6a06a7ce9937018cb02fc947f26c79f4"
+      },
+      {
+        "@id": "_:cb22ebabb923273786b6431ea7e2d2471f867f3be36b489462f3d12c7795a597648"
+      },
+      {
+        "@id": "_:cb28debfc790d11be3bd4a5426a86ad553bd0a504e5b255113e2bb534b32483e806"
+      },
+      {
+        "@id": "_:cb2a8b5a9620c42ed83786edb4070fc660b2ec624241d68ed65e8601728dc75c578"
+      },
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Audio"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Used to assign music-specific properties such a BPM to video and audio"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#MusicPiece"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#MusicPiece"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#TVSeason",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "tv season"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "TVSeason"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb2da999dc323b52208d81645f9dc3e903bb89fae7b73c7ec3db62947060d6c26a1"
+      },
+      {
+        "@id": "_:cb2eca7bd7cd547586f5758caacd5ae19516f634078f10ef58202d8dba6de82b217"
+      },
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A season of a TV Show"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#TVSeason"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#TVSeason"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#TVSeries",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "tv series"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "TVSeries"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#InformationElement"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A TV Series has multiple seasons and episodes"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#TVSeries"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#TVSeries"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#TVShow",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class",
+      "https://w3id.org/linkml/ClassDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "tv show"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "TVShow"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:cb1b3919bab020b6bf24564e7491202f532012dba4d15e62f1238500a0ad304f738"
+      },
+      {
+        "@id": "_:cb1bfdbd2661e1ed51adbedd5a0a05015c239ba619cdd82ebdcf7a1c572974671f6"
+      },
+      {
+        "@id": "_:cb2276097f3d82b6effac2088f47c67d8ce2df0bf8128c0fa0e1e2c92feb884275e"
+      },
+      {
+        "@id": "_:cb26be31bf1684109cdff174da329e529fa368f7cb0ca5de3adb1651ac2e9c674ff"
+      },
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#Video"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A TV Show"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#TVShow"
+      },
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#TVShow"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#actor",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "actor"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "actor"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nco#contributor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Actor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#actor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#domain_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nfo#Video"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#range_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nco#Contact"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#source_property_type": [
+      {
+        "@value": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#albumArtist",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "album artist"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#MusicAlbum"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "albumArtist"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nco#contributor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The artist of a music album, not to be confused with the performers of the individual music pieces."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#albumArtist"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#range_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nco#Contact"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#source_property_type": [
+      {
+        "@value": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#albumConductor",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "album conductor"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#MusicAlbum"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "albumConductor"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nco#contributor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The conductor of the orchestra of a classical music album."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#albumConductor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#range_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nco#Contact"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#source_property_type": [
+      {
+        "@value": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#albumGain",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "album gain"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#MusicAlbum"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "albumGain"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Float"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "ReplayGain album(audiophile) gain"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#albumGain"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#albumPeakGain",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "album peak gain"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#MusicAlbum"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "albumPeakGain"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Float"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "ReplayGain album(audiophile) peak gain"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#albumPeakGain"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#albumProducer",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "album producer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#MusicAlbum"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "albumProducer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nco#contributor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The producer of a music album."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#albumProducer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#range_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nco#Contact"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#source_property_type": [
+      {
+        "@value": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#albumTrackCount",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "album track count"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#MusicAlbum"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "albumTrackCount"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The number of tracks in a music album."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#albumTrackCount"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#artwork",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "artwork"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "artwork"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nfo#depiction"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Associated Artwork"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#artwork"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#domain_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nfo#Media"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#range_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nfo#Image"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#assistantDirector",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "assistant director"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "assistantDirector"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nco#contributor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The source gives no description."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#assistantDirector"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#domain_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nfo#Video"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#range_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nco#Contact"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#source_property_type": [
+      {
+        "@value": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#audienceRating",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "audience rating"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "audienceRating"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nao#rating"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Rating used to identify appropriate audience for video (MPAA rating, BBFC, FSK, TV content rating, etc.)"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#audienceRating"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#domain_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nfo#Video"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#beatsPerMinute",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Beats per minute"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#MusicPiece"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "beatsPerMinute"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "beats per minute"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#beatsPerMinute"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#cinematographer",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "cinematographer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "cinematographer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nco#contributor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The source gives no description."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#cinematographer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#domain_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nfo#Video"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#range_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nco#Contact"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#source_property_type": [
+      {
+        "@value": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#composer",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "composer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#MusicPiece"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "composer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nco#contributor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Composer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#composer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#range_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nco#Contact"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#source_property_type": [
+      {
+        "@value": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#director",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "director"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "director"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nco#contributor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Director"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#director"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#domain_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nfo#Video"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#range_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nco#Contact"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#source_property_type": [
+      {
+        "@value": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#episodeNumber",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Episode number"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#TVShow"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "episodeNumber"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The source gives no description."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#episodeNumber"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#genre",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "genre"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "genre"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Genre"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#genre"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#domain_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nfo#Media"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#hasEpisode",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "has episode"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#TVSeries"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "hasEpisode"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#TVShow"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#series"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A TVSeries has many episodes"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#hasEpisode"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#hasSeason",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "has season"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#TVSeries"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "hasSeason"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#TVSeason"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#seasonOf"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#hasLogicalPart"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Relates a TV Series to its seasons"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#hasSeason"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#hasSeasonEpisode",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "has episode"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#TVSeason"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "hasSeasonEpisode"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#TVShow"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#isPartOfSeason"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#hasLogicalPart"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Relates a TV Show season to its episodes"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#hasSeasonEpisode"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#internationalStandardRecordingCode",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "international standard recording code"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#MusicAlbum"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "internationalStandardRecordingCode"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#identifier"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "ISRC ID. Format: 'CC-XXX-YY-NNNNN'"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#internationalStandardRecordingCode"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#isPartOfSeason",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "season"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#TVShow"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "isPartOfSeason"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#TVSeason"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#hasSeasonEpisode"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#isLogicalPartOf"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Relates a TV Show to its season"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#isPartOfSeason"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#source_property_type": [
+      {
+        "@value": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#lyricist",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "lyricist"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#MusicPiece"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "lyricist"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nco#contributor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Lyricist"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#lyricist"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#range_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nco#Contact"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#source_property_type": [
+      {
+        "@value": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#musicAlbum",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "album"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#MusicPiece"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "musicAlbum"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#MusicAlbum"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#isLogicalPartOf"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Album the music belongs to"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#musicAlbum"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#musicBrainzAlbumID",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "musicbrainz album ID"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#MusicAlbum"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "musicBrainzAlbumID"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#identifier"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "MusicBrainz album ID"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#musicBrainzAlbumID"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#musicBrainzTrackID",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "musicbrainz track ID"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#MusicPiece"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "musicBrainzTrackID"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#identifier"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "MusicBrainz track ID"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#musicBrainzTrackID"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#musicCDIdentifier",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "music CD identifier"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#MusicAlbum"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "musicCDIdentifier"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#identifier"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Music CD identifier to for databases like FreeDB.org. This property is intended for music that comes from a CD, so that the CD can be identified in external databases."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#musicCDIdentifier"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#performer",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "performer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#MusicPiece"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "performer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nco#contributor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Performer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#performer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#range_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nco#Contact"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#source_property_type": [
+      {
+        "@value": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#producer",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "producer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "producer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nco#contributor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Producer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#producer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#domain_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nfo#Video"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#range_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nco#Contact"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#source_property_type": [
+      {
+        "@value": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#releaseDate",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "release date"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "releaseDate"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Datetime"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#informationElementDate"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The date the media was released."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#releaseDate"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#domain_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nfo#Media"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#season",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Season"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#TVShow"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "season"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The season number. This property is deprecated. Use nmm:Season and nmm:hasSeason instead."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#season"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#seasonNumber",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "season number"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#TVSeason"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "seasonNumber"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The number of a season"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#seasonNumber"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#seasonOf",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "has season"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#TVSeason"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "seasonOf"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#TVSeries"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#hasSeason"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#isLogicalPartOf"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Relates a TV Season to its series"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#seasonOf"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#source_property_type": [
+      {
+        "@value": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#series",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "series"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#TVShow"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "series"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#TVSeries"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#hasEpisode"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "series"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#series"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#source_property_type": [
+      {
+        "@value": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#setNumber",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "set number"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#MusicPiece"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "setNumber"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The part of a set the audio came from."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#setNumber"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#setSize",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "set size"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#MusicAlbum"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "setSize"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The number of parts in the set."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#setSize"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#synopsis",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "synopsis"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "synopsis"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/String"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nie#description"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Long form description of video content (plot, premise, etc.)"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#synopsis"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#domain_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nfo#Video"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#trackGain",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "track gain"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#MusicPiece"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "trackGain"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Float"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "ReplayGain track gain"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#trackGain"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#trackNumber",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "track number"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#MusicPiece"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "trackNumber"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Track number of the music in its album"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#trackNumber"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#trackPeakGain",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "track peak gain"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm#MusicPiece"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "trackPeakGain"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/linkml/Float"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "ReplayGain track peak gain"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#trackPeakGain"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/semanticdesktop/nmm#writer",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "https://w3id.org/linkml/SlotDefinition"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "writer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "writer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nco#contributor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Writer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#writer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/semanticdesktop/nmm"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#domain_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nfo#Video"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#range_term": [
+      {
+        "@value": "https://w3id.org/semanticdesktop/nco#Contact"
+      }
+    ],
+    "https://w3id.org/semanticdesktop/nmm#source_property_type": [
+      {
+        "@value": "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty"
+      }
+    ]
+  }
+]

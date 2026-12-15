@@ -157,15 +157,6 @@
     color: var(--brand-text);
 }
 
-/* A vocabulary with no module: greyed and not a link. */
-.sd-rail span[aria-disabled] {
-    display: block;
-    padding: 0.25rem 0.8rem;
-    color: var(--brand-text-muted);
-    opacity: 0.7;
-    cursor: default;
-}
-
 .sd-rail a:hover,
 .sd-rail a[aria-current] {
     background-color: var(--brand-surface-raised);

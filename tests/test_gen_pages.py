@@ -9,7 +9,23 @@ import pytest
 import yaml
 
 ROOT = Path(__file__).parent.parent
-MODULES = ("nrl", "nao", "nie", "nco", "pimo", "tmo")
+MODULES = (
+    "nrl",
+    "nao",
+    "nie",
+    "nco",
+    "pimo",
+    "tmo",
+    "nfo",
+    "nuao",
+    "nso",
+    "ndo",
+    "nmm",
+    "nmo",
+    "ncal",
+    "nexif",
+    "nid3",
+)
 
 
 def page(root, path):
@@ -59,8 +75,11 @@ def test_changelog_page_holds_each_entry(built_site):
 @pytest.mark.parametrize("module", MODULES)
 def test_module_page_links_to_the_live_page_and_the_site_copy(built_site, module):
     content = page(built_site, f"{module}/index.html")
-    assert f'href="https://oscaf.sourceforge.net/{module}.html"' in content
-    assert f'href="../original/oscaf/{module}.html"' in content
+    documented = module != "nid3"  # upstream published no NID3 page
+    assert (
+        f'href="https://oscaf.sourceforge.net/{module}.html"' in content
+    ) == documented
+    assert (f'href="../original/oscaf/{module}.html"' in content) == documented
     assert f'href="{module}.yaml"' in content
 
 
@@ -111,12 +130,21 @@ def test_listing_page_holds_the_notices(built_site, folder):
     "row",
     [
         "nco http://www.semanticdesktop.org/ontologies/2007/03/22/nco# https://w3id.org/semanticdesktop/nco#",
-        "nfo http://www.semanticdesktop.org/ontologies/2007/03/22/nfo# not yet modelled",
-        "ndo not recorded not yet modelled",
     ],
 )
 def test_vocabularies_page_names_each_upstream_vocabulary(built_site, row):
     assert row in text_of(page(built_site, "vocabularies/index.html"))
+
+
+def test_vocabulary_without_a_known_namespace_is_not_recorded(tmp_path):
+    listing = tmp_path / gen_pages.LISTING
+    listing.parent.mkdir(parents=True)
+    listing.write_text(
+        'href="/src/shared-desktop-ontologies/0.11.0-1/xyz"', encoding="utf-8"
+    )
+    assert "xyz not recorded not yet modelled" in text_of(
+        gen_pages.vocabulary_page(tmp_path)
+    )
 
 
 def test_missing_page_lists_the_modules(built_site):

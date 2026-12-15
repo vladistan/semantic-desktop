@@ -19,7 +19,15 @@ each vocabulary module is added with its schema file.
 | NCO, contacts | `src/semanticdesktop/schema/nco.yaml` | `sources/v011_nco.trig.in` |
 | PIMO, personal information model | `src/semanticdesktop/schema/pimo.yaml` | `sources/v011_pimo.trig.in` |
 | TMO, task management | `src/semanticdesktop/schema/tmo.yaml` | `sources/v011_tmo.trig.in` |
-| NCAL, calendar | none yet | `sources/v011_ncal.trig.in` |
+| NFO, files | `src/semanticdesktop/schema/nfo.yaml` | `sources/v011_nfo.trig.in` |
+| NUAO, user actions | `src/semanticdesktop/schema/nuao.yaml` | `sources/v011_nuao.trig.in` |
+| NSO, sharing | `src/semanticdesktop/schema/nso.yaml` | `sources/v011_nso.trig.in` |
+| NDO, downloads | `src/semanticdesktop/schema/ndo.yaml` | `sources/v011_ndo.trig.in` |
+| NMM, multimedia | `src/semanticdesktop/schema/nmm.yaml` | `sources/v011_nmm.trig.in` |
+| NMO, messages | `src/semanticdesktop/schema/nmo.yaml` | `sources/v011_nmo.trig.in` |
+| NCAL, calendar | `src/semanticdesktop/schema/ncal.yaml` | `sources/v011_ncal.trig.in` |
+| NEXIF, image metadata | `src/semanticdesktop/schema/nexif.yaml` | `sources/v011_nexif.trig.in` |
+| NID3, audio metadata | `src/semanticdesktop/schema/nid3.yaml` | `sources/v011_nid3.trig.in` |
 
 `sources/index.yaml` records the origin of every file in `sources/`.
 

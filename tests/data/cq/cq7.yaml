@@ -26,3 +26,57 @@ nie:
   - coreGraph
   not_deprecated:
   - DataObject
+nfo:
+  deprecated:
+  - FilesystemImage
+  - fileLastModified
+  - fileUrl
+  not_deprecated:
+  - Application
+nuao:
+  deprecated:
+  - duration
+  not_deprecated:
+  - DesktopEvent
+nso:
+  deprecated: []
+  not_deprecated:
+  - sharedWithContact
+ndo:
+  deprecated: []
+  not_deprecated:
+  - DownloadEvent
+nmm:
+  deprecated:
+  - season
+  not_deprecated:
+  - Movie
+nmo:
+  deprecated:
+  - bcc
+  - cc
+  - from
+  - primaryRecipient
+  - recipient
+  - replyTo
+  - secondaryRecipient
+  - sender
+  - to
+  not_deprecated:
+  - Email
+ncal:
+  deprecated: []
+  not_deprecated:
+  - AccessClassification
+nexif:
+  deprecated:
+  - copyright
+  not_deprecated:
+  - Photo
+nid3:
+  deprecated:
+  - comments
+  - language
+  - title
+  not_deprecated:
+  - ID3Audio

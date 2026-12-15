@@ -1,0 +1,981 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Copyright 2007, NEPOMUK Consortium
+Copyright 2007-2009, DFKI
+Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+Copyright 2010, Andrew Lake <jamboarder@yahoo.com>
+Licence: https://semanticdesktop.link/licence/
+-->
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:nid3="https://w3id.org/semanticdesktop/nid3#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:pav="http://purl.org/pav/"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#Resource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Resource</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="cb0"/>
+    <skos:definition>Anything that has an identifier; the root of every module.</skos:definition>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/base#Resource"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/base"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/base#XsdDuration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/TypeDefinition"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/linkml/String"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/base#id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>id</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Uriorcurie"/>
+    <skos:definition>Identifier of a resource.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/base"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#ID3Audio">
+    <dcterms:title>ID3Audio</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>ID3Audio</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#Audio"/>
+    <skos:definition>A File annotated with ID3 tags. Implementation notes: use nie:title for the actual name of the piece (TIT2, the 'Title/Songname/Content description' frame); use nie:language for the languages of the text or lyrics spoken or sung in the audio (TLAN, the 'Language(s)' frame); use nie:comment for any kind of full text information that does not fit in any other frame (COMM frame).</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#ID3Audio"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#InvolvedPerson">
+    <dcterms:title>InvolvedPerson</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>InvolvedPerson</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>Since there might be a lot of people contributing to an audio file in various ways, such as musicians and technicians, the 'Text information frames' are often insufficient to list everyone involved in a project. The 'Involved people list' is a frame containing the names of those involved, and how they were involved. The body simply contains a terminated string with the involvement directly followed by a terminated string with the involvee followed by a new involvement and so on. There may only be one "IPLS" frame in each tag.
+Note that in this RDF representation each InvolvedPerson is represented with a separate instance of the InvolvedPerson class and with a separate involvedPerson triple.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#InvolvedPerson"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nid3#InvolvedPerson"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#SynchronizedText">
+    <dcterms:title>SynchronizedText</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>SynchronizedText</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>SYLT This is another way of incorporating the words, said or sung lyrics, in the audio file as text, this time, however, in sync with the audio. It might also be used to describing events e.g. occurring on a stage or on the screen in sync with the audio. The header includes a content descriptor, represented with as terminated textstring. If no descriptor is entered, 'Content descriptor' is $00 (00) only.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#SynchronizedText"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nid3#SynchronizedText"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#SynchronizedTextElement">
+    <dcterms:title>SynchronizedTextElement</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>SynchronizedTextElement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>An element of the synchronized text. It aggregates the actual text content, with the timestamp.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#SynchronizedTextElement"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nid3#SynchronizedTextElement"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#UserDefinedFrame">
+    <dcterms:title>UserDefinedFrame</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>UserDefinedFrame</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>This frame is intended for one-string text information concerning the audiofile in a similar way to the other "T"-frames. The frame body consists of a description of the string, represented as a terminated string, followed by the actual string. There may be more than one "TXXX" frame in each tag, but only one with the same description.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#UserDefinedFrame"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nid3#UserDefinedFrame"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#UserDefinedURLFrame">
+    <dcterms:title>UserDefinedURLFrame</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>UserDefinedURLFrame</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nid3#UserDefinedFrame"/>
+    <skos:definition>This frame is intended for URL links concerning the audiofile in a similar way to the other "W"-frames. The frame body consists of a description of the string, represented as a terminated string, followed by the actual URL. The URL is always encoded with ISO-8859-1. There may be more than one "WXXX" frame in each tag, but only one with the same description.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#UserDefinedURLFrame"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nid3#UserDefinedURLFrame"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#albumTitle">
+    <dcterms:title>albumTitle</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>albumTitle</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>TALB
+The 'Album/Movie/Show title' frame is intended for the title of the recording(/source of sound) which the audio in the file is taken from.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#albumTitle"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#attachedPicture">
+    <dcterms:title>attachedPicture</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>attachedPicture</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#hasPart"/>
+    <skos:definition>A picture attached to an audio file. The DataObject refered to by this property is usually interpreted as an nfo:Image Inspired by the attached picture tag defined in http://www.id3.org/id3v2.3.0 sec. 4.15)</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#attachedPicture"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+    <nid3:range_term>https://w3id.org/semanticdesktop/nie#DataObject</nid3:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#audiofileSize">
+    <dcterms:title>audiofileSize</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>audiofileSize</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>TSIZ
+The 'Size' frame contains the size of the audiofile in bytes, excluding the ID3v2 tag, represented as a numeric string.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#audiofileSize"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#backgroundArtist">
+    <dcterms:title>backgroundArtist</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>backgroundArtist</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nco#contributor"/>
+    <skos:definition>TPE2
+The 'Band/Orchestra/Accompaniment' frame is used for additional information about the performers in the recording.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#backgroundArtist"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+    <nid3:range_term>https://w3id.org/semanticdesktop/nco#Contact</nid3:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#beatsPerMinute">
+    <dcterms:title>beatsPerMinute</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>beatsPerMinute</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>TBPM
+The 'BPM' frame contains the number of beats per minute in the mainpart of the audio. The BPM is an integer and represented as a numerical string.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#beatsPerMinute"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#comments">
+    <dcterms:title>comments</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>comments</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#comment"/>
+    <skos:definition>COMM - This frame is indended for any kind of full text information that does not fit in any other frame. It consists of a frame header followed by encoding, language and content descriptors and is ended with the actual comment as a text string. Newline characters are allowed in the comment text string. There may be more than one comment frame in each tag, but only one with the same language and content descriptor. Deprecated in favor of the more generic nie:comment.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#comments"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#commercialInformationURL">
+    <dcterms:title>commercialInformationURL</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>commercialInformationURL</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>WCOM
+The 'Commercial information' frame is a URL pointing at a webpage with information such as where the album can be bought. There may be more than one "WCOM" frame in a tag, but not with the same content.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#commercialInformationURL"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#composer">
+    <dcterms:title>composer</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>composer</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nco#creator"/>
+    <skos:definition>TCOM
+The 'Composer(s)' frame is intended for the name of the composer(s). They are seperated with the "/" character.
+Note that in the RDF representation each composer is represented with a separate triple.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#composer"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+    <nid3:range_term>https://w3id.org/semanticdesktop/nco#Contact</nid3:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#conductor">
+    <dcterms:title>conductor</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>conductor</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nco#contributor"/>
+    <skos:definition>TPE3
+The 'Conductor' frame is used for the name of the conductor.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#conductor"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+    <nid3:range_term>https://w3id.org/semanticdesktop/nco#Contact</nid3:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#contentGroupDescription">
+    <dcterms:title>contentGroupDescription</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>contentGroupDescription</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>TIT1
+The 'Content group description' frame is used if the sound belongs to a larger category of sounds/music. For example, classical music is often sorted in different musical sections (e.g. "Piano Concerto", "Weather - Hurricane").</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#contentGroupDescription"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#contentType">
+    <dcterms:title>contentType</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>contentType</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>TCON
+
+The 'Content type', which previously was stored as a one byte numeric value only, is now a numeric string. You may use one or several of the types as ID3v1.1 did or, since the category list would be impossible to maintain with accurate and up to date categories, define your own. 
+
+References to the ID3v1 genres can be made by, as first byte, enter "(" followed by a number from the genres list (appendix A) and ended with a ")" character. This is optionally followed by a refinement, e.g. "(21)" or "(4)Eurodisco". Several references can be made in the same frame, e.g. "(51)(39)". If the refinement should begin with a "(" character it should be replaced with "((", e.g. "((I can figure out any genre)" or "(55)((I think...)". The following new content types is defined in ID3v2 and is implemented in the same way as the numerig content types, e.g. "(RX)". 
+RX    Remix 
+CR    Cover</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#contentType"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#copyrightInformationURL">
+    <dcterms:title>copyrightInformationURL</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>copyrightInformationURL</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>WCOP
+The 'Copyright/Legal information' frame is a URL pointing at a webpage where the terms of use and ownership of the file is described.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#copyrightInformationURL"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#copyrightMessage">
+    <dcterms:title>copyrightMessage</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>copyrightMessage</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:broadMatch rdf:resource="http://purl.org/dc/elements/1.1/rights"/>
+    <skos:definition>TCOP
+The 'Copyright message' frame, which must begin with a year and a space character (making five characters), is intended for the copyright holder of the original sound, not the audio file itself. The absence of this frame means only that the copyright information is unavailable or has been removed, and must not be interpreted to mean that the sound is public domain. Every time this field is displayed the field must be preceded with "Copyright".</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#copyrightMessage"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#date">
+    <dcterms:title>date</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>date</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Datetime"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#contentCreated"/>
+    <skos:definition>TDAT
+The 'Date' frame is a numeric string in the DDMM format containing the date for the recording. This field is always four characters long.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#date"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#encodedBy">
+    <dcterms:title>encodedBy</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>encodedBy</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nco#contributor"/>
+    <skos:definition>TENC
+The 'Encoded by' frame contains the name of the person or organisation that encoded the audio file. This field may contain a copyright message, if the audio file also is copyrighted by the encoder.
+Note that the RDF representation doesn't allow the copyright message in this field. Please move it to the copyrightMessage field.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#encodedBy"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+    <nid3:range_term>https://w3id.org/semanticdesktop/nco#Contact</nid3:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#encodingSettings">
+    <dcterms:title>encodingSettings</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>encodingSettings</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>TSSE
+The 'Software/Hardware and settings used for encoding' frame includes the used audio encoder and its settings when the file was encoded. Hardware refers to hardware encoders, not the computer on which a program was run.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#encodingSettings"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#fileOwner">
+    <dcterms:title>fileOwner</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>fileOwner</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="http://purl.org/dc/elements/1.1/rights"/>
+    <skos:definition>TOWN
+The 'File owner/licensee' frame contains the name of the owner or licensee of the file and it's contents.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#fileOwner"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+    <nid3:domain_declared>false</nid3:domain_declared>
+    <nid3:range_term>https://w3id.org/semanticdesktop/nco#Contact</nid3:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#fileType">
+    <dcterms:title>fileType</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>fileType</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>TFLT
+The 'File type' frame indicates which type of audio this tag defines. The following type and refinements are defined: 
+MPG MPEG Audio; 
+/1 MPEG 1/2 layer I;
+/2 MPEG 1/2 layer II;
+/3 MPEG 1/2 layer III;
+/2.5 MPEG 2.5;
+/AAC Advanced audio compression;
+VQF Transform-domain Weighted Interleave Vector Quantization;
+PCM Pulse Code Modulated audio;</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#fileType"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#generalEncapsulatedObject">
+    <dcterms:title>generalEncapsulatedObject</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>generalEncapsulatedObject</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#hasPart"/>
+    <skos:definition>An arbitrary file embedded in an audio file. Inspired by http://www.id3.org/id3v2.3.0 sec. 
+4.16)</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#generalEncapsulatedObject"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+    <nid3:range_term>https://w3id.org/semanticdesktop/nie#DataObject</nid3:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#hasSynchronizedText">
+    <dcterms:title>hasSynchronizedText</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>hasSynchronizedText</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nid3#SynchronizedText"/>
+    <skos:definition>Links the ID3Audio with an instance of SynchronizedText</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#hasSynchronizedText"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#hasSynchronizedTextElement">
+    <dcterms:title>hasSynchronizedTextElement</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#SynchronizedText"/>
+    <rdfs:label>hasSynchronizedTextElement</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nid3#SynchronizedTextElement"/>
+    <skos:definition>Links the synchronized text object with the text elements.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#hasSynchronizedTextElement"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#initialKey">
+    <dcterms:title>initialKey</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>initialKey</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>TKEY
+The 'Initial key' frame contains the musical key in which the sound starts. It is represented as a string with a maximum length of three characters. The ground keys are represented with "A","B","C","D","E", "F" and "G" and halfkeys represented with "b" and "#". Minor is represented as "m". Example "Cbm". Off key is represented with an "o" only.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#initialKey"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#internationalStandardRecordingCode">
+    <dcterms:title>internationalStandardRecordingCode</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>internationalStandardRecordingCode</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>TSRC
+The 'ISRC' frame should contain the International Standard Recording Code (ISRC) (12 characters).</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#internationalStandardRecordingCode"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#internetRadioStationName">
+    <dcterms:title>internetRadioStationName</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>internetRadioStationName</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>TRSN
+The 'Internet radio station name' frame contains the name of the internet radio station from which the audio is streamed.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#internetRadioStationName"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#internetRadioStationOwner">
+    <dcterms:title>internetRadioStationOwner</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>internetRadioStationOwner</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>TRSO
+The 'Internet radio station owner' frame contains the name of the owner of the internet radio station from which the audio is streamed.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#internetRadioStationOwner"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+    <nid3:range_term>https://w3id.org/semanticdesktop/nco#Contact</nid3:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#interpretedBy">
+    <dcterms:title>interpretedBy</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>interpretedBy</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nco#contributor"/>
+    <skos:definition>TPE4
+The 'Interpreted, remixed, or otherwise modified by' frame contains more information about the people behind a remix and similar interpretations of another existing piece.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#interpretedBy"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+    <nid3:range_term>https://w3id.org/semanticdesktop/nco#Contact</nid3:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#involvedPerson">
+    <dcterms:title>involvedPerson</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>involvedPerson</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nid3#InvolvedPerson"/>
+    <skos:definition>Links an ID3 file to an InvolvedPerson, an equivalent of the involvedPeopleList tag. Since there might be a lot of people contributing to an audio file in various ways, such as musicians and technicians, the 'Text information frames' are often insufficient to list everyone involved in a project. The 'Involved people list' is a frame containing the names of those involved, and how they were involved. The body simply contains a terminated string with the involvement directly followed by a terminated string with the involvee followed by a new involvement and so on. There may only be one "IPLS" frame in each tag.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#involvedPerson"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#involvedPersonContact">
+    <dcterms:title>involvedPersonContact</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#InvolvedPerson"/>
+    <rdfs:label>involvedPersonContact</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>An actual contact to the involved person.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#involvedPersonContact"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+    <nid3:range_term>https://w3id.org/semanticdesktop/nco#Contact</nid3:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#involvment">
+    <dcterms:title>involvment</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#InvolvedPerson"/>
+    <rdfs:label>involvment</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>How was this particular person involved in this particular track.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#involvment"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#language">
+    <dcterms:title>language</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>language</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#language"/>
+    <skos:definition>TLAN
+The 'Language(s)' frame should contain the languages of the text or lyrics spoken or sung in the audio. The language is represented with three characters according to ISO-639-2. If more than one language is used in the text their language codes should follow according to their usage. Deprecated in favor of the more generic nie:language.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#language"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#leadArtist">
+    <dcterms:title>leadArtist</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>leadArtist</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="http://purl.org/dc/elements/1.1/creator"/>
+    <skos:definition>TPE1
+The 'Lead artist(s)/Lead performer(s)/Soloist(s)/Performing group' is used for the main artist(s). They are seperated with the "/" character.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#leadArtist"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+    <nid3:range_term>https://w3id.org/semanticdesktop/nco#Contact</nid3:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#length">
+    <dcterms:title>length</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>length</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>TLEN
+The 'Length' frame contains the length of the audiofile in milliseconds, represented as a numeric string.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#length"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#licensee">
+    <dcterms:title>licensee</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>licensee</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>TOWN
+The 'File owner/licensee' frame contains the name of the owner or licensee of the file and it's contents.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#licensee"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+    <nid3:range_term>https://w3id.org/semanticdesktop/nco#Contact</nid3:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#mediaType">
+    <dcterms:title>mediaType</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>mediaType</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>TMED
+The 'Media type' frame describes from which media the sound originated. This may be a text string or a reference to the predefined media types found in the list below. References are made within "(" and ")" and are optionally followed by a text refinement, e.g. "(MC) with four channels". If a text refinement should begin with a "(" character it should be replaced with "((" in the same way as in the "TCO" frame. Predefined refinements is appended after the media type, e.g. "(CD/A)" or "(VID/PAL/VHS)".
+See http://www.id3.org/id3v2.3.0 for details.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#mediaType"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#musicCDIdentifier">
+    <dcterms:title>musicCDIdentifier</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>musicCDIdentifier</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>This frame is intended for music that comes from a CD, so that the CD can be identified in databases such as the CDDB. The frame consists of a binary dump of the Table Of Contents, TOC, from the CD, which is a header of 4 bytes and then 8 bytes/track on the CD plus 8 bytes for the 'lead out' making a maximum of 804 bytes. The offset to the beginning of every track on the CD should be described with a four bytes absolute CD-frame address per track, and not with absolute time. This frame requires a present and valid "TRCK" frame, even if the CD's only got one track. There may only be one "MCDI" frame in each tag.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#musicCDIdentifier"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#officialArtistWebpage">
+    <dcterms:title>officialArtistWebpage</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>officialArtistWebpage</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>The source gives no description.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#officialArtistWebpage"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#officialAudioSourceWebpage">
+    <dcterms:title>officialAudioSourceWebpage</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>officialAudioSourceWebpage</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>WOAS
+The 'Official audio source webpage' frame is a URL pointing at the official webpage for the source of the audio file, e.g. a movie.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#officialAudioSourceWebpage"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#officialFileWebpage">
+    <dcterms:title>officialFileWebpage</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>officialFileWebpage</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>WOAF
+The 'Official audio file webpage' frame is a URL pointing at a file specific webpage.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#officialFileWebpage"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#officialInternetRadioStationHomepage">
+    <dcterms:title>officialInternetRadioStationHomepage</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>officialInternetRadioStationHomepage</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>WORS
+The 'Official internet radio station homepage' contains a URL pointing at the homepage of the internet radio station.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#officialInternetRadioStationHomepage"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#originalAlbumTitle">
+    <dcterms:title>originalAlbumTitle</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>originalAlbumTitle</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>TOAL
+The 'Original album/movie/show title' frame is intended for the title of the original recording (or source of sound), if for example the music in the file should be a cover of a previously released song.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#originalAlbumTitle"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#originalArtist">
+    <dcterms:title>originalArtist</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>originalArtist</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nco#creator"/>
+    <skos:definition>TOPE
+The 'Original artist(s)/performer(s)' frame is intended for the performer(s) of the original recording, if for example the music in the file should be a cover of a previously released song. The performers are seperated with the "/" character.
+Note that in the RDF repressentation each orignal artist is represented with a separate triple.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#originalArtist"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+    <nid3:range_term>https://w3id.org/semanticdesktop/nco#Contact</nid3:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#originalFilename">
+    <dcterms:title>originalFilename</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>originalFilename</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>TOFN
+The 'Original filename' frame contains the preferred filename for the file, since some media doesn't allow the desired length of the filename. The filename is case sensitive and includes its suffix.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#originalFilename"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#originalReleaseYear">
+    <dcterms:title>originalReleaseYear</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>originalReleaseYear</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>TORY
+The 'Original release year' frame is intended for the year when the original recording, if for example the music in the file should be a cover of a previously released song, was released. The field is formatted as in the "TYER" frame.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#originalReleaseYear"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#originalTextWriter">
+    <dcterms:title>originalTextWriter</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>originalTextWriter</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nco#contributor"/>
+    <skos:definition>TOLY
+The 'Original lyricist(s)/text writer(s)' frame is intended for the text writer(s) of the original recording, if for example the music in the file should be a cover of a previously released song. The text writers are seperated with the "/" character.
+Note that in the RDF representation each original lyricist is represented with a separate triple.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#originalTextWriter"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+    <nid3:range_term>https://w3id.org/semanticdesktop/nco#Contact</nid3:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#partOfSet">
+    <dcterms:title>partOfSet</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>partOfSet</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>TPOS
+The 'Part of a set' frame is a numeric string that describes which part of a set the audio came from. This frame is used if the source described in the "TALB" frame is divided into several mediums, e.g. a double CD. The value may be extended with a "/" character and a numeric string containing the total number of parts in the set. E.g. "1/2".</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#partOfSet"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#paymentURL">
+    <dcterms:title>paymentURL</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>paymentURL</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>WPAY
+The 'Payment' frame is a URL pointing at a webpage that will handle the process of paying for this file.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#paymentURL"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#playlistDelay">
+    <dcterms:title>playlistDelay</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>playlistDelay</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>TDLY
+The 'Playlist delay' defines the numbers of milliseconds of silence between every song in a playlist. The player should use the "ETC" frame, if present, to skip initial silence and silence at the end of the audio to match the 'Playlist delay' time. The time is represented as a numeric string.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#playlistDelay"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#publisher">
+    <dcterms:title>publisher</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>publisher</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nco#publisher"/>
+    <skos:definition>TPUB
+The 'Publisher' frame simply contains the name of the label or publisher.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#publisher"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+    <nid3:range_term>https://w3id.org/semanticdesktop/nco#Contact</nid3:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#publishersWebpage">
+    <dcterms:title>publishersWebpage</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>publishersWebpage</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>WPUB
+The 'Publishers official webpage' frame is a URL pointing at the official wepage for the publisher.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#publishersWebpage"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#recordingDate">
+    <dcterms:title>recordingDate</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>recordingDate</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>TRDA
+The 'Recording dates' frame is a intended to be used as complement to the "TYER", "TDAT" and "TIME" frames. E.g. "4th-7th June, 12th June" in combination with the "TYER" frame.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#recordingDate"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#recordingYear">
+    <dcterms:title>recordingYear</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>recordingYear</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>TYER
+The 'Year' frame is a numeric string with a year of the recording. This frames is always four characters long (until the year 10000).</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#recordingYear"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#subtitle">
+    <dcterms:title>subtitle</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>subtitle</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>TIT3
+The 'Subtitle/Description refinement' frame is used for information directly related to the contents title (e.g. "Op. 16" or "Performed live at Wembley").</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#subtitle"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#synchronizedTextContentDescriptor">
+    <dcterms:title>synchronizedTextContentDescriptor</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#SynchronizedText"/>
+    <rdfs:label>synchronizedTextContentDescriptor</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>Synchronized text content descriptor. Inspired by the content descriptor part of the SYLT frame defined in ID3 2.3.0 spec sec. 4.10</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#synchronizedTextContentDescriptor"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#textContentType">
+    <dcterms:title>textContentType</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#SynchronizedText"/>
+    <rdfs:label>textContentType</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>Content type: 
+$00     is other 
+$01     is lyrics
+$02     is text transcription
+$03     is movement/part name (e.g. "Adagio")
+$04     is events (e.g. "Don Quijote enters the stage")
+$05     is chord (e.g. "Bb F Fsus")
+$06     is trivia/'pop up' information</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#textContentType"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#textElementContent">
+    <dcterms:title>textElementContent</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#SynchronizedTextElement"/>
+    <rdfs:label>textElementContent</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>The source gives no description.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#textElementContent"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#textElementTimestamp">
+    <dcterms:title>textElementTimestamp</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#SynchronizedTextElement"/>
+    <rdfs:label>textElementTimestamp</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>The 'time stamp' is set to zero or the whole sync is omitted if located directly at the beginning of the sound. All time stamps should be sorted in chronological order. The sync can be considered as a validator of the subsequent string.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#textElementTimestamp"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#textWriter">
+    <dcterms:title>textWriter</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>textWriter</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nco#contributor"/>
+    <skos:definition>TEXT
+The 'Lyricist(s)/Text writer(s)' frame is intended for the writer(s) of the text or lyrics in the recording. They are seperated with the "/" character.
+Note that in the RDF representation each text writer is represented with a separate triple.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#textWriter"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+    <nid3:range_term>https://w3id.org/semanticdesktop/nco#Contact</nid3:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#time">
+    <dcterms:title>time</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>time</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>TIME
+The 'Time' frame is a numeric string in the HHMM format containing the time for the recording. This field is always four characters long.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#time"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#timestampFormat">
+    <dcterms:title>timestampFormat</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#SynchronizedText"/>
+    <rdfs:label>timestampFormat</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>Time stamp format is: 
+$01 Absolute time, 32 bit sized, using MPEG frames as unit
+$02 Absolute time, 32 bit sized, using milliseconds as unit</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#timestampFormat"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#title">
+    <dcterms:title>title</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>title</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#title"/>
+    <skos:definition>TIT2
+The 'Title/Songname/Content description' frame is the actual name of the piece (e.g. "Adagio", "Hurricane Donna"). Deprecated in favor of the more generic nie:title.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#title"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#trackNumber">
+    <dcterms:title>trackNumber</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>trackNumber</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>TRCK
+The 'Track number/Position in set' frame is a numeric string containing the order number of the audio-file on its original recording. This may be extended with a "/" character and a numeric string containing the total numer of tracks/elements on the original recording. E.g. "4/9".</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#trackNumber"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#uniqueFileIdentifier">
+    <dcterms:title>uniqueFileIdentifier</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>uniqueFileIdentifier</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#identifier"/>
+    <skos:definition>This frame's purpose is to be able to identify the audio file in a database that may contain more information relevant to the content. Since standardisation of such a database is beyond this document, all frames begin with a null-terminated string with a URL containing an email address, or a link to a location where an email address can be found, that belongs to the organisation responsible for this specific database implementation. Questions regarding the database should be sent to the indicated email address. The URL should not be used for the actual database queries. The string "http://www.id3.org/dummy/ufid.html" should be used for tests. Software that isn't told otherwise may safely remove such frames. The 'Owner identifier' must be non-empty (more than just a termination). The 'Owner identifier' is then followed by the actual identifier, which may be up to 64 bytes. There may be more than one "UFID" frame in a tag, but only one with the same 'Owner identifier'.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#uniqueFileIdentifier"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#unsynchronizedTextContent">
+    <dcterms:title>unsynchronizedTextContent</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>unsynchronizedTextContent</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#plainTextContent"/>
+    <skos:definition>Unsynchronized text content. Inspired by the content part of the USLT frame defined in the ID3 2.3.0 Spec sec. 4.9</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#unsynchronizedTextContent"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#unsynchronizedTextContentDescriptor">
+    <dcterms:title>unsynchronizedTextContentDescriptor</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>unsynchronizedTextContentDescriptor</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>The content descriptor of the unsynchronized text. Inspired by the Content Descriptor field of the USLT frame, defined in ID3 2.3.0 Spec sec. 4.9</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#unsynchronizedTextContentDescriptor"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#userDefinedFrame">
+    <dcterms:title>userDefinedFrame</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#ID3Audio"/>
+    <rdfs:label>userDefinedFrame</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nid3#UserDefinedFrame"/>
+    <skos:definition>Links the ID3 file to a user-defined frame.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#userDefinedFrame"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#userDefinedFrameDescription">
+    <dcterms:title>userDefinedFrameDescription</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#UserDefinedFrame"/>
+    <rdfs:label>userDefinedFrameDescription</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>Description of a user-defined frame.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#userDefinedFrameDescription"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3#userDefinedFrameValue">
+    <dcterms:title>userDefinedFrameValue</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nid3#UserDefinedFrame"/>
+    <rdfs:label>userDefinedFrameValue</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>Value of a user-defined frame.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/05/10/nid3#userDefinedFrameValue"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nid3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nid3">
+    <dcterms:license rdf:resource="https://semanticdesktop.link/licence/"/>
+    <dcterms:rights>Copyright 2007, NEPOMUK Consortium
+Copyright 2007-2009, DFKI
+Copyright 2009-2010, Evgeny Egorochkin &lt;phreedom.stdin@gmail.com&gt;
+Copyright 2009, Leo Sauermann &lt;leo.sauermann@dfki.de&gt;
+Copyright 2009-2012, Sebastian Trueg &lt;trueg@kde.org&gt;
+Copyright 2010, Andrew Lake &lt;jamboarder@yahoo.com&gt;</dcterms:rights>
+    <dcterms:source rdf:resource="https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nid3/nid3.trig.in"/>
+    <dcterms:title>NID3 vocabulary</dcterms:title>
+    <pav:version>0.1.0</pav:version>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label>nid3</rdfs:label>
+    <skos:definition>The NID3 vocabulary, adapted from its upstream source.</skos:definition>
+    <nid3:source_file>sources/v011_nid3.trig.in</nid3:source_file>
+    <nid3:upstream_package>shared-desktop-ontologies</nid3:upstream_package>
+    <nid3:upstream_version>0.11.0-1</nid3:upstream_version>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb0">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:cardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/base#id"/>
+  </rdf:Description>
+</rdf:RDF>

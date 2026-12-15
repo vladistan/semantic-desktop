@@ -1,0 +1,45 @@
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1"><title>NSO - Nepomuk Sharing Ontology</title><link rel="stylesheet" type="text/css" href="sdo.css"><meta name="generator" content="DocBook XSL Stylesheets V1.76.1"><meta name="description" content=""><link rel="home" href="index.html" title="Nepomuk Ontologies"><link rel="up" href="index.html" title="Nepomuk Ontologies"><link rel="prev" href="ndo.html" title="NDO - Nepomuk Download Ontology"><link rel="next" href="nuao.html" title="NUAO - Nepomuk User Action Ontology"></head><body bgcolor="white" text="black" link="#0000FF" vlink="#840084" alink="#0000FF"><div xmlns:fo="http://www.w3.org/1999/XSL/Format" class="nav"><div class="logo"><a href="sdo.html"><img style="border: 0px solid ; width: 180px; height: 88px;" alt="NEPOMUK Logo" src="nepomuk.png"></a></div><div class="menu"><div class="menuitem"><a href="classindex.html">All Classes</a></div><div class="menuitem"><a href="propertyindex.html">All Properties</a></div></div></div><div class="chapter" title="NSO - Nepomuk Sharing Ontology"><div class="titlepage"><div><div><h2 class="title"><a name="nso"></a>NSO - Nepomuk Sharing Ontology</h2></div><div><h3 class="subtitle"><i>Namespace: http://www.semanticdesktop.org/ontologies/2009/11/08/nso# (Version 0.9.0)</i></h3></div><div><div class="authorgroup">
+  <div xmlns:fo="http://www.w3.org/1999/XSL/Format" class="author"><h4 class="editedby">Authors:</h4><h3 class="author"><span class="firstname">Leo</span> <span class="surname">Sauermann</span></h3><div class="affiliation">
+      <span class="org">
+        <span class="orgname">DFKI</span>
+      </span>
+    </div><code class="email">&lt;<a class="email" href="mailto:leo.sauermann@dfki.de">leo.sauermann@dfki.de</a>&gt;</code></div>
+</div></div><div><div class="abstract" title="Abstract"><p class="title"><b>Abstract</b></p>The Nepomuk Sharing Ontology defines basic classes and properties for defining permissions with respect to sharing information in a network.</div></div></div></div><div class="toc"><p><b>Table of Contents</b></p><dl><dt><span class="section"><a href="nso.html#idp11197456">Properties Overview</a></span></dt><dt><span class="section"><a href="nso.html#nso:sec-ontology-visualization">Ontology Visualization</a></span></dt><dt><span class="section"><a href="nso.html#idp11211024">NSO Vocabulary Summary</a></span></dt><dd><dl><dt><span class="section"><a href="nso.html#idp11211440">Description of Properties</a></span></dt></dl></dd></dl></div>
+
+
+
+<div class="section" title="Properties Overview"><div class="titlepage"><div><div><h2 class="title" style="clear: both"><a name="idp11197456"></a>Properties Overview</h2></div></div></div><div class="informaltable"><table border="1"><colgroup><col></colgroup><tbody><tr><td><a class="xref" href="nso.html#nso:sharedWithContact" title="nso:sharedWithContact">nso:sharedWithContact</a> - The subject resource is shared with the object contact. 
+The resource and its su...</td></tr><tr><td><a class="xref" href="nso.html#nso:sharedWithGroup" title="nso:sharedWithGroup">nso:sharedWithGroup</a> - The subject resource is shared with all contacts belonging to the object contact...</td></tr></tbody></table></div></div>
+
+
+<div class="section" title="Ontology Visualization"><div class="titlepage"><div><div><h2 class="title" style="clear: both"><a name="nso:sec-ontology-visualization"></a>Ontology Visualization</h2></div></div></div>
+	
+	
+	
+	<div class="figure"><a name="nso:fig-nso-ontology-visualization"></a><p class="title"><b>Figure 21. </b></p><div class="figure-contents">
+	<a class="ulink" href="nso-ontology-visualization.png" target="_top">
+		<div class="mediaobject"><img src="nso-ontology-visualization.png" width="459"></div>
+	</a>
+	</div></div><br class="figure-break">
+	
+	
+</div>
+
+
+<div class="section" title="NSO Vocabulary Summary"><div class="titlepage"><div><div><h2 class="title" style="clear: both"><a name="idp11211024"></a>NSO Vocabulary Summary</h2></div></div></div><div class="section" title="Description of Properties"><div class="titlepage"><div><div><h3 class="title"><a name="idp11211440"></a>Description of Properties</h3></div></div></div><div class="section" title="nso:sharedWithContact"><div class="titlepage"><div><div><h4 class="title"><a name="nso:sharedWithContact"></a>nso:sharedWithContact</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>shared with contact</td></tr><tr><td align="right">Description</td><td>The subject resource is shared with the object contact. 
+The resource and its subresources are transferred to the receiver.
+An existing sharedWithContact relation implies that updates on the resource should be transferred to the contact. 
+The contact may ask for updates actively, then the sharing party's software should send a new copy of the shared resource to the contact.
+Domain should be either a nie:InformationElement or a pimo:Thing but no DataObject. This includes ncal:Event instances and other resources we find on a desktop.
+DataObjects are the specific binary stream where an Information Element is stored, and can't be shared because the recipient will form a new binary stream to store the data object. 
+As there is no superclass of both nie:InformationElement and pimo:Thing, the domain is rdfs:Resource. 
+One resource can be shared to multiple contacts, the cardinality is 0..n. </td></tr><tr><td align="right">Domain</td><td>rdfs:Resource</td></tr><tr><td align="right">Range</td><td><a class="link" href="nco.html#nco:Contact" title="nco:Contact">nco:Contact</a></td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td> </td></tr></tbody></table></div></div><div class="section" title="nso:sharedWithGroup"><div class="titlepage"><div><div><h4 class="title"><a name="nso:sharedWithGroup"></a>nso:sharedWithGroup</h4></div></div></div><div class="informaltable"><table border="1"><colgroup><col><col></colgroup><tbody><tr><td align="right">Label</td><td>shared with group</td></tr><tr><td align="right">Description</td><td>The subject resource is shared with all contacts belonging to the object contact group. 
+The resource and its subresources are transferred to the receivers.
+An existing sharedWithGroup relation implies that updates on the resource should be transferred to the members belonging to the group. 
+The contact may ask for updates actively, then the sharing party's software should send a new copy of the shared resource to the contact.
+Domain should be either a nie:InformationElement or a pimo:Thing but no DataObject. This includes ncal:Event instances and other resources we find on a desktop.
+DataObjects are the specific binary stream where an Information Element is stored, and can't be shared because the recipient will form a new binary stream to store the data object. 
+As there is no superclass of both nie:InformationElement and pimo:Thing, the domain is rdfs:Resource. 
+One resource can be shared to multiple contact groups, the cardinality is 0..n. </td></tr><tr><td align="right">Domain</td><td>rdfs:Resource</td></tr><tr><td align="right">Range</td><td><a class="link" href="nco.html#nco:ContactGroup" title="nco:ContactGroup">nco:ContactGroup</a></td></tr><tr><td align="right">Cardinality</td><td><span class="emphasis"><em>none</em></span></td></tr><tr><td align="right">Super-properties</td><td> </td></tr><tr><td align="right">Sub-properties</td><td> </td></tr></tbody></table></div></div></div></div>
+
+</div></body></html>

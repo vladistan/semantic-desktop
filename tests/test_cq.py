@@ -9,7 +9,23 @@ from linkml_runtime import SchemaView
 
 ROOT = Path(__file__).parent.parent
 ANSWERS = Path(__file__).parent / "data" / "cq"
-MODULES = ("nrl", "nao", "nie", "nco", "pimo", "tmo")
+MODULES = (
+    "nrl",
+    "nao",
+    "nie",
+    "nco",
+    "pimo",
+    "tmo",
+    "nfo",
+    "nuao",
+    "nso",
+    "ndo",
+    "nmm",
+    "nmo",
+    "ncal",
+    "nexif",
+    "nid3",
+)
 VIEWS = {
     m: SchemaView(str(ROOT / f"src/semanticdesktop/schema/{m}.yaml")) for m in MODULES
 }

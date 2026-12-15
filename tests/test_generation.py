@@ -19,7 +19,23 @@ from rdflib.compare import isomorphic
 ROOT = Path(__file__).parent.parent
 SCHEMAS = ROOT / "src/semanticdesktop/schema"
 W3ID = "https://w3id.org/semanticdesktop/"
-MODULES = ("nrl", "nao", "nie", "nco", "pimo", "tmo")
+MODULES = (
+    "nrl",
+    "nao",
+    "nie",
+    "nco",
+    "pimo",
+    "tmo",
+    "nfo",
+    "nuao",
+    "nso",
+    "ndo",
+    "nmm",
+    "nmo",
+    "ncal",
+    "nexif",
+    "nid3",
+)
 FORMATS = {"ttl": "turtle", "owl": "xml", "jsonld": "json-ld"}
 DEFINED = (OWL.Class, OWL.ObjectProperty, OWL.DatatypeProperty, RDF.Property)
 
@@ -83,7 +99,10 @@ def test_formats_hold_the_same_triples(graphs, module):
 def test_modelled_legacy_uris_are_exact_matches_only(graphs, module):
     modelled = re.compile(
         r"semanticdesktop\.org/ontologies/(2007/08/15/nrl|2007/08/15/nao"
-        r"|2007/01/19/nie|2007/03/22/nco|2007/11/01/pimo|2008/05/20/tmo)#"
+        r"|2007/01/19/nie|2007/03/22/nco|2007/11/01/pimo|2008/05/20/tmo"
+        r"|2007/03/22/nfo|2010/01/25/nuao|2009/11/08/nso"
+        r"|2010/04/30/ndo|2009/02/19/nmm|2007/03/22/nmo"
+        r"|2007/04/02/ncal|2007/05/10/nexif|2007/05/10/nid3)#"
     )
     found = {
         str(term)
@@ -94,6 +113,13 @@ def test_modelled_legacy_uris_are_exact_matches_only(graphs, module):
         and not (term == value and predicate == SKOS.exactMatch)
     }
     assert found == set()
+
+
+def test_ncal_model_rejects_a_bad_date():
+    model = importlib.import_module("semanticdesktop.ncal.model")
+    model.NcalDateTime(id="ex:1", date="2026-01-02")
+    with pytest.raises(ValueError, match="date"):
+        model.NcalDateTime(id="ex:1", date="not a date")
 
 
 def test_python_classes_import():

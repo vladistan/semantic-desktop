@@ -13,7 +13,6 @@ EXTRA = {
         "Core": {"nrl": "Representation"},
         "Personal": {"nco": "Contacts"},
     },
-    "upstream_vocabularies": {"nco": "Contacts", "nfo": "File"},
 }
 
 
@@ -60,16 +59,10 @@ def test_switcher_lists_every_module_once():
     assert listed == gen_pages.module_names(ROOT)
 
 
-def test_a_listed_vocabulary_leaves_the_unmodelled_group():
-    assert nav_hook.navigation("", EXTRA)["unmodelled"] == {"NFO": "File"}
-
-
 def test_switcher_covers_every_upstream_vocabulary():
     config = yaml.safe_load((ROOT / "mkdocs.yml").read_text(encoding="utf-8"))
-    extra = config["extra"]
 
-    shown = set(nav_hook.names(extra["vocabularies"]))
-    shown |= set(extra["upstream_vocabularies"])
+    shown = set(nav_hook.names(config["extra"]["vocabularies"]))
 
     assert shown == set(gen_pages.vocabularies(ROOT))
 
@@ -95,13 +88,13 @@ def test_not_found_page_has_the_switcher(built_site):
     assert 'href="/nco/"' in content
 
 
-def test_built_rail_shows_unmodelled_vocabularies_without_links(built_site):
+def test_built_rail_links_every_vocabulary(built_site):
     content = (built_site / "site/nco/index.html").read_text(encoding="utf-8")
     rail = content.split('class="sd-rail"')[1].split("</nav>")[0]
 
-    assert "<strong>NFO</strong> File</span>" in rail
-    assert "nfo/" not in rail
-    assert "vocabularies/" not in rail
+    assert "Files, media and activity" in rail
+    assert 'href="../nfo/"' in rail
+    assert "aria-disabled" not in rail
 
 
 def test_built_rail_puts_home_above_the_groups(built_site):

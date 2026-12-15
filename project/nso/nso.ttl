@@ -1,0 +1,93 @@
+# Copyright 2007, NEPOMUK Consortium
+# Copyright 2007-2009, DFKI
+# Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+# Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+# Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+# Copyright 2010, Andrew Lake <jamboarder@yahoo.com>
+# Licence: https://semanticdesktop.link/licence/
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix legacy_nso: <http://www.semanticdesktop.org/ontologies/2009/11/08/nso#> .
+@prefix linkml: <https://w3id.org/linkml/> .
+@prefix nso: <https://w3id.org/semanticdesktop/nso#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/semanticdesktop/base#XsdDuration> a owl:Class,
+        linkml:TypeDefinition ;
+    rdfs:subClassOf linkml:String .
+
+nso:sharedWithContact a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "sharedWithContact" ;
+    dcterms:title "shared with contact" ;
+    rdfs:range rdfs:Resource ;
+    skos:definition """The subject resource is shared with the object contact. 
+The resource and its subresources are transferred to the receiver.
+An existing sharedWithContact relation implies that updates on the resource should be transferred to the contact. 
+The contact may ask for updates actively, then the sharing party's software should send a new copy of the shared resource to the contact.
+Domain should be either a nie:InformationElement or a pimo:Thing but no DataObject. This includes ncal:Event instances and other resources we find on a desktop.
+DataObjects are the specific binary stream where an Information Element is stored, and can't be shared because the recipient will form a new binary stream to store the data object. 
+As there is no superclass of both nie:InformationElement and pimo:Thing, the domain is rdfs:Resource. 
+One resource can be shared to multiple contacts, the cardinality is 0..n. """ ;
+    skos:exactMatch legacy_nso:sharedWithContact ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nso> ;
+    nso:domain_term "http://www.w3.org/2000/01/rdf-schema#Resource" ;
+    nso:range_term "https://w3id.org/semanticdesktop/nco#Contact" .
+
+nso:sharedWithGroup a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "sharedWithGroup" ;
+    dcterms:title "shared with group" ;
+    rdfs:range rdfs:Resource ;
+    skos:definition """The subject resource is shared with all contacts belonging to the object contact group. 
+The resource and its subresources are transferred to the receivers.
+An existing sharedWithGroup relation implies that updates on the resource should be transferred to the members belonging to the group. 
+The contact may ask for updates actively, then the sharing party's software should send a new copy of the shared resource to the contact.
+Domain should be either a nie:InformationElement or a pimo:Thing but no DataObject. This includes ncal:Event instances and other resources we find on a desktop.
+DataObjects are the specific binary stream where an Information Element is stored, and can't be shared because the recipient will form a new binary stream to store the data object. 
+As there is no superclass of both nie:InformationElement and pimo:Thing, the domain is rdfs:Resource. 
+One resource can be shared to multiple contact groups, the cardinality is 0..n. """ ;
+    skos:exactMatch legacy_nso:sharedWithGroup ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nso> ;
+    nso:domain_term "http://www.w3.org/2000/01/rdf-schema#Resource" ;
+    nso:range_term "https://w3id.org/semanticdesktop/nco#ContactGroup" .
+
+<https://w3id.org/semanticdesktop/base#id> a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "id" ;
+    rdfs:range linkml:Uriorcurie ;
+    skos:definition "Identifier of a resource." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/base> .
+
+rdfs:Resource a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Resource" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty <https://w3id.org/semanticdesktop/base#id> ] ;
+    skos:definition "Anything that has an identifier; the root of every module." ;
+    skos:exactMatch <https://w3id.org/semanticdesktop/base#Resource> ;
+    skos:inScheme <https://w3id.org/semanticdesktop/base> .
+
+<https://w3id.org/semanticdesktop/nso> a owl:Ontology ;
+    rdfs:label "nso" ;
+    dcterms:license <https://semanticdesktop.link/licence/> ;
+    dcterms:rights """Copyright 2007, NEPOMUK Consortium
+Copyright 2007-2009, DFKI
+Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+Copyright 2010, Andrew Lake <jamboarder@yahoo.com>""" ;
+    dcterms:source <https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nso/nso.trig.in> ;
+    dcterms:title "NSO vocabulary" ;
+    pav:version "0.1.0" ;
+    rdfs:seeAlso <https://oscaf.sourceforge.net/nso.html>,
+        <https://semanticdesktop.link/original/oscaf/nso.html> ;
+    skos:definition "The NSO vocabulary, adapted from its upstream source." ;
+    nso:source_file "sources/v011_nso.trig.in" ;
+    nso:upstream_package "shared-desktop-ontologies" ;
+    nso:upstream_version "0.11.0-1" .
+

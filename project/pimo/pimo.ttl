@@ -90,7 +90,7 @@ pimo:hasFolder a owl:ObjectProperty,
     skos:definition "Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class." ;
     skos:exactMatch legacy_pimo:hasFolder ;
     skos:inScheme <https://w3id.org/semanticdesktop/pimo> ;
-    pimo:range_term "http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder" .
+    pimo:range_term "https://w3id.org/semanticdesktop/nfo#Folder" .
 
 pimo:hasGlobalNamespace a owl:ObjectProperty,
         linkml:SlotDefinition ;

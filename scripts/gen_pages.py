@@ -148,9 +148,19 @@ def releases(root):
     )
 
 
+def documentation(schema):
+    """Return the paragraph that links the upstream page, when there is one."""
+    if "see_also" not in schema:
+        return []
+    live, copy = schema["see_also"]
+    return [
+        f"Original documentation: {link(live, 'SourceForge page')}, "
+        f"{link('../' + copy.removeprefix(SITE_URL), 'copy on this site')}."
+    ]
+
+
 def module_page(root, module):
     schema = load(schema_path(root, module))
-    live, copy = schema["see_also"]
     files = [link(f"{module}.yaml", "LinkML YAML")]
     for version in releases(root)[-1:]:
         files += [
@@ -161,8 +171,7 @@ def module_page(root, module):
         f"# {schema['title']}",
         schema["description"],
         f"Version {schema['version']}. Files: {', '.join(files)}.",
-        f"Original documentation: {link(live, 'SourceForge page')}, "
-        f"{link('../' + copy.removeprefix(SITE_URL), 'copy on this site')}.",
+        *documentation(schema),
         "[Data dictionary](datadict/index.md) · [Reference](reference/index.md)",
         "## Terms",
         table(

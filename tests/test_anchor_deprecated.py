@@ -11,3 +11,12 @@ def test_struck_heading_gets_the_name_anchor_once(tmp_path):
     assert page.read_text(encoding="utf-8") == (
         "### ~~OldThing~~ _(deprecated)_ { #oldthing }\n\n### Thing\n"
     )
+
+
+def test_empty_class_diagram_section_is_dropped(tmp_path):
+    page = tmp_path / "index.md"
+    empty = "## Class Diagram\n\n```mermaid\nclassDiagram\n```\n\n"
+    drawn = "```mermaid\nclassDiagram\n    A <|-- B\n```\n"
+    page.write_text(f"# NSO\n\n{empty}## ERD Diagram\n\n{drawn}", encoding="utf-8")
+    assert anchor_deprecated.main([str(page)]) == 0
+    assert page.read_text(encoding="utf-8") == f"# NSO\n\n## ERD Diagram\n\n{drawn}"

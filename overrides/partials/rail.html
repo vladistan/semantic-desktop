@@ -21,14 +21,6 @@
         {% endfor %}
       </ul>
     {% endfor %}
-    {% if unmodelled %}
-      <p class="sd-rail__group">Not yet modelled</p>
-      <ul>
-        {% for code, name in unmodelled.items() %}
-          <li><span aria-disabled="true"><strong>{{ code }}</strong> {{ name }}</span></li>
-        {% endfor %}
-      </ul>
-    {% endif %}
     {# Narrow screens have no right column, so the drawer lists the sections. #}
     {% if page and page.toc %}
       <div class="sd-rail__toc">

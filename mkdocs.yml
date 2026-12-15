@@ -52,17 +52,16 @@ extra:
       nco: Contacts
       pimo: Personal Information Model
       tmo: Tasks
-  # Greyed in the switcher until a group above lists the code.
-  upstream_vocabularies:
-    ncal: Calendar
-    ndo: Download
-    nexif: EXIF
-    nfo: File
-    nid3: ID3
-    nmm: Multimedia
-    nmo: Message
-    nso: Sharing
-    nuao: User Action
+    Files, media and activity:
+      nfo: File
+      nmm: Multimedia
+      nexif: EXIF
+      nid3: ID3
+      ncal: Calendar
+      nmo: Message
+      ndo: Download
+      nso: Sharing
+      nuao: User Action
 
 # A link to a missing anchor becomes a warning, so build --strict fails on it.
 validation:

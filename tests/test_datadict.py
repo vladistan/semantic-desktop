@@ -15,7 +15,23 @@ from linkml_runtime import SchemaView
 ROOT = Path(__file__).parent.parent
 SCHEMAS = ROOT / "src/semanticdesktop/schema"
 GENERATOR = Path(sys.executable).parent / "gen-markdown-datadict"
-MODULES = ("nrl", "nao", "nie", "nco", "pimo", "tmo")
+MODULES = (
+    "nrl",
+    "nao",
+    "nie",
+    "nco",
+    "pimo",
+    "tmo",
+    "nfo",
+    "nuao",
+    "nso",
+    "ndo",
+    "nmm",
+    "nmo",
+    "ncal",
+    "nexif",
+    "nid3",
+)
 NO_SERVER = "http://127.0.0.1:1"
 
 

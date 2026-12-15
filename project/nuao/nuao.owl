@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Copyright 2007, NEPOMUK Consortium
+Copyright 2007-2009, DFKI
+Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+Copyright 2010, Andrew Lake <jamboarder@yahoo.com>
+Licence: https://semanticdesktop.link/licence/
+-->
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:nuao="https://w3id.org/semanticdesktop/nuao#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:pav="http://purl.org/pav/"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#Resource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Resource</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="cb1e6fe2efa2ff1980bc601a9211e596c9ee1c7fcfed129d1cc2ba87dacf9e6a7ab"/>
+    <skos:definition>Anything that has an identifier; the root of every module.</skos:definition>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/base#Resource"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/base"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/base#XsdDuration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/TypeDefinition"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/linkml/String"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/base#id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>id</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Uriorcurie"/>
+    <skos:definition>Identifier of a resource.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/base"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nuao#DesktopEvent">
+    <dcterms:title>desktop event</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>DesktopEvent</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nuao#Event"/>
+    <skos:definition>A desktop event: activity performed by an user. A "hook" class that should be extended by other ontologies such as desktop service ontology to specify which application or service was involved in the desktop event.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#DesktopEvent"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nuao#DesktopEvent"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nuao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nuao#Event">
+    <dcterms:title>event</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Event</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subClassOf rdf:nodeID="cb176b84f30d533b425e69dc4b695191f3396d748f83d268144a27a1e12ace0590c"/>
+    <rdfs:subClassOf rdf:nodeID="cb19ad93675a65ad639c1589f9d67201600f3090342687dc63eaf5e41a2c3226dc8"/>
+    <rdfs:subClassOf rdf:nodeID="cb1b0f2b37633dd6a1c9a03b198206745aea4d457e64605383429ef19d271ec9387"/>
+    <rdfs:subClassOf rdf:nodeID="cb1d2889277d082ec5b189c7af6ca53f5ed6f50a9772507cb62b01811b3af1494ac"/>
+    <rdfs:subClassOf rdf:nodeID="cb1d872140f00ceac0a1452660ae1f9e3315cd713fdb7473e1e466592a70f00fdfe"/>
+    <skos:definition>An event: activity that have a specific start datetime and possibly a duration</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#Event"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nuao#Event"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nuao"/>
+    <nuao:userVisible>false</nuao:userVisible>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nuao#FocusEvent">
+    <dcterms:title>focus event</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>FocusEvent</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nuao#DesktopEvent"/>
+    <skos:definition>An event which refers to the timespan in which a resource was in the focus of the user.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#FocusEvent"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nuao#FocusEvent"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nuao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nuao#ModificationEvent">
+    <dcterms:title>desktop event</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>ModificationEvent</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nuao#DesktopEvent"/>
+    <skos:definition>An event that lead to changes of the resource that are meaningful to the user</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#ModificationEvent"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nuao#ModificationEvent"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nuao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nuao#UsageEvent">
+    <dcterms:title>desktop event</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>UsageEvent</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nuao#DesktopEvent"/>
+    <skos:definition>An event of primary or intended use of the resource by the user. Primary or intended use is defined as the use by the consumer of the resource, such as watching a movie or listening to a song. Not to be confused with a low-level read on a file.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#UsageEvent"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nuao#UsageEvent"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nuao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nuao#duration">
+    <dcterms:title>duration</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nuao#Event"/>
+    <rdfs:label>duration</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/base#XsdDuration"/>
+    <skos:definition>Duration of the event. Deprecated in favor of nuao:end.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#duration"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nuao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nuao#end">
+    <dcterms:title>end time</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nuao#Event"/>
+    <rdfs:label>end</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Datetime"/>
+    <skos:definition>The time the event finished</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#end"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nuao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nuao#eventCount">
+    <dcterms:title>event count</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>eventCount</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>The total number of events</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#eventCount"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nuao"/>
+    <nuao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nuao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nuao#firstEvent">
+    <dcterms:title>first event</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>firstEvent</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Datetime"/>
+    <skos:definition>The start time of the first event</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#firstEvent"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nuao"/>
+    <nuao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nuao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nuao#firstModification">
+    <dcterms:title>first modification event</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>firstModification</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Datetime"/>
+    <skos:definition>The start time of the first modification</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#firstModification"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nuao"/>
+    <nuao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nuao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nuao#firstUsage">
+    <dcterms:title>first usage</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>firstUsage</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Datetime"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nuao#firstEvent"/>
+    <skos:definition>The start time of the first usage</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#firstUsage"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nuao"/>
+    <nuao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nuao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nuao#initiatingAgent">
+    <dcterms:title>initiating agent</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nuao#Event"/>
+    <rdfs:label>initiatingAgent</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nuao#involves"/>
+    <skos:definition>Relates an event to the agent initiating the event.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#initiatingAgent"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nuao"/>
+    <nuao:range_term>https://w3id.org/semanticdesktop/nao#Agent</nuao:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nuao#involves">
+    <dcterms:title>involves</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nuao#Event"/>
+    <rdfs:label>involves</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>Relates an event to the resources that are involved in the event.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#involves"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nuao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nuao#lastEvent">
+    <dcterms:title>last event</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>lastEvent</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Datetime"/>
+    <skos:definition>The start time of the last event</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#lastEvent"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nuao"/>
+    <nuao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nuao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nuao#lastModification">
+    <dcterms:title>last modification</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>lastModification</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Datetime"/>
+    <skos:definition>The start time of the last modification</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#lastModification"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nuao"/>
+    <nuao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nuao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nuao#lastUsage">
+    <dcterms:title>last usage</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>lastUsage</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Datetime"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nuao#lastEvent"/>
+    <skos:definition>The start time of the last usage</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#lastUsage"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nuao"/>
+    <nuao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nuao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nuao#modificationCount">
+    <dcterms:title>modification count</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>modificationCount</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>The total number of modifications</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#modificationCount"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nuao"/>
+    <nuao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nuao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nuao#start">
+    <dcterms:title>start time</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nuao#Event"/>
+    <rdfs:label>start</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Datetime"/>
+    <skos:definition>The time of the start of the event</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#start"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nuao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nuao#targettedResource">
+    <dcterms:title>targetted resource</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nuao#Event"/>
+    <rdfs:label>targettedResource</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nuao#involves"/>
+    <skos:definition>Relates an event to the resource that was targetted in the event.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#targettedResource"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nuao"/>
+    <nuao:range_term>https://w3id.org/semanticdesktop/nie#InformationElement</nuao:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nuao#totalEventDuration">
+    <dcterms:title>event count</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>totalEventDuration</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/base#XsdDuration"/>
+    <skos:definition>The total duration of all events</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#totalEventDuration"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nuao"/>
+    <nuao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nuao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nuao#totalFocusDuration">
+    <dcterms:title>total focus duration</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>totalFocusDuration</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/base#XsdDuration"/>
+    <skos:definition>The total amount of time a resource was in focus during a UsageEvent. This property should be used to 'compress' several FocusEvent instances into the essential information.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#totalFocusDuration"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nuao"/>
+    <nuao:domain_term>http://www.w3.org/2000/01/rdf-schema#UsageEvent</nuao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nuao#totalModificationDuration">
+    <dcterms:title>modification count</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>totalModificationDuration</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/base#XsdDuration"/>
+    <skos:definition>The total duration of all modifications</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#totalModificationDuration"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nuao"/>
+    <nuao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nuao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nuao#totalUsageDuration">
+    <dcterms:title>usage count</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>totalUsageDuration</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/base#XsdDuration"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nuao#totalEventDuration"/>
+    <skos:definition>The total duration of all usages</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#totalUsageDuration"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nuao"/>
+    <nuao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nuao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nuao#usageCount">
+    <dcterms:title>usage count</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>usageCount</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nuao#eventCount"/>
+    <skos:definition>The total number of usages</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2010/01/25/nuao#usageCount"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nuao"/>
+    <nuao:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nuao:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nuao">
+    <dcterms:license rdf:resource="https://semanticdesktop.link/licence/"/>
+    <dcterms:rights>Copyright 2007, NEPOMUK Consortium
+Copyright 2007-2009, DFKI
+Copyright 2009-2010, Evgeny Egorochkin &lt;phreedom.stdin@gmail.com&gt;
+Copyright 2009, Leo Sauermann &lt;leo.sauermann@dfki.de&gt;
+Copyright 2009-2012, Sebastian Trueg &lt;trueg@kde.org&gt;
+Copyright 2010, Andrew Lake &lt;jamboarder@yahoo.com&gt;</dcterms:rights>
+    <dcterms:source rdf:resource="https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nuao/nuao.trig.in"/>
+    <dcterms:title>NUAO vocabulary</dcterms:title>
+    <pav:version>0.1.0</pav:version>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label>nuao</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://oscaf.sourceforge.net/nuao.html"/>
+    <rdfs:seeAlso rdf:resource="https://semanticdesktop.link/original/oscaf/nuao.html"/>
+    <skos:definition>The NUAO vocabulary, adapted from its upstream source.</skos:definition>
+    <nuao:source_file>sources/v011_nuao.trig.in</nuao:source_file>
+    <nuao:upstream_package>shared-desktop-ontologies</nuao:upstream_package>
+    <nuao:upstream_version>0.11.0-1</nuao:upstream_version>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb176b84f30d533b425e69dc4b695191f3396d748f83d268144a27a1e12ace0590c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nuao#start"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb19ad93675a65ad639c1589f9d67201600f3090342687dc63eaf5e41a2c3226dc8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:cardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nuao#initiatingAgent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1b0f2b37633dd6a1c9a03b198206745aea4d457e64605383429ef19d271ec9387">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nuao#targettedResource"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1d2889277d082ec5b189c7af6ca53f5ed6f50a9772507cb62b01811b3af1494ac">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nuao#duration"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1d872140f00ceac0a1452660ae1f9e3315cd713fdb7473e1e466592a70f00fdfe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nuao#end"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1e6fe2efa2ff1980bc601a9211e596c9ee1c7fcfed129d1cc2ba87dacf9e6a7ab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:cardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/base#id"/>
+  </rdf:Description>
+</rdf:RDF>

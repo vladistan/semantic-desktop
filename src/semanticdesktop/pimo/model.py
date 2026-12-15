@@ -1034,7 +1034,7 @@ linkml_meta = LinkMLMeta({'annotations': {'skipped_subjects': {'tag': 'skipped_s
                                                'title': 'has deprecated '
                                                         'representation'},
                'hasFolder': {'annotations': {'range_term': {'tag': 'range_term',
-                                                            'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                                            'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
                              'description': 'Folders can be used to store '
                                             'information elements related to a '
                                             'Thing or Class. This property can be '
@@ -1867,7 +1867,7 @@ class ClassOrThing(ClassOrThingOrPropertyOrAssociation):
          'title': 'ClassOrThing'})
 
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
@@ -2617,7 +2617,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:referencingOccurrence',
          'title': 'referencing occurrence'} })
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
@@ -2951,7 +2951,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:referencingOccurrence',
          'title': 'referencing occurrence'} })
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
@@ -3255,7 +3255,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:referencingOccurrence',
          'title': 'referencing occurrence'} })
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
@@ -3569,7 +3569,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:referencingOccurrence',
          'title': 'referencing occurrence'} })
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
@@ -3916,7 +3916,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:referencingOccurrence',
          'title': 'referencing occurrence'} })
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
@@ -4259,7 +4259,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:referencingOccurrence',
          'title': 'referencing occurrence'} })
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
@@ -4601,7 +4601,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:referencingOccurrence',
          'title': 'referencing occurrence'} })
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
@@ -4943,7 +4943,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:referencingOccurrence',
          'title': 'referencing occurrence'} })
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
@@ -5251,7 +5251,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:referencingOccurrence',
          'title': 'referencing occurrence'} })
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
@@ -5553,7 +5553,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:referencingOccurrence',
          'title': 'referencing occurrence'} })
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
@@ -5850,7 +5850,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:referencingOccurrence',
          'title': 'referencing occurrence'} })
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
@@ -6147,7 +6147,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:referencingOccurrence',
          'title': 'referencing occurrence'} })
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
@@ -6442,7 +6442,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:referencingOccurrence',
          'title': 'referencing occurrence'} })
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
@@ -6798,7 +6798,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:referencingOccurrence',
          'title': 'referencing occurrence'} })
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
@@ -7170,7 +7170,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:referencingOccurrence',
          'title': 'referencing occurrence'} })
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
@@ -7498,7 +7498,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:referencingOccurrence',
          'title': 'referencing occurrence'} })
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
@@ -7840,7 +7840,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:referencingOccurrence',
          'title': 'referencing occurrence'} })
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
@@ -8179,7 +8179,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:referencingOccurrence',
          'title': 'referencing occurrence'} })
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
@@ -8517,7 +8517,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:referencingOccurrence',
          'title': 'referencing occurrence'} })
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
@@ -8861,7 +8861,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:referencingOccurrence',
          'title': 'referencing occurrence'} })
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
@@ -9229,7 +9229,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:referencingOccurrence',
          'title': 'referencing occurrence'} })
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
@@ -9596,7 +9596,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:referencingOccurrence',
          'title': 'referencing occurrence'} })
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
@@ -9940,7 +9940,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:referencingOccurrence',
          'title': 'referencing occurrence'} })
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
@@ -10277,7 +10277,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:referencingOccurrence',
          'title': 'referencing occurrence'} })
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
@@ -10629,7 +10629,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:referencingOccurrence',
          'title': 'referencing occurrence'} })
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
@@ -10999,7 +10999,7 @@ TODO: rename this to subjectIndicatorRef to resemble topic maps ideas?""", json_
          'slot_uri': 'pimo:tagLabel',
          'title': 'tag label'} })
     hasFolder: Optional[list[str]] = Field(default=None, title="has folder", description="""Folders can be used to store information elements related to a Thing or Class. This property can be used to connect a Class or Thing to existing Folders. Implementations can suggest annotations for documents stored inside these folders or  suggest the folder for new documents related to the Thing or Class.""", json_schema_extra = { "linkml_meta": {'annotations': {'range_term': {'tag': 'range_term',
-                                        'value': 'http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder'}},
+                                        'value': 'https://w3id.org/semanticdesktop/nfo#Folder'}},
          'description': 'Folders can be used to store information elements related to '
                         'a Thing or Class. This property can be used to connect a '
                         'Class or Thing to existing Folders. Implementations can '
