@@ -84,6 +84,15 @@ def test_module_page_links_to_the_live_page_and_the_site_copy(built_site, module
 
 
 @pytest.mark.parametrize("module", MODULES)
+def test_module_page_offers_only_files_the_site_holds(built_site, module):
+    folder = built_site / "site" / module
+    content = page(built_site, f"{module}/index.html")
+    links = re.findall(r'href="([^"]+\.(?:yaml|ttl|owl|jsonld))"', content)
+    assert links
+    assert [link for link in links if not (folder / link).is_file()] == []
+
+
+@pytest.mark.parametrize("module", MODULES)
 def test_each_term_has_one_row_with_both_uris(built_site, module):
     content = page(built_site, f"{module}/index.html")
     terms = gen_pages.terms(built_site, module)

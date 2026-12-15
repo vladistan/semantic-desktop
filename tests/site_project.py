@@ -10,7 +10,7 @@ import gen_pages
 
 ROOT = Path(__file__).parent.parent
 FILES = ("mkdocs.yml", "CHANGELOG.md", "LICENSE", "scripts/nav_hook.py")
-FOLDERS = ("docs", "overrides", "sources", "src/semanticdesktop/schema")
+FOLDERS = ("docs", "overrides", "sources", "releases", "src/semanticdesktop/schema")
 
 
 def copy_project(target):

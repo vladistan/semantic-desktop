@@ -166,6 +166,7 @@ def module_page(root, module):
         files += [
             link(f"../{version}/{module}.{suffix}", f"{version} {suffix}")
             for suffix in ("yaml", "ttl", "owl", "jsonld")
+            if (root / "releases" / version / f"{module}.{suffix}").is_file()
         ]
     lines = [
         f"# {schema['title']}",
