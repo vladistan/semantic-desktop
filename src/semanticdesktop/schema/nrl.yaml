@@ -21,16 +21,33 @@ default_range: string
 imports:
 - linkml:types
 - base
+subsets:
+  property_characteristics:
+    title: Property characteristics
+    description: Classes that mark an RDF property characteristic, and the slots that state a cardinality or an inverse.
+  ontology_and_schema:
+    title: Ontology and schema
+    description: Classes for named graphs that hold an ontology, a schema or a knowledge base, and their semantics.
+  graphs_and_data:
+    title: Graphs and data
+    description: Classes for named graphs, their roles and their metadata, and the slots that relate graphs.
+  views_and_rules:
+    title: Views and rules
+    description: Classes and slots that specify a graph view, by rules or by an external realizer.
 classes:
   AsymmetricProperty:
     title: AsymmetricProperty
-    description: A marker class to identify asymmetric properties
+    in_subset:
+    - property_characteristics
+    description: A marker class to identify asymmetric properties. It names an RDF property characteristic and does not constrain slots in this model.
     class_uri: nrl:AsymmetricProperty
     exact_mappings:
     - legacy_nrl:AsymmetricProperty
     is_a: Resource
   Configuration:
     title: Configuration
+    in_subset:
+    - ontology_and_schema
     description: Represents a named graph containing configuration data
     class_uri: nrl:Configuration
     exact_mappings:
@@ -38,6 +55,8 @@ classes:
     is_a: Data
   Data:
     title: Data
+    in_subset:
+    - graphs_and_data
     description: An abstract class representing all named graph roles
     class_uri: nrl:Data
     exact_mappings:
@@ -48,13 +67,15 @@ classes:
     - imports
   DefiningProperty:
     title: defining property
+    in_subset:
+    - property_characteristics
     description: "A defining property's value is part of what defines a resource, changing\
       \ it means\n                          means chaning the identity of the resource. The\
       \ set of values of all defining\n                          properties of a resource\
       \ make up its identify.\n                          Whenever comparing resources or sharing\
       \ them the value of this property should\n                          be taken into account.\
       \ By default all properties with a literal range are to be\n                       \
-      \   treated as defining properties unless they are marked as nrl:NonDefiningProperty."
+      \   treated as defining properties unless they are marked as nrl:NonDefiningProperty.\n\nIt names an RDF property characteristic and does not constrain slots in this model."
     class_uri: nrl:DefiningProperty
     exact_mappings:
     - legacy_nrl:DefiningProperty
@@ -63,6 +84,8 @@ classes:
     - http://www.w3.org/1999/02/22-rdf-syntax-ns#Property
   DiscardableInstanceBase:
     title: DiscardableInstanceBase
+    in_subset:
+    - graphs_and_data
     description: A named graph containing instance data that can be recreated by analyzing
       the original resources. Intended to be used by metadata extractors.
     class_uri: nrl:DiscardableInstanceBase
@@ -71,6 +94,8 @@ classes:
     is_a: InstanceBase
   DocumentGraph:
     title: DocumentGraph
+    in_subset:
+    - graphs_and_data
     description: A marker class to identify named graphs that exist within a physical document
     class_uri: nrl:DocumentGraph
     exact_mappings:
@@ -78,6 +103,8 @@ classes:
     is_a: Graph
   ExternalViewSpecification:
     title: ExternalViewSpecification
+    in_subset:
+    - views_and_rules
     description: Represents an external view specification, this usually being a program which
       automatically generates the required view for an input graph
     class_uri: nrl:ExternalViewSpecification
@@ -88,13 +115,17 @@ classes:
     - externalRealizer
   FunctionalProperty:
     title: FunctionalProperty
-    description: A marker class to identify functional properties
+    in_subset:
+    - property_characteristics
+    description: A marker class to identify functional properties. It names an RDF property characteristic and does not constrain slots in this model.
     class_uri: nrl:FunctionalProperty
     exact_mappings:
     - legacy_nrl:FunctionalProperty
     is_a: Resource
   Graph:
     title: Graph
+    in_subset:
+    - graphs_and_data
     description: Represents a named graph
     class_uri: nrl:Graph
     exact_mappings:
@@ -107,6 +138,8 @@ classes:
     - updatable
   GraphMetadata:
     title: GraphMetadata
+    in_subset:
+    - graphs_and_data
     description: Represents a special named graph that contains metadata for another graph
     class_uri: nrl:GraphMetadata
     exact_mappings:
@@ -117,6 +150,8 @@ classes:
     - graphMetadataFor
   GraphView:
     title: GraphView
+    in_subset:
+    - graphs_and_data
     description: Identifies a graph which is itself a view of another named graph
     class_uri: nrl:GraphView
     exact_mappings:
@@ -127,6 +162,8 @@ classes:
     - viewOn
   InstanceBase:
     title: InstanceBase
+    in_subset:
+    - graphs_and_data
     description: Represents a named graph containing instance data
     class_uri: nrl:InstanceBase
     exact_mappings:
@@ -134,13 +171,17 @@ classes:
     is_a: Data
   InverseFunctionalProperty:
     title: InverseFunctionalProperty
-    description: A marker class to identify inverse functional properties
+    in_subset:
+    - property_characteristics
+    description: A marker class to identify inverse functional properties. It names an RDF property characteristic and does not constrain slots in this model.
     class_uri: nrl:InverseFunctionalProperty
     exact_mappings:
     - legacy_nrl:InverseFunctionalProperty
     is_a: Resource
   KnowledgeBase:
     title: KnowledgeBase
+    in_subset:
+    - ontology_and_schema
     description: Represents a named graph containing both schematic and instance data
     class_uri: nrl:KnowledgeBase
     exact_mappings:
@@ -150,12 +191,14 @@ classes:
     - Ontology
   NonDefiningProperty:
     title: non-defining property
+    in_subset:
+    - property_characteristics
     description: "A non-defining property's value is not part of what defines a resource,\
       \ it rather\n                          is part of the resource's state or expresses\
       \ an opinion about the resource. Whenever\n                          comparing resources\
       \ or sharing them the value of this property should not be taken into\n            \
       \              account. By default all properties with a resource range are to be treated\
-      \ as\n                          non-defining properties unless they are marked as nrl:DefiningProperty."
+      \ as\n                          non-defining properties unless they are marked as nrl:DefiningProperty.\n\nIt names an RDF property characteristic and does not constrain slots in this model."
     class_uri: nrl:NonDefiningProperty
     exact_mappings:
     - legacy_nrl:NonDefiningProperty
@@ -164,6 +207,8 @@ classes:
     - http://www.w3.org/1999/02/22-rdf-syntax-ns#Property
   Ontology:
     title: Ontology
+    in_subset:
+    - ontology_and_schema
     description: Represents a named graph having the role of an Ontology
     class_uri: nrl:Ontology
     exact_mappings:
@@ -171,13 +216,17 @@ classes:
     is_a: Schema
   ReflexiveProperty:
     title: ReflexiveProperty
-    description: A marker class to identify reflexive properties
+    in_subset:
+    - property_characteristics
+    description: A marker class to identify reflexive properties. It names an RDF property characteristic and does not constrain slots in this model.
     class_uri: nrl:ReflexiveProperty
     exact_mappings:
     - legacy_nrl:ReflexiveProperty
     is_a: Resource
   RuleViewSpecification:
     title: RuleViewSpecification
+    in_subset:
+    - views_and_rules
     description: Represents a view specification that is composed of a set of rules which
       generate the required view from the input graph upon firing
     class_uri: nrl:RuleViewSpecification
@@ -189,6 +238,8 @@ classes:
     - ruleLanguage
   Schema:
     title: Schema
+    in_subset:
+    - ontology_and_schema
     description: Represents a named graph containing schematic data
     class_uri: nrl:Schema
     exact_mappings:
@@ -196,6 +247,8 @@ classes:
     is_a: Data
   Semantics:
     title: Semantics
+    in_subset:
+    - ontology_and_schema
     description: Represents some declarative semantics
     class_uri: nrl:Semantics
     exact_mappings:
@@ -205,20 +258,26 @@ classes:
     - semanticsDefinedBy
   SymmetricProperty:
     title: SymmetricProperty
-    description: A marker class to identify symmetric properties
+    in_subset:
+    - property_characteristics
+    description: A marker class to identify symmetric properties. It names an RDF property characteristic and does not constrain slots in this model.
     class_uri: nrl:SymmetricProperty
     exact_mappings:
     - legacy_nrl:SymmetricProperty
     is_a: Resource
   TransitiveProperty:
     title: TransitiveProperty
-    description: A marker class to identify transitive properties
+    in_subset:
+    - property_characteristics
+    description: A marker class to identify transitive properties. It names an RDF property characteristic and does not constrain slots in this model.
     class_uri: nrl:TransitiveProperty
     exact_mappings:
     - legacy_nrl:TransitiveProperty
     is_a: Resource
   ViewSpecification:
     title: ViewSpecification
+    in_subset:
+    - views_and_rules
     description: Represents a specification of the means to achieve a transformation of an
       input graph into the required graph view
     class_uri: nrl:ViewSpecification
@@ -230,6 +289,8 @@ classes:
 slots:
   cardinality:
     title: cardinality
+    in_subset:
+    - property_characteristics
     description: Specifies the precise value cardinality for a specific property
     slot_uri: nrl:cardinality
     exact_mappings:
@@ -241,6 +302,8 @@ slots:
       domain_term: http://www.w3.org/1999/02/22-rdf-syntax-ns#Property
   coreGraphMetadataFor:
     title: coreGraphMetadataFor
+    in_subset:
+    - graphs_and_data
     description: Links a metadata graph to the graph for which it specifies the core graph
       properties including the semantics and the graph namespace. A graph can have only one
       unique core metadata graph
@@ -256,6 +319,8 @@ slots:
       source_property_type: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty
   equivalentGraph:
     title: equivalentGraph
+    in_subset:
+    - graphs_and_data
     description: Links two equivalent named graphs. A symmetric property
     slot_uri: nrl:equivalentGraph
     exact_mappings:
@@ -267,6 +332,8 @@ slots:
     required: false
   externalRealizer:
     title: externalRealizer
+    in_subset:
+    - views_and_rules
     description: Points to the location of the realizer for the external view specification
     slot_uri: nrl:externalRealizer
     exact_mappings:
@@ -277,6 +344,8 @@ slots:
     required: false
   graphMetadataFor:
     title: graphMetadataFor
+    in_subset:
+    - graphs_and_data
     description: Links a metadata graph to the graph that is being described. A unique value
       is compulsory
     slot_uri: nrl:graphMetadataFor
@@ -288,6 +357,8 @@ slots:
     required: true
   hasSemantics:
     title: hasSemantics
+    in_subset:
+    - graphs_and_data
     description: Points to a representation of the declarative semantics for a graph role
     slot_uri: nrl:hasSemantics
     exact_mappings:
@@ -298,6 +369,8 @@ slots:
     required: false
   hasSpecification:
     title: hasSpecification
+    in_subset:
+    - graphs_and_data
     description: Points to the representation of the view specification required to generate
       the graph view in question
     slot_uri: nrl:hasSpecification
@@ -309,6 +382,8 @@ slots:
     required: false
   imports:
     title: imports
+    in_subset:
+    - graphs_and_data
     description: Models a subsumption relationship between two graphs, stating that the object
       graph is imported and included in the subject graph
     slot_uri: nrl:imports
@@ -321,6 +396,8 @@ slots:
     is_a: superGraphOf
   inverseProperty:
     title: inverseProperty
+    in_subset:
+    - property_characteristics
     description: Links two properties and specifies their inverse behaviour
     slot_uri: nrl:inverseProperty
     exact_mappings:
@@ -333,6 +410,8 @@ slots:
       range_term: http://www.w3.org/1999/02/22-rdf-syntax-ns#Property
   maxCardinality:
     title: maxCardinality
+    in_subset:
+    - property_characteristics
     description: Specifies a maximum value cardinality for a specific property
     slot_uri: nrl:maxCardinality
     exact_mappings:
@@ -344,6 +423,8 @@ slots:
       domain_term: http://www.w3.org/1999/02/22-rdf-syntax-ns#Property
   minCardinality:
     title: minCardinality
+    in_subset:
+    - property_characteristics
     description: Specifies a minimum value cardinality for a specific property
     slot_uri: nrl:minCardinality
     exact_mappings:
@@ -355,6 +436,8 @@ slots:
       domain_term: http://www.w3.org/1999/02/22-rdf-syntax-ns#Property
   realizes:
     title: realizes
+    in_subset:
+    - views_and_rules
     description: Points to a representation of the declarative semantics that the view specification
       realizes
     slot_uri: nrl:realizes
@@ -366,6 +449,8 @@ slots:
     required: false
   rule:
     title: rule
+    in_subset:
+    - views_and_rules
     description: Specifies rules for a view specification that is driven by rules
     slot_uri: nrl:rule
     exact_mappings:
@@ -376,6 +461,8 @@ slots:
     required: false
   ruleLanguage:
     title: ruleLanguage
+    in_subset:
+    - views_and_rules
     description: Specifies the rule language for a view specification that is driven by rules
     slot_uri: nrl:ruleLanguage
     exact_mappings:
@@ -386,6 +473,8 @@ slots:
     required: false
   semanticsDefinedBy:
     title: semanticsDefinedBy
+    in_subset:
+    - ontology_and_schema
     description: Points to the human readable specifications for a representation of some
       declarative semantics
     slot_uri: nrl:semanticsDefinedBy
@@ -397,6 +486,8 @@ slots:
     required: false
   subGraphOf:
     title: subGraphOf
+    in_subset:
+    - graphs_and_data
     description: Specifies a containment relationship between two graphs, meaning that the
       subject graph is included in the object graph
     slot_uri: nrl:subGraphOf
@@ -409,6 +500,8 @@ slots:
     inverse: superGraphOf
   superGraphOf:
     title: superGraphOf
+    in_subset:
+    - graphs_and_data
     description: Specifies a subsumption relationship between two graphs, meaning that the
       object graph is included in the subject graph
     slot_uri: nrl:superGraphOf
@@ -421,6 +514,8 @@ slots:
     inverse: subGraphOf
   updatable:
     title: updatable
+    in_subset:
+    - graphs_and_data
     description: A core graph metadata property, this defines whether a graph can be freely
       updated '1' or otherwise '0'
     slot_uri: nrl:updatable
@@ -432,6 +527,8 @@ slots:
     required: false
   viewOn:
     title: viewOn
+    in_subset:
+    - views_and_rules
     description: Points to a graph view over the subject named graph
     slot_uri: nrl:viewOn
     exact_mappings:

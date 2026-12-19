@@ -219,7 +219,7 @@ nrl:AsymmetricProperty a owl:Class,
     rdfs:label "AsymmetricProperty" ;
     dcterms:title "AsymmetricProperty" ;
     rdfs:subClassOf rdfs:Resource ;
-    skos:definition "A marker class to identify asymmetric properties" ;
+    skos:definition "A marker class to identify asymmetric properties. It names an RDF property characteristic and does not constrain slots in this model." ;
     skos:exactMatch legacy_nrl:AsymmetricProperty,
         nrl:AsymmetricProperty ;
     skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
@@ -253,7 +253,9 @@ nrl:DefiningProperty a owl:Class,
                           properties of a resource make up its identify.
                           Whenever comparing resources or sharing them the value of this property should
                           be taken into account. By default all properties with a literal range are to be
-                          treated as defining properties unless they are marked as nrl:NonDefiningProperty.""" ;
+                          treated as defining properties unless they are marked as nrl:NonDefiningProperty.
+
+It names an RDF property characteristic and does not constrain slots in this model.""" ;
     skos:exactMatch legacy_nrl:DefiningProperty,
         nrl:DefiningProperty ;
     skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
@@ -283,7 +285,7 @@ nrl:FunctionalProperty a owl:Class,
     rdfs:label "FunctionalProperty" ;
     dcterms:title "FunctionalProperty" ;
     rdfs:subClassOf rdfs:Resource ;
-    skos:definition "A marker class to identify functional properties" ;
+    skos:definition "A marker class to identify functional properties. It names an RDF property characteristic and does not constrain slots in this model." ;
     skos:exactMatch legacy_nrl:FunctionalProperty,
         nrl:FunctionalProperty ;
     skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
@@ -293,7 +295,7 @@ nrl:InverseFunctionalProperty a owl:Class,
     rdfs:label "InverseFunctionalProperty" ;
     dcterms:title "InverseFunctionalProperty" ;
     rdfs:subClassOf rdfs:Resource ;
-    skos:definition "A marker class to identify inverse functional properties" ;
+    skos:definition "A marker class to identify inverse functional properties. It names an RDF property characteristic and does not constrain slots in this model." ;
     skos:exactMatch legacy_nrl:InverseFunctionalProperty,
         nrl:InverseFunctionalProperty ;
     skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
@@ -319,7 +321,9 @@ nrl:NonDefiningProperty a owl:Class,
                           is part of the resource's state or expresses an opinion about the resource. Whenever
                           comparing resources or sharing them the value of this property should not be taken into
                           account. By default all properties with a resource range are to be treated as
-                          non-defining properties unless they are marked as nrl:DefiningProperty.""" ;
+                          non-defining properties unless they are marked as nrl:DefiningProperty.
+
+It names an RDF property characteristic and does not constrain slots in this model.""" ;
     skos:exactMatch legacy_nrl:NonDefiningProperty,
         nrl:NonDefiningProperty ;
     skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
@@ -329,7 +333,7 @@ nrl:ReflexiveProperty a owl:Class,
     rdfs:label "ReflexiveProperty" ;
     dcterms:title "ReflexiveProperty" ;
     rdfs:subClassOf rdfs:Resource ;
-    skos:definition "A marker class to identify reflexive properties" ;
+    skos:definition "A marker class to identify reflexive properties. It names an RDF property characteristic and does not constrain slots in this model." ;
     skos:exactMatch legacy_nrl:ReflexiveProperty,
         nrl:ReflexiveProperty ;
     skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
@@ -339,7 +343,7 @@ nrl:SymmetricProperty a owl:Class,
     rdfs:label "SymmetricProperty" ;
     dcterms:title "SymmetricProperty" ;
     rdfs:subClassOf rdfs:Resource ;
-    skos:definition "A marker class to identify symmetric properties" ;
+    skos:definition "A marker class to identify symmetric properties. It names an RDF property characteristic and does not constrain slots in this model." ;
     skos:exactMatch legacy_nrl:SymmetricProperty,
         nrl:SymmetricProperty ;
     skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
@@ -349,7 +353,7 @@ nrl:TransitiveProperty a owl:Class,
     rdfs:label "TransitiveProperty" ;
     dcterms:title "TransitiveProperty" ;
     rdfs:subClassOf rdfs:Resource ;
-    skos:definition "A marker class to identify transitive properties" ;
+    skos:definition "A marker class to identify transitive properties. It names an RDF property characteristic and does not constrain slots in this model." ;
     skos:exactMatch legacy_nrl:TransitiveProperty,
         nrl:TransitiveProperty ;
     skos:inScheme <https://w3id.org/semanticdesktop/nrl> .

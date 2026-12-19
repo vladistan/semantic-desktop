@@ -259,7 +259,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
       {
-        "@value": "A marker class to identify asymmetric properties"
+        "@value": "A marker class to identify asymmetric properties. It names an RDF property characteristic and does not constrain slots in this model."
       }
     ],
     "http://www.w3.org/2004/02/skos/core#exactMatch": [
@@ -416,7 +416,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
       {
-        "@value": "A defining property's value is part of what defines a resource, changing it means\n                          means chaning the identity of the resource. The set of values of all defining\n                          properties of a resource make up its identify.\n                          Whenever comparing resources or sharing them the value of this property should\n                          be taken into account. By default all properties with a literal range are to be\n                          treated as defining properties unless they are marked as nrl:NonDefiningProperty."
+        "@value": "A defining property's value is part of what defines a resource, changing it means\n                          means chaning the identity of the resource. The set of values of all defining\n                          properties of a resource make up its identify.\n                          Whenever comparing resources or sharing them the value of this property should\n                          be taken into account. By default all properties with a literal range are to be\n                          treated as defining properties unless they are marked as nrl:NonDefiningProperty.\n\nIt names an RDF property characteristic and does not constrain slots in this model."
       }
     ],
     "http://www.w3.org/2004/02/skos/core#exactMatch": [
@@ -576,7 +576,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
       {
-        "@value": "A marker class to identify functional properties"
+        "@value": "A marker class to identify functional properties. It names an RDF property characteristic and does not constrain slots in this model."
       }
     ],
     "http://www.w3.org/2004/02/skos/core#exactMatch": [
@@ -814,7 +814,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
       {
-        "@value": "A marker class to identify inverse functional properties"
+        "@value": "A marker class to identify inverse functional properties. It names an RDF property characteristic and does not constrain slots in this model."
       }
     ],
     "http://www.w3.org/2004/02/skos/core#exactMatch": [
@@ -902,7 +902,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
       {
-        "@value": "A non-defining property's value is not part of what defines a resource, it rather\n                          is part of the resource's state or expresses an opinion about the resource. Whenever\n                          comparing resources or sharing them the value of this property should not be taken into\n                          account. By default all properties with a resource range are to be treated as\n                          non-defining properties unless they are marked as nrl:DefiningProperty."
+        "@value": "A non-defining property's value is not part of what defines a resource, it rather\n                          is part of the resource's state or expresses an opinion about the resource. Whenever\n                          comparing resources or sharing them the value of this property should not be taken into\n                          account. By default all properties with a resource range are to be treated as\n                          non-defining properties unless they are marked as nrl:DefiningProperty.\n\nIt names an RDF property characteristic and does not constrain slots in this model."
       }
     ],
     "http://www.w3.org/2004/02/skos/core#exactMatch": [
@@ -982,7 +982,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
       {
-        "@value": "A marker class to identify reflexive properties"
+        "@value": "A marker class to identify reflexive properties. It names an RDF property characteristic and does not constrain slots in this model."
       }
     ],
     "http://www.w3.org/2004/02/skos/core#exactMatch": [
@@ -1142,7 +1142,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
       {
-        "@value": "A marker class to identify symmetric properties"
+        "@value": "A marker class to identify symmetric properties. It names an RDF property characteristic and does not constrain slots in this model."
       }
     ],
     "http://www.w3.org/2004/02/skos/core#exactMatch": [
@@ -1182,7 +1182,7 @@
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
       {
-        "@value": "A marker class to identify transitive properties"
+        "@value": "A marker class to identify transitive properties. It names an RDF property characteristic and does not constrain slots in this model."
       }
     ],
     "http://www.w3.org/2004/02/skos/core#exactMatch": [

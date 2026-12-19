@@ -208,7 +208,8 @@ class Resource(YAMLRoot):
 @dataclass(repr=False)
 class AsymmetricProperty(Resource):
     """
-    A marker class to identify asymmetric properties
+    A marker class to identify asymmetric properties. It names an RDF property characteristic and does not constrain
+    slots in this model.
     """
     _inherited_slots: ClassVar[list[str]] = []
 
@@ -237,6 +238,8 @@ class DefiningProperty(Resource):
     Whenever comparing resources or sharing them the value of this property should
     be taken into account. By default all properties with a literal range are to be
     treated as defining properties unless they are marked as nrl:NonDefiningProperty.
+
+    It names an RDF property characteristic and does not constrain slots in this model.
     """
     _inherited_slots: ClassVar[list[str]] = []
 
@@ -259,7 +262,8 @@ class DefiningProperty(Resource):
 @dataclass(repr=False)
 class FunctionalProperty(Resource):
     """
-    A marker class to identify functional properties
+    A marker class to identify functional properties. It names an RDF property characteristic and does not constrain
+    slots in this model.
     """
     _inherited_slots: ClassVar[list[str]] = []
 
@@ -518,7 +522,8 @@ class DiscardableInstanceBase(InstanceBase):
 @dataclass(repr=False)
 class InverseFunctionalProperty(Resource):
     """
-    A marker class to identify inverse functional properties
+    A marker class to identify inverse functional properties. It names an RDF property characteristic and does not
+    constrain slots in this model.
     """
     _inherited_slots: ClassVar[list[str]] = []
 
@@ -598,6 +603,8 @@ class NonDefiningProperty(Resource):
     comparing resources or sharing them the value of this property should not be taken into
     account. By default all properties with a resource range are to be treated as
     non-defining properties unless they are marked as nrl:DefiningProperty.
+
+    It names an RDF property characteristic and does not constrain slots in this model.
     """
     _inherited_slots: ClassVar[list[str]] = []
 
@@ -620,7 +627,8 @@ class NonDefiningProperty(Resource):
 @dataclass(repr=False)
 class ReflexiveProperty(Resource):
     """
-    A marker class to identify reflexive properties
+    A marker class to identify reflexive properties. It names an RDF property characteristic and does not constrain
+    slots in this model.
     """
     _inherited_slots: ClassVar[list[str]] = []
 
@@ -717,7 +725,8 @@ class Semantics(Resource):
 @dataclass(repr=False)
 class SymmetricProperty(Resource):
     """
-    A marker class to identify symmetric properties
+    A marker class to identify symmetric properties. It names an RDF property characteristic and does not constrain
+    slots in this model.
     """
     _inherited_slots: ClassVar[list[str]] = []
 
@@ -740,7 +749,8 @@ class SymmetricProperty(Resource):
 @dataclass(repr=False)
 class TransitiveProperty(Resource):
     """
-    A marker class to identify transitive properties
+    A marker class to identify transitive properties. It names an RDF property characteristic and does not constrain
+    slots in this model.
     """
     _inherited_slots: ClassVar[list[str]] = []
 

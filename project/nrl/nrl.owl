@@ -73,7 +73,7 @@ Licence: https://semanticdesktop.link/licence/
     <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
     <rdfs:label>AsymmetricProperty</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
-    <skos:definition>A marker class to identify asymmetric properties</skos:definition>
+    <skos:definition>A marker class to identify asymmetric properties. It names an RDF property characteristic and does not constrain slots in this model.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#AsymmetricProperty"/>
     <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nrl#AsymmetricProperty"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nrl"/>
@@ -121,7 +121,9 @@ Licence: https://semanticdesktop.link/licence/
                           properties of a resource make up its identify.
                           Whenever comparing resources or sharing them the value of this property should
                           be taken into account. By default all properties with a literal range are to be
-                          treated as defining properties unless they are marked as nrl:NonDefiningProperty.</skos:definition>
+                          treated as defining properties unless they are marked as nrl:NonDefiningProperty.
+
+It names an RDF property characteristic and does not constrain slots in this model.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty"/>
     <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nrl#DefiningProperty"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nrl"/>
@@ -165,7 +167,7 @@ Licence: https://semanticdesktop.link/licence/
     <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
     <rdfs:label>FunctionalProperty</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
-    <skos:definition>A marker class to identify functional properties</skos:definition>
+    <skos:definition>A marker class to identify functional properties. It names an RDF property characteristic and does not constrain slots in this model.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#FunctionalProperty"/>
     <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nrl#FunctionalProperty"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nrl"/>
@@ -231,7 +233,7 @@ Licence: https://semanticdesktop.link/licence/
     <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
     <rdfs:label>InverseFunctionalProperty</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
-    <skos:definition>A marker class to identify inverse functional properties</skos:definition>
+    <skos:definition>A marker class to identify inverse functional properties. It names an RDF property characteristic and does not constrain slots in this model.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty"/>
     <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nrl#InverseFunctionalProperty"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nrl"/>
@@ -259,7 +261,9 @@ Licence: https://semanticdesktop.link/licence/
                           is part of the resource's state or expresses an opinion about the resource. Whenever
                           comparing resources or sharing them the value of this property should not be taken into
                           account. By default all properties with a resource range are to be treated as
-                          non-defining properties unless they are marked as nrl:DefiningProperty.</skos:definition>
+                          non-defining properties unless they are marked as nrl:DefiningProperty.
+
+It names an RDF property characteristic and does not constrain slots in this model.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#NonDefiningProperty"/>
     <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nrl#NonDefiningProperty"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nrl"/>
@@ -281,7 +285,7 @@ Licence: https://semanticdesktop.link/licence/
     <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
     <rdfs:label>ReflexiveProperty</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
-    <skos:definition>A marker class to identify reflexive properties</skos:definition>
+    <skos:definition>A marker class to identify reflexive properties. It names an RDF property characteristic and does not constrain slots in this model.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#ReflexiveProperty"/>
     <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nrl#ReflexiveProperty"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nrl"/>
@@ -325,7 +329,7 @@ Licence: https://semanticdesktop.link/licence/
     <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
     <rdfs:label>SymmetricProperty</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
-    <skos:definition>A marker class to identify symmetric properties</skos:definition>
+    <skos:definition>A marker class to identify symmetric properties. It names an RDF property characteristic and does not constrain slots in this model.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#SymmetricProperty"/>
     <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nrl#SymmetricProperty"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nrl"/>
@@ -336,7 +340,7 @@ Licence: https://semanticdesktop.link/licence/
     <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
     <rdfs:label>TransitiveProperty</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
-    <skos:definition>A marker class to identify transitive properties</skos:definition>
+    <skos:definition>A marker class to identify transitive properties. It names an RDF property characteristic and does not constrain slots in this model.</skos:definition>
     <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#TransitiveProperty"/>
     <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nrl#TransitiveProperty"/>
     <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nrl"/>

@@ -68,16 +68,16 @@ URI: [rdfs:Resource](http://www.w3.org/2000/01/rdf-schema#Resource)
 
 #### Children
 
- * [AsymmetricProperty](#asymmetricproperty) - A marker class to identify asymmetric properties
+ * [AsymmetricProperty](#asymmetricproperty) - A marker class to identify asymmetric properties. It names an RDF property characteristic and does not constrain slots in this model.
  * [DefiningProperty](#definingproperty) - A defining property's value is part of what defines a resource, changing it means
- * [FunctionalProperty](#functionalproperty) - A marker class to identify functional properties
+ * [FunctionalProperty](#functionalproperty) - A marker class to identify functional properties. It names an RDF property characteristic and does not constrain slots in this model.
  * [Graph](#graph) - Represents a named graph
- * [InverseFunctionalProperty](#inversefunctionalproperty) - A marker class to identify inverse functional properties
+ * [InverseFunctionalProperty](#inversefunctionalproperty) - A marker class to identify inverse functional properties. It names an RDF property characteristic and does not constrain slots in this model.
  * [NonDefiningProperty](#nondefiningproperty) - A non-defining property's value is not part of what defines a resource, it rather
- * [ReflexiveProperty](#reflexiveproperty) - A marker class to identify reflexive properties
+ * [ReflexiveProperty](#reflexiveproperty) - A marker class to identify reflexive properties. It names an RDF property characteristic and does not constrain slots in this model.
  * [Semantics](#semantics) - Represents some declarative semantics
- * [SymmetricProperty](#symmetricproperty) - A marker class to identify symmetric properties
- * [TransitiveProperty](#transitiveproperty) - A marker class to identify transitive properties
+ * [SymmetricProperty](#symmetricproperty) - A marker class to identify symmetric properties. It names an RDF property characteristic and does not constrain slots in this model.
+ * [TransitiveProperty](#transitiveproperty) - A marker class to identify transitive properties. It names an RDF property characteristic and does not constrain slots in this model.
  * [ViewSpecification](#viewspecification) - Represents a specification of the means to achieve a transformation of an input graph into the required graph view
 
 #### Referenced by:
@@ -95,35 +95,35 @@ The NRL vocabulary, adapted from its upstream source.
 
 | Name | Kind | Description |
 | --- | --- | --- |
-| [AsymmetricProperty](#asymmetricproperty) | Class | A marker class to identify asymmetric properties |
+| [AsymmetricProperty](#asymmetricproperty) | Class | A marker class to identify asymmetric properties. It names an RDF property characteristic and does not constrain slots in this model. |
 | [Configuration](#configuration) | Class | Represents a named graph containing configuration data |
 | [Data](#data) | Class | An abstract class representing all named graph roles |
-| [DefiningProperty](#definingproperty) | Class | A defining property's value is part of what defines a resource, changing it means means chaning the identity of the resource. The set of values of all defining properties of a resource make up its identify. Whenever comparing resources or sharing them the value of this property should be taken into account. By default all properties with a literal range are to be treated as defining properties unless they are marked as nrl:NonDefiningProperty. |
+| [DefiningProperty](#definingproperty) | Class | A defining property's value is part of what defines a resource, changing it means means chaning the identity of the resource. The set of values of all defining properties of a resource make up its identify. Whenever comparing resources or sharing them the value of this property should be taken into account. By default all properties with a literal range are to be treated as defining properties unless they are marked as nrl:NonDefiningProperty. It names an RDF property characteristic and does not constrain slots in this model. |
 | [DiscardableInstanceBase](#discardableinstancebase) | Class | A named graph containing instance data that can be recreated by analyzing the original resources. Intended to be used by metadata extractors. |
 | [DocumentGraph](#documentgraph) | Class | A marker class to identify named graphs that exist within a physical document |
 | [ExternalViewSpecification](#externalviewspecification) | Class | Represents an external view specification, this usually being a program which automatically generates the required view for an input graph |
-| [FunctionalProperty](#functionalproperty) | Class | A marker class to identify functional properties |
+| [FunctionalProperty](#functionalproperty) | Class | A marker class to identify functional properties. It names an RDF property characteristic and does not constrain slots in this model. |
 | [Graph](#graph) | Class | Represents a named graph |
 | [GraphMetadata](#graphmetadata) | Class | Represents a special named graph that contains metadata for another graph |
 | [GraphView](#graphview) | Class | Identifies a graph which is itself a view of another named graph |
 | [InstanceBase](#instancebase) | Class | Represents a named graph containing instance data |
-| [InverseFunctionalProperty](#inversefunctionalproperty) | Class | A marker class to identify inverse functional properties |
+| [InverseFunctionalProperty](#inversefunctionalproperty) | Class | A marker class to identify inverse functional properties. It names an RDF property characteristic and does not constrain slots in this model. |
 | [KnowledgeBase](#knowledgebase) | Class | Represents a named graph containing both schematic and instance data |
-| [NonDefiningProperty](#nondefiningproperty) | Class | A non-defining property's value is not part of what defines a resource, it rather is part of the resource's state or expresses an opinion about the resource. Whenever comparing resources or sharing them the value of this property should not be taken into account. By default all properties with a resource range are to be treated as non-defining properties unless they are marked as nrl:DefiningProperty. |
+| [NonDefiningProperty](#nondefiningproperty) | Class | A non-defining property's value is not part of what defines a resource, it rather is part of the resource's state or expresses an opinion about the resource. Whenever comparing resources or sharing them the value of this property should not be taken into account. By default all properties with a resource range are to be treated as non-defining properties unless they are marked as nrl:DefiningProperty. It names an RDF property characteristic and does not constrain slots in this model. |
 | [Ontology](#ontology) | Class | Represents a named graph having the role of an Ontology |
-| [ReflexiveProperty](#reflexiveproperty) | Class | A marker class to identify reflexive properties |
+| [ReflexiveProperty](#reflexiveproperty) | Class | A marker class to identify reflexive properties. It names an RDF property characteristic and does not constrain slots in this model. |
 | [RuleViewSpecification](#ruleviewspecification) | Class | Represents a view specification that is composed of a set of rules which generate the required view from the input graph upon firing |
 | [Schema](#schema) | Class | Represents a named graph containing schematic data |
 | [Semantics](#semantics) | Class | Represents some declarative semantics |
-| [SymmetricProperty](#symmetricproperty) | Class | A marker class to identify symmetric properties |
-| [TransitiveProperty](#transitiveproperty) | Class | A marker class to identify transitive properties |
+| [SymmetricProperty](#symmetricproperty) | Class | A marker class to identify symmetric properties. It names an RDF property characteristic and does not constrain slots in this model. |
+| [TransitiveProperty](#transitiveproperty) | Class | A marker class to identify transitive properties. It names an RDF property characteristic and does not constrain slots in this model. |
 | [ViewSpecification](#viewspecification) | Class | Represents a specification of the means to achieve a transformation of an input graph into the required graph view |
 | [GraphEnum](#graphenum) | Enum | Individuals of the class Graph. |
 ![section_nrl_vocabulary_erd](images/section_nrl_vocabulary_erd.svg#only-light)![section_nrl_vocabulary_erd_dark](images/section_nrl_vocabulary_erd_dark.svg#only-dark)
 
 ### AsymmetricProperty
 
-A marker class to identify asymmetric properties
+A marker class to identify asymmetric properties. It names an RDF property characteristic and does not constrain slots in this model.
 
 URI: [nrl:AsymmetricProperty](https://w3id.org/semanticdesktop/nrl#AsymmetricProperty)
 
@@ -233,6 +233,8 @@ A defining property's value is part of what defines a resource, changing it mean
                           Whenever comparing resources or sharing them the value of this property should
                           be taken into account. By default all properties with a literal range are to be
                           treated as defining properties unless they are marked as nrl:NonDefiningProperty.
+
+It names an RDF property characteristic and does not constrain slots in this model.
 
 URI: [nrl:DefiningProperty](https://w3id.org/semanticdesktop/nrl#DefiningProperty)
 
@@ -354,7 +356,7 @@ Exact mappings: [legacy_nrl:ExternalViewSpecification](http://www.semanticdeskto
 
 ### FunctionalProperty
 
-A marker class to identify functional properties
+A marker class to identify functional properties. It names an RDF property characteristic and does not constrain slots in this model.
 
 URI: [nrl:FunctionalProperty](https://w3id.org/semanticdesktop/nrl#FunctionalProperty)
 
@@ -531,7 +533,7 @@ Exact mappings: [legacy_nrl:InstanceBase](http://www.semanticdesktop.org/ontolog
 
 ### InverseFunctionalProperty
 
-A marker class to identify inverse functional properties
+A marker class to identify inverse functional properties. It names an RDF property characteristic and does not constrain slots in this model.
 
 URI: [nrl:InverseFunctionalProperty](https://w3id.org/semanticdesktop/nrl#InverseFunctionalProperty)
 
@@ -603,6 +605,8 @@ A non-defining property's value is not part of what defines a resource, it rathe
                           account. By default all properties with a resource range are to be treated as
                           non-defining properties unless they are marked as nrl:DefiningProperty.
 
+It names an RDF property characteristic and does not constrain slots in this model.
+
 URI: [nrl:NonDefiningProperty](https://w3id.org/semanticdesktop/nrl#NonDefiningProperty)
 
 Exact mappings: [legacy_nrl:NonDefiningProperty](http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#NonDefiningProperty)
@@ -669,7 +673,7 @@ Exact mappings: [legacy_nrl:Ontology](http://www.semanticdesktop.org/ontologies/
 
 ### ReflexiveProperty
 
-A marker class to identify reflexive properties
+A marker class to identify reflexive properties. It names an RDF property characteristic and does not constrain slots in this model.
 
 URI: [nrl:ReflexiveProperty](https://w3id.org/semanticdesktop/nrl#ReflexiveProperty)
 
@@ -793,7 +797,7 @@ Exact mappings: [legacy_nrl:Semantics](http://www.semanticdesktop.org/ontologies
 
 ### SymmetricProperty
 
-A marker class to identify symmetric properties
+A marker class to identify symmetric properties. It names an RDF property characteristic and does not constrain slots in this model.
 
 URI: [nrl:SymmetricProperty](https://w3id.org/semanticdesktop/nrl#SymmetricProperty)
 
@@ -820,7 +824,7 @@ Exact mappings: [legacy_nrl:SymmetricProperty](http://www.semanticdesktop.org/on
 
 ### TransitiveProperty
 
-A marker class to identify transitive properties
+A marker class to identify transitive properties. It names an RDF property characteristic and does not constrain slots in this model.
 
 URI: [nrl:TransitiveProperty](https://w3id.org/semanticdesktop/nrl#TransitiveProperty)
 
