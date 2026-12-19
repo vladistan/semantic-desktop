@@ -38,7 +38,7 @@ from pydantic import (
 
 
 metamodel_version = "1.12.0"
-version = "0.2.0"
+version = "0.2.1"
 
 
 class ConfiguredBaseModel(BaseModel):
@@ -700,7 +700,7 @@ linkml_meta = LinkMLMeta({'annotations': {'skipped_subjects': {'tag': 'skipped_s
      'source': 'https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nao/nao.trig.in',
      'source_file': 'src/semanticdesktop/schema/nao.yaml',
      'title': 'NAO vocabulary',
-     'version': '0.2.0'} )
+     'version': '0.2.1'} )
 
 
 class Resource(ConfiguredBaseModel):

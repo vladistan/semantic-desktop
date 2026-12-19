@@ -1,5 +1,16 @@
 # Changes
 
+## 0.2.1 — 2026-12-18
+
+- The NRL and PIMO modules group their classes and slots into subsets: four for
+  NRL and six for PIMO. The subsets are in the schemas and the Python models; the
+  RDF files do not carry them.
+- The eight NRL classes that mark an RDF property characteristic say so in their
+  description. No term and no URI changes.
+- The top-bar badge shows only on vocabulary pages. Home, the licence, the
+  changelog, the vocabularies table and the original-files page no longer repeat
+  their title in it.
+
 ## 0.2.0 — 2026-12-15
 
 - Twelve more modules, so every vocabulary of shared-desktop-ontologies 0.11.0-1

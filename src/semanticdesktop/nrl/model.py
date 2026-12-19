@@ -38,7 +38,7 @@ from pydantic import (
 
 
 metamodel_version = "1.12.0"
-version = "0.2.0"
+version = "0.2.1"
 
 
 class ConfiguredBaseModel(BaseModel):
@@ -765,7 +765,7 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
                                      'name': 'views_and_rules',
                                      'title': 'Views and rules'}},
      'title': 'NRL vocabulary',
-     'version': '0.2.0'} )
+     'version': '0.2.1'} )
 
 class GraphEnum(str, Enum):
     """

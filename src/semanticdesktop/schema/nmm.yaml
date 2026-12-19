@@ -2,7 +2,7 @@ id: https://w3id.org/semanticdesktop/nmm
 name: nmm
 title: NMM vocabulary
 description: The NMM vocabulary, adapted from its upstream source.
-version: 0.2.0
+version: 0.2.1
 license: 'BSD-style terms of the upstream LICENSE (upstream offers BSD-style or CC BY-SA 3.0):
   https://semanticdesktop.link/licence/'
 source: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nmm/nmm.trig.in

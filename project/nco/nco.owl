@@ -1370,7 +1370,7 @@ Copyright 2009-2012, Sebastian Trueg &lt;trueg@kde.org&gt;
 Copyright 2010, Andrew Lake &lt;jamboarder@yahoo.com&gt;</dcterms:rights>
     <dcterms:source rdf:resource="https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nco/nco.trig.in"/>
     <dcterms:title>NCO vocabulary</dcterms:title>
-    <pav:version>0.2.0</pav:version>
+    <pav:version>0.2.1</pav:version>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
     <rdfs:label>nco</rdfs:label>
     <rdfs:seeAlso rdf:resource="https://oscaf.sourceforge.net/nco.html"/>

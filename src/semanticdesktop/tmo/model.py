@@ -38,7 +38,7 @@ from pydantic import (
 
 
 metamodel_version = "1.12.0"
-version = "0.2.0"
+version = "0.2.1"
 
 
 class ConfiguredBaseModel(BaseModel):
@@ -2352,7 +2352,7 @@ linkml_meta = LinkMLMeta({'annotations': {'source_file': {'tag': 'source_file',
      'source': 'https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/tmo/tmo.trig.in',
      'source_file': 'src/semanticdesktop/schema/tmo.yaml',
      'title': 'TMO vocabulary',
-     'version': '0.2.0'} )
+     'version': '0.2.1'} )
 
 class AbilityCarrierRoleEnum(str, Enum):
     """

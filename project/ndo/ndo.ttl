@@ -138,7 +138,7 @@ Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
 Copyright 2010, Andrew Lake <jamboarder@yahoo.com>""" ;
     dcterms:source <https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/ndo/ndo.trig.in> ;
     dcterms:title "NDO vocabulary" ;
-    pav:version "0.2.0" ;
+    pav:version "0.2.1" ;
     rdfs:seeAlso <https://oscaf.sourceforge.net/ndo.html> ;
     skos:definition "The NDO vocabulary, adapted from its upstream source." ;
     ndo:source_file "sources/v011_ndo.trig.in" ;

@@ -4,7 +4,7 @@
 
 **metamodel version:** 1.12.0
 
-**version:** 0.2.0
+**version:** 0.2.1
 
 
 The NFO vocabulary, adapted from its upstream source.

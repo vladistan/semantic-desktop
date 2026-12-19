@@ -64,7 +64,7 @@ from linkml_runtime.linkml_model.types import Boolean, Datetime, String, Uriorcu
 from linkml_runtime.utils.metamodelcore import Bool, URIorCURIE, XSDDateTime
 
 metamodel_version = "1.12.0"
-version = "0.2.0"
+version = "0.2.1"
 
 # Namespaces
 BASE = CurieNamespace('base', 'https://w3id.org/semanticdesktop/base#')
