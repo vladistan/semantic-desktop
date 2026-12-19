@@ -1,0 +1,623 @@
+id: https://w3id.org/semanticdesktop/nmm
+name: nmm
+title: NMM vocabulary
+description: The NMM vocabulary, adapted from its upstream source.
+version: 0.2.1
+license: 'BSD-style terms of the upstream LICENSE (upstream offers BSD-style or CC BY-SA 3.0):
+  https://semanticdesktop.link/licence/'
+source: https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nmm/nmm.trig.in
+annotations:
+  source_file: sources/v011_nmm.trig.in
+  upstream_package: shared-desktop-ontologies
+  upstream_version: 0.11.0-1
+see_also:
+- https://oscaf.sourceforge.net/nmm.html
+prefixes:
+  linkml: https://w3id.org/linkml/
+  nmm: https://w3id.org/semanticdesktop/nmm#
+  legacy_nmm: http://www.semanticdesktop.org/ontologies/2009/02/19/nmm#
+default_prefix: nmm
+default_range: string
+imports:
+- linkml:types
+- base
+classes:
+  Movie:
+    title: movie
+    description: A Movie
+    class_uri: nmm:Movie
+    exact_mappings:
+    - legacy_nmm:Movie
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nfo#Video
+  MusicAlbum:
+    title: music album
+    description: The music album as provided by the publisher. Not to be confused with media
+      lists or collections.
+    class_uri: nmm:MusicAlbum
+    exact_mappings:
+    - legacy_nmm:MusicAlbum
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nfo#MediaList
+    slots:
+    - albumArtist
+    - albumConductor
+    - albumGain
+    - albumPeakGain
+    - albumProducer
+    - albumTrackCount
+    - internationalStandardRecordingCode
+    - musicBrainzAlbumID
+    - musicCDIdentifier
+    - setSize
+  MusicPiece:
+    title: music
+    description: Used to assign music-specific properties such a BPM to video and audio
+    class_uri: nmm:MusicPiece
+    exact_mappings:
+    - legacy_nmm:MusicPiece
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nfo#Audio
+    slots:
+    - beatsPerMinute
+    - composer
+    - lyricist
+    - musicAlbum
+    - musicBrainzTrackID
+    - performer
+    - setNumber
+    - trackGain
+    - trackNumber
+    - trackPeakGain
+  TVSeason:
+    title: tv season
+    description: A season of a TV Show
+    class_uri: nmm:TVSeason
+    exact_mappings:
+    - legacy_nmm:TVSeason
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#InformationElement
+    slots:
+    - hasSeasonEpisode
+    - seasonNumber
+    - seasonOf
+  TVSeries:
+    title: tv series
+    description: A TV Series has multiple seasons and episodes
+    class_uri: nmm:TVSeries
+    exact_mappings:
+    - legacy_nmm:TVSeries
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#InformationElement
+    slots:
+    - hasEpisode
+    - hasSeason
+  TVShow:
+    title: tv show
+    description: A TV Show
+    class_uri: nmm:TVShow
+    exact_mappings:
+    - legacy_nmm:TVShow
+    is_a: Resource
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nfo#Video
+    slots:
+    - episodeNumber
+    - isPartOfSeason
+    - season
+    - series
+slots:
+  actor:
+    title: actor
+    description: Actor
+    slot_uri: nmm:actor
+    exact_mappings:
+    - legacy_nmm:actor
+    range: Resource
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nco#contributor
+    annotations:
+      source_property_type: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty
+      domain_term: https://w3id.org/semanticdesktop/nfo#Video
+      range_term: https://w3id.org/semanticdesktop/nco#Contact
+  albumArtist:
+    title: album artist
+    description: The artist of a music album, not to be confused with the performers of the
+      individual music pieces.
+    slot_uri: nmm:albumArtist
+    exact_mappings:
+    - legacy_nmm:albumArtist
+    domain: MusicAlbum
+    range: Resource
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nco#contributor
+    annotations:
+      source_property_type: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty
+      range_term: https://w3id.org/semanticdesktop/nco#Contact
+  albumConductor:
+    title: album conductor
+    description: The conductor of the orchestra of a classical music album.
+    slot_uri: nmm:albumConductor
+    exact_mappings:
+    - legacy_nmm:albumConductor
+    domain: MusicAlbum
+    range: Resource
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nco#contributor
+    annotations:
+      source_property_type: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty
+      range_term: https://w3id.org/semanticdesktop/nco#Contact
+  albumGain:
+    title: album gain
+    description: ReplayGain album(audiophile) gain
+    slot_uri: nmm:albumGain
+    exact_mappings:
+    - legacy_nmm:albumGain
+    domain: MusicAlbum
+    range: float
+    multivalued: false
+    required: false
+  albumPeakGain:
+    title: album peak gain
+    description: ReplayGain album(audiophile) peak gain
+    slot_uri: nmm:albumPeakGain
+    exact_mappings:
+    - legacy_nmm:albumPeakGain
+    domain: MusicAlbum
+    range: float
+    multivalued: false
+    required: false
+  albumProducer:
+    title: album producer
+    description: The producer of a music album.
+    slot_uri: nmm:albumProducer
+    exact_mappings:
+    - legacy_nmm:albumProducer
+    domain: MusicAlbum
+    range: Resource
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nco#contributor
+    annotations:
+      source_property_type: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty
+      range_term: https://w3id.org/semanticdesktop/nco#Contact
+  albumTrackCount:
+    title: album track count
+    description: The number of tracks in a music album.
+    slot_uri: nmm:albumTrackCount
+    exact_mappings:
+    - legacy_nmm:albumTrackCount
+    domain: MusicAlbum
+    range: integer
+    multivalued: false
+    required: false
+  artwork:
+    title: artwork
+    description: Associated Artwork
+    slot_uri: nmm:artwork
+    exact_mappings:
+    - legacy_nmm:artwork
+    range: Resource
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nfo#depiction
+    annotations:
+      domain_term: https://w3id.org/semanticdesktop/nfo#Media
+      range_term: https://w3id.org/semanticdesktop/nfo#Image
+  assistantDirector:
+    title: assistant director
+    description: The source gives no description.
+    slot_uri: nmm:assistantDirector
+    exact_mappings:
+    - legacy_nmm:assistantDirector
+    range: Resource
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nco#contributor
+    annotations:
+      source_property_type: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty
+      domain_term: https://w3id.org/semanticdesktop/nfo#Video
+      range_term: https://w3id.org/semanticdesktop/nco#Contact
+  audienceRating:
+    title: audience rating
+    description: Rating used to identify appropriate audience for video (MPAA rating, BBFC,
+      FSK, TV content rating, etc.)
+    slot_uri: nmm:audienceRating
+    exact_mappings:
+    - legacy_nmm:audienceRating
+    range: string
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nao#rating
+    annotations:
+      domain_term: https://w3id.org/semanticdesktop/nfo#Video
+  beatsPerMinute:
+    title: Beats per minute
+    description: beats per minute
+    slot_uri: nmm:beatsPerMinute
+    exact_mappings:
+    - legacy_nmm:beatsPerMinute
+    domain: MusicPiece
+    range: integer
+    multivalued: true
+    required: false
+  cinematographer:
+    title: cinematographer
+    description: The source gives no description.
+    slot_uri: nmm:cinematographer
+    exact_mappings:
+    - legacy_nmm:cinematographer
+    range: Resource
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nco#contributor
+    annotations:
+      source_property_type: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty
+      domain_term: https://w3id.org/semanticdesktop/nfo#Video
+      range_term: https://w3id.org/semanticdesktop/nco#Contact
+  composer:
+    title: composer
+    description: Composer
+    slot_uri: nmm:composer
+    exact_mappings:
+    - legacy_nmm:composer
+    domain: MusicPiece
+    range: Resource
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nco#contributor
+    annotations:
+      source_property_type: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty
+      range_term: https://w3id.org/semanticdesktop/nco#Contact
+  director:
+    title: director
+    description: Director
+    slot_uri: nmm:director
+    exact_mappings:
+    - legacy_nmm:director
+    range: Resource
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nco#contributor
+    annotations:
+      source_property_type: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty
+      domain_term: https://w3id.org/semanticdesktop/nfo#Video
+      range_term: https://w3id.org/semanticdesktop/nco#Contact
+  episodeNumber:
+    title: Episode number
+    description: The source gives no description.
+    slot_uri: nmm:episodeNumber
+    exact_mappings:
+    - legacy_nmm:episodeNumber
+    domain: TVShow
+    range: integer
+    multivalued: false
+    required: false
+  genre:
+    title: genre
+    description: Genre
+    slot_uri: nmm:genre
+    exact_mappings:
+    - legacy_nmm:genre
+    range: string
+    multivalued: true
+    required: false
+    annotations:
+      domain_term: https://w3id.org/semanticdesktop/nfo#Media
+  hasEpisode:
+    title: has episode
+    description: A TVSeries has many episodes
+    slot_uri: nmm:hasEpisode
+    exact_mappings:
+    - legacy_nmm:hasEpisode
+    domain: TVSeries
+    range: TVShow
+    multivalued: true
+    required: false
+    inverse: series
+  hasSeason:
+    title: has season
+    description: Relates a TV Series to its seasons
+    slot_uri: nmm:hasSeason
+    exact_mappings:
+    - legacy_nmm:hasSeason
+    domain: TVSeries
+    range: TVSeason
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#hasLogicalPart
+    inverse: seasonOf
+  hasSeasonEpisode:
+    title: has episode
+    description: Relates a TV Show season to its episodes
+    slot_uri: nmm:hasSeasonEpisode
+    exact_mappings:
+    - legacy_nmm:hasSeasonEpisode
+    domain: TVSeason
+    range: TVShow
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#hasLogicalPart
+    inverse: isPartOfSeason
+  internationalStandardRecordingCode:
+    title: international standard recording code
+    description: 'ISRC ID. Format: ''CC-XXX-YY-NNNNN'''
+    slot_uri: nmm:internationalStandardRecordingCode
+    exact_mappings:
+    - legacy_nmm:internationalStandardRecordingCode
+    domain: MusicAlbum
+    range: string
+    multivalued: false
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#identifier
+  isPartOfSeason:
+    title: season
+    description: Relates a TV Show to its season
+    slot_uri: nmm:isPartOfSeason
+    exact_mappings:
+    - legacy_nmm:isPartOfSeason
+    domain: TVShow
+    range: TVSeason
+    multivalued: false
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#isLogicalPartOf
+    inverse: hasSeasonEpisode
+    annotations:
+      source_property_type: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty
+  lyricist:
+    title: lyricist
+    description: Lyricist
+    slot_uri: nmm:lyricist
+    exact_mappings:
+    - legacy_nmm:lyricist
+    domain: MusicPiece
+    range: Resource
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nco#contributor
+    annotations:
+      source_property_type: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty
+      range_term: https://w3id.org/semanticdesktop/nco#Contact
+  musicAlbum:
+    title: album
+    description: Album the music belongs to
+    slot_uri: nmm:musicAlbum
+    exact_mappings:
+    - legacy_nmm:musicAlbum
+    domain: MusicPiece
+    range: MusicAlbum
+    multivalued: false
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#isLogicalPartOf
+  musicBrainzAlbumID:
+    title: musicbrainz album ID
+    description: MusicBrainz album ID
+    slot_uri: nmm:musicBrainzAlbumID
+    exact_mappings:
+    - legacy_nmm:musicBrainzAlbumID
+    domain: MusicAlbum
+    range: string
+    multivalued: false
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#identifier
+  musicBrainzTrackID:
+    title: musicbrainz track ID
+    description: MusicBrainz track ID
+    slot_uri: nmm:musicBrainzTrackID
+    exact_mappings:
+    - legacy_nmm:musicBrainzTrackID
+    domain: MusicPiece
+    range: string
+    multivalued: false
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#identifier
+  musicCDIdentifier:
+    title: music CD identifier
+    description: Music CD identifier to for databases like FreeDB.org. This property is intended
+      for music that comes from a CD, so that the CD can be identified in external databases.
+    slot_uri: nmm:musicCDIdentifier
+    exact_mappings:
+    - legacy_nmm:musicCDIdentifier
+    domain: MusicAlbum
+    range: string
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#identifier
+  performer:
+    title: performer
+    description: Performer
+    slot_uri: nmm:performer
+    exact_mappings:
+    - legacy_nmm:performer
+    domain: MusicPiece
+    range: Resource
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nco#contributor
+    annotations:
+      source_property_type: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty
+      range_term: https://w3id.org/semanticdesktop/nco#Contact
+  producer:
+    title: producer
+    description: Producer
+    slot_uri: nmm:producer
+    exact_mappings:
+    - legacy_nmm:producer
+    range: Resource
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nco#contributor
+    annotations:
+      source_property_type: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty
+      domain_term: https://w3id.org/semanticdesktop/nfo#Video
+      range_term: https://w3id.org/semanticdesktop/nco#Contact
+  releaseDate:
+    title: release date
+    description: The date the media was released.
+    slot_uri: nmm:releaseDate
+    exact_mappings:
+    - legacy_nmm:releaseDate
+    range: datetime
+    multivalued: false
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#informationElementDate
+    annotations:
+      domain_term: https://w3id.org/semanticdesktop/nfo#Media
+  season:
+    title: Season
+    description: The season number. This property is deprecated. Use nmm:Season and nmm:hasSeason
+      instead.
+    deprecated: The source marks this term as deprecated.
+    slot_uri: nmm:season
+    exact_mappings:
+    - legacy_nmm:season
+    domain: TVShow
+    range: integer
+    multivalued: false
+    required: false
+  seasonNumber:
+    title: season number
+    description: The number of a season
+    slot_uri: nmm:seasonNumber
+    exact_mappings:
+    - legacy_nmm:seasonNumber
+    domain: TVSeason
+    range: integer
+    multivalued: false
+    required: true
+  seasonOf:
+    title: has season
+    description: Relates a TV Season to its series
+    slot_uri: nmm:seasonOf
+    exact_mappings:
+    - legacy_nmm:seasonOf
+    domain: TVSeason
+    range: TVSeries
+    multivalued: false
+    required: true
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#isLogicalPartOf
+    inverse: hasSeason
+    annotations:
+      source_property_type: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty
+  series:
+    title: series
+    description: series
+    slot_uri: nmm:series
+    exact_mappings:
+    - legacy_nmm:series
+    domain: TVShow
+    range: TVSeries
+    multivalued: false
+    required: false
+    inverse: hasEpisode
+    annotations:
+      source_property_type: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty
+  setNumber:
+    title: set number
+    description: The part of a set the audio came from.
+    slot_uri: nmm:setNumber
+    exact_mappings:
+    - legacy_nmm:setNumber
+    domain: MusicPiece
+    range: integer
+    multivalued: false
+    required: false
+  setSize:
+    title: set size
+    description: The number of parts in the set.
+    slot_uri: nmm:setSize
+    exact_mappings:
+    - legacy_nmm:setSize
+    domain: MusicAlbum
+    range: integer
+    multivalued: false
+    required: false
+  synopsis:
+    title: synopsis
+    description: Long form description of video content (plot, premise, etc.)
+    slot_uri: nmm:synopsis
+    exact_mappings:
+    - legacy_nmm:synopsis
+    range: string
+    multivalued: false
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nie#description
+    annotations:
+      domain_term: https://w3id.org/semanticdesktop/nfo#Video
+  trackGain:
+    title: track gain
+    description: ReplayGain track gain
+    slot_uri: nmm:trackGain
+    exact_mappings:
+    - legacy_nmm:trackGain
+    domain: MusicPiece
+    range: float
+    multivalued: false
+    required: false
+  trackNumber:
+    title: track number
+    description: Track number of the music in its album
+    slot_uri: nmm:trackNumber
+    exact_mappings:
+    - legacy_nmm:trackNumber
+    domain: MusicPiece
+    range: integer
+    multivalued: false
+    required: false
+  trackPeakGain:
+    title: track peak gain
+    description: ReplayGain track peak gain
+    slot_uri: nmm:trackPeakGain
+    exact_mappings:
+    - legacy_nmm:trackPeakGain
+    domain: MusicPiece
+    range: float
+    multivalued: false
+    required: false
+  writer:
+    title: writer
+    description: Writer
+    slot_uri: nmm:writer
+    exact_mappings:
+    - legacy_nmm:writer
+    range: Resource
+    multivalued: true
+    required: false
+    broad_mappings:
+    - https://w3id.org/semanticdesktop/nco#contributor
+    annotations:
+      source_property_type: http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty
+      domain_term: https://w3id.org/semanticdesktop/nfo#Video
+      range_term: https://w3id.org/semanticdesktop/nco#Contact

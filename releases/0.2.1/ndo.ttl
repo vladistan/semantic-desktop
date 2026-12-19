@@ -1,0 +1,147 @@
+# Copyright 2007, NEPOMUK Consortium
+# Copyright 2007-2009, DFKI
+# Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+# Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+# Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+# Copyright 2010, Andrew Lake <jamboarder@yahoo.com>
+# Licence: https://semanticdesktop.link/licence/
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix legacy_ndo: <http://www.semanticdesktop.org/ontologies/2010/04/30/ndo#> .
+@prefix linkml: <https://w3id.org/linkml/> .
+@prefix ndo: <https://w3id.org/semanticdesktop/ndo#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+dcterms:license a owl:AnnotationProperty .
+
+dcterms:source a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty .
+
+pav:version a owl:AnnotationProperty .
+
+skos:broadMatch a owl:AnnotationProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:exactMatch a owl:AnnotationProperty .
+
+skos:inScheme a owl:AnnotationProperty .
+
+<https://w3id.org/semanticdesktop/base#XsdDuration> a owl:Class,
+        linkml:TypeDefinition ;
+    rdfs:subClassOf linkml:String .
+
+ndo:copiedFrom a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "copiedFrom" ;
+    dcterms:title "copied from" ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "Links a DataObject with its copy. This relation means that originally the Data Objects were copies but might have changed subsequentially." ;
+    skos:exactMatch legacy_ndo:copiedFrom ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ndo> ;
+    ndo:domain_term "https://w3id.org/semanticdesktop/nie#DataObject" ;
+    ndo:range_term "https://w3id.org/semanticdesktop/nie#DataObject" .
+
+ndo:domain_term a owl:AnnotationProperty .
+
+ndo:range_term a owl:AnnotationProperty .
+
+ndo:referrer a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "referrer" ;
+    dcterms:title "referrer" ;
+    rdfs:domain ndo:DownloadEvent ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "Points to the Information Element that contained the link to the download source which was used in the download event." ;
+    skos:exactMatch legacy_ndo:referrer ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ndo> ;
+    ndo:range_term "https://w3id.org/semanticdesktop/nie#InformationElement" .
+
+ndo:source_file a owl:AnnotationProperty .
+
+ndo:upstream_package a owl:AnnotationProperty .
+
+ndo:upstream_version a owl:AnnotationProperty .
+
+<https://w3id.org/semanticdesktop/base#id> a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "id" ;
+    rdfs:range linkml:Uriorcurie ;
+    skos:definition "Identifier of a resource." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/base> .
+
+ndo:Torrent a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Torrent" ;
+    dcterms:title "torrent" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nie#InformationElement> ;
+    skos:definition "A .torrent file which contains references(ndo:TorrentedFile) to files available via BitTorrent. The references are pointed to via nie:hasLogicalPart" ;
+    skos:exactMatch legacy_ndo:Torrent,
+        ndo:Torrent ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ndo> .
+
+ndo:TorrentedFile a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "TorrentedFile" ;
+    dcterms:title "torrented file" ;
+    rdfs:subClassOf ndo:P2PFile ;
+    skos:definition "A file available via a BitTorrent peer-to-peer network" ;
+    skos:exactMatch legacy_ndo:TorrentedFile,
+        ndo:TorrentedFile ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ndo> .
+
+ndo:DownloadEvent a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "DownloadEvent" ;
+    dcterms:title "download event" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nuao#DesktopEvent> ;
+    skos:definition "A single event (from the point of view of the user) of downloading of a file or a set of files. Use nuao:involves to indicate the files involved. The event is assigned to downloaded copies of files. Can be assigned to multiple files." ;
+    skos:exactMatch legacy_ndo:DownloadEvent,
+        ndo:DownloadEvent ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ndo> .
+
+ndo:P2PFile a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "P2PFile" ;
+    dcterms:title "P2P file" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch <https://w3id.org/semanticdesktop/nfo#RemoteDataObject> ;
+    skos:definition "A file available via a peer-to-peer network" ;
+    skos:exactMatch legacy_ndo:P2PFile,
+        ndo:P2PFile ;
+    skos:inScheme <https://w3id.org/semanticdesktop/ndo> .
+
+rdfs:Resource a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Resource" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty <https://w3id.org/semanticdesktop/base#id> ] ;
+    skos:definition "Anything that has an identifier; the root of every module." ;
+    skos:exactMatch <https://w3id.org/semanticdesktop/base#Resource> ;
+    skos:inScheme <https://w3id.org/semanticdesktop/base> .
+
+<https://w3id.org/semanticdesktop/ndo> a owl:Ontology ;
+    rdfs:label "ndo" ;
+    dcterms:license <https://semanticdesktop.link/licence/> ;
+    dcterms:rights """Copyright 2007, NEPOMUK Consortium
+Copyright 2007-2009, DFKI
+Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+Copyright 2010, Andrew Lake <jamboarder@yahoo.com>""" ;
+    dcterms:source <https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/ndo/ndo.trig.in> ;
+    dcterms:title "NDO vocabulary" ;
+    pav:version "0.2.1" ;
+    rdfs:seeAlso <https://oscaf.sourceforge.net/ndo.html> ;
+    skos:definition "The NDO vocabulary, adapted from its upstream source." ;
+    ndo:source_file "sources/v011_ndo.trig.in" ;
+    ndo:upstream_package "shared-desktop-ontologies" ;
+    ndo:upstream_version "0.11.0-1" .
+

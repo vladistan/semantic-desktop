@@ -1,0 +1,554 @@
+# Copyright 2007, NEPOMUK Consortium
+# Copyright 2007-2009, DFKI
+# Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+# Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+# Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+# Copyright 2010, Andrew Lake <jamboarder@yahoo.com>
+# Licence: https://semanticdesktop.link/licence/
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix legacy_nrl: <http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#> .
+@prefix linkml: <https://w3id.org/linkml/> .
+@prefix nrl: <https://w3id.org/semanticdesktop/nrl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+dcterms:license a owl:AnnotationProperty .
+
+dcterms:source a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty .
+
+pav:version a owl:AnnotationProperty .
+
+skos:broadMatch a owl:AnnotationProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:exactMatch a owl:AnnotationProperty .
+
+skos:inScheme a owl:AnnotationProperty .
+
+linkml:permissible_values a owl:AnnotationProperty .
+
+<https://w3id.org/semanticdesktop/base#XsdDuration> a owl:Class,
+        linkml:TypeDefinition ;
+    rdfs:subClassOf linkml:String .
+
+nrl:cardinality a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "cardinality" ;
+    dcterms:title "cardinality" ;
+    rdfs:range linkml:String ;
+    skos:definition "Specifies the precise value cardinality for a specific property" ;
+    skos:exactMatch legacy_nrl:cardinality ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> ;
+    nrl:domain_term "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property" .
+
+nrl:coreGraphMetadataFor a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "coreGraphMetadataFor" ;
+    dcterms:title "coreGraphMetadataFor" ;
+    rdfs:domain nrl:GraphMetadata ;
+    rdfs:range nrl:Graph ;
+    rdfs:subPropertyOf nrl:graphMetadataFor ;
+    skos:definition "Links a metadata graph to the graph for which it specifies the core graph properties including the semantics and the graph namespace. A graph can have only one unique core metadata graph" ;
+    skos:exactMatch legacy_nrl:coreGraphMetadataFor ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> ;
+    nrl:source_property_type "http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#InverseFunctionalProperty" .
+
+nrl:domain_term a owl:AnnotationProperty .
+
+nrl:equivalentGraph a owl:ObjectProperty,
+        owl:SymmetricProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "equivalentGraph" ;
+    dcterms:title "equivalentGraph" ;
+    rdfs:domain nrl:Graph ;
+    rdfs:range nrl:Graph ;
+    skos:definition "Links two equivalent named graphs. A symmetric property" ;
+    skos:exactMatch legacy_nrl:equivalentGraph ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:externalRealizer a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "externalRealizer" ;
+    dcterms:title "externalRealizer" ;
+    rdfs:domain nrl:ExternalViewSpecification ;
+    rdfs:range linkml:String ;
+    skos:definition "Points to the location of the realizer for the external view specification" ;
+    skos:exactMatch legacy_nrl:externalRealizer ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:hasSemantics a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "hasSemantics" ;
+    dcterms:title "hasSemantics" ;
+    rdfs:domain nrl:Data ;
+    rdfs:range nrl:Semantics ;
+    skos:definition "Points to a representation of the declarative semantics for a graph role" ;
+    skos:exactMatch legacy_nrl:hasSemantics ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:hasSpecification a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "hasSpecification" ;
+    dcterms:title "hasSpecification" ;
+    rdfs:domain nrl:GraphView ;
+    rdfs:range nrl:ViewSpecification ;
+    skos:definition "Points to the representation of the view specification required to generate the graph view in question" ;
+    skos:exactMatch legacy_nrl:hasSpecification ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:imports a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "imports" ;
+    dcterms:title "imports" ;
+    rdfs:domain nrl:Data ;
+    rdfs:range nrl:Data ;
+    rdfs:subPropertyOf nrl:superGraphOf ;
+    skos:definition "Models a subsumption relationship between two graphs, stating that the object graph is imported and included in the subject graph" ;
+    skos:exactMatch legacy_nrl:imports ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:instances_of a owl:AnnotationProperty .
+
+nrl:inverseProperty a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "inverseProperty" ;
+    dcterms:title "inverseProperty" ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "Links two properties and specifies their inverse behaviour" ;
+    skos:exactMatch legacy_nrl:inverseProperty ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> ;
+    nrl:domain_term "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property" ;
+    nrl:range_term "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property" .
+
+nrl:maxCardinality a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "maxCardinality" ;
+    dcterms:title "maxCardinality" ;
+    rdfs:range linkml:String ;
+    skos:definition "Specifies a maximum value cardinality for a specific property" ;
+    skos:exactMatch legacy_nrl:maxCardinality ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> ;
+    nrl:domain_term "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property" .
+
+nrl:minCardinality a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "minCardinality" ;
+    dcterms:title "minCardinality" ;
+    rdfs:range linkml:String ;
+    skos:definition "Specifies a minimum value cardinality for a specific property" ;
+    skos:exactMatch legacy_nrl:minCardinality ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> ;
+    nrl:domain_term "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property" .
+
+nrl:range_term a owl:AnnotationProperty .
+
+nrl:realizes a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "realizes" ;
+    dcterms:title "realizes" ;
+    rdfs:domain nrl:ViewSpecification ;
+    rdfs:range nrl:Semantics ;
+    skos:definition "Points to a representation of the declarative semantics that the view specification realizes" ;
+    skos:exactMatch legacy_nrl:realizes ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:rule a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "rule" ;
+    dcterms:title "rule" ;
+    rdfs:domain nrl:RuleViewSpecification ;
+    rdfs:range linkml:String ;
+    skos:definition "Specifies rules for a view specification that is driven by rules" ;
+    skos:exactMatch legacy_nrl:rule ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:ruleLanguage a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "ruleLanguage" ;
+    dcterms:title "ruleLanguage" ;
+    rdfs:domain nrl:RuleViewSpecification ;
+    rdfs:range linkml:String ;
+    skos:definition "Specifies the rule language for a view specification that is driven by rules" ;
+    skos:exactMatch legacy_nrl:ruleLanguage ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:semanticsDefinedBy a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "semanticsDefinedBy" ;
+    dcterms:title "semanticsDefinedBy" ;
+    rdfs:domain nrl:Semantics ;
+    rdfs:range rdfs:Resource ;
+    skos:definition "Points to the human readable specifications for a representation of some declarative semantics" ;
+    skos:exactMatch legacy_nrl:semanticsDefinedBy ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:source_file a owl:AnnotationProperty .
+
+nrl:source_property_type a owl:AnnotationProperty .
+
+nrl:upstream_package a owl:AnnotationProperty .
+
+nrl:upstream_version a owl:AnnotationProperty .
+
+nrl:viewOn a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "viewOn" ;
+    dcterms:title "viewOn" ;
+    rdfs:domain nrl:GraphView ;
+    rdfs:range nrl:Graph ;
+    skos:definition "Points to a graph view over the subject named graph" ;
+    skos:exactMatch legacy_nrl:viewOn ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+<https://w3id.org/semanticdesktop/base#id> a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "id" ;
+    rdfs:range linkml:Uriorcurie ;
+    skos:definition "Identifier of a resource." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/base> .
+
+nrl:AsymmetricProperty a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "AsymmetricProperty" ;
+    dcterms:title "AsymmetricProperty" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "A marker class to identify asymmetric properties. It names an RDF property characteristic and does not constrain slots in this model." ;
+    skos:exactMatch legacy_nrl:AsymmetricProperty,
+        nrl:AsymmetricProperty ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:Configuration a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Configuration" ;
+    dcterms:title "Configuration" ;
+    rdfs:subClassOf nrl:Data ;
+    skos:definition "Represents a named graph containing configuration data" ;
+    skos:exactMatch legacy_nrl:Configuration,
+        nrl:Configuration ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:DefaultGraph a owl:Class,
+        nrl:GraphEnum ;
+    rdfs:label "DefaultGraph" ;
+    dcterms:title "DefaultGraph" ;
+    rdfs:subClassOf nrl:GraphEnum ;
+    skos:definition "Represents the default graph, the graph which contains any triple that does not belong to any other named graph" ;
+    skos:exactMatch legacy_nrl:DefaultGraph .
+
+nrl:DefiningProperty a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "DefiningProperty" ;
+    dcterms:title "defining property" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch rdf:Property ;
+    skos:definition """A defining property's value is part of what defines a resource, changing it means
+                          means chaning the identity of the resource. The set of values of all defining
+                          properties of a resource make up its identify.
+                          Whenever comparing resources or sharing them the value of this property should
+                          be taken into account. By default all properties with a literal range are to be
+                          treated as defining properties unless they are marked as nrl:NonDefiningProperty.
+
+It names an RDF property characteristic and does not constrain slots in this model.""" ;
+    skos:exactMatch legacy_nrl:DefiningProperty,
+        nrl:DefiningProperty ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:DiscardableInstanceBase a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "DiscardableInstanceBase" ;
+    dcterms:title "DiscardableInstanceBase" ;
+    rdfs:subClassOf nrl:InstanceBase ;
+    skos:definition "A named graph containing instance data that can be recreated by analyzing the original resources. Intended to be used by metadata extractors." ;
+    skos:exactMatch legacy_nrl:DiscardableInstanceBase,
+        nrl:DiscardableInstanceBase ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:DocumentGraph a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "DocumentGraph" ;
+    dcterms:title "DocumentGraph" ;
+    rdfs:subClassOf nrl:Graph ;
+    skos:definition "A marker class to identify named graphs that exist within a physical document" ;
+    skos:exactMatch legacy_nrl:DocumentGraph,
+        nrl:DocumentGraph ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:FunctionalProperty a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "FunctionalProperty" ;
+    dcterms:title "FunctionalProperty" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "A marker class to identify functional properties. It names an RDF property characteristic and does not constrain slots in this model." ;
+    skos:exactMatch legacy_nrl:FunctionalProperty,
+        nrl:FunctionalProperty ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:InverseFunctionalProperty a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "InverseFunctionalProperty" ;
+    dcterms:title "InverseFunctionalProperty" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "A marker class to identify inverse functional properties. It names an RDF property characteristic and does not constrain slots in this model." ;
+    skos:exactMatch legacy_nrl:InverseFunctionalProperty,
+        nrl:InverseFunctionalProperty ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:KnowledgeBase a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "KnowledgeBase" ;
+    dcterms:title "KnowledgeBase" ;
+    rdfs:subClassOf nrl:InstanceBase,
+        nrl:Ontology ;
+    skos:definition "Represents a named graph containing both schematic and instance data" ;
+    skos:exactMatch legacy_nrl:KnowledgeBase,
+        nrl:KnowledgeBase ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:NonDefiningProperty a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "NonDefiningProperty" ;
+    dcterms:title "non-defining property" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:broadMatch rdf:Property ;
+    skos:definition """A non-defining property's value is not part of what defines a resource, it rather
+                          is part of the resource's state or expresses an opinion about the resource. Whenever
+                          comparing resources or sharing them the value of this property should not be taken into
+                          account. By default all properties with a resource range are to be treated as
+                          non-defining properties unless they are marked as nrl:DefiningProperty.
+
+It names an RDF property characteristic and does not constrain slots in this model.""" ;
+    skos:exactMatch legacy_nrl:NonDefiningProperty,
+        nrl:NonDefiningProperty ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:ReflexiveProperty a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "ReflexiveProperty" ;
+    dcterms:title "ReflexiveProperty" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "A marker class to identify reflexive properties. It names an RDF property characteristic and does not constrain slots in this model." ;
+    skos:exactMatch legacy_nrl:ReflexiveProperty,
+        nrl:ReflexiveProperty ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:SymmetricProperty a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "SymmetricProperty" ;
+    dcterms:title "SymmetricProperty" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "A marker class to identify symmetric properties. It names an RDF property characteristic and does not constrain slots in this model." ;
+    skos:exactMatch legacy_nrl:SymmetricProperty,
+        nrl:SymmetricProperty ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:TransitiveProperty a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "TransitiveProperty" ;
+    dcterms:title "TransitiveProperty" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "A marker class to identify transitive properties. It names an RDF property characteristic and does not constrain slots in this model." ;
+    skos:exactMatch legacy_nrl:TransitiveProperty,
+        nrl:TransitiveProperty ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:subGraphOf a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "subGraphOf" ;
+    dcterms:title "subGraphOf" ;
+    rdfs:domain nrl:Graph ;
+    rdfs:range nrl:Graph ;
+    owl:inverseOf nrl:superGraphOf ;
+    skos:definition "Specifies a containment relationship between two graphs, meaning that the subject graph is included in the object graph" ;
+    skos:exactMatch legacy_nrl:subGraphOf ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:updatable a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "updatable" ;
+    dcterms:title "updatable" ;
+    rdfs:domain nrl:Graph ;
+    rdfs:range linkml:Boolean ;
+    skos:definition "A core graph metadata property, this defines whether a graph can be freely updated '1' or otherwise '0'" ;
+    skos:exactMatch legacy_nrl:updatable ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:ExternalViewSpecification a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "ExternalViewSpecification" ;
+    dcterms:title "ExternalViewSpecification" ;
+    rdfs:subClassOf nrl:ViewSpecification ;
+    skos:definition "Represents an external view specification, this usually being a program which automatically generates the required view for an input graph" ;
+    skos:exactMatch legacy_nrl:ExternalViewSpecification,
+        nrl:ExternalViewSpecification ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:GraphEnum a owl:Class,
+        linkml:EnumDefinition ;
+    rdfs:label "GraphEnum" ;
+    skos:definition "Individuals of the class Graph." ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> ;
+    linkml:permissible_values nrl:DefaultGraph ;
+    nrl:instances_of "https://w3id.org/semanticdesktop/nrl#Graph" .
+
+nrl:Ontology a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Ontology" ;
+    dcterms:title "Ontology" ;
+    rdfs:subClassOf nrl:Schema ;
+    skos:definition "Represents a named graph having the role of an Ontology" ;
+    skos:exactMatch legacy_nrl:Ontology,
+        nrl:Ontology ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:Schema a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Schema" ;
+    dcterms:title "Schema" ;
+    rdfs:subClassOf nrl:Data ;
+    skos:definition "Represents a named graph containing schematic data" ;
+    skos:exactMatch legacy_nrl:Schema,
+        nrl:Schema ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:graphMetadataFor a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "graphMetadataFor" ;
+    dcterms:title "graphMetadataFor" ;
+    rdfs:domain nrl:GraphMetadata ;
+    rdfs:range nrl:Graph ;
+    skos:definition "Links a metadata graph to the graph that is being described. A unique value is compulsory" ;
+    skos:exactMatch legacy_nrl:graphMetadataFor ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:superGraphOf a owl:ObjectProperty,
+        linkml:SlotDefinition ;
+    rdfs:label "superGraphOf" ;
+    dcterms:title "superGraphOf" ;
+    rdfs:domain nrl:Graph ;
+    rdfs:range nrl:Graph ;
+    owl:inverseOf nrl:subGraphOf ;
+    skos:definition "Specifies a subsumption relationship between two graphs, meaning that the object graph is included in the subject graph" ;
+    skos:exactMatch legacy_nrl:superGraphOf ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:GraphMetadata a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "GraphMetadata" ;
+    dcterms:title "GraphMetadata" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty nrl:graphMetadataFor ],
+        nrl:Data ;
+    skos:definition "Represents a special named graph that contains metadata for another graph" ;
+    skos:exactMatch legacy_nrl:GraphMetadata,
+        nrl:GraphMetadata ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:GraphView a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "GraphView" ;
+    dcterms:title "GraphView" ;
+    rdfs:subClassOf nrl:Graph ;
+    skos:definition "Identifies a graph which is itself a view of another named graph" ;
+    skos:exactMatch legacy_nrl:GraphView,
+        nrl:GraphView ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:InstanceBase a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "InstanceBase" ;
+    dcterms:title "InstanceBase" ;
+    rdfs:subClassOf nrl:Data ;
+    skos:definition "Represents a named graph containing instance data" ;
+    skos:exactMatch legacy_nrl:InstanceBase,
+        nrl:InstanceBase ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:RuleViewSpecification a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "RuleViewSpecification" ;
+    dcterms:title "RuleViewSpecification" ;
+    rdfs:subClassOf nrl:ViewSpecification ;
+    skos:definition "Represents a view specification that is composed of a set of rules which generate the required view from the input graph upon firing" ;
+    skos:exactMatch legacy_nrl:RuleViewSpecification,
+        nrl:RuleViewSpecification ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:Semantics a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Semantics" ;
+    dcterms:title "Semantics" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "Represents some declarative semantics" ;
+    skos:exactMatch legacy_nrl:Semantics,
+        nrl:Semantics ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:ViewSpecification a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "ViewSpecification" ;
+    dcterms:title "ViewSpecification" ;
+    rdfs:subClassOf rdfs:Resource ;
+    skos:definition "Represents a specification of the means to achieve a transformation of an input graph into the required graph view" ;
+    skos:exactMatch legacy_nrl:ViewSpecification,
+        nrl:ViewSpecification ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+nrl:Data a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Data" ;
+    dcterms:title "Data" ;
+    rdfs:subClassOf nrl:Graph ;
+    skos:definition "An abstract class representing all named graph roles" ;
+    skos:exactMatch legacy_nrl:Data,
+        nrl:Data ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+rdfs:Resource a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Resource" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality 1 ;
+            owl:onProperty <https://w3id.org/semanticdesktop/base#id> ] ;
+    skos:definition "Anything that has an identifier; the root of every module." ;
+    skos:exactMatch <https://w3id.org/semanticdesktop/base#Resource> ;
+    skos:inScheme <https://w3id.org/semanticdesktop/base> .
+
+nrl:Graph a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Graph" ;
+    dcterms:title "Graph" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty nrl:updatable ],
+        rdfs:Resource ;
+    skos:definition "Represents a named graph" ;
+    skos:exactMatch legacy_nrl:Graph,
+        nrl:Graph ;
+    skos:inScheme <https://w3id.org/semanticdesktop/nrl> .
+
+<https://w3id.org/semanticdesktop/nrl> a owl:Ontology ;
+    rdfs:label "nrl" ;
+    dcterms:license <https://semanticdesktop.link/licence/> ;
+    dcterms:rights """Copyright 2007, NEPOMUK Consortium
+Copyright 2007-2009, DFKI
+Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+Copyright 2010, Andrew Lake <jamboarder@yahoo.com>""" ;
+    dcterms:source <https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nrl/nrl.trig.in> ;
+    dcterms:title "NRL vocabulary" ;
+    pav:version "0.2.1" ;
+    rdfs:seeAlso <https://oscaf.sourceforge.net/nrl.html> ;
+    skos:definition "The NRL vocabulary, adapted from its upstream source." ;
+    nrl:source_file "sources/v011_nrl.trig.in" ;
+    nrl:upstream_package "shared-desktop-ontologies" ;
+    nrl:upstream_version "0.11.0-1" .
+

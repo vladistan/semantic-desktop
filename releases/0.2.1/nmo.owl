@@ -1,0 +1,643 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Copyright 2007, NEPOMUK Consortium
+Copyright 2007-2009, DFKI
+Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+Copyright 2010, Andrew Lake <jamboarder@yahoo.com>
+Licence: https://semanticdesktop.link/licence/
+-->
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:nmo="https://w3id.org/semanticdesktop/nmo#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:pav="http://purl.org/pav/"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/title">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/pav/version">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#Resource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Resource</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="cb1e6fe2efa2ff1980bc601a9211e596c9ee1c7fcfed129d1cc2ba87dacf9e6a7ab"/>
+    <skos:definition>Anything that has an identifier; the root of every module.</skos:definition>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/base#Resource"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/base"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#broadMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#exactMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#inScheme">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/base#XsdDuration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/TypeDefinition"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/linkml/String"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/base#id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>id</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Uriorcurie"/>
+    <skos:definition>Identifier of a resource.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/base"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#Email">
+    <dcterms:title>Email</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Email</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <rdfs:subClassOf rdf:nodeID="cb29dca72fd569dc82f70e7cd7ddfce4e7d812175cdfa38833a7a3346a143de78fc"/>
+    <skos:definition>An email.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#Email"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nmo#Email"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#IMMessage">
+    <dcterms:title>IMMessage</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>IMMessage</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <skos:definition>A message sent with Instant Messaging software.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#IMMessage"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nmo#IMMessage"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#Mailbox">
+    <dcterms:title>Mailbox</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Mailbox</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#InformationElement"/>
+    <skos:definition>A mailbox - container for MailboxDataObjects.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#Mailbox"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nmo#Mailbox"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#MailboxDataObject">
+    <dcterms:title>MailboxDataObject</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>MailboxDataObject</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#DataObject"/>
+    <skos:definition>An entity encountered in a mailbox. Most common interpretations for such an entity include Message or Folder</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#MailboxDataObject"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nmo#MailboxDataObject"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#Message">
+    <dcterms:title>Message</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Message</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subClassOf rdf:nodeID="cb1bb0d990e5a1bea82b2485a3cc1e02a3aa91f5ba75c3fbb2902e066af46283b21"/>
+    <rdfs:subClassOf rdf:nodeID="cb1e52aa1b6685cfeb747a5ed7657fb3d63aca74180b0a45bbc27c3b4821a363bf9"/>
+    <rdfs:subClassOf rdf:nodeID="cb1f06b29689f58d9e45f2c5238996a28827f40b8244f0fdfbd44f6c365f37c10cc"/>
+    <rdfs:subClassOf rdf:nodeID="cb1f99f437eb51d8f0e58fc3346f849705a23b6e9dff65f36f7a9967f04e1f86f30"/>
+    <rdfs:subClassOf rdf:nodeID="cb1fae79322831eed3e9806dca302606b5af8d1726e4c4b147f344cb46a0219899c"/>
+    <rdfs:subClassOf rdf:nodeID="cb1ffe8aebb256267aa055440cce1f68ba428c14f190c807d7a5548fda232e2fdb4"/>
+    <rdfs:subClassOf rdf:nodeID="cb283d0af8015c7c29764f4b1738ff1086bf3d7a0fca0642d446adb75138b30c982"/>
+    <rdfs:subClassOf rdf:nodeID="cb2b959aa7921782f5d210b3e297533922c1b69adc8dba0f0629b2f4690d1727f31"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#InformationElement"/>
+    <skos:definition>A message. Could be an email, instant messanging message, SMS message etc.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#Message"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#MessageHeader">
+    <dcterms:title>MessageHeader</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>MessageHeader</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subClassOf rdf:nodeID="cb1a68a1d5501df3e8745841072e4eea36401bbf3399725f6dda0a929d4d30c4d6f"/>
+    <rdfs:subClassOf rdf:nodeID="cb26782623c7f7d566bcfcab204b1f6693ee796b41ae018a9a14b988613a111265f"/>
+    <skos:definition>An arbitrary message header.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#MessageHeader"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nmo#MessageHeader"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#MimeEntity">
+    <dcterms:title>MimeEntity</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>MimeEntity</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#InformationElement"/>
+    <skos:definition>A MIME entity, as defined in RFC2045, Section 2.4.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#MimeEntity"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nmo#MimeEntity"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#bcc">
+    <dcterms:title>bcc</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Email"/>
+    <rdfs:label>bcc</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nmo#secondaryRecipient"/>
+    <skos:definition>deprecated in favor of nmo:emailBcc</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#bcc"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+    <nmo:range_term>https://w3id.org/semanticdesktop/nco#Contact</nmo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#cc">
+    <dcterms:title>cc</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Email"/>
+    <rdfs:label>cc</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nmo#secondaryRecipient"/>
+    <skos:definition>deprecated in favor of nmo:emailCc</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#cc"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+    <nmo:range_term>https://w3id.org/semanticdesktop/nco#Contact</nmo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#contentMimeType">
+    <dcterms:title>contentMimeType</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Email"/>
+    <rdfs:label>contentMimeType</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#mimeType"/>
+    <skos:definition>Key used to store the MIME type of the content of an object when it is different from the object's main MIME type. This value can be used, for example, to model an e-mail message whose mime type is"message/rfc822", but whose content has type "text/html". If not specified, the MIME type of the
+content defaults to the value specified by the 'mimeType' property.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#contentMimeType"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#emailBcc">
+    <dcterms:title>bcc</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Email"/>
+    <rdfs:label>emailBcc</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nmo#secondaryMessageRecipient"/>
+    <skos:definition>A Contact that is to receive a bcc of the email. A Bcc (blind carbon copy) is a copy of an email message sent to a recipient whose email address does not appear in the message.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#emailBcc"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+    <nmo:range_term>https://w3id.org/semanticdesktop/nco#ContactMedium</nmo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#emailCc">
+    <dcterms:title>cc</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Email"/>
+    <rdfs:label>emailCc</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nmo#secondaryMessageRecipient"/>
+    <skos:definition>A Contact that is to receive a cc of the email. A cc (carbon copy) is a copy of an email message whose recipient appears on the recipient list, so that all other recipients are aware of it.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#emailCc"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+    <nmo:range_term>https://w3id.org/semanticdesktop/nco#ContactMedium</nmo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#emailTo">
+    <dcterms:title>to</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Email"/>
+    <rdfs:label>emailTo</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nmo#primaryMessageRecipient"/>
+    <skos:definition>The primary intended recipient of an email.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#emailTo"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+    <nmo:range_term>https://w3id.org/semanticdesktop/nco#ContactMedium</nmo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#from">
+    <dcterms:title>from</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <rdfs:label>from</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>deprecated in favor of nmo:messageFrom</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#from"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+    <nmo:range_term>https://w3id.org/semanticdesktop/nco#Contact</nmo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#hasAttachment">
+    <dcterms:title>hasAttachment</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <rdfs:label>hasAttachment</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#hasPart"/>
+    <skos:definition>Links a message with files that were sent as attachments.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#hasAttachment"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+    <nmo:range_term>https://w3id.org/semanticdesktop/nfo#Attachment</nmo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#headerName">
+    <dcterms:title>headerName</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#MessageHeader"/>
+    <rdfs:label>headerName</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>Name of the message header.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#headerName"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#headerValue">
+    <dcterms:title>headerValue</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#MessageHeader"/>
+    <rdfs:label>headerValue</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>Value of the message header.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#headerValue"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#htmlMessageContent">
+    <dcterms:title>htmlMessageContent</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <rdfs:label>htmlMessageContent</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#htmlContent"/>
+    <skos:definition>HTML representation of the body of the message. For multipart messages, all parts are concatenated into the value of this property. Attachments, whose mimeTypes are different from text/plain or message/rfc822 are considered separate DataObjects and are therefore not included in the value of this property.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#htmlMessageContent"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#inReplyTo">
+    <dcterms:title>inReplyTo</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <rdfs:label>inReplyTo</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nmo#references"/>
+    <skos:definition>Signifies that a message is a reply to another message. This feature is commonly used to link messages into conversations. Note that it is more specific than nmo:references. See RFC 2822 sec. 3.6.4</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#inReplyTo"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#isRead">
+    <dcterms:title>isRead</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <rdfs:label>isRead</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Boolean"/>
+    <skos:definition>A flag that states the fact that a MailboxDataObject has been read.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#isRead"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#messageFrom">
+    <dcterms:title>from</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <rdfs:label>messageFrom</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>The sender of the message</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#messageFrom"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+    <nmo:range_term>https://w3id.org/semanticdesktop/nco#ContactMedium</nmo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#messageHeader">
+    <dcterms:title>messageHeader</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <rdfs:label>messageHeader</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nmo#MessageHeader"/>
+    <skos:definition>Links the message with an arbitrary message header.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#messageHeader"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#messageId">
+    <dcterms:title>messageId</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <rdfs:label>messageId</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#identifier"/>
+    <skos:definition>An identifier of a message. This property has been inspired by the message-id property defined in RFC 2822, Sec. 3.6.4. It should be used for all kinds of identifiers used by various messaging applications to connect multiple messages into conversations. For email messageids, values are according to RFC2822/sec 3.6.4 and the literal value in RDF must include the brackets.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#messageId"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#messageRecipient">
+    <dcterms:title>recipient</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <rdfs:label>messageRecipient</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>A common superproperty for all properties that link a message with its recipients. Please don't use this property directly.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#messageRecipient"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+    <nmo:range_term>https://w3id.org/semanticdesktop/nco#ContactMedium</nmo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#messageReplyTo">
+    <dcterms:title>replyTo</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <rdfs:label>messageReplyTo</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>An address where the reply should be sent.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#messageReplyTo"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+    <nmo:range_term>https://w3id.org/semanticdesktop/nco#ContactMedium</nmo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#messageSender">
+    <dcterms:title>sender</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <rdfs:label>messageSender</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nmo#messageRecipient"/>
+    <skos:definition>The person or agent submitting the message to the network, if other from the one given with the nmo:from property. Defined in RFC 822 sec. 4.4.2</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#messageSender"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+    <nmo:range_term>https://w3id.org/semanticdesktop/nco#ContactMedium</nmo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#messageSubject">
+    <dcterms:title>messageSubject</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <rdfs:label>messageSubject</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#subject"/>
+    <skos:definition>The subject of a message</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#messageSubject"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#plainTextMessageContent">
+    <dcterms:title>plainTextMessageContent</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <rdfs:label>plainTextMessageContent</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#plainTextContent"/>
+    <skos:definition>Plain text representation of the body of the message. For multipart messages, all parts are concatenated into the value of this property. Attachments, whose mimeTypes are different from text/plain or message/rfc822 are considered separate DataObjects and are therefore not included in the value of this property.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#plainTextMessageContent"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#primaryMessageRecipient">
+    <dcterms:title>primaryRecipient</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <rdfs:label>primaryMessageRecipient</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nmo#messageRecipient"/>
+    <skos:definition>The primary intended recipient of a message.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#primaryMessageRecipient"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+    <nmo:range_term>https://w3id.org/semanticdesktop/nco#ContactMedium</nmo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#primaryRecipient">
+    <dcterms:title>primaryRecipient</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <rdfs:label>primaryRecipient</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nmo#recipient"/>
+    <skos:definition>deprecated in favor of primaryMessageRecipient</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#primaryRecipient"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+    <nmo:range_term>https://w3id.org/semanticdesktop/nco#Contact</nmo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#range_term">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#receivedDate">
+    <dcterms:title>receivedDate</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <rdfs:label>receivedDate</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Datetime"/>
+    <skos:broadMatch rdf:resource="http://purl.org/dc/elements/1.1/date"/>
+    <skos:definition>Date when this message was received.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#receivedDate"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#recipient">
+    <dcterms:title>recipient</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <rdfs:label>recipient</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>deprecated in favor of nmo:messageRecipient</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#recipient"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+    <nmo:range_term>https://w3id.org/semanticdesktop/nco#Contact</nmo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#references">
+    <dcterms:title>references</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <rdfs:label>references</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <skos:definition>Signifies that a message references another message. This property is a generic one. See RFC 2822 Sec. 3.6.4</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#references"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#replyTo">
+    <dcterms:title>replyTo</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <rdfs:label>replyTo</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>deprecated in favor of nmo:messageReplyTo</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#replyTo"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+    <nmo:range_term>https://w3id.org/semanticdesktop/nco#Contact</nmo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#secondaryMessageRecipient">
+    <dcterms:title>secondaryRecipient</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <rdfs:label>secondaryMessageRecipient</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nmo#messageRecipient"/>
+    <skos:definition>A superproperty for all "additional" recipients of a message.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#secondaryMessageRecipient"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+    <nmo:range_term>https://w3id.org/semanticdesktop/nco#ContactMedium</nmo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#secondaryRecipient">
+    <dcterms:title>secondaryRecipient</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <rdfs:label>secondaryRecipient</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nmo#recipient"/>
+    <skos:definition>deprecated in favor of nmo:secondaryMessageRecipient</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#secondaryRecipient"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+    <nmo:range_term>https://w3id.org/semanticdesktop/nco#Contact</nmo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#sender">
+    <dcterms:title>sender</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <rdfs:label>sender</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nmo#recipient"/>
+    <skos:definition>deprecated in favor of nmo:messageSender</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#sender"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+    <nmo:range_term>https://w3id.org/semanticdesktop/nco#Contact</nmo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#sentDate">
+    <dcterms:title>sentDate</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Message"/>
+    <rdfs:label>sentDate</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Datetime"/>
+    <skos:broadMatch rdf:resource="http://purl.org/dc/elements/1.1/date"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#contentCreated"/>
+    <skos:definition>Date when this message was sent.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#sentDate"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#source_file">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#to">
+    <dcterms:title>to</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nmo#Email"/>
+    <rdfs:label>to</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nmo#primaryRecipient"/>
+    <skos:definition>deprecated in favor of nmo:emailTo</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#to"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nmo"/>
+    <nmo:range_term>https://w3id.org/semanticdesktop/nco#Contact</nmo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#upstream_package">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo#upstream_version">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nmo">
+    <dcterms:license rdf:resource="https://semanticdesktop.link/licence/"/>
+    <dcterms:rights>Copyright 2007, NEPOMUK Consortium
+Copyright 2007-2009, DFKI
+Copyright 2009-2010, Evgeny Egorochkin &lt;phreedom.stdin@gmail.com&gt;
+Copyright 2009, Leo Sauermann &lt;leo.sauermann@dfki.de&gt;
+Copyright 2009-2012, Sebastian Trueg &lt;trueg@kde.org&gt;
+Copyright 2010, Andrew Lake &lt;jamboarder@yahoo.com&gt;</dcterms:rights>
+    <dcterms:source rdf:resource="https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nmo/nmo.trig.in"/>
+    <dcterms:title>NMO vocabulary</dcterms:title>
+    <pav:version>0.2.1</pav:version>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label>nmo</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://oscaf.sourceforge.net/nmo.html"/>
+    <skos:definition>The NMO vocabulary, adapted from its upstream source.</skos:definition>
+    <nmo:source_file>sources/v011_nmo.trig.in</nmo:source_file>
+    <nmo:upstream_package>shared-desktop-ontologies</nmo:upstream_package>
+    <nmo:upstream_version>0.11.0-1</nmo:upstream_version>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1a68a1d5501df3e8745841072e4eea36401bbf3399725f6dda0a929d4d30c4d6f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmo#headerValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1bb0d990e5a1bea82b2485a3cc1e02a3aa91f5ba75c3fbb2902e066af46283b21">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmo#sentDate"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1e52aa1b6685cfeb747a5ed7657fb3d63aca74180b0a45bbc27c3b4821a363bf9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmo#messageFrom"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1e6fe2efa2ff1980bc601a9211e596c9ee1c7fcfed129d1cc2ba87dacf9e6a7ab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:cardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/base#id"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1f06b29689f58d9e45f2c5238996a28827f40b8244f0fdfbd44f6c365f37c10cc">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmo#receivedDate"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1f99f437eb51d8f0e58fc3346f849705a23b6e9dff65f36f7a9967f04e1f86f30">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmo#messageSender"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1fae79322831eed3e9806dca302606b5af8d1726e4c4b147f344cb46a0219899c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmo#messageSubject"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1ffe8aebb256267aa055440cce1f68ba428c14f190c807d7a5548fda232e2fdb4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmo#messageReplyTo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb26782623c7f7d566bcfcab204b1f6693ee796b41ae018a9a14b988613a111265f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmo#headerName"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb283d0af8015c7c29764f4b1738ff1086bf3d7a0fca0642d446adb75138b30c982">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmo#isRead"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb29dca72fd569dc82f70e7cd7ddfce4e7d812175cdfa38833a7a3346a143de78fc">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmo#contentMimeType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb2b959aa7921782f5d210b3e297533922c1b69adc8dba0f0629b2f4690d1727f31">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nmo#inReplyTo"/>
+  </rdf:Description>
+</rdf:RDF>

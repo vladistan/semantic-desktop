@@ -1,0 +1,1886 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Copyright 2007, NEPOMUK Consortium
+Copyright 2007-2009, DFKI
+Copyright 2009-2010, Evgeny Egorochkin <phreedom.stdin@gmail.com>
+Copyright 2009, Leo Sauermann <leo.sauermann@dfki.de>
+Copyright 2009-2012, Sebastian Trueg <trueg@kde.org>
+Copyright 2010, Andrew Lake <jamboarder@yahoo.com>
+Licence: https://semanticdesktop.link/licence/
+-->
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:linkml="https://w3id.org/linkml/"
+   xmlns:nfo="https://w3id.org/semanticdesktop/nfo#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:pav="http://purl.org/pav/"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/title">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/pav/version">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#Resource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Resource</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="cb1e6fe2efa2ff1980bc601a9211e596c9ee1c7fcfed129d1cc2ba87dacf9e6a7ab"/>
+    <skos:definition>Anything that has an identifier; the root of every module.</skos:definition>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/base#Resource"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/base"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#broadMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#exactMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#inScheme">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/linkml/permissible_values">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/base#XsdDuration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/TypeDefinition"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/linkml/String"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/base#id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>id</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Uriorcurie"/>
+    <skos:definition>Identifier of a resource.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/base"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#Application">
+    <dcterms:title>Application</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Application</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#Software"/>
+    <skos:definition>An application</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Application"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#Application"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#Archive">
+    <dcterms:title>Archive</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Archive</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#DataContainer"/>
+    <rdfs:subClassOf rdf:nodeID="cb2280ce866906b6c62c19f4db533dfc11e16ffc84395d6fd55e895c9e8af8a811f"/>
+    <skos:definition>A compressed file. May contain other files or folder inside. </skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Archive"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#Archive"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#ArchiveItem">
+    <dcterms:title>ArchiveItem</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>ArchiveItem</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#EmbeddedFileDataObject"/>
+    <rdfs:subClassOf rdf:nodeID="cb29f7bc4d09559b00fa375efaee2eb49d020904b11b9cb301e0f53d014c16aaa67"/>
+    <skos:definition>A file entity inside an archive.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#ArchiveItem"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#ArchiveItem"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#Attachment">
+    <dcterms:title>Attachment</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Attachment</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#EmbeddedFileDataObject"/>
+    <skos:definition>A file attached to another data object. Many data formats allow for attachments: emails, vcards, ical events, id3 and exif...</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Attachment"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#Attachment"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#Audio">
+    <dcterms:title>Audio</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Audio</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#Media"/>
+    <rdfs:subClassOf rdf:nodeID="cb1c0a68f33978c48a7531a127ece3ab7a7b8405c2ec9547020bc7d0cc180ee1058"/>
+    <rdfs:subClassOf rdf:nodeID="cb1f267352e9ed101d15b76e6f3f4ff8d35d5885669c040e97e63fd5f10c4d28a7e"/>
+    <rdfs:subClassOf rdf:nodeID="cb205324a9993df7ce8b858fc2d31c94d97358a903c489497f4b5109402f4edc192"/>
+    <rdfs:subClassOf rdf:nodeID="cb245acd6402c3b5aa29883c73c48e63dbc65bb23252726f63878e834a13034864b"/>
+    <skos:definition>A file containing audio content</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Audio"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#Audio"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#Bookmark">
+    <dcterms:title>Bookmark</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Bookmark</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subClassOf rdf:nodeID="cb188f3d5f4b5695e2226fd03fc428eb073c89a94f8d92bb25b6094a495b5307b96"/>
+    <rdfs:subClassOf rdf:nodeID="cb229ad8a8e860c398aa89474bdaa8ffae62817c376d9ee06601f85db8d03f2f637"/>
+    <rdfs:subClassOf rdf:nodeID="cb23524ff7767e936b9743e9c7d9d5ffd1a6b0ff60eabd3f40b5d99ea6ff683bbd0"/>
+    <rdfs:subClassOf rdf:nodeID="cb23c5ae668102bb13c15eda5609e7754181caf2c20f987033042fed91340b49e50"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#InformationElement"/>
+    <skos:definition>A bookmark of a webbrowser. Use nie:title for the name/label, nie:contentCreated to represent the date when the user added the bookmark, and nie:contentLastModified for modifications. nfo:bookmarks to store the link.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Bookmark"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#Bookmark"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#BookmarkFolder">
+    <dcterms:title>Bookmark Folder</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>BookmarkFolder</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#InformationElement"/>
+    <skos:definition>A folder with bookmarks of a webbrowser. Use nfo:containsBookmark to relate Bookmarks. Folders can contain subfolders, use containsBookmarkFolder to relate them.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#BookmarkFolder"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#BookmarkFolder"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#CompressionType">
+    <dcterms:title>CompressionType</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>CompressionType</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>Type of compression. Instances of this class represent the limited set of values allowed for the nfo:compressionType property.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#CompressionType"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#CompressionType"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#CompressionTypeEnum">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/EnumDefinition"/>
+    <rdfs:label>CompressionTypeEnum</rdfs:label>
+    <owl:unionOf rdf:nodeID="cb1b1382aba646b44c36e95f041edf156c670d74cd6a98cfdd82cb5d741f1e80527"/>
+    <skos:definition>Individuals of the class CompressionType.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+    <linkml:permissible_values rdf:resource="https://w3id.org/semanticdesktop/nfo#losslessCompressionType"/>
+    <linkml:permissible_values rdf:resource="https://w3id.org/semanticdesktop/nfo#lossyCompressionType"/>
+    <nfo:instances_of>https://w3id.org/semanticdesktop/nfo#CompressionType</nfo:instances_of>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#Cursor">
+    <dcterms:title>Cursor</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Cursor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#RasterImage"/>
+    <skos:definition>A Cursor.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Cursor"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#Cursor"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#DataContainer">
+    <dcterms:title>DataContainer</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>DataContainer</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#InformationElement"/>
+    <skos:definition>A superclass for all entities, whose primary purpose is to serve as containers for other data object. They usually don't have any "meaning" by themselves. Examples include folders, archives and optical disc images.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#DataContainer"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#DataContainer"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#DeletedResource">
+    <dcterms:title>DeletedResource</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>DeletedResource</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#FileDataObject"/>
+    <rdfs:subClassOf rdf:nodeID="cb23c492f4048b865c795c304bdbd6d9f4264f9f606c009ac75ebafc688e5b4676c"/>
+    <rdfs:subClassOf rdf:nodeID="cb264f9ae7fc9ac01d7d3426260e5e02add9f21dc762f591fef90529d35efd9b803"/>
+    <skos:definition>A file entity that has been deleted from the original source. Usually such entities are stored within various kinds of 'Trash' or 'Recycle Bin' folders.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#DeletedResource"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#DeletedResource"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#Document">
+    <dcterms:title>Document</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Document</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#InformationElement"/>
+    <skos:definition>A generic document. A common superclass for all documents on the desktop.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Document"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#Document"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#EmbeddedFileDataObject">
+    <dcterms:title>EmbeddedFileDataObject</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>EmbeddedFileDataObject</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#FileDataObject"/>
+    <rdfs:subClassOf rdf:nodeID="cb178309a53575ab93142e6861b273902e723ac6ce63ec66931ce8e7ae191a2ecc7"/>
+    <skos:definition>A file embedded in another data object. There are many ways in which a file may be embedded in another one. Use this class directly only in cases if none of the subclasses gives a better description of your case.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#EmbeddedFileDataObject"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#EmbeddedFileDataObject"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#EncryptionStatus">
+    <dcterms:title>EncryptionStatus</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>EncryptionStatus</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>The status of the encryption of an InformationElement. nfo:encryptedStatus means that the InformationElement has been encrypted and couldn't be decrypted by the extraction software, thus no content is available. nfo:decryptedStatus means that decryption was successfull and the content is available.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#EncryptionStatus"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#EncryptionStatus"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#EncryptionStatusEnum">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/EnumDefinition"/>
+    <rdfs:label>EncryptionStatusEnum</rdfs:label>
+    <owl:unionOf rdf:nodeID="cb1346c72c592fcc1073794752fae8a96a39ec481d89b68a9a84b0109f9f963b87b"/>
+    <skos:definition>Individuals of the class EncryptionStatus.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+    <linkml:permissible_values rdf:resource="https://w3id.org/semanticdesktop/nfo#decryptedStatus"/>
+    <linkml:permissible_values rdf:resource="https://w3id.org/semanticdesktop/nfo#encryptedStatus"/>
+    <nfo:instances_of>https://w3id.org/semanticdesktop/nfo#EncryptionStatus</nfo:instances_of>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#Executable">
+    <dcterms:title>Executable</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Executable</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#InformationElement"/>
+    <skos:definition>An executable file.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Executable"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#Executable"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#FileDataObject">
+    <dcterms:title>file</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>FileDataObject</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subClassOf rdf:nodeID="cb21a62d4d5c71a99406431e1bdfe34365cb786673af369ae02b8c7d3abda2ab3cb"/>
+    <rdfs:subClassOf rdf:nodeID="cb23b5f8ed811a06808f08b904fc36e9a4be3839a3879b64dcf32b9c8ac7dc636ca"/>
+    <rdfs:subClassOf rdf:nodeID="cb253d47988fe1bae5e617ef1fbd460e58d1e3173fa0d62802958bc783ae03cea7e"/>
+    <rdfs:subClassOf rdf:nodeID="cb26fb94d6d66937cf04fe7d3918e82795a03dde100568f1ee6ac861cc17b0e325d"/>
+    <rdfs:subClassOf rdf:nodeID="cb29463779364747b5ad4e36d3360fb1bd479369aa6748a7ff47f4aa87828323823"/>
+    <rdfs:subClassOf rdf:nodeID="cb2ff7d699c2d6ce2d61048ef2daf1a589addf98f1ad5512e1fdf82077752ddf785"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#DataObject"/>
+    <skos:definition>A resource containing a finite sequence of bytes with arbitrary information, that is available to a computer program and is usually based on some kind of durable storage. A file is durable in the sense that it remains available for programs to use after the current program has finished.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#FileDataObject"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#FileDataObject"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#FileHash">
+    <dcterms:title>FileHash</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>FileHash</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subClassOf rdf:nodeID="cb1b7e8dd862ada5076340c6be7e16894267cc022df3dcb1519ea8c2882c07aa40f"/>
+    <rdfs:subClassOf rdf:nodeID="cb2141f2085536a9689375ac0f83f6b238dc10a9c3a2362d144c683a2c94219958e"/>
+    <skos:definition>A fingerprint of the file, generated by some hashing function.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#FileHash"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#FileHash"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#Filesystem">
+    <dcterms:title>Filesystem</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Filesystem</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#DataContainer"/>
+    <rdfs:subClassOf rdf:nodeID="cb1a423c87f18d8d1451bc95d9f9d7f74c05d514bbc1a82c4aa2a0e336081168a98"/>
+    <rdfs:subClassOf rdf:nodeID="cb1b818d218335052393bea1d789df44a39bd3d8b242b013c1ef88e0775de46f4b9"/>
+    <rdfs:subClassOf rdf:nodeID="cb226ca71ca6d78843dfcd8f593ab2e8a6bd0eddc38d2fc5ab604812892184e3f7c"/>
+    <rdfs:subClassOf rdf:nodeID="cb2794cb0f9bdc8b12c3ba9604aa25defc518e6ab3f9dc941b69bef377ab6ce2753"/>
+    <skos:definition>A filesystem. Examples of filesystems include hard disk partitions, removable media, but also images thereof stored in files such as ISO.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Filesystem"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#Filesystem"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#FilesystemImage">
+    <dcterms:title>FilesystemImage</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>FilesystemImage</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#Filesystem"/>
+    <skos:definition>An image of a filesystem. Instances of this class may include CD images, DVD images or hard disk partition images created by various pieces of software (e.g. Norton Ghost). Deprecated in favor of nfo:Filesystem.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#FilesystemImage"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#FilesystemImage"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#Folder">
+    <dcterms:title>Folder</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Folder</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#DataContainer"/>
+    <skos:definition>A folder/directory. Examples of folders include folders on a filesystem and message folders in a mailbox.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Folder"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#Folder"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#Font">
+    <dcterms:title>Font</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Font</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subClassOf rdf:nodeID="cb1c6e44ed577586845e495713f05a941fdf3447970668d56a1c9e0ffc7143d5d87"/>
+    <rdfs:subClassOf rdf:nodeID="cb2286b6efc6cddcdc88bd431cb0f6ddc08ccd0af23590082ac4fe840c871b9141a"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#InformationElement"/>
+    <skos:definition>A font.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Font"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#Font"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#HardDiskPartition">
+    <dcterms:title>HardDiskPartition</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>HardDiskPartition</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#DataObject"/>
+    <skos:definition>A partition on a hard disk</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#HardDiskPartition"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#HardDiskPartition"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#HtmlDocument">
+    <dcterms:title>HtmlDocument</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>HtmlDocument</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#PlainTextDocument"/>
+    <skos:definition>A HTML document, may contain links to other files.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#HtmlDocument"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#HtmlDocument"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#Icon">
+    <dcterms:title>Icon</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Icon</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#Image"/>
+    <skos:definition>An Icon (regardless of whether it's a raster or a vector icon. A resource representing an icon could have two types (Icon and Raster, or Icon and Vector) if required.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Icon"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#Icon"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#Image">
+    <dcterms:title>Image</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Image</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#Visual"/>
+    <rdfs:subClassOf rdf:nodeID="cb1ffbab103b5248d3da90e0052367420df666842dbc1f1a0799a73e34244fc5af9"/>
+    <rdfs:subClassOf rdf:nodeID="cb260eb4211b9a79297de0b0935d770ee09e49fc839724be927791b60e5e21990de"/>
+    <skos:definition>A file containing an image.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Image"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#Image"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#LocalFileDataObject">
+    <dcterms:title>local file</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>LocalFileDataObject</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#FileDataObject"/>
+    <skos:definition>A local file data object which is stored on a local file system. Its nie:url always uses the file:/ protocol. The main use of this class is to distinguish local and non-local files.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#LocalFileDataObject"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#LocalFileDataObject"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#Media">
+    <dcterms:title>Media</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Media</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:subClassOf rdf:nodeID="cb1f74e61a4775d3fd54e48c6feaf1494950dcf326da8fad5603ae052d2771887ba"/>
+    <rdfs:subClassOf rdf:nodeID="cb21668c63da7c47f7c2ee32382d74f5250c395df2f5dd7d318663e87341592c2f0"/>
+    <rdfs:subClassOf rdf:nodeID="cb21aa0dd44d6f9bcdb3686be8310f8c86fb731fb439155d191903a652b07d1f03a"/>
+    <rdfs:subClassOf rdf:nodeID="cb25e7751bcc93a4aa3ecf13b0ca4825b2e51edb84ccd94fcbf4f241aa9cbb8ca21"/>
+    <rdfs:subClassOf rdf:nodeID="cb2a25e2ac5cc2bad3b71d337a06875076b5decc1cc383dc99981ee0464b7f1fbda"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#InformationElement"/>
+    <skos:definition>A piece of media content. This class may be used to express complex media containers with many streams of various media content (both aural and visual).</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Media"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#Media"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#MediaFileListEntry">
+    <dcterms:title>MediaFileListEntry</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>MediaFileListEntry</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>A single node in the list of media files contained within an MediaList instance. This class is intended to provide a type all those links have. In valid NRL untyped resources cannot be linked. There are no properties defined for this class but the application may expect rdf:first and rdf:last links. The former points to the DataObject instance, interpreted as Media the latter points at another MediaFileListEntr. At the end of the list there is a link to rdf:nil.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#MediaFileListEntry"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#MediaFileListEntry"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#MediaList">
+    <dcterms:title>MediaList</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>MediaList</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#InformationElement"/>
+    <skos:definition>A file containing a list of media files.e.g. a playlist</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#MediaList"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#MediaList"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#MediaStream">
+    <dcterms:title>MediaStream</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>MediaStream</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#DataObject"/>
+    <skos:definition>A stream of multimedia content, usually contained within a media container such as a movie (containing both audio and video) or a DVD (possibly containing many streams of audio and video). Most common interpretations for such a DataObject include Audio and Video.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#MediaStream"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#MediaStream"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#MindMap">
+    <dcterms:title>MindMap</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>MindMap</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#Document"/>
+    <skos:definition>A MindMap, created by a mind-mapping utility. Examples might include FreeMind or mind mapper.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#MindMap"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#MindMap"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#OperatingSystem">
+    <dcterms:title>OperatingSystem</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>OperatingSystem</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#Software"/>
+    <skos:definition>An OperatingSystem</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#OperatingSystem"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#OperatingSystem"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#PaginatedTextDocument">
+    <dcterms:title>PaginatedTextDocument</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>PaginatedTextDocument</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#TextDocument"/>
+    <rdfs:subClassOf rdf:nodeID="cb28a093da135151550a1f6534cf686261c78a961d8a9650a8571ec8940928ae607"/>
+    <skos:definition>A file containing a text document, that is unambiguously divided into pages. Examples might include PDF, DOC, PS, DVI etc.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#PaginatedTextDocument"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#PaginatedTextDocument"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#PlainTextDocument">
+    <dcterms:title>PlainTextDocument</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>PlainTextDocument</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#TextDocument"/>
+    <skos:definition>A file containing plain text (ASCII, Unicode or other encodings). Examples may include TXT, HTML, XML, program source code etc.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#PlainTextDocument"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#PlainTextDocument"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#Presentation">
+    <dcterms:title>Presentation</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Presentation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#Document"/>
+    <skos:definition>A Presentation made by some presentation software (Corel Presentations, OpenOffice Impress, MS Powerpoint etc.)</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Presentation"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#Presentation"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#RasterImage">
+    <dcterms:title>RasterImage</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>RasterImage</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#Image"/>
+    <rdfs:subClassOf rdf:nodeID="cb21680719afc7cef786d589b257e8fa98f4f1f8d92fe92538758fdf841a970ec59"/>
+    <rdfs:subClassOf rdf:nodeID="cb21f4426ab1919f5084d1fb0ad1cbaaddf20468f12294943a8a47f960015706595"/>
+    <skos:definition>A raster image.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#RasterImage"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#RasterImage"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#RemoteDataObject">
+    <dcterms:title>RemoteDataObject</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>RemoteDataObject</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#FileDataObject"/>
+    <skos:definition>A file data object stored at a remote location. Don't confuse this class with a RemotePortAddress. This one applies to a particular resource, RemotePortAddress applies to an address, that can have various interpretations.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#RemoteDataObject"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#RemoteDataObject"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#RemotePortAddress">
+    <dcterms:title>RemotePortAddress</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>RemotePortAddress</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#DataObject"/>
+    <skos:definition>An address specifying a remote host and port. Such an address can be interpreted in many ways (examples of such interpretations include mailboxes, websites, remote calendars or filesystems), depending on an interpretation, various kinds of data may be extracted from such an address.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#RemotePortAddress"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#RemotePortAddress"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#Software">
+    <dcterms:title>Software</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Software</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nao#Agent"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#InformationElement"/>
+    <skos:definition>A piece of software. Examples may include applications and the operating system. This interpretation most commonly applies to SoftwareItems.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Software"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#Software"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#SoftwareItem">
+    <dcterms:title>SoftwareItem</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>SoftwareItem</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#DataObject"/>
+    <skos:definition>A DataObject representing a piece of software. Examples of interpretations of a SoftwareItem include an Application and an OperatingSystem.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#SoftwareItem"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#SoftwareItem"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#SoftwareService">
+    <dcterms:title>SoftwareService</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>SoftwareService</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#DataObject"/>
+    <skos:definition>A service published by a piece of software, either by an operating system or an application. Examples of such services may include calendar, addressbook and mailbox managed by a PIM application. This category is introduced to distinguish between data available directly from the applications (Via some Interprocess Communication Mechanisms) and data available from files on a disk. In either case both DataObjects would receive a similar interpretation (e.g. a Mailbox) and wouldn't differ on the content level.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#SoftwareService"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#SoftwareService"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#SourceCode">
+    <dcterms:title>SourceCode</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>SourceCode</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#PlainTextDocument"/>
+    <rdfs:subClassOf rdf:nodeID="cb257abc062dcb0d07c492092d807a94ccf1b58fb4abc5914ba6cebf41a64e756fb"/>
+    <skos:definition>Code in a compilable or interpreted programming language.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#SourceCode"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#SourceCode"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#Spreadsheet">
+    <dcterms:title>Spreadsheet</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Spreadsheet</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#Document"/>
+    <skos:definition>A spreadsheet, created by a spreadsheet application. Examples might include Gnumeric, OpenOffice Calc or MS Excel.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Spreadsheet"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#Spreadsheet"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#TextDocument">
+    <dcterms:title>TextDocument</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>TextDocument</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#Document"/>
+    <rdfs:subClassOf rdf:nodeID="cb2132a690e691b6edbefba7860b6eeb67ad45927690d8ce69039a9e75de291e477"/>
+    <rdfs:subClassOf rdf:nodeID="cb2ac24a65ff91159de8490c212c90c5313e112d27de76c4aa433f3227f7ae0211e"/>
+    <rdfs:subClassOf rdf:nodeID="cb2b60d45b1cf95e48a726dda9bded229915883844102c322a407ae59bc391b9d5a"/>
+    <skos:definition>A text document</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#TextDocument"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#TextDocument"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#Trash">
+    <dcterms:title>Trash</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Trash</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#DataContainer"/>
+    <skos:definition>Represents a container for deleted files, a feature common in modern operating systems.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Trash"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#Trash"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#VectorImage">
+    <dcterms:title>VectorImage</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>VectorImage</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#Image"/>
+    <skos:definition>The source gives no description.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#VectorImage"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#VectorImage"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#Video">
+    <dcterms:title>Video</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Video</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#Visual"/>
+    <rdfs:subClassOf rdf:nodeID="cb190c5b5c4040dae95fe9205b25c2ff8e83689684f050c549a8ccaf186c8d005f2"/>
+    <rdfs:subClassOf rdf:nodeID="cb252fc7dfbcfef365eceeb3061c5c11ffbfcff71ca62cf3508ebdaf0c6a252f1b6"/>
+    <skos:definition>A video file.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Video"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#Video"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#Visual">
+    <dcterms:title>Visual</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Visual</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#Media"/>
+    <rdfs:subClassOf rdf:nodeID="cb22e27e66d9e1286bb2e1489c6ff728b37316a29242ff5c373eee9bee512b3e612"/>
+    <rdfs:subClassOf rdf:nodeID="cb26a982278e4dfd2ea4798650ff84584951e1b3c440954abc15d35301a84f72e93"/>
+    <rdfs:subClassOf rdf:nodeID="cb2b063f08ee908cc51d4561b06b46c72fc302c47da04bf7bf5e22c8e8ba32ad170"/>
+    <rdfs:subClassOf rdf:nodeID="cb3008b78651d66af8b65288ab6a7865cc2774b9ad1faebadedbb4a0b5b108d5143"/>
+    <rdfs:subClassOf rdf:nodeID="cb32601445859283ea1c9b2e8645b9739a91f9992ff648f786d4f5e3964cb342d84"/>
+    <skos:definition>File containing visual content.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Visual"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#Visual"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#WebDataObject">
+    <dcterms:title>web data object</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>WebDataObject</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#DataObject"/>
+    <skos:definition>An information resources of which representations (files, streams) can be retrieved through a web server. They may be generated at retrieval time. Typical examples are pages served by PHP or AJAX or mp3 streams.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#WebDataObject"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#WebDataObject"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#Website">
+    <dcterms:title>Website</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/ClassDefinition"/>
+    <rdfs:label>Website</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#InformationElement"/>
+    <skos:definition>A website, usually a container for remote resources, that may be interpreted as HTMLDocuments, images or other types of content.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#Website"/>
+    <skos:exactMatch rdf:resource="https://w3id.org/semanticdesktop/nfo#Website"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#aspectRatio">
+    <dcterms:title>aspectRatio</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Visual"/>
+    <rdfs:label>aspectRatio</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Float"/>
+    <skos:definition>Visual content aspect ratio. (Width divided by Height)</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#aspectRatio"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#averageBitrate">
+    <dcterms:title>averageBitrate</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Media"/>
+    <rdfs:label>averageBitrate</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Float"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nfo#rate"/>
+    <skos:definition>The average overall bitrate of a media container. (i.e. the size of the piece of media in bits, divided by it's duration expressed in seconds).</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#averageBitrate"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#belongsToContainer">
+    <dcterms:title>belongsToContainer</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>belongsToContainer</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nfo#DataContainer"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#isPartOf"/>
+    <skos:definition>Models the containment relations between Files and Folders (or CompressedFiles).</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#belongsToContainer"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+    <nfo:domain_term>https://w3id.org/semanticdesktop/nie#DataObject</nfo:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#bitDepth">
+    <dcterms:title>bitDepth</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Media"/>
+    <rdfs:label>bitDepth</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>A common superproperty for all properties signifying the amount of bits for an atomic unit of data. Examples of subproperties may include bitsPerSample and bitsPerPixel</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#bitDepth"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#bitrateType">
+    <dcterms:title>bitrateType</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Media"/>
+    <rdfs:label>bitrateType</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>The type of the bitrate. Examples may include CBR and VBR.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#bitrateType"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#bitsPerSample">
+    <dcterms:title>bitsPerSample</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Audio"/>
+    <rdfs:label>bitsPerSample</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nfo#bitDepth"/>
+    <skos:definition>Amount of bits in each audio sample.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#bitsPerSample"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#bookmarks">
+    <dcterms:title>link</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Bookmark"/>
+    <rdfs:label>bookmarks</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#links"/>
+    <skos:definition>The address of the linked object. Usually a web URI.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#bookmarks"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+    <nfo:range_term>https://w3id.org/semanticdesktop/nie#DataObject</nfo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#channels">
+    <dcterms:title>channels</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Audio"/>
+    <rdfs:label>channels</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>Number of channels. This property is to be used directly if no detailed information is necessary. Otherwise use more detailed subproperties.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#channels"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#characterCount">
+    <dcterms:title>characterCount</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#TextDocument"/>
+    <rdfs:label>characterCount</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>The amount of characters in the document.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#characterCount"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#characterPosition">
+    <dcterms:title>characterPosition</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Bookmark"/>
+    <rdfs:label>characterPosition</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>Character position of the bookmark.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#characterPosition"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#codec">
+    <dcterms:title>codec</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Media"/>
+    <rdfs:label>codec</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>The name of the codec necessary to decode a piece of media.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#codec"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#colorCount">
+    <dcterms:title>color count</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#RasterImage"/>
+    <rdfs:label>colorCount</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>The number of colors used/available in a raster image.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#colorCount"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#colorDepth">
+    <dcterms:title>colorDepth</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Visual"/>
+    <rdfs:label>colorDepth</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nfo#bitDepth"/>
+    <skos:definition>Amount of bits used to express the color of each pixel.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#colorDepth"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#commentCharacterCount">
+    <dcterms:title>commentCharacterCount</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#SourceCode"/>
+    <rdfs:label>commentCharacterCount</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>The amount of character in comments i.e. characters ignored by the compiler/interpreter.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#commentCharacterCount"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#compressionType">
+    <dcterms:title>compressionType</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Media"/>
+    <rdfs:label>compressionType</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nfo#CompressionType"/>
+    <skos:definition>The type of the compression. Values include, 'lossy' and 'lossless'.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#compressionType"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#conflicts">
+    <dcterms:title>conflicts</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Software"/>
+    <rdfs:label>conflicts</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nfo#Software"/>
+    <skos:definition>States that a piece of software is in conflict with another piece of software.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#conflicts"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#containsBookmark">
+    <dcterms:title>contains bookmark</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#BookmarkFolder"/>
+    <rdfs:label>containsBookmark</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nfo#Bookmark"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#hasLogicalPart"/>
+    <skos:definition>The folder contains a bookmark.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#containsBookmark"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#containsBookmarkFolder">
+    <dcterms:title>contains folder</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#BookmarkFolder"/>
+    <rdfs:label>containsBookmarkFolder</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nfo#BookmarkFolder"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#hasLogicalPart"/>
+    <skos:definition>The folder contains a bookmark folder.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#containsBookmarkFolder"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#count">
+    <dcterms:title>count</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Media"/>
+    <rdfs:label>count</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>A common superproperty for all properties signifying the amount of atomic media data units. Examples of subproperties may include sampleCount and frameCount.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#count"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#decryptedStatus">
+    <dcterms:title>DecryptedStatus</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/semanticdesktop/nfo#EncryptionStatusEnum"/>
+    <rdfs:label>decryptedStatus</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#EncryptionStatusEnum"/>
+    <skos:definition>The source gives no description.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#decryptedStatus"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#definesClass">
+    <dcterms:title>definesClass</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#SourceCode"/>
+    <rdfs:label>definesClass</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>Name of a class defined in the source code file.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#definesClass"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#definesFunction">
+    <dcterms:title>definesFunction</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#SourceCode"/>
+    <rdfs:label>definesFunction</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>A name of a function/method defined in the given source code file.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#definesFunction"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#definesGlobalVariable">
+    <dcterms:title>definesGlobalVariable</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#SourceCode"/>
+    <rdfs:label>definesGlobalVariable</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>Name of a global variable defined within the source code file.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#definesGlobalVariable"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#deletionDate">
+    <dcterms:title>deletionDate</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#DeletedResource"/>
+    <rdfs:label>deletionDate</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Datetime"/>
+    <skos:definition>The date and time of the deletion.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#deletionDate"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#depiction">
+    <dcterms:title>depiction</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>depiction</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nfo#Image"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/nfo#depicts"/>
+    <skos:definition>Relates an information element to an image which depicts said element.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#depiction"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+    <nfo:domain_term>http://www.w3.org/2000/01/rdf-schema#Resource</nfo:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#depicts">
+    <dcterms:title>depicts</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Image"/>
+    <rdfs:label>depicts</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/semanticdesktop/nfo#depiction"/>
+    <skos:definition>Relates an image to the information elements it depicts.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#depicts"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#domain_declared">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#domain_term">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#duration">
+    <dcterms:title>duration</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Media"/>
+    <rdfs:label>duration</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/base#XsdDuration"/>
+    <skos:definition>Duration of a media piece.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#duration"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#encoding">
+    <dcterms:title>encoding</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#EmbeddedFileDataObject"/>
+    <rdfs:label>encoding</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>The encoding used for the Embedded File. Examples might include BASE64 or UUEncode</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#encoding"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#encryptedStatus">
+    <dcterms:title>EncryptedStatus</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/semanticdesktop/nfo#EncryptionStatusEnum"/>
+    <rdfs:label>encryptedStatus</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#EncryptionStatusEnum"/>
+    <skos:definition>The source gives no description.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#encryptedStatus"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#encryptionStatus">
+    <dcterms:title>encryptionStatus</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>encryptionStatus</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nfo#EncryptionStatus"/>
+    <skos:definition>The status of the encryption of the InformationElement.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#encryptionStatus"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+    <nfo:domain_term>https://w3id.org/semanticdesktop/nie#InformationElement</nfo:domain_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#fileCreated">
+    <dcterms:title>fileCreated</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#FileDataObject"/>
+    <rdfs:label>fileCreated</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Datetime"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#created"/>
+    <skos:definition>File creation date</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#fileCreated"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#fileLastAccessed">
+    <dcterms:title>fileLastAccessed</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#FileDataObject"/>
+    <rdfs:label>fileLastAccessed</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Datetime"/>
+    <skos:broadMatch rdf:resource="http://purl.org/dc/elements/1.1/date"/>
+    <skos:definition>Time when the file was last accessed.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#fileLastAccessed"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#fileLastModified">
+    <dcterms:title>fileLastModified</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#FileDataObject"/>
+    <rdfs:label>fileLastModified</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Datetime"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#lastModified"/>
+    <skos:definition>last modification date</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#fileLastModified"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#fileName">
+    <dcterms:title>fileName</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#FileDataObject"/>
+    <rdfs:label>fileName</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nao#prefLabel"/>
+    <skos:definition>Name of the file, together with the extension</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#fileName"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#fileOwner">
+    <dcterms:title>fileOwner</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#FileDataObject"/>
+    <rdfs:label>fileOwner</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:definition>The owner of the file as defined by the file system access rights feature.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#fileOwner"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+    <nfo:range_term>https://w3id.org/semanticdesktop/nco#Contact</nfo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#fileSize">
+    <dcterms:title>fileSize</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#FileDataObject"/>
+    <rdfs:label>fileSize</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#byteSize"/>
+    <skos:definition>The size of the file in bytes. For compressed files it means the size of the packed file, not of the contents. For folders it means the aggregated size of all contained files and folders </skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#fileSize"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#fileUrl">
+    <dcterms:title>fileUrl</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#FileDataObject"/>
+    <rdfs:label>fileUrl</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#url"/>
+    <skos:definition>URL of the file. It points at the location of the file. In cases where creating a simple file:// or http:// URL for a file is difficult (e.g. for files inside compressed archives) the applications are encouraged to use conventions defined by Apache Commons VFS Project at http://jakarta.apache.org/  commons/ vfs/ filesystems.html.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#fileUrl"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#filesystemType">
+    <dcterms:title>filesystemType</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Filesystem"/>
+    <rdfs:label>filesystemType</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>Type of filesystem such as ext3 and ntfs.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#filesystemType"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#fontFamily">
+    <dcterms:title>fontFamily</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Font"/>
+    <rdfs:label>fontFamily</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>The name of the font family.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#fontFamily"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#foundry">
+    <dcterms:title>foundry</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Font"/>
+    <rdfs:label>foundry</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nco#creator"/>
+    <skos:definition>The foundry, the organization that created the font.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#foundry"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+    <nfo:range_term>https://w3id.org/semanticdesktop/nco#Contact</nfo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#frameCount">
+    <dcterms:title>frameCount</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Video"/>
+    <rdfs:label>frameCount</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nfo#count"/>
+    <skos:definition>The amount of frames in a video sequence.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#frameCount"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#frameRate">
+    <dcterms:title>frameRate</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Video"/>
+    <rdfs:label>frameRate</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Float"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nfo#rate"/>
+    <skos:definition>Amount of video frames per second.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#frameRate"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#freeSpace">
+    <dcterms:title>freeSpace</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Filesystem"/>
+    <rdfs:label>freeSpace</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>Unoccupied storage space of the filesystem.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#freeSpace"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#frontChannels">
+    <dcterms:title>frontChannels</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>frontChannels</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nfo#channels"/>
+    <skos:definition>Number of front channels.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#frontChannels"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+    <nfo:domain_declared>false</nfo:domain_declared>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#hasHash">
+    <dcterms:title>hasHash</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#FileDataObject"/>
+    <rdfs:label>hasHash</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nfo#FileHash"/>
+    <skos:definition>Links the file with it's hash value.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#hasHash"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+    <nfo:source_property_type>http://www.semanticdesktop.org/ontologies/2007/08/15/nrl#DefiningProperty</nfo:source_property_type>
+    <nfo:userVisible>false</nfo:userVisible>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#hasMediaFileListEntry">
+    <dcterms:title>hasMediaFileListEntry</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#MediaList"/>
+    <rdfs:label>hasMediaFileListEntry</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nfo#MediaFileListEntry"/>
+    <skos:definition>This property is intended to point to an RDF list of MediaFiles.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#hasMediaFileListEntry"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#hasMediaStream">
+    <dcterms:title>hasMediaStream</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Media"/>
+    <rdfs:label>hasMediaStream</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#hasPart"/>
+    <skos:definition>Connects a media container with a single media stream contained within.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#hasMediaStream"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+    <nfo:range_term>https://w3id.org/semanticdesktop/nie#DataObject</nfo:range_term>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#hashAlgorithm">
+    <dcterms:title>hashAlgorithm</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#FileHash"/>
+    <rdfs:label>hashAlgorithm</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>Name of the algorithm used to compute the hash value. Examples might include CRC32, MD5, SHA, TTH etc.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#hashAlgorithm"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#hashValue">
+    <dcterms:title>hashValue</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#FileHash"/>
+    <rdfs:label>hashValue</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>The actual value of the hash.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#hashValue"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#height">
+    <dcterms:title>height</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Visual"/>
+    <rdfs:label>height</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>Visual content height in pixels.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#height"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#horizontalResolution">
+    <dcterms:title>horizontalResolution</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Image"/>
+    <rdfs:label>horizontalResolution</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>Horizontal resolution of an image (if printed). Expressed in DPI.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#horizontalResolution"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#instances_of">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#interlaceMode">
+    <dcterms:title>interlaceMode</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Visual"/>
+    <rdfs:label>interlaceMode</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Boolean"/>
+    <skos:definition>True if the image is interlaced, false if not.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#interlaceMode"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#isPasswordProtected">
+    <dcterms:title>isPasswordProtected</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#ArchiveItem"/>
+    <rdfs:label>isPasswordProtected</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Boolean"/>
+    <skos:definition>States if a given resource is password-protected.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#isPasswordProtected"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#lfeChannels">
+    <dcterms:title>lfeChannels</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>lfeChannels</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nfo#channels"/>
+    <skos:definition>Number of Low Frequency Expansion (subwoofer) channels.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#lfeChannels"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+    <nfo:domain_declared>false</nfo:domain_declared>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#lineCount">
+    <dcterms:title>lineCount</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#TextDocument"/>
+    <rdfs:label>lineCount</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>The amount of lines in a text document</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#lineCount"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#losslessCompressionType">
+    <dcterms:title>losslessCompressionType</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/semanticdesktop/nfo#CompressionTypeEnum"/>
+    <rdfs:label>losslessCompressionType</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#CompressionTypeEnum"/>
+    <skos:definition>The source gives no description.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#losslessCompressionType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#lossyCompressionType">
+    <dcterms:title>lossyCompressionType</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/semanticdesktop/nfo#CompressionTypeEnum"/>
+    <rdfs:label>lossyCompressionType</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/semanticdesktop/nfo#CompressionTypeEnum"/>
+    <skos:definition>The source gives no description.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#lossyCompressionType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#occupiedSpace">
+    <dcterms:title>occupiedSpace</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Filesystem"/>
+    <rdfs:label>occupiedSpace</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>Occupied storage space of the filesystem.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#occupiedSpace"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#originalLocation">
+    <dcterms:title>originalLocation</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#DeletedResource"/>
+    <rdfs:label>originalLocation</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>The original location of the deleted resource.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#originalLocation"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#pageCount">
+    <dcterms:title>pageCount</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#PaginatedTextDocument"/>
+    <rdfs:label>pageCount</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>Number of pages.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#pageCount"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#pageNumber">
+    <dcterms:title>pageNumber</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Bookmark"/>
+    <rdfs:label>pageNumber</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>Page linked by the bookmark.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#pageNumber"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#paletteSize">
+    <dcterms:title>palette size</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#RasterImage"/>
+    <rdfs:label>paletteSize</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>The number of colors defined in palette of the raster image.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#paletteSize"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#permissions">
+    <dcterms:title>permissions</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#FileDataObject"/>
+    <rdfs:label>permissions</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>A string containing the permissions of a file. A feature common in many UNIX-like operating systems.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#permissions"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#programmingLanguage">
+    <dcterms:title>programmingLanguage</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#SourceCode"/>
+    <rdfs:label>programmingLanguage</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:definition>Indicates the name of the programming language this source code file is written in. Examples might include 'C', 'C++', 'Java' etc.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#programmingLanguage"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#range_term">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#rate">
+    <dcterms:title>rate</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Media"/>
+    <rdfs:label>rate</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Float"/>
+    <skos:definition>A common superproperty for all properties specifying the media rate. Examples of subproperties may include frameRate for video and sampleRate for audio. This property is expressed in units per second.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#rate"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#rearChannels">
+    <dcterms:title>rearChannels</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>rearChannels</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nfo#channels"/>
+    <skos:definition>Number of rear channels.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#rearChannels"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+    <nfo:domain_declared>false</nfo:domain_declared>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#sampleCount">
+    <dcterms:title>sampleCount</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Audio"/>
+    <rdfs:label>sampleCount</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nfo#count"/>
+    <skos:definition>The amount of samples in an audio clip.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#sampleCount"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#sampleRate">
+    <dcterms:title>sampleRate</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Audio"/>
+    <rdfs:label>sampleRate</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Float"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nfo#rate"/>
+    <skos:definition>The amount of audio samples per second.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#sampleRate"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#sideChannels">
+    <dcterms:title>sideChannels</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:label>sideChannels</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/semanticdesktop/nfo#channels"/>
+    <skos:definition>Number of side channels</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#sideChannels"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+    <nfo:domain_declared>false</nfo:domain_declared>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#source_file">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#source_property_type">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#streamPosition">
+    <dcterms:title>streamPosition</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Bookmark"/>
+    <rdfs:label>streamPosition</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>Stream position of the bookmark, suitable for e.g. audio books. Expressed in milliseconds</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#streamPosition"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#supercedes">
+    <dcterms:title>supercedes</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Software"/>
+    <rdfs:label>supercedes</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/semanticdesktop/nfo#Software"/>
+    <skos:definition>States that a piece of software supercedes another piece of software.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#supercedes"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#totalSpace">
+    <dcterms:title>totalSpace</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Filesystem"/>
+    <rdfs:label>totalSpace</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>Total storage space of the filesystem, which can be different from nie:contentSize because the latter includes filesystem format overhead.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#totalSpace"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#uncompressedSize">
+    <dcterms:title>uncompressedSize</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Archive"/>
+    <rdfs:label>uncompressedSize</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>Uncompressed size of the content of a compressed file.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#uncompressedSize"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#upstream_package">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#upstream_version">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#userVisible">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#uuid">
+    <dcterms:title>uuid</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Filesystem"/>
+    <rdfs:label>uuid</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/String"/>
+    <skos:broadMatch rdf:resource="https://w3id.org/semanticdesktop/nie#identifier"/>
+    <skos:definition>Universally unique identifier of the filesystem. In the future, this property may have its parent changed to a more generic class.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#uuid"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#verticalResolution">
+    <dcterms:title>verticalResolution</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Image"/>
+    <rdfs:label>verticalResolution</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>Vertical resolution of an Image (if printed). Expressed in DPI</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#verticalResolution"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#width">
+    <dcterms:title>width</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#Visual"/>
+    <rdfs:label>width</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>Visual content width in pixels.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#width"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo#wordCount">
+    <dcterms:title>wordCount</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="https://w3id.org/linkml/SlotDefinition"/>
+    <rdfs:domain rdf:resource="https://w3id.org/semanticdesktop/nfo#TextDocument"/>
+    <rdfs:label>wordCount</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/linkml/Integer"/>
+    <skos:definition>The amount of words in a text document.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#wordCount"/>
+    <skos:inScheme rdf:resource="https://w3id.org/semanticdesktop/nfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/semanticdesktop/nfo">
+    <dcterms:license rdf:resource="https://semanticdesktop.link/licence/"/>
+    <dcterms:rights>Copyright 2007, NEPOMUK Consortium
+Copyright 2007-2009, DFKI
+Copyright 2009-2010, Evgeny Egorochkin &lt;phreedom.stdin@gmail.com&gt;
+Copyright 2009, Leo Sauermann &lt;leo.sauermann@dfki.de&gt;
+Copyright 2009-2012, Sebastian Trueg &lt;trueg@kde.org&gt;
+Copyright 2010, Andrew Lake &lt;jamboarder@yahoo.com&gt;</dcterms:rights>
+    <dcterms:source rdf:resource="https://sources.debian.org/data/main/s/shared-desktop-ontologies/0.11.0-1/nfo/nfo.trig.in"/>
+    <dcterms:title>NFO vocabulary</dcterms:title>
+    <pav:version>0.2.1</pav:version>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label>nfo</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://oscaf.sourceforge.net/nfo.html"/>
+    <skos:definition>The NFO vocabulary, adapted from its upstream source.</skos:definition>
+    <nfo:source_file>sources/v011_nfo.trig.in</nfo:source_file>
+    <nfo:upstream_package>shared-desktop-ontologies</nfo:upstream_package>
+    <nfo:upstream_version>0.11.0-1</nfo:upstream_version>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1346c72c592fcc1073794752fae8a96a39ec481d89b68a9a84b0109f9f963b87b">
+    <rdf:first rdf:resource="https://w3id.org/semanticdesktop/nfo#decryptedStatus"/>
+    <rdf:rest rdf:nodeID="cb19f9299007d27a76faa81196ee8573b9f2de311846bd343f23aa7623f7444604a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb178309a53575ab93142e6861b273902e723ac6ce63ec66931ce8e7ae191a2ecc7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#encoding"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb188f3d5f4b5695e2226fd03fc428eb073c89a94f8d92bb25b6094a495b5307b96">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#streamPosition"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1894aeade44452e2766a1bf03dc785949a27ab7a9b9c7e150c4491ab6da149052">
+    <rdf:first rdf:resource="https://w3id.org/semanticdesktop/nfo#lossyCompressionType"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb190c5b5c4040dae95fe9205b25c2ff8e83689684f050c549a8ccaf186c8d005f2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#frameCount"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb19f9299007d27a76faa81196ee8573b9f2de311846bd343f23aa7623f7444604a">
+    <rdf:first rdf:resource="https://w3id.org/semanticdesktop/nfo#encryptedStatus"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1a423c87f18d8d1451bc95d9f9d7f74c05d514bbc1a82c4aa2a0e336081168a98">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#totalSpace"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1b1382aba646b44c36e95f041edf156c670d74cd6a98cfdd82cb5d741f1e80527">
+    <rdf:first rdf:resource="https://w3id.org/semanticdesktop/nfo#losslessCompressionType"/>
+    <rdf:rest rdf:nodeID="cb1894aeade44452e2766a1bf03dc785949a27ab7a9b9c7e150c4491ab6da149052"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1b7e8dd862ada5076340c6be7e16894267cc022df3dcb1519ea8c2882c07aa40f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:cardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#hashValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1b818d218335052393bea1d789df44a39bd3d8b242b013c1ef88e0775de46f4b9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#filesystemType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1c0a68f33978c48a7531a127ece3ab7a7b8405c2ec9547020bc7d0cc180ee1058">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#sampleRate"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1c6e44ed577586845e495713f05a941fdf3447970668d56a1c9e0ffc7143d5d87">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#fontFamily"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1e6fe2efa2ff1980bc601a9211e596c9ee1c7fcfed129d1cc2ba87dacf9e6a7ab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:cardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/base#id"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1f267352e9ed101d15b76e6f3f4ff8d35d5885669c040e97e63fd5f10c4d28a7e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#bitsPerSample"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1f74e61a4775d3fd54e48c6feaf1494950dcf326da8fad5603ae052d2771887ba">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#bitDepth"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1ffbab103b5248d3da90e0052367420df666842dbc1f1a0799a73e34244fc5af9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#verticalResolution"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb205324a9993df7ce8b858fc2d31c94d97358a903c489497f4b5109402f4edc192">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#sampleCount"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb2132a690e691b6edbefba7860b6eeb67ad45927690d8ce69039a9e75de291e477">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#wordCount"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb2141f2085536a9689375ac0f83f6b238dc10a9c3a2362d144c683a2c94219958e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#hashAlgorithm"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb21668c63da7c47f7c2ee32382d74f5250c395df2f5dd7d318663e87341592c2f0">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#compressionType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb21680719afc7cef786d589b257e8fa98f4f1f8d92fe92538758fdf841a970ec59">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#colorCount"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb21a62d4d5c71a99406431e1bdfe34365cb786673af369ae02b8c7d3abda2ab3cb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#permissions"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb21aa0dd44d6f9bcdb3686be8310f8c86fb731fb439155d191903a652b07d1f03a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#duration"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb21f4426ab1919f5084d1fb0ad1cbaaddf20468f12294943a8a47f960015706595">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#paletteSize"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb226ca71ca6d78843dfcd8f593ab2e8a6bd0eddc38d2fc5ab604812892184e3f7c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#occupiedSpace"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb2280ce866906b6c62c19f4db533dfc11e16ffc84395d6fd55e895c9e8af8a811f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#uncompressedSize"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb2286b6efc6cddcdc88bd431cb0f6ddc08ccd0af23590082ac4fe840c871b9141a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#foundry"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb229ad8a8e860c398aa89474bdaa8ffae62817c376d9ee06601f85db8d03f2f637">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#pageNumber"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb22e27e66d9e1286bb2e1489c6ff728b37316a29242ff5c373eee9bee512b3e612">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#width"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb23524ff7767e936b9743e9c7d9d5ffd1a6b0ff60eabd3f40b5d99ea6ff683bbd0">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#characterPosition"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb23b5f8ed811a06808f08b904fc36e9a4be3839a3879b64dcf32b9c8ac7dc636ca">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#fileName"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb23c492f4048b865c795c304bdbd6d9f4264f9f606c009ac75ebafc688e5b4676c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#originalLocation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb23c5ae668102bb13c15eda5609e7754181caf2c20f987033042fed91340b49e50">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:cardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#bookmarks"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb245acd6402c3b5aa29883c73c48e63dbc65bb23252726f63878e834a13034864b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#channels"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb252fc7dfbcfef365eceeb3061c5c11ffbfcff71ca62cf3508ebdaf0c6a252f1b6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#frameRate"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb253d47988fe1bae5e617ef1fbd460e58d1e3173fa0d62802958bc783ae03cea7e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#fileSize"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb257abc062dcb0d07c492092d807a94ccf1b58fb4abc5914ba6cebf41a64e756fb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#commentCharacterCount"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb25e7751bcc93a4aa3ecf13b0ca4825b2e51edb84ccd94fcbf4f241aa9cbb8ca21">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#averageBitrate"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb260eb4211b9a79297de0b0935d770ee09e49fc839724be927791b60e5e21990de">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#horizontalResolution"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb264f9ae7fc9ac01d7d3426260e5e02add9f21dc762f591fef90529d35efd9b803">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#deletionDate"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb26a982278e4dfd2ea4798650ff84584951e1b3c440954abc15d35301a84f72e93">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#interlaceMode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb26fb94d6d66937cf04fe7d3918e82795a03dde100568f1ee6ac861cc17b0e325d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#fileOwner"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb2794cb0f9bdc8b12c3ba9604aa25defc518e6ab3f9dc941b69bef377ab6ce2753">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#freeSpace"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb28a093da135151550a1f6534cf686261c78a961d8a9650a8571ec8940928ae607">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#pageCount"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb29463779364747b5ad4e36d3360fb1bd479369aa6748a7ff47f4aa87828323823">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#fileLastAccessed"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb29f7bc4d09559b00fa375efaee2eb49d020904b11b9cb301e0f53d014c16aaa67">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#isPasswordProtected"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb2a25e2ac5cc2bad3b71d337a06875076b5decc1cc383dc99981ee0464b7f1fbda">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#bitrateType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb2ac24a65ff91159de8490c212c90c5313e112d27de76c4aa433f3227f7ae0211e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#characterCount"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb2b063f08ee908cc51d4561b06b46c72fc302c47da04bf7bf5e22c8e8ba32ad170">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#aspectRatio"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb2b60d45b1cf95e48a726dda9bded229915883844102c322a407ae59bc391b9d5a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#lineCount"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb2ff7d699c2d6ce2d61048ef2daf1a589addf98f1ad5512e1fdf82077752ddf785">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#fileCreated"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb3008b78651d66af8b65288ab6a7865cc2774b9ad1faebadedbb4a0b5b108d5143">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#height"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb32601445859283ea1c9b2e8645b9739a91f9992ff648f786d4f5e3964cb342d84">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://w3id.org/semanticdesktop/nfo#colorDepth"/>
+  </rdf:Description>
+</rdf:RDF>
